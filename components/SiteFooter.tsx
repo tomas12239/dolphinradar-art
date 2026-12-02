@@ -30,7 +30,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="footer-heading">{footer.columns.product}</h2>
+            <p className="footer-heading">{footer.columns.product}</p>
             <ul className="footer-links">
               <li>
                 <Link href="/sample-report">{footer.links.sampleReport}</Link>
@@ -48,7 +48,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="footer-heading">{footer.columns.toolkit}</h2>
+            <p className="footer-heading">{footer.columns.toolkit}</p>
             <ul className="footer-links">
               {toolkitItems.map((tool) => (
                 <li key={tool.slug}>
@@ -59,7 +59,7 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="footer-heading">{footer.columns.companyLegal}</h2>
+            <p className="footer-heading">{footer.columns.companyLegal}</p>
             <ul className="footer-links">
               <li>
                 <Link href="/about">{footer.links.about}</Link>
