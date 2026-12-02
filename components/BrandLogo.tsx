@@ -27,6 +27,8 @@ export function BrandLogo({ inverted = false }: { inverted?: boolean }) {
         <circle cx="20.2" cy="15.8" r="1.2" fill="#725cff" />
       </svg>
       <span
+        translate="no"
+        className="notranslate"
         style={{
           fontWeight: 800,
           fontSize: 19,

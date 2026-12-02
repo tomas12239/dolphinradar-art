@@ -3,6 +3,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { GoogleTranslateDomGuard } from "@/components/google-translate-dom-guard";
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
@@ -68,6 +69,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
+        <GoogleTranslateDomGuard />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

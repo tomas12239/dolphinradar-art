@@ -60,7 +60,7 @@ export function HomeSearchWidget() {
           aria-label={t.inputAria}
         />
         <button type="submit" className="btn btn-primary" disabled={loading}>
-          {loading ? t.submitLoading : t.submitIdle}
+          <span>{loading ? t.submitLoading : t.submitIdle}</span>
         </button>
       </form>
 
@@ -70,13 +70,14 @@ export function HomeSearchWidget() {
           <button
             key={p.handle}
             type="button"
-            className="chip-btn"
+            className="chip-btn notranslate"
+            translate="no"
             onClick={() => {
               setInput(`@${p.handle}`);
               void runAnalyze(p.handle);
             }}
           >
-            @{p.handle}
+            <span>@{p.handle}</span>
           </button>
         ))}
       </div>

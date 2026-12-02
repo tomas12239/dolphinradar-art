@@ -47,15 +47,15 @@
     "disclaimer": "Independent analytics platform. Not affiliated with or endorsed by Instagram or Meta."
   },
   "home": {
-    "eyebrow": "Public Instagram Analytics & AI Insights",
-    "h1Line1": "Your All-in-One Instagram Tracker",
-    "h1Line2": "Track, Analyze, and Understand Public Activity with Ease",
+    "eyebrow": "Public Instagram Activity Tracker & AI Insights",
+    "h1Line1": "Your All-in-One Instagram Activity Tracker",
+    "h1Line2": "Track Recent Follows, Likes, Comments & Stories Privately",
     "leadBrand": "DolphinRadar",
-    "leadBody": "turns publicly available Instagram signals into clean follow timelines, engagement summaries, and AI interest clouds—without requiring your Instagram login or touching private accounts.",
+    "leadBody": "turns publicly available Instagram activity into clear recent-follow timelines, likes and comment viewers, anonymous story previews, and AI interest clouds—with free sample access and zero Instagram login required.",
     "trustBadges": [
       "No Instagram Login",
-      "Rich Public Data",
-      "AI-Powered Summaries",
+      "Recent Follows & Likes",
+      "Free Sample & Toolkit",
       "100% Anonymous"
     ],
     "previewSection": {
@@ -392,7 +392,17 @@
   },
   "useCases": [
     {
-      "eyebrow": "Influencer Marketing",
+      "eyebrow": "Personal & Social Discovery",
+      "title": "See Who a Public Account Recently Followed & Liked",
+      "description": "Skip endless manual scrolling through following lists. Review chronological follow changes, recent public likes, and comment threads in one calm, private dashboard.",
+      "bullets": [
+        "Check recent follows and unfollows in order",
+        "Inspect public likes and comment activity fast",
+        "Browse anonymously with zero Instagram login"
+      ]
+    },
+    {
+      "eyebrow": "Influencer & Creator Vetting",
       "title": "Find the Right Creator Before You Sign",
       "description": "Go beyond vanity follower counts. Review recent follows, genuine comment threads, and AI-grouped interest tags to confirm a creator actually aligns with your brand.",
       "bullets": [
@@ -403,22 +413,12 @@
     },
     {
       "eyebrow": "Competitive Intelligence",
-      "title": "Stay Ahead of Competitor Campaigns",
-      "description": "Monitor which agencies, creators, photographers, and partner accounts your competitors start following so you catch upcoming product launches and trends earlier.",
+      "title": "Stay Ahead of Competitor Campaigns & Trends",
+      "description": "Monitor which agencies, creators, photographers, and partner accounts your competitors start following so you catch upcoming product launches and niche shifts earlier.",
       "bullets": [
         "Weekly follow & unfollow change logs",
-        "Interest Cloud shifts by niche",
-        "Zero login footprint on your brand account"
-      ]
-    },
-    {
-      "eyebrow": "Audience & Trend Research",
-      "title": "Understand Public Activity Patterns Fast",
-      "description": "Turn scattered public profile interactions into readable timelines, posting-time patterns, and topic summaries without spending hours manually scrolling.",
-      "bullets": [
-        "Structured weekly activity charts",
-        "AI-summarized behavioral highlights",
-        "Works cleanly on desktop and mobile"
+        "AI Interest Cloud shifts by topic",
+        "Works smoothly on mobile and desktop"
       ]
     }
   ],
@@ -682,6 +682,114 @@
         {
           "q": "Does Instagram confirm shadowbans through an official API?",
           "a": "No. Instagram does not publish a shadowban flag. Instead, diagnostic checks inspect visible hashtag risks, account status signals, and engagement anomalies."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-likes-viewer",
+      "name": "Instagram Likes Viewer",
+      "shortTitle": "Likes Viewer",
+      "badge": "Activity Viewer",
+      "description": "Review public Instagram likes and post interaction patterns to understand which topics, creators, and brands an account engages with most.",
+      "metaTitle": "Instagram Likes Viewer — See Public Likes & Engagement Activity | DolphinRadar",
+      "metaDescription": "Explore public Instagram likes activity and engagement patterns without logging into Instagram. Fast, anonymous, and public-account compliant with DolphinRadar.",
+      "mode": "lookup",
+      "highlights": [
+        "Organizes visible public post likes into a readable activity log",
+        "Highlights recurring topics, creators, and brand categories",
+        "100% browser-based with no Instagram login or extension"
+      ],
+      "howToSteps": [
+        "Enter a public Instagram username or try an instant demo creator.",
+        "Open the Likes & Comments tab to review recent visible interactions.",
+        "Check the AI Interest Cloud to see what topics appear most frequently."
+      ],
+      "faqs": [
+        {
+          "q": "Can I see likes from a private Instagram account?",
+          "a": "No. DolphinRadar only analyzes publicly accessible Instagram profiles and never bypasses private account settings."
+        },
+        {
+          "q": "Is DolphinRadar Likes Viewer free to preview?",
+          "a": "Yes. You can test the interactive demo reports and free toolkit directly in your browser without creating an account."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-following-viewer",
+      "name": "Instagram Following Viewer",
+      "shortTitle": "Following Viewer",
+      "badge": "Follow List",
+      "description": "View public Instagram following lists in clean chronological snapshots so you can spot new follows without manually scrolling.",
+      "metaTitle": "Instagram Following Viewer — View Recent Following List Order | DolphinRadar",
+      "metaDescription": "Check a public Instagram account's recent following list and new follows chronologically without logging in. Clean, anonymous, and CSV-exportable.",
+      "mode": "lookup",
+      "highlights": [
+        "Chronological snapshot of newly followed public accounts",
+        "Category labels and follower-tier context on every new follow",
+        "One-click CSV export for research and campaign shortlists"
+      ],
+      "howToSteps": [
+        "Paste any public Instagram handle or pick one of the demo profiles.",
+        "Filter the timeline by New Follows or Unfollows.",
+        "Download the structured CSV table to compare week-over-week changes."
+      ],
+      "faqs": [
+        {
+          "q": "Why does Instagram randomize the following list in the app?",
+          "a": "Instagram often reorders following lists algorithmically, making it hard to tell who was added recently. Structured periodic snapshots help surface recent changes clearly."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-comment-viewer",
+      "name": "Instagram Comment Viewer",
+      "shortTitle": "Comment Viewer",
+      "badge": "Engagement Log",
+      "description": "Inspect public Instagram comment activity and conversation topics to gauge genuine community interaction and creator outreach.",
+      "metaTitle": "Instagram Comment Viewer — Track Public Instagram Comments | DolphinRadar",
+      "metaDescription": "Review public Instagram comment activity, recurring conversation topics, and creator interactions anonymously with DolphinRadar.",
+      "mode": "lookup",
+      "highlights": [
+        "Surfaces public comment activity alongside target accounts and topics",
+        "Helps distinguish real community engagement from passive likes",
+        "No Instagram login or browser extension required"
+      ],
+      "howToSteps": [
+        "Enter a public Instagram handle or select a sample creator profile.",
+        "Switch to the Likes & Comments section in the activity dashboard.",
+        "Review topic summaries and recurring interaction partners."
+      ],
+      "faqs": [
+        {
+          "q": "Does this show private messages or hidden comments?",
+          "a": "No. Only publicly visible comment activity on public profiles is ever referenced; direct messages are completely inaccessible."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-profile-viewer",
+      "name": "Anonymous Instagram Profile Viewer",
+      "shortTitle": "Profile Viewer",
+      "badge": "Anonymous View",
+      "description": "Browse public Instagram profile metrics, bio summaries, engagement benchmarks, and activity highlights without signing into Instagram.",
+      "metaTitle": "Anonymous Instagram Profile Viewer — View Public Profiles Privately | DolphinRadar",
+      "metaDescription": "View public Instagram profile stats, bio highlights, and engagement trends anonymously with no Instagram account required.",
+      "mode": "lookup",
+      "highlights": [
+        "View public profile KPIs, posting cadence, and bio context cleanly",
+        "Zero login walls, zero app installs, and full mobile compatibility",
+        "Seamless jump into full follow, likes, and AI interest reports"
+      ],
+      "howToSteps": [
+        "Type a public Instagram username or profile link in the search box.",
+        "Review followers, engagement rate, and recent activity highlights.",
+        "Open the full interactive report for deeper charts and CSV export."
+      ],
+      "faqs": [
+        {
+          "q": "Will the profile owner know I viewed their Instagram profile?",
+          "a": "No. Because DolphinRadar does not connect to your personal Instagram account, no viewer trace is left."
         }
       ]
     }

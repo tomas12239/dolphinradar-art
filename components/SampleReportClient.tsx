@@ -66,15 +66,16 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
             <button
               key={item.handle}
               type="button"
-              className={`tab-btn${item.handle === profile.handle ? " active" : ""}`}
+              translate="no"
+              className={`tab-btn notranslate${item.handle === profile.handle ? " active" : ""}`}
               onClick={() => setSelectedHandle(item.handle)}
             >
-              @{item.handle}
+              <span>@{item.handle}</span>
             </button>
           ))}
         </div>
         <button type="button" className="btn btn-secondary btn-sm" onClick={handleExportCsv}>
-          {exported ? t.exportCsvDone : t.exportCsvIdle}
+          <span>{exported ? t.exportCsvDone : t.exportCsvIdle}</span>
         </button>
       </div>
 
@@ -138,7 +139,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
               className={`tab-btn${activeTab === tab.id ? " active" : ""}`}
               onClick={() => setActiveTab(tab.id)}
             >
-              {tab.label}
+              <span>{tab.label}</span>
             </button>
           ))}
         </div>
