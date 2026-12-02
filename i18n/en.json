@@ -1067,26 +1067,172 @@
       "name": "Instagram Unfollower Tracker",
       "shortTitle": "Unfollower Tracker",
       "badge": "Audience Audit",
-      "description": "Identify public unfollow patterns and audience churn trends to keep brand collaborations and competitor watchlists accurate.",
-      "metaTitle": "Instagram Unfollower Tracker — Monitor Public Unfollow Trends | DolphinRadar",
-      "metaDescription": "Spot public Instagram unfollow patterns and follower retention shifts without sharing your Instagram password. Built for marketers and creators.",
+      "heroTitle": "Instagram Unfollower Tracker – Understand Follower Loss",
+      "description": "Explore how Instagram follower losses and audience changes can be organized into clear reports. Compare historical observations to understand unfollower trends, audience retention, and net follower growth.",
+      "metaTitle": "Instagram Unfollower Tracker – Analyze Lost Followers Online | DolphinRadar",
+      "metaDescription": "Explore Instagram unfollower trends, follower losses, and audience retention reports without sharing your Instagram password. Try the free report preview.",
       "mode": "lookup",
+      "trustBadges": [
+        "No Instagram Password",
+        "Browser-Based",
+        "Public Data Reports"
+      ],
       "highlights": [
         "Zero Instagram password sharing — protects your account from lockouts",
         "Tracks net follow vs. unfollow ratios week over week",
         "Helps agencies verify whether influencer partnerships remain active"
       ],
       "howToSteps": [
-        "Enter a public Instagram handle to inspect recent follow/unfollow deltas.",
-        "Compare weekly unfollows against new follows to gauge account cleanup or churn.",
-        "Download the full activity table to share with your marketing team."
+        "Establish a baseline follower snapshot for the public account.",
+        "Compare subsequent comparable snapshots to identify entries no longer present.",
+        "Review audience retention trends alongside engagement and content metrics."
+      ],
+      "richSections": [
+        {
+          "heading": "How to Check Who Unfollowed You on Instagram",
+          "paragraphs": [
+            "Identifying unfollowers requires at least two comparable follower lists. A current follower list alone cannot establish who previously followed an account.",
+            "An Instagram Unfollower Tracker compares available observations to identify changes and help users understand audience loss."
+          ]
+        },
+        {
+          "heading": "What Does an Instagram Unfollower Tracker Show?",
+          "items": [
+            {
+              "title": "Recorded Follower Losses",
+              "body": "Explore differences between earlier and later follower observations."
+            },
+            {
+              "title": "New Followers vs. Lost Followers",
+              "body": "Compare additions and removals where sufficient information is available."
+            },
+            {
+              "title": "Net Audience Growth",
+              "body": "Review whether overall follower numbers increased or declined."
+            },
+            {
+              "title": "Historical Audience Trends",
+              "body": "Explore how audience changes can be organized by reporting period."
+            }
+          ]
+        },
+        {
+          "heading": "How Unfollower Detection Works",
+          "paragraphs": [
+            "The first snapshot establishes a baseline. Later comparable snapshots can indicate which entries are no longer present.",
+            "Missing entries are not always confirmed unfollows. Account deletion, deactivation, privacy changes, and incomplete results may affect the comparison.",
+            "Detection dates should therefore be distinguished from exact unfollow timestamps."
+          ]
+        },
+        {
+          "heading": "Example: Understanding Instagram Follower Loss",
+          "paragraphs": [
+            "Imagine a creator starts the week with 8,000 followers, gains 150 followers, and loses 90.",
+            "The net follower growth is 60. The resulting audience count is 8,060.",
+            "Although the account grew overall, the recorded losses may still provide useful context for reviewing content performance."
+          ]
+        },
+        {
+          "heading": "Unfollowers vs. Accounts That Do Not Follow Back",
+          "paragraphs": [
+            "An unfollower is an account that previously followed a profile but no longer appears in a comparable follower list.",
+            "An account that does not follow back may never have followed the profile.",
+            "These are different relationships and should not be combined into the same metric."
+          ]
+        },
+        {
+          "heading": "Why Monitor Instagram Audience Retention?",
+          "paragraphs": [
+            "Follower loss can provide context when evaluating content experiments, campaign activity, or changes in publishing frequency.",
+            "It should not be treated as proof that a specific post or campaign caused an individual to unfollow.",
+            "Creators and marketing teams can combine retention observations with engagement and content performance metrics."
+          ]
+        },
+        {
+          "heading": "Who Is This Tool Designed For?",
+          "items": [
+            {
+              "title": "Creators",
+              "body": "Review audience changes following new content formats."
+            },
+            {
+              "title": "Social Media Managers",
+              "body": "Identify longer-term audience retention trends."
+            },
+            {
+              "title": "Brands",
+              "body": "Evaluate audience movement around marketing campaigns."
+            },
+            {
+              "title": "Agencies",
+              "body": "Explore structured audience reports for authorized client accounts."
+            }
+          ]
+        },
+        {
+          "heading": "Free Preview and Data Limitations",
+          "paragraphs": [
+            "DolphinRadar offers an interactive preview of its activity reporting interface without requiring Instagram credentials.",
+            "The current sample report uses illustrative data. Live unfollower detection requires verified, sufficiently complete historical observations."
+          ]
+        }
       ],
       "faqs": [
         {
-          "q": "Is using an unfollower tracker safe for my own Instagram account?",
-          "a": "Yes. Because DolphinRadar does not ask for your Instagram login or cookies, your personal account is never connected to automated scraping."
+          "q": "What is an Instagram Unfollower Tracker?",
+          "a": "It is a tool designed to compare follower observations and identify possible follower losses."
+        },
+        {
+          "q": "Can I see who unfollowed me before tracking began?",
+          "a": "Not without suitable historical follower records."
+        },
+        {
+          "q": "Does Instagram notify users about unfollows?",
+          "a": "Instagram generally does not provide individual unfollow notifications."
+        },
+        {
+          "q": "Can I check unfollowers without my Instagram password?",
+          "a": "The DolphinRadar preview does not require an Instagram password."
+        },
+        {
+          "q": "Are unfollowers and non-followers the same?",
+          "a": "No. An unfollower previously followed the account."
+        },
+        {
+          "q": "Can an unfollower tracker identify deleted accounts?",
+          "a": "A missing entry alone cannot reliably distinguish deletion from an unfollow."
+        },
+        {
+          "q": "Can this tool automatically unfollow accounts?",
+          "a": "No. It is a reporting tool, not an automated account-action service."
+        },
+        {
+          "q": "Can I track private follower lists?",
+          "a": "No. Private lists are not supported."
+        },
+        {
+          "q": "Can I see the exact time someone unfollowed?",
+          "a": "Snapshot comparisons generally provide observation times rather than exact event times."
+        },
+        {
+          "q": "Is follower loss always a negative signal?",
+          "a": "No. Audience changes can occur for many reasons and require context."
+        },
+        {
+          "q": "Can I combine follower loss with engagement analysis?",
+          "a": "Yes. Engagement and audience growth provide complementary analytical perspectives."
+        },
+        {
+          "q": "Are sample unfollower results live?",
+          "a": "No. Sample reports demonstrate the intended reporting format."
         }
-      ]
+      ],
+      "finalCta": {
+        "heading": "Understand Your Audience Beyond Follower Counts",
+        "body": "Explore the Instagram Follower Tracker and Engagement Rate Calculator for complementary audience growth insights.",
+        "ctaText": "Explore Audience Retention Report",
+        "href": "/sample-report"
+      }
     },
     {
       "slug": "instagram-engagement-calculator",
