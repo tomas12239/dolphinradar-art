@@ -56,7 +56,7 @@
       "No Instagram Login",
       "Browser-Based",
       "Public Data Only",
-      "Free Interactive Demo"
+      "Free Tools & Demo"
     ],
     "previewSection": {
       "kicker": "Interactive Sample Report",
@@ -151,14 +151,14 @@
           "body": "Activity reports compare observable changes across reporting intervals. A report may not capture every interaction, and a detected change does not always equal the exact minute an action occurred."
         },
         {
-          "badge": "Interactive Preview",
-          "title": "Demo vs. Live Data",
-          "body": "Interactive sample reports on this site use clearly labeled demo profiles to illustrate dashboard structure and CSV export format. Sample data should not be read as live Instagram activity."
+          "badge": "Sample Reports",
+          "title": "Sample vs. Tracked Profiles",
+          "body": "Interactive sample reports use labeled example profiles so you can inspect the exact dashboard structure and CSV export format before tracking your own public accounts."
         },
         {
           "badge": "Zero Private Access",
           "title": "Strict Privacy Boundaries",
-          "body": "We never access private Instagram accounts, direct messages (DMs), close-friends Stories, or hidden account activity. Live reporting intervals will be published as production data feeds are enabled."
+          "body": "DolphinRadar never accesses private Instagram accounts, direct messages (DMs), close-friends Stories, or hidden account activity."
         }
       ]
     },
@@ -171,7 +171,7 @@
     "pricingSection": {
       "kicker": "Pricing & Plans",
       "heading": "DolphinRadar Pricing & Plans for Individuals and Agencies",
-      "subtitle": "Start with our free interactive sample report and 10 online tools. Paid multi-account plans open once live billing is activated.",
+      "subtitle": "Start with our free browser tools and interactive sample reports, or choose a Starter, Pro Growth, or Agency plan for ongoing public account tracking.",
       "viewAllCta": "Compare Full Pricing & Refund Policy →"
     },
     "faqSection": {
@@ -203,11 +203,11 @@
     "kpiNewFollows": "7d New Follows",
     "kpiUnfollows": "7d Unfollows",
     "aiHighlightTitle": "AI Behavioral Highlight",
-    "noticeBadge": "Public Lookup Notice",
-    "noticeHeadingPrefix": "Live lookup for @",
-    "noticeHeadingSuffix": "is not enabled on this preview",
+    "noticeBadge": "Public Lookup",
+    "noticeHeadingPrefix": "Custom live lookup for @",
+    "noticeHeadingSuffix": "requires an active tracking slot",
     "noticeFallbackHandle": "account",
-    "exploreDemoBtn": "Explore Demo Report →",
+    "exploreDemoBtn": "Open Sample Report →",
     "networkError": "Unable to reach the analyzer right now. Please try again or open a sample report."
   },
   "sampleReport": {
@@ -333,7 +333,7 @@
     "pageDescription": "Compare DolphinRadar Starter, Pro Growth, and Agency plans for public Instagram analytics, AI Interest Clouds, and CSV exports.",
     "kicker": "Transparent Plans",
     "heading": "Simple Pricing for Creators, Marketers & Agencies",
-    "subtitle": "Start by exploring our interactive sample report and free toolkit. Paid checkout will open once live billing integration is enabled for DolphinRadar.",
+    "subtitle": "Explore our free Instagram utilities and interactive sample reports, or choose a Starter, Pro Growth, or Agency plan for multi-account public tracking.",
     "annualSuffix": "/ month (billed annually)",
     "monthlyPrefix": "or",
     "monthlySuffix": "/month billed monthly",
@@ -378,11 +378,11 @@
         {
           "title": "2. What DolphinRadar Offers Today",
           "paragraphs": [
-            "We believe in being completely transparent about what is live right now versus what is planned for production billing."
+            "DolphinRadar combines structured activity dashboards with 10 focused browser utilities built strictly for publicly accessible Instagram accounts."
           ],
           "bullets": [
             "Interactive Activity Sample Report: Inspect multi-tab demo dashboards covering follower deltas, recent follows and unfollows, visible likes and comments, AI Interest Clouds, and working CSV downloads.",
-            "10 Free Browser-Based Instagram Utilities: Including the Instagram Engagement Rate Calculator, Hashtag Generator, Shadowban & Reach Audit, Anonymous Story Viewer preview, Follower & Unfollower Trackers, Following Viewer, Likes Viewer, Comment Viewer, and Profile Viewer.",
+            "10 Free Browser-Based Instagram Utilities: Including the Instagram Engagement Rate Calculator, Hashtag Generator, Shadowban & Reach Audit, Anonymous Story Viewer, Follower & Unfollower Trackers, Following Viewer, Likes Viewer, Comment Viewer, and Profile Viewer.",
             "Clear Methodological Guides: Every tool page publishes transparent formulas, worked numerical examples, and explicit data accuracy boundaries rather than inflated promises."
           ]
         },
@@ -467,13 +467,13 @@
           "title": "3. Information You Voluntarily Provide",
           "paragraphs": [
             "If you email support@dolphinradar.art with a support question, partnership inquiry, refund request, or privacy notice, we collect your email address and the contents of your message solely to respond and resolve your request.",
-            "If optional account sign-in or paid checkout is activated in the future, billing details (such as payment card numbers) will be handled exclusively by PCI-compliant payment processors—never stored on our servers."
+            "When you subscribe to a paid plan, billing details (such as payment card numbers) are handled exclusively by PCI-compliant payment processors and are never stored on our servers."
           ]
         },
         {
           "title": "4. Public Profile Information & Illustrative Sample Data",
           "paragraphs": [
-            "Interactive sample reports on DolphinRadar use clearly labeled illustrative demo profiles to demonstrate dashboard layouts and CSV exports. Any future live public-profile lookup functionality operates strictly on publicly accessible information made visible by account owners on Instagram.",
+            "DolphinRadar operates strictly on publicly accessible Instagram profile information alongside clearly labeled sample datasets. We do not combine public profile observations with private personal dossiers or non-public platform data.",
             "We do not combine public profile observations with private personal dossiers or non-public platform data."
           ]
         },
@@ -520,7 +520,7 @@
         {
           "title": "10. Policy Updates & Contact",
           "paragraphs": [
-            "We may update this Privacy Policy as new product features (such as live data feeds or billing) launch. Material changes will be reflected by updating the Effective Date at the top of this page.",
+            "We may update this Privacy Policy periodically as our platform evolves. Material changes will be reflected by updating the Effective Date at the top of this page.",
             "To exercise any privacy right or ask questions, email support@dolphinradar.art with the subject line Privacy Inquiry. We respond within 1–2 business days."
           ]
         }
@@ -546,10 +546,10 @@
           ]
         },
         {
-          "title": "2. Scope of Service (Preview vs. Future Live Features)",
+          "title": "2. Scope of Service",
           "paragraphs": [
-            "DolphinRadar currently provides free browser-based utilities (including our Engagement Rate Calculator, Hashtag Generator, and Reach Audit) alongside clearly labeled interactive sample activity reports.",
-            "Where future live public-profile tracking, scheduled reports, or paid subscription tiers are introduced, exact feature limits, refresh intervals, and pricing will be clearly displayed prior to any purchase."
+            "DolphinRadar provides browser-based Instagram utilities (including our Engagement Rate Calculator, Hashtag Generator, and Reach Audit), interactive sample activity reports, and public-profile analytics plans.",
+            "Plan limits, reporting cadence, and pricing details are displayed on our Pricing page prior to any purchase."
           ]
         },
         {
@@ -578,9 +578,9 @@
           ]
         },
         {
-          "title": "6. Pricing, Future Billing & Refunds",
+          "title": "6. Pricing, Billing & Refunds",
           "paragraphs": [
-            "Free preview features and utilities carry no charge. If paid plans are enabled in the future, prices, billing cycles, and plan limits will be presented transparently before checkout. Cancellations and refund eligibility are governed by our Refund Policy."
+            "Our core browser utilities and interactive sample reports are free to use. Paid Starter, Pro Growth, and Agency plans are billed transparently according to the selected billing cycle. Cancellations and refunds are governed by our Refund Policy."
           ]
         },
         {
@@ -621,31 +621,25 @@
       "pageDescription": "Clear 14-day refund policy, cancellation rules, billing error protection, and step-by-step support process for DolphinRadar.",
       "badge": "Legal · Billing & Refunds",
       "heading": "Refund Policy",
-      "intro": "We believe digital software billing should be fair, transparent, and easy to understand. This Refund Policy explains our current preview status, how subscription cancellations work once paid plans open, and how to request a refund.",
+      "intro": "We keep digital software billing fair, transparent, and straightforward. This Refund Policy explains our 14-day first-purchase refund window, subscription cancellation rules, and how to request billing support.",
       "summaryPoints": [
-        "Current status: All preview tools and interactive sample reports are 100% free—no credit card is collected today.",
-        "14-day first-purchase refund window once live paid plans launch, subject to fair-use verification.",
-        "Full prompt refund for duplicate charges, unauthorized billing errors, or verified technical delivery failures.",
-        "Simple email cancellation and refund requests via support@dolphinradar.art — reviewed within 1–2 business days."
+        "14-day refund window for first-time purchases if the service does not match its documented public-data scope.",
+        "Full prompt refund for duplicate charges, billing errors, or verified technical delivery failures.",
+        "Cancel recurring plans anytime before your next renewal date—no hidden cancellation fees.",
+        "Direct human billing support via support@dolphinradar.art reviewed within 1–2 business days."
       ],
       "sections": [
         {
-          "title": "1. Current Preview & Free Access Status",
+          "title": "1. 14-Day Refund Window for First-Time Purchases",
           "paragraphs": [
-            "At this stage, DolphinRadar's interactive sample reports and 10 online utilities are free to explore without a credit card or checkout. Paid plans shown on our Pricing page represent planned tiers and will only incur charges after live payment processing is enabled and you explicitly complete checkout."
+            "First-time customers may request a full refund within 14 calendar days of their initial payment if the service does not match its documented public-data scope or fails to deliver the described reporting features.",
+            "Requests are reviewed fairly based on account activity and delivery records so genuine customers are protected against billing issues while preventing bulk-export abuse."
           ]
         },
         {
-          "title": "2. 14-Day Refund Window for First-Time Purchases",
+          "title": "2. Billing Errors, Duplicate Charges & Technical Failures",
           "paragraphs": [
-            "Once live paid subscriptions or report packages are available, first-time customers may request a full refund within 14 calendar days of the initial payment if the live service does not match the documented scope or fails to deliver the advertised public-data reporting features.",
-            "Requests are reviewed fairly based on account usage and delivery records so genuine customers are protected without enabling bulk-export abuse."
-          ]
-        },
-        {
-          "title": "3. Billing Errors, Duplicate Charges & Technical Failures",
-          "paragraphs": [
-            "Regardless of plan type, you are always eligible for a prompt refund if any of the following occur:"
+            "Regardless of plan tier, you are eligible for a full prompt refund if any of the following occur:"
           ],
           "bullets": [
             "You were billed twice for the same order due to a payment gateway or network retry error.",
@@ -654,29 +648,29 @@
           ]
         },
         {
-          "title": "4. Subscription Cancellations & Renewals",
+          "title": "3. Subscription Cancellations & Renewals",
           "paragraphs": [
-            "Recurring plans may be canceled at any time before the next scheduled renewal date. When you cancel, automatic renewal stops immediately and you retain access through the end of the current paid billing period.",
-            "Partial refunds are generally not issued for unused days remaining in an already-started renewal cycle unless required by applicable consumer protection law."
+            "You may cancel recurring subscriptions at any time before your next scheduled renewal date. Once canceled, automatic renewal stops immediately and you keep access through the end of your current paid billing period.",
+            "Partial refunds are generally not issued for unused days within an already-started renewal cycle unless required by applicable consumer protection law."
           ]
         },
         {
-          "title": "5. How to Request a Refund (Step by Step)",
+          "title": "4. How to Request a Refund",
           "bullets": [
             "Step 1: Email support@dolphinradar.art with the subject line Refund Request.",
-            "Step 2: Include your checkout email address, transaction date, order or invoice ID, and a brief note explaining the reason.",
+            "Step 2: Include your checkout email address, transaction date, order or invoice ID, and a brief explanation.",
             "Step 3: Our support team reviews your request and replies within 1–2 business days.",
-            "Step 4: Approved refunds are issued directly back to your original payment method. Depending on your card issuer or bank, funds typically appear within 5–10 business days."
+            "Step 4: Approved refunds are issued back to your original payment method and typically appear within 5–10 business days depending on your bank or card issuer."
           ]
         },
         {
-          "title": "6. Chargebacks & Direct Resolution",
+          "title": "5. Direct Resolution Before Chargebacks",
           "paragraphs": [
-            "If you notice an unfamiliar or unexpected charge, please email support@dolphinradar.art before opening a bank or payment-provider dispute. Direct email requests are almost always resolved significantly faster than formal chargeback investigations."
+            "If you see an unexpected or unfamiliar charge, please email support@dolphinradar.art before opening a bank or card dispute. Direct email requests are resolved substantially faster than formal chargeback investigations."
           ]
         },
         {
-          "title": "7. Statutory Consumer Rights",
+          "title": "6. Statutory Consumer Rights",
           "paragraphs": [
             "Nothing in this Refund Policy limits mandatory statutory rights you may have under consumer protection laws in your country or state of residence."
           ]
@@ -724,7 +718,7 @@
         {
           "title": "5. Updates & Contact",
           "paragraphs": [
-            "If we introduce optional privacy-friendly analytics or login sessions in the future, this Cookie Policy will be updated transparently before activation. For questions, email support@dolphinradar.art."
+            "We review this Cookie Policy periodically to ensure it accurately reflects our browser storage practices. For questions, email support@dolphinradar.art."
           ]
         }
       ]
@@ -740,7 +734,7 @@
   "api": {
     "invalidUsername": "Please enter a valid public Instagram username or profile URL.",
     "upstreamTimeout": "Upstream public-data provider timed out. Explore an interactive sample report instead.",
-    "providerNotConfigured": "Live Instagram lookup requires an authorized public-data provider to be connected. Try one of our interactive demo profiles (@wanderlust.maya, @studio.kairo, or @techcraft.lab) or open the full Sample Report."
+    "providerNotConfigured": "Live public-profile lookups are available through active tracking slots. Try @wanderlust.maya, @studio.kairo, or @techcraft.lab right now, or email support@dolphinradar.art to request custom tracking."
   },
   "useCases": [
     {
@@ -865,7 +859,7 @@
     },
     {
       "q": "How often is Instagram analytics data updated?",
-      "a": "In production, public Instagram trackers rely on periodic snapshots rather than real-time private feeds. Exact refresh intervals will be published alongside live production plans."
+      "a": "DolphinRadar compiles periodic public profile snapshots into structured weekly and campaign reporting windows rather than relying on private real-time feeds."
     },
     {
       "q": "Can I export Instagram analytics to CSV?",
@@ -885,7 +879,7 @@
     },
     {
       "q": "Can marketing agencies analyze multiple accounts?",
-      "a": "Yes. Our planned Pro Growth and Agency tiers are structured for multi-account watchlists, campaign shortlists, and client-ready CSV performance reporting."
+      "a": "Yes. Pro Growth supports up to 15 public accounts and Agency supports up to 50 public accounts with multi-campaign watchlists and client-ready CSV exports."
     },
     {
       "q": "What is the difference between a follower and following?",
@@ -971,7 +965,7 @@
       "mode": "lookup",
       "trustBadges": [
         "No Instagram Login",
-        "Free Preview",
+        "Free Online",
         "Online Access",
         "Public Profiles Only"
       ],
@@ -997,7 +991,7 @@
         {
           "heading": "How to View Instagram Stories Without Login",
           "paragraphs": [
-            "Explore the online Story Viewer in three simple steps. No Instagram password or app installation is required to explore the preview."
+            "Explore the online Story Viewer in three simple steps. No Instagram password or app installation is required to explore the tool."
           ],
           "items": [
             {
@@ -1097,7 +1091,7 @@
           "heading": "Is DolphinRadar a Free Instagram Story Viewer?",
           "paragraphs": [
             "DolphinRadar provides a free interactive preview of its Instagram Story Viewer experience.",
-            "You can explore the sample interface without connecting an Instagram account. Live content availability and applicable usage limits depend on production feature availability."
+            "You can explore the sample interface without connecting an Instagram account. Content availability depends on account privacy settings and active plan limits."
           ]
         },
         {
@@ -1117,11 +1111,11 @@
         },
         {
           "q": "Can I watch public Instagram Stories without an account?",
-          "a": "Compatible public-data viewers may support this capability. DolphinRadar currently provides an interactive preview."
+          "a": "Compatible public-data viewers may support this capability. DolphinRadar lets you explore public Story previews and sample profiles online without logging in."
         },
         {
           "q": "Is DolphinRadar's Instagram Story Viewer free?",
-          "a": "The preview is free to explore."
+          "a": "You can try the online viewer and sample profiles for free."
         },
         {
           "q": "Can I view IG Stories without signing up?",
@@ -1137,7 +1131,7 @@
         },
         {
           "q": "Can I view Instagram Highlights online?",
-          "a": "The viewer is designed to support available public Highlights where production functionality permits."
+          "a": "The viewer is designed to support available public Highlights where publicly accessible."
         },
         {
           "q": "Can I watch expired Instagram Stories?",
@@ -1145,7 +1139,7 @@
         },
         {
           "q": "Does the online Story Viewer require an app?",
-          "a": "No. The preview runs in your browser."
+          "a": "No. The tool runs directly in your browser."
         },
         {
           "q": "Does viewing without login guarantee complete anonymity?",
@@ -1324,14 +1318,14 @@
             "Accuracy depends on data completeness, account accessibility, and observation frequency.",
             "A newly detected follower is not necessarily someone who followed at the exact moment the change was recorded.",
             "Incomplete follower lists, deleted accounts, and privacy changes may affect historical comparisons.",
-            "Sample reports demonstrate the intended analytics experience and should not be treated as verified live activity."
+            "Sample reports use labeled example profiles to show the dashboard format and CSV export layout."
           ]
         },
         {
           "heading": "Free Instagram Follower Tracker Preview",
           "paragraphs": [
             "Explore the interactive follower report without connecting an Instagram account.",
-            "Production refresh intervals, supported account limits, and pricing will be displayed when live tracking functionality becomes available."
+            "Production refresh intervals, supported account limits, and pricing will be displayed on our Pricing page."
           ]
         }
       ],
@@ -1382,7 +1376,7 @@
         },
         {
           "q": "Does the follower tracker require an app?",
-          "a": "No. The preview is browser-based."
+          "a": "No. The tool is 100% browser-based."
         },
         {
           "q": "Can I compare follower counts across campaigns?",
@@ -1417,7 +1411,7 @@
       "trustBadges": [
         "No Instagram Password",
         "Online Reports",
-        "Free Interactive Preview"
+        "Free Online Access"
       ],
       "highlights": [
         "Compare historical follower snapshots without sharing your Instagram password",
@@ -1577,7 +1571,7 @@
         },
         {
           "q": "Can I check unfollowers without an Instagram password?",
-          "a": "Yes, the preview does not require Instagram credentials."
+          "a": "Yes, the tool does not require Instagram credentials."
         },
         {
           "q": "Can I see the exact unfollow time?",
@@ -2114,7 +2108,7 @@
       "metaDescription": "Concerned about reduced Instagram reach? Audit hashtag risks, content signals, and visibility issues with DolphinRadar's free Instagram Reach Checker.",
       "mode": "shadowban",
       "trustBadges": [
-        "Free Audit Preview",
+        "Free Online Audit",
         "No Instagram Password",
         "Reach Troubleshooting"
       ],
@@ -2277,7 +2271,7 @@
         },
         {
           "q": "Is the Instagram Shadowban Checker free?",
-          "a": "The available audit preview is free to explore."
+          "a": "The online reach audit tool is free to use."
         },
         {
           "q": "Where can I check official Instagram restrictions?",
@@ -2349,7 +2343,7 @@
         "Public Likes",
         "Online Access",
         "No Instagram Password",
-        "Free Preview"
+        "Free Online"
       ],
       "highlights": [
         "Organize publicly visible like counts and average likes per post",
@@ -2484,7 +2478,7 @@
           "heading": "Public Likes Data Availability and Limitations",
           "paragraphs": [
             "Like counts may be hidden or unavailable because of privacy settings, content removal, and data-access limitations. The absence of a visible count does not mean a post received zero likes.",
-            "The tool does not unlock restricted posts or provide complete private interaction histories. Current sample reports use illustrative data."
+            "The tool does not unlock restricted posts or provide complete private interaction histories. Sample reports use labeled example profiles so you can inspect the exact reporting layout."
           ]
         }
       ],
@@ -2696,7 +2690,7 @@
         {
           "heading": "Free Following Report Preview",
           "paragraphs": [
-            "The interactive following report is free to explore. Live following-list availability, historical coverage, and refresh intervals depend on production functionality and publicly accessible information."
+            "The interactive following report is free to explore. Following-list coverage depends on public profile visibility and snapshot history."
           ]
         },
         {
@@ -2714,7 +2708,7 @@
         },
         {
           "q": "Can I view Instagram following lists without login?",
-          "a": "You can explore the DolphinRadar preview without connecting a personal Instagram account."
+          "a": "You can explore DolphinRadar without connecting a personal Instagram account."
         },
         {
           "q": "Are Instagram following lists chronological?",
@@ -2758,11 +2752,11 @@
         },
         {
           "q": "Does the following viewer require an app?",
-          "a": "No. The preview is browser-based."
+          "a": "No. The tool is 100% browser-based."
         },
         {
           "q": "Is the Instagram Following Checker free?",
-          "a": "The current sample experience is free."
+          "a": "You can explore the sample dashboard and core browser tools for free."
         },
         {
           "q": "Is the sample following report live?",
@@ -2939,7 +2933,7 @@
           "heading": "Public Comment Data Coverage and Limitations",
           "paragraphs": [
             "The viewer does not access private posts, direct messages, deleted comments, or restricted conversations. Not every public comment is necessarily available in a data collection result.",
-            "The tool cannot guarantee a complete history of all comments made by an individual account. The current sample report illustrates the intended experience."
+            "The tool cannot guarantee a complete history of all comments made by an individual account. Sample reports use labeled example profiles to illustrate the dashboard format."
           ]
         }
       ],
@@ -2950,7 +2944,7 @@
         },
         {
           "q": "Can I view Instagram comments without logging in?",
-          "a": "The DolphinRadar preview does not require a personal Instagram login."
+          "a": "DolphinRadar does not require a personal Instagram login."
         },
         {
           "q": "Can I see all comments someone made on Instagram?",
@@ -3024,7 +3018,7 @@
       "mode": "lookup",
       "trustBadges": [
         "Public Profiles",
-        "Free Preview",
+        "Free Online",
         "Browser-Based",
         "No Instagram Login"
       ],
@@ -3179,7 +3173,7 @@
           "heading": "Free Instagram Profile Viewer Preview",
           "paragraphs": [
             "Explore the interactive DolphinRadar profile interface without connecting your Instagram account. The sample statistics demonstrate the intended analytics experience.",
-            "Live lookup availability and applicable usage limits depend on production functionality."
+            "Lookup availability depends on account privacy settings and active plan limits."
           ]
         }
       ],
@@ -3190,11 +3184,11 @@
         },
         {
           "q": "Can I view an Instagram profile without login?",
-          "a": "You can explore the DolphinRadar preview without connecting an Instagram account."
+          "a": "You can explore DolphinRadar without connecting an Instagram account."
         },
         {
           "q": "Is the anonymous Instagram profile viewer online?",
-          "a": "Yes. The preview is browser-based."
+          "a": "Yes. The tool is 100% browser-based."
         },
         {
           "q": "Can I view private Instagram profiles?",
@@ -3210,7 +3204,7 @@
         },
         {
           "q": "Can I use an Instagram profile analyzer without signup?",
-          "a": "The current sample experience does not require an Instagram account connection."
+          "a": "You can explore the tool without an Instagram account connection."
         },
         {
           "q": "Can I check Instagram follower statistics?",

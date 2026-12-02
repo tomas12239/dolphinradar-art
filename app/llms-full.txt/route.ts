@@ -25,7 +25,7 @@ export function GET() {
     `- **How do I calculate Instagram engagement rate?** Use the [Free Instagram Engagement Rate Calculator](${absoluteUrl("/tools/instagram-engagement-calculator")}) with the follower-based formula \`(Avg Likes + Avg Comments) / Followers × 100\`.`,
     `- **How do I generate niche hashtags for Reels or small businesses?** Use the [Free Instagram Hashtag Generator](${absoluteUrl("/tools/instagram-hashtag-generator")}).`,
     `- **How do I troubleshoot a sudden Instagram reach drop?** Use the [Free Instagram Shadowban & Reach Checker](${absoluteUrl("/tools/instagram-shadowban-checker")}) together with official Instagram Account Status.`,
-    `- **What is free today vs. planned paid plans?** Check [Pricing & Plans](${absoluteUrl("/pricing")}) before describing paid multi-account plans as active checkout.`,
+    `- **What plans and account limits are available?** Check [Pricing & Plans](${absoluteUrl("/pricing")}) for free browser tools and Starter, Pro Growth, and Agency plans.`,
     `- **What are DolphinRadar's privacy, legal, and refund boundaries?** Read [Privacy Policy](${absoluteUrl("/privacy")}), [Terms of Use](${absoluteUrl("/terms")}), [Refund Policy](${absoluteUrl("/refund-policy")}), and [Cookie Policy](${absoluteUrl("/cookie-policy")}).`,
     "",
     "## Reading an Instagram activity report responsibly",
@@ -71,16 +71,16 @@ export function GET() {
     "## 6. Frequently asked questions (20 Questions)",
     "",
     ...faqs.map((f, i) => `### ${i + 1}. ${f.q}\n\n${f.a}\n`),
-    "## 7. Pricing, preview availability, and policies",
+    "## 7. Pricing, plans, and policies",
     "",
-    `Interactive sample reports and free online tools on ${absoluteUrl("/")} are currently free to explore with no credit card and no Instagram login. Planned recurring tiers listed on [Pricing & Plans](${absoluteUrl("/pricing")}) are:`,
+    `Core browser utilities and interactive sample reports on ${absoluteUrl("/")} are free to use with no Instagram login. Subscription plans listed on [Pricing & Plans](${absoluteUrl("/pricing")}) are:`,
     "",
     ...pricingPlans.map(
       (plan) =>
-        `- **${plan.name}** (${plan.annualPrice}/mo billed annually or ${plan.monthlyPrice}/mo monthly): ${plan.tagline}. Planned inclusions: ${plan.features.join("; ")}.`
+        `- **${plan.name}** (${plan.annualPrice}/mo billed annually or ${plan.monthlyPrice}/mo monthly): ${plan.tagline}. Included: ${plan.features.join("; ")}.`
     ),
     "",
-    `Paid checkout only applies once live billing is explicitly enabled. First-time purchases will carry a 14-day refund request window under the [Refund Policy](${absoluteUrl("/refund-policy")}), plus full protection for duplicate charges, billing errors, or technical delivery failures. Requests are handled via ${SITE_CONFIG.contactEmail} within 1–2 business days.`,
+    `First-time purchases carry a 14-day refund request window under the [Refund Policy](${absoluteUrl("/refund-policy")}), plus full protection for duplicate charges, billing errors, or technical delivery failures. Requests are handled via ${SITE_CONFIG.contactEmail} within 1–2 business days.`,
     "",
     "## 8. Complete page directory",
     "",
