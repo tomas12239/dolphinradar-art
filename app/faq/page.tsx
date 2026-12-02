@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { absoluteUrl } from "@/lib/site-config";
+import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { faq: t, faqs } = getMessages("en");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/faq",
   title: t.pageTitle,
   description: t.pageDescription,
-  alternates: {
-    canonical: absoluteUrl("/faq"),
-  },
-};
+});
 
 export default function FaqPage() {
   const faqJsonLd = {

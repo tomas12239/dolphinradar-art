@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { absoluteUrl } from "@/lib/site-config";
+import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { tools: t, toolkitItems } = getMessages("en");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/tools",
   title: t.indexTitle,
   description: t.indexDescription,
-  alternates: {
-    canonical: absoluteUrl("/tools"),
-  },
-};
+});
 
 export default function ToolsIndexPage() {
   return (

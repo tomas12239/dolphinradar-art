@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ToolInteractiveClient } from "@/components/ToolInteractiveClient";
-import { absoluteUrl } from "@/lib/site-config";
+import { absoluteUrl, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 interface RichSection {
@@ -68,13 +68,11 @@ export async function generateMetadata({
   const { slug } = await params;
   const tool = typedItems.find((item) => item.slug === slug);
   if (!tool) return { title: t.notFoundTitle };
-  return {
+  return buildPageMetadata({
+    path: `/tools/${tool.slug}`,
     title: tool.metaTitle.replace(/\s*\|\s*DolphinRadar$/, ""),
     description: tool.metaDescription,
-    alternates: {
-      canonical: absoluteUrl(`/tools/${tool.slug}`),
-    },
-  };
+  });
 }
 
 export default async function ToolDetailPage({

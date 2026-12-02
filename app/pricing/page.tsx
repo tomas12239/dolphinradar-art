@@ -1,17 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
+import { SITE_CONFIG, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { pricing: t, pricingPlans } = getMessages("en");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/pricing",
   title: t.pageTitle,
   description: t.pageDescription,
-  alternates: {
-    canonical: absoluteUrl("/pricing"),
-  },
-};
+});
 
 export default function PricingPage() {
   return (

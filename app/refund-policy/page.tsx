@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { absoluteUrl } from "@/lib/site-config";
+import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { effectiveDate, refund: t } = getMessages("en").legal;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/refund-policy",
   title: t.pageTitle,
   description: t.pageDescription,
-  alternates: { canonical: absoluteUrl("/refund-policy") },
-};
+});
 
 export default function RefundPolicyPage() {
   return (

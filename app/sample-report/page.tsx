@@ -1,18 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SampleReportClient } from "@/components/SampleReportClient";
-import { absoluteUrl } from "@/lib/site-config";
+import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { sampleReport: t } = getMessages("en");
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/sample-report",
   title: t.pageTitle,
   description: t.pageDescription,
-  alternates: {
-    canonical: absoluteUrl("/sample-report"),
-  },
-};
+});
 
 export default async function SampleReportPage({
   searchParams,
@@ -31,6 +29,9 @@ export default async function SampleReportPage({
           <p>{t.subtitle}</p>
         </div>
 
+        <h2 style={{ fontSize: 20, margin: "0 0 16px", color: "var(--text-secondary)", fontWeight: 700 }}>
+          {t.tabs.overview}
+        </h2>
         <SampleReportClient initialHandle={params.handle} />
 
         <div style={{ textAlign: "center", marginTop: 32 }}>

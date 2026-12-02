@@ -1,9 +1,9 @@
 {
   "meta": {
     "brandName": "DolphinRadar",
-    "siteTitle": "DolphinRadar — Instagram Activity Tracker & Analytics Tool Online",
+    "siteTitle": "DolphinRadar — Instagram Activity Tracker & Analytics Tool",
     "titleTemplate": "%s | DolphinRadar",
-    "shortDescription": "Explore public Instagram activity, follower trends, engagement insights, and CSV sample reports with DolphinRadar. Try our online Instagram activity tracker without login."
+    "shortDescription": "Explore public Instagram activity, follower trends, engagement insights, and CSV sample reports with DolphinRadar. No Instagram login required."
   },
   "header": {
     "bannerPrefix": "Explore public Instagram analytics without logging in —",
@@ -272,8 +272,8 @@
     "csvNo": "No"
   },
   "tools": {
-    "indexTitle": "Instagram Toolkit — Free Calculators, Trackers & Viewers",
-    "indexDescription": "Browse DolphinRadar's Instagram Toolkit: anonymous public story viewer, recent follower tracker, unfollower tracker, engagement calculator, hashtag generator, and shadowban checker.",
+    "indexTitle": "Free Instagram Toolkit — Trackers & Calculators",
+    "indexDescription": "Browse DolphinRadar's 10 free Instagram tools: story viewer, follower and unfollower trackers, engagement calculator, hashtag generator, and reach audit.",
     "indexKicker": "Instagram Toolkit",
     "indexHeading": "All-in-One Instagram Utilities",
     "indexSubtitle": "Fast, browser-based Instagram tools built for creators, brand marketers, and researchers. No Instagram login required.",
@@ -344,7 +344,7 @@
   "legal": {
     "effectiveDate": "Effective Date: December 2, 2026",
     "about": {
-      "pageTitle": "About DolphinRadar",
+      "pageTitle": "About Us",
       "pageDescription": "Learn how DolphinRadar structures publicly available Instagram signals into clear analytics reports and free creator utilities.",
       "badge": "About Us",
       "heading": "About DolphinRadar",
@@ -443,7 +443,7 @@
     },
     "cookie": {
       "pageTitle": "Cookie Policy",
-      "pageDescription": "Details on essential cookies and browser storage used by DolphinRadar.",
+      "pageDescription": "Learn how DolphinRadar uses essential browser storage and cookies to deliver fast, reliable public Instagram analytics and free online tools.",
       "badge": "Legal",
       "heading": "Cookie Policy",
       "intro": "DolphinRadar uses minimal essential browser storage to ensure reliable page rendering, security, and smooth navigation across our toolkit and sample reports.",
@@ -695,8 +695,8 @@
       "badge": "Privacy Tool",
       "heroTitle": "Anonymous Instagram Story Viewer – View IG Stories Without Login",
       "description": "Explore public Instagram Stories, Highlights, and creator content through DolphinRadar's online Story Viewer. Discover a simpler way to browse available public content without connecting your personal Instagram account or installing another app.",
-      "metaTitle": "Anonymous Instagram Story Viewer – Free Online, No Login | DolphinRadar",
-      "metaDescription": "Explore public Instagram Stories and Highlights with an anonymous Instagram Story Viewer. No Instagram login or app installation required. Try the free preview.",
+      "metaTitle": "Anonymous Instagram Story Viewer – No Login | DolphinRadar",
+      "metaDescription": "Explore public Instagram Stories and Highlights with DolphinRadar's online Story Viewer. No Instagram login or app install required. Try free preview.",
       "mode": "lookup",
       "trustBadges": [
         "No Instagram Login",
@@ -915,8 +915,8 @@
       "badge": "Follow Activity",
       "heroTitle": "Instagram Follower Tracker – Explore Recent Followers & Growth",
       "description": "Understand Instagram audience changes with an online Instagram recent follower tracker. Explore follower counts, newly detected followers, historical comparisons, and audience growth reports without connecting your personal Instagram account.",
-      "metaTitle": "Instagram Follower Tracker – Recent Followers & Growth | DolphinRadar",
-      "metaDescription": "Explore Instagram recent followers, audience growth, and follower count changes with an online Instagram Follower Tracker. No Instagram login required.",
+      "metaTitle": "Instagram Follower Tracker – Growth & Insights | DolphinRadar",
+      "metaDescription": "Explore Instagram recent followers, audience growth, and follower count changes with DolphinRadar's online Follower Tracker. No login required.",
       "mode": "lookup",
       "trustBadges": [
         "Online Follower Checker",
@@ -1140,8 +1140,8 @@
       "badge": "Audience Audit",
       "heroTitle": "Instagram Unfollower Tracker – Understand Who Stopped Following",
       "description": "Explore follower losses, audience changes, and retention trends with DolphinRadar's Instagram Unfollowers Checker. Understand how historical follower comparisons can reveal changes in your audience without sharing your Instagram password.",
-      "metaTitle": "Instagram Unfollower Tracker – Check Lost Followers Online | DolphinRadar",
-      "metaDescription": "Explore Instagram unfollower reports, follower loss, and audience retention trends. Try an online Instagram Unfollowers Checker without sharing your password.",
+      "metaTitle": "Instagram Unfollower Tracker – Lost Followers | DolphinRadar",
+      "metaDescription": "Explore Instagram unfollower reports, follower loss, and audience retention trends online with DolphinRadar—no Instagram password required.",
       "mode": "lookup",
       "trustBadges": [
         "No Instagram Password",
@@ -1367,8 +1367,8 @@
       "badge": "Free Calculator",
       "heroTitle": "Free Instagram Engagement Rate Calculator",
       "description": "Calculate Instagram engagement rate instantly using follower count, average likes, and average comments. Our free Instagram Engagement Calculator helps creators, brands, and marketing teams compare content performance and evaluate influencer engagement.",
-      "metaTitle": "Free Instagram Engagement Rate Calculator – Instant Results | DolphinRadar",
-      "metaDescription": "Calculate Instagram engagement rate using followers, average likes, and comments. Free Instagram engagement calculator with a clear formula and instant results.",
+      "metaTitle": "Free Instagram Engagement Rate Calculator | DolphinRadar",
+      "metaDescription": "Calculate Instagram engagement rate instantly using followers, average likes, and comments. Free online ER calculator with clear formula and examples.",
       "mode": "calculator",
       "trustBadges": [
         "Free Online Calculator",
@@ -1597,8 +1597,8 @@
       "badge": "Growth Tool",
       "heroTitle": "Free Instagram Hashtag Generator for Posts & Reels",
       "description": "Discover relevant Instagram hashtag ideas for your next post, Reel, or business campaign. Use our free Hashtag Generator to explore topic-based suggestions, find niche tags, and prepare more relevant Instagram captions.",
-      "metaTitle": "Free Instagram Hashtag Generator for Posts & Reels | DolphinRadar",
-      "metaDescription": "Generate Instagram hashtags by keyword, niche, or content topic. Find relevant hashtag ideas for posts, Reels, creators, and small businesses online.",
+      "metaTitle": "Free Instagram Hashtag Generator for Reels | DolphinRadar",
+      "metaDescription": "Generate relevant Instagram hashtags by keyword, niche, or topic. Find balanced hashtag ideas for posts, Reels, creators, and small businesses online.",
       "mode": "hashtags",
       "trustBadges": [
         "Free Online Tool",
@@ -1839,8 +1839,8 @@
       "badge": "Diagnostics",
       "heroTitle": "Instagram Shadowban Checker – Review Reach & Visibility Issues",
       "description": "Experiencing a sudden Instagram reach drop, fewer Reel views, or reduced content visibility? Use our free online Instagram Shadowban Checker and Instagram Reach Checker to explore potential issues and practical troubleshooting steps.",
-      "metaTitle": "Free Instagram Shadowban Checker & Reach Audit | DolphinRadar",
-      "metaDescription": "Concerned about reduced Instagram reach? Explore potential hashtag, content, and visibility issues with a free Instagram Shadowban Checker and reach audit.",
+      "metaTitle": "Free Instagram Shadowban & Reach Checker | DolphinRadar",
+      "metaDescription": "Concerned about reduced Instagram reach? Audit hashtag risks, content signals, and visibility issues with DolphinRadar's free Instagram Reach Checker.",
       "mode": "shadowban",
       "trustBadges": [
         "Free Audit Preview",
@@ -2071,8 +2071,8 @@
       "badge": "Activity Viewer",
       "heroTitle": "Instagram Likes Viewer – Explore Public Likes & Post Engagement",
       "description": "Understand visible Instagram likes and content interactions through our online Instagram Likes Checker. Explore how public like counts, average interactions, and post engagement metrics can be organized into clear analytics reports.",
-      "metaTitle": "Instagram Likes Viewer – Public Likes & Engagement Online | DolphinRadar",
-      "metaDescription": "Explore public Instagram likes, post interactions, and engagement reports with a browser-based Instagram Likes Viewer. No Instagram login required.",
+      "metaTitle": "Instagram Likes Viewer – Public Engagement | DolphinRadar",
+      "metaDescription": "Explore public Instagram likes, average post interactions, and engagement reports with a browser-based Instagram Likes Viewer. No login required.",
       "mode": "lookup",
       "trustBadges": [
         "Public Likes",
@@ -2293,8 +2293,8 @@
       "badge": "Follow List",
       "heroTitle": "Instagram Following Viewer – Explore Public Following Lists",
       "description": "Explore publicly available Instagram following information through an organized online Instagram Following List Viewer. Understand account connections, following counts, and historical list comparisons without connecting your personal Instagram account.",
-      "metaTitle": "Instagram Following Viewer – Public Following Lists Online | DolphinRadar",
-      "metaDescription": "Explore public Instagram following lists, account connections, and recorded follow changes with an online Instagram Following Viewer. No Instagram login required.",
+      "metaTitle": "Instagram Following Viewer – Public Lists | DolphinRadar",
+      "metaDescription": "Explore public Instagram following lists, account connections, and recorded follow changes with DolphinRadar's online Following Viewer. No login needed.",
       "mode": "lookup",
       "trustBadges": [
         "Public Following Data",
@@ -2512,8 +2512,8 @@
       "badge": "Engagement Log",
       "heroTitle": "Instagram Comment Viewer & Public Comment Analytics",
       "description": "Understand Instagram conversations beyond likes and follower counts. Our online Instagram Comments Checker demonstrates how publicly available comments, audience feedback, and community interactions can be organized into structured engagement reports.",
-      "metaTitle": "Instagram Comment Viewer – Public Comment Analytics Online | DolphinRadar",
-      "metaDescription": "Explore public Instagram comments, audience feedback, and community interactions with an online Instagram Comment Viewer. No Instagram login required.",
+      "metaTitle": "Instagram Comment Viewer – Public Analytics | DolphinRadar",
+      "metaDescription": "Explore public Instagram comments, audience feedback, and community interactions with DolphinRadar's online Comment Viewer. No login required.",
       "mode": "lookup",
       "trustBadges": [
         "Public Comment Data",
@@ -2748,8 +2748,8 @@
       "badge": "Anonymous View",
       "heroTitle": "Anonymous Instagram Profile Viewer – Explore Public Profiles Online",
       "description": "Discover public Instagram profile information without connecting your personal Instagram account. DolphinRadar's Instagram Profile Viewer demonstrates how account details, follower statistics, public content, and engagement insights can be organized into one convenient profile overview.",
-      "metaTitle": "Instagram Profile Viewer & Analyzer – Free Online, No Login | DolphinRadar",
-      "metaDescription": "Explore public Instagram profiles, account information, follower statistics, and engagement metrics with an online Instagram Profile Viewer. Free preview, no Instagram login.",
+      "metaTitle": "Instagram Profile Viewer & Analyzer Online | DolphinRadar",
+      "metaDescription": "Explore public Instagram profiles, follower statistics, and engagement metrics with DolphinRadar's online Profile Viewer. Free preview, no login.",
       "mode": "lookup",
       "trustBadges": [
         "Public Profiles",

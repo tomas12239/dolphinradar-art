@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { absoluteUrl } from "@/lib/site-config";
+import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const { effectiveDate, cookie: t } = getMessages("en").legal;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
+  path: "/cookie-policy",
   title: t.pageTitle,
   description: t.pageDescription,
-  alternates: { canonical: absoluteUrl("/cookie-policy") },
-};
+});
 
 export default function CookiePolicyPage() {
   return (

@@ -4,7 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { GoogleTranslateDomGuard } from "@/components/google-translate-dom-guard";
-import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
+import { SITE_CONFIG, absoluteUrl, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 const inter = Inter({
@@ -17,26 +17,12 @@ const { meta } = getMessages("en");
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
-  title: {
-    default: meta.siteTitle,
-    template: meta.titleTemplate,
-  },
-  description: meta.shortDescription,
-  alternates: {
-    canonical: absoluteUrl("/"),
-  },
-  openGraph: {
-    type: "website",
-    url: absoluteUrl("/"),
-    siteName: meta.brandName,
+  ...buildPageMetadata({
+    path: "/",
     title: meta.siteTitle,
     description: meta.shortDescription,
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: meta.siteTitle,
-    description: meta.shortDescription,
-  },
+    isHome: true,
+  }),
 };
 
 export default function RootLayout({
