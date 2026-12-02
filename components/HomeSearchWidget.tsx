@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { DEMO_PROFILES, type DemoProfileReport } from "@/lib/sample-data";
+import { getMessages } from "@/i18n";
 
 interface AnalyzeResponse {
   status: "demo" | "live" | "provider_not_configured" | "error";
@@ -12,6 +13,7 @@ interface AnalyzeResponse {
 }
 
 export function HomeSearchWidget() {
+  const { searchWidget: t } = getMessages("en");
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<AnalyzeResponse | null>(null);
@@ -27,7 +29,7 @@ export function HomeSearchWidget() {
     } catch {
       setResult({
         status: "error",
-        message: "Unable to reach the analyzer right now. Please try again or open a sample report.",
+        message: t.networkError,
       });
     } finally {
       setLoading(false);
@@ -41,7 +43,7 @@ export function HomeSearchWidget() {
 
   return (
     <div>
-      <form className="search-shell" onSubmit={handleSubmit} role="search" aria-label="Analyze Instagram profile">
+      <form className="search-shell" onSubmit={handleSubmit} role="search" aria-label={t.formAria}>
         <span className="search-icon" aria-hidden="true">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
             <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" strokeWidth="1.8" />
@@ -52,18 +54,18 @@ export function HomeSearchWidget() {
         <input
           type="text"
           className="search-input"
-          placeholder="Enter Instagram username or profile URL (e.g. @wanderlust.maya)"
+          placeholder={t.placeholder}
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          aria-label="Instagram username or profile URL"
+          aria-label={t.inputAria}
         />
         <button type="submit" className="btn btn-primary" disabled={loading}>
-          {loading ? "Analyzing..." : "Analyze Now"}
+          {loading ? t.submitLoading : t.submitIdle}
         </button>
       </form>
 
       <div className="quick-chips">
-        <span>Try an instant demo:</span>
+        <span>{t.quickDemoLabel}</span>
         {DEMO_PROFILES.map((p) => (
           <button
             key={p.handle}
@@ -80,8 +82,7 @@ export function HomeSearchWidget() {
       </div>
 
       <p className="hero-sample-link">
-        Want to inspect every chart &amp; CSV export first?{" "}
-        <Link href="/sample-report">Open full Sample Report →</Link>
+        {t.samplePrompt} <Link href="/sample-report">{t.sampleLink}</Link>
       </p>
 
       {result && (
@@ -97,7 +98,7 @@ export function HomeSearchWidget() {
                     <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
                       <strong style={{ fontSize: 18 }}>@{result.profile.handle}</strong>
                       <span className="badge" style={{ marginBottom: 0 }}>
-                        {result.status === "demo" ? "Interactive Demo Report" : "Live Public Snapshot"}
+                        {result.status === "demo" ? t.demoBadge : t.liveBadge}
                       </span>
                     </div>
                     <div style={{ fontSize: 14, color: "var(--text-secondary)", marginTop: 2 }}>
@@ -109,27 +110,27 @@ export function HomeSearchWidget() {
                   href={`/sample-report?handle=${encodeURIComponent(result.profile.handle)}`}
                   className="btn btn-primary btn-sm"
                 >
-                  Open Full Report →
+                  {t.openFullReport}
                 </Link>
               </div>
 
               <div className="kpi-grid-4">
                 <div className="kpi-box">
-                  <div className="kpi-label">Followers</div>
+                  <div className="kpi-label">{t.kpiFollowers}</div>
                   <div className="kpi-value">{result.profile.followers.toLocaleString()}</div>
                 </div>
                 <div className="kpi-box">
-                  <div className="kpi-label">Engagement</div>
+                  <div className="kpi-label">{t.kpiEngagement}</div>
                   <div className="kpi-value">{result.profile.engagementRate}%</div>
                 </div>
                 <div className="kpi-box">
-                  <div className="kpi-label">7d New Follows</div>
+                  <div className="kpi-label">{t.kpiNewFollows}</div>
                   <div className="kpi-value" style={{ color: "var(--success)" }}>
                     +{result.profile.weeklyNewFollows}
                   </div>
                 </div>
                 <div className="kpi-box">
-                  <div className="kpi-label">7d Unfollows</div>
+                  <div className="kpi-label">{t.kpiUnfollows}</div>
                   <div className="kpi-value" style={{ color: "var(--danger)" }}>
                     -{result.profile.weeklyUnfollows}
                   </div>
@@ -138,7 +139,7 @@ export function HomeSearchWidget() {
 
               <div style={{ marginTop: 18 }}>
                 <div style={{ fontSize: 13, fontWeight: 700, color: "var(--primary)", marginBottom: 6 }}>
-                  AI Behavioral Highlight
+                  {t.aiHighlightTitle}
                 </div>
                 <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)" }}>
                   {result.profile.aiSummary[0]}
@@ -150,17 +151,18 @@ export function HomeSearchWidget() {
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
                 <div>
                   <span className="badge" style={{ marginBottom: 8 }}>
-                    Public Lookup Notice
+                    {t.noticeBadge}
                   </span>
                   <h3 style={{ margin: "0 0 6px", fontSize: 18 }}>
-                    Live lookup for @{result.query || "account"} is not enabled on this preview
+                    {t.noticeHeadingPrefix}
+                    {result.query || t.noticeFallbackHandle} {t.noticeHeadingSuffix}
                   </h3>
                   <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)" }}>
                     {result.message}
                   </p>
                 </div>
                 <Link href="/sample-report" className="btn btn-primary btn-sm">
-                  Explore Demo Report →
+                  {t.exploreDemoBtn}
                 </Link>
               </div>
             </div>

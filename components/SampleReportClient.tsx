@@ -2,10 +2,12 @@
 
 import React, { useMemo, useState } from "react";
 import { DEMO_PROFILES, type DemoProfileReport } from "@/lib/sample-data";
+import { getMessages } from "@/i18n";
 
 type TabId = "overview" | "follows" | "engagements" | "interests";
 
 export function SampleReportClient({ initialHandle }: { initialHandle?: string }) {
+  const { sampleReport: t } = getMessages("en");
   const defaultProfile =
     DEMO_PROFILES.find((p) => p.handle === initialHandle) || DEMO_PROFILES[0];
   const [selectedHandle, setSelectedHandle] = useState(defaultProfile.handle);
@@ -30,7 +32,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
 
   function handleExportCsv() {
     const rows = [
-      ["Handle", "Display Name", "Category", "Action", "Detected At", "Followers", "Mutual Signal"],
+      t.csvHeaders,
       ...profile.recentFollows.map((f) => [
         `@${f.handle}`,
         f.displayName,
@@ -38,7 +40,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
         f.action,
         f.detectedAt,
         f.followers,
-        f.mutualSignal ? "Yes" : "No",
+        f.mutualSignal ? t.csvYes : t.csvNo,
       ]),
     ];
     const csv = rows.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
@@ -58,7 +60,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
       <div className="dashboard-topbar">
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10 }}>
           <span style={{ fontSize: 13, fontWeight: 700, color: "var(--text-muted)" }}>
-            Demo Profile:
+            {t.demoProfileLabel}
           </span>
           {DEMO_PROFILES.map((item) => (
             <button
@@ -72,7 +74,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
           ))}
         </div>
         <button type="button" className="btn btn-secondary btn-sm" onClick={handleExportCsv}>
-          {exported ? "CSV Downloaded ✓" : "Export CSV Report"}
+          {exported ? t.exportCsvDone : t.exportCsvIdle}
         </button>
       </div>
 
@@ -95,38 +97,38 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
             </div>
           </div>
           <div style={{ fontSize: 13, color: "var(--text-muted)", textAlign: "right" }}>
-            <div>Peak Active Window</div>
+            <div>{t.peakWindowLabel}</div>
             <strong style={{ color: "var(--text)" }}>{profile.activeWindow}</strong>
           </div>
         </div>
 
         <div className="kpi-grid-4" style={{ marginBottom: 24 }}>
           <div className="kpi-box">
-            <div className="kpi-label">Followers</div>
+            <div className="kpi-label">{t.kpiFollowers}</div>
             <div className="kpi-value">{profile.followers.toLocaleString()}</div>
           </div>
           <div className="kpi-box">
-            <div className="kpi-label">Following</div>
+            <div className="kpi-label">{t.kpiFollowing}</div>
             <div className="kpi-value">{profile.following.toLocaleString()}</div>
           </div>
           <div className="kpi-box">
-            <div className="kpi-label">Engagement Rate</div>
+            <div className="kpi-label">{t.kpiEngagement}</div>
             <div className="kpi-value">{profile.engagementRate}%</div>
           </div>
           <div className="kpi-box">
-            <div className="kpi-label">Weekly Follow Delta</div>
+            <div className="kpi-label">{t.kpiDelta}</div>
             <div className="kpi-value" style={{ color: "var(--success)" }}>
               +{profile.weeklyNewFollows} / -{profile.weeklyUnfollows}
             </div>
           </div>
         </div>
 
-        <div className="tab-bar" role="tablist" aria-label="Report sections" style={{ marginBottom: 22 }}>
+        <div className="tab-bar" role="tablist" aria-label={t.tabsAria} style={{ marginBottom: 22 }}>
           {[
-            { id: "overview" as const, label: "Overview & AI Insights" },
-            { id: "follows" as const, label: "Recent Follows & Unfollows" },
-            { id: "engagements" as const, label: "Likes & Comments" },
-            { id: "interests" as const, label: "AI Interest Cloud" },
+            { id: "overview" as const, label: t.tabs.overview },
+            { id: "follows" as const, label: t.tabs.follows },
+            { id: "engagements" as const, label: t.tabs.engagements },
+            { id: "interests" as const, label: t.tabs.interests },
           ].map((tab) => (
             <button
               key={tab.id}
@@ -144,8 +146,8 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
         {activeTab === "overview" && (
           <div className="grid-2">
             <div className="card" style={{ boxShadow: "none" }}>
-              <span className="badge">AI Summary</span>
-              <h3>Key Behavioral Takeaways</h3>
+              <span className="badge">{t.overview.aiBadge}</span>
+              <h3>{t.overview.aiTitle}</h3>
               <ul className="bullet-list">
                 {profile.aiSummary.map((line) => (
                   <li key={line}>
@@ -157,9 +159,9 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
             </div>
 
             <div className="card" style={{ boxShadow: "none" }}>
-              <span className="badge">7-Day Cadence</span>
-              <h3>Observed Public Interactions</h3>
-              <div className="bar-chart" aria-label="Weekly interaction bar chart">
+              <span className="badge">{t.overview.cadenceBadge}</span>
+              <h3>{t.overview.cadenceTitle}</h3>
+              <div className="bar-chart" aria-label={t.overview.chartAria}>
                 {profile.weeklyActivity.map((day) => {
                   const pct = Math.max(14, Math.round((day.likes / maxLikes) * 100));
                   return (
@@ -186,7 +188,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                 <button
                   key={f}
                   type="button"
-                  className={`chip-btn`}
+                  className="chip-btn"
                   style={
                     followFilter === f
                       ? { background: "var(--primary)", color: "#fff", borderColor: "var(--primary)" }
@@ -194,7 +196,11 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                   }
                   onClick={() => setFollowFilter(f)}
                 >
-                  {f === "all" ? "All Activity" : f === "followed" ? "New Follows" : "Unfollows"}
+                  {f === "all"
+                    ? t.follows.filterAll
+                    : f === "followed"
+                      ? t.follows.filterFollowed
+                      : t.follows.filterUnfollowed}
                 </button>
               ))}
             </div>
@@ -202,11 +208,11 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
               <table className="data-table">
                 <thead>
                   <tr>
-                    <th>Account</th>
-                    <th>Category</th>
-                    <th>Event</th>
-                    <th>Followers</th>
-                    <th>Detected</th>
+                    <th>{t.follows.colAccount}</th>
+                    <th>{t.follows.colCategory}</th>
+                    <th>{t.follows.colEvent}</th>
+                    <th>{t.follows.colFollowers}</th>
+                    <th>{t.follows.colDetected}</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -224,7 +230,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                           className={`badge ${row.action === "followed" ? "badge-success" : "badge-danger"}`}
                           style={{ marginBottom: 0 }}
                         >
-                          {row.action === "followed" ? "Followed" : "Unfollowed"}
+                          {row.action === "followed" ? t.follows.statusFollowed : t.follows.statusUnfollowed}
                         </span>
                       </td>
                       <td>{row.followers}</td>
@@ -250,7 +256,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                 <h3 style={{ fontSize: 17 }}>{item.topic}</h3>
                 <p style={{ marginBottom: 8 }}>{item.snippet}</p>
                 <div style={{ fontSize: 13, fontWeight: 600, color: "var(--primary)" }}>
-                  Target: {item.targetHandle}
+                  {t.engagements.targetPrefix} {item.targetHandle}
                 </div>
               </div>
             ))}
@@ -259,12 +265,9 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
 
         {activeTab === "interests" && (
           <div className="card" style={{ boxShadow: "none" }}>
-            <span className="badge">AI Topic Modeling</span>
-            <h3>Weighted Interest Cloud</h3>
-            <p style={{ marginBottom: 18 }}>
-              Topics are clustered from public account categories, recent follows, and visible post
-              interactions in this illustrative sample report.
-            </p>
+            <span className="badge">{t.interests.badge}</span>
+            <h3>{t.interests.title}</h3>
+            <p style={{ marginBottom: 18 }}>{t.interests.subtitle}</p>
             <div className="tag-cloud">
               {profile.interestCloud.map((tag) => (
                 <span

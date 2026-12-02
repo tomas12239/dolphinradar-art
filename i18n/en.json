@@ -1,0 +1,689 @@
+{
+  "meta": {
+    "brandName": "DolphinRadar",
+    "siteTitle": "DolphinRadar: All-in-One Instagram Tracker and Analyzer",
+    "titleTemplate": "%s | DolphinRadar",
+    "shortDescription": "Analyze public Instagram follows, likes, engagement patterns, and AI interest trends with DolphinRadar. Fast, anonymous, and built strictly for publicly available data."
+  },
+  "header": {
+    "bannerPrefix": "Explore public Instagram analytics without logging in —",
+    "bannerCta": "Open interactive sample report →",
+    "homeAria": "DolphinRadar Home",
+    "navAria": "Primary Navigation",
+    "openMenuAria": "Open menu",
+    "closeMenuAria": "Close menu",
+    "nav": {
+      "features": "Features",
+      "sampleReport": "Sample Report",
+      "toolkit": "Toolkit",
+      "pricing": "Pricing",
+      "helpCenter": "Help Center"
+    },
+    "freeToolsCta": "Free Tools",
+    "viewSampleCta": "View Sample",
+    "mobileSampleCta": "Open Sample Report"
+  },
+  "footer": {
+    "tagline": "All-in-one Instagram analytics and public activity toolkit. Designed strictly for publicly available profiles—no Instagram login required, zero access to private accounts or direct messages.",
+    "supportLabel": "Support:",
+    "columns": {
+      "product": "Product",
+      "toolkit": "Instagram Toolkit",
+      "companyLegal": "Company & Legal"
+    },
+    "links": {
+      "sampleReport": "Analytics Sample Report",
+      "pricing": "Pricing & Plans",
+      "toolkit": "Instagram Toolkit",
+      "faq": "Help Center & FAQ",
+      "about": "About DolphinRadar",
+      "contact": "Contact & Opt-Out",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Use",
+      "refund": "Refund Policy",
+      "cookie": "Cookie Policy"
+    },
+    "copyright": "© 2026 DolphinRadar. All rights reserved.",
+    "disclaimer": "Independent analytics platform. Not affiliated with or endorsed by Instagram or Meta."
+  },
+  "home": {
+    "eyebrow": "Public Instagram Analytics & AI Insights",
+    "h1Line1": "Your All-in-One Instagram Tracker",
+    "h1Line2": "Track, Analyze, and Understand Public Activity with Ease",
+    "leadBrand": "DolphinRadar",
+    "leadBody": "turns publicly available Instagram signals into clean follow timelines, engagement summaries, and AI interest clouds—without requiring your Instagram login or touching private accounts.",
+    "trustBadges": [
+      "No Instagram Login",
+      "Rich Public Data",
+      "AI-Powered Summaries",
+      "100% Anonymous"
+    ],
+    "previewSection": {
+      "kicker": "Interactive Preview",
+      "heading": "See What an Instagram Activity Report Looks Like",
+      "subtitle": "Switch between demo creator profiles, inspect recent follows and unfollows, explore AI Interest Clouds, and test CSV export right in your browser."
+    },
+    "featuresSection": {
+      "kicker": "Built for Real Workflows",
+      "heading": "DolphinRadar Meets All Your Instagram Analysis Needs",
+      "subtitle": "Whether you are vetting brand ambassadors, monitoring competitors, or researching audience trends, every report focuses on clarity over clutter."
+    },
+    "advantagesSection": {
+      "kicker": "Privacy & Compliance First",
+      "heading": "DolphinRadar Advantages",
+      "subtitle": "Designed from day one to keep your own Instagram account untouched while surfacing structured insights from public profiles."
+    },
+    "howToSection": {
+      "kicker": "Simple 3-Step Flow",
+      "heading": "How to Use DolphinRadar",
+      "subtitle": "Go from a public Instagram handle to structured AI insights in three straightforward steps.",
+      "steps": [
+        {
+          "badge": "Step 01",
+          "title": "Enter a Public Username",
+          "description": "Type any public Instagram handle or paste a profile link. No browser extension, mobile app download, or Instagram password is ever requested."
+        },
+        {
+          "badge": "Step 02",
+          "title": "Review Structured Activity",
+          "description": "Inspect chronological follow changes, engagement cadence, and AI-grouped topic tags organized in one clean dashboard."
+        },
+        {
+          "badge": "Step 03",
+          "title": "Export & Share Insights",
+          "description": "Download CSV tables for client decks, influencer shortlists, or ongoing weekly tracking without manual copy-pasting."
+        }
+      ]
+    },
+    "toolkitSection": {
+      "kicker": "All-in-One Instagram Toolkit",
+      "heading": "Focused Utilities for Every Creator & Marketer",
+      "subtitle": "Jump directly into specialized tools—from anonymous public story previews to instant engagement calculators and hashtag generators.",
+      "openPrefix": "Open"
+    },
+    "faqSection": {
+      "kicker": "Common Questions",
+      "heading": "Frequently Asked Questions",
+      "subtitle": "Clear answers on how DolphinRadar handles public Instagram data, privacy, and reports."
+    },
+    "ctaSection": {
+      "heading": "Ready to Explore Cleaner Instagram Insights?",
+      "body": "Inspect our full interactive sample report or run our free engagement calculator and hashtag generator in seconds—no Instagram login required.",
+      "primaryCta": "Open Sample Report",
+      "secondaryCta": "Browse Free Toolkit"
+    }
+  },
+  "searchWidget": {
+    "formAria": "Analyze Instagram profile",
+    "inputAria": "Instagram username or profile URL",
+    "placeholder": "Enter Instagram username or profile URL (e.g. @wanderlust.maya)",
+    "submitIdle": "Analyze Now",
+    "submitLoading": "Analyzing...",
+    "quickDemoLabel": "Try an instant demo:",
+    "samplePrompt": "Want to inspect every chart & CSV export first?",
+    "sampleLink": "Open full Sample Report →",
+    "demoBadge": "Interactive Demo Report",
+    "liveBadge": "Live Public Snapshot",
+    "openFullReport": "Open Full Report →",
+    "kpiFollowers": "Followers",
+    "kpiEngagement": "Engagement",
+    "kpiNewFollows": "7d New Follows",
+    "kpiUnfollows": "7d Unfollows",
+    "aiHighlightTitle": "AI Behavioral Highlight",
+    "noticeBadge": "Public Lookup Notice",
+    "noticeHeadingPrefix": "Live lookup for @",
+    "noticeHeadingSuffix": "is not enabled on this preview",
+    "noticeFallbackHandle": "account",
+    "exploreDemoBtn": "Explore Demo Report →",
+    "networkError": "Unable to reach the analyzer right now. Please try again or open a sample report."
+  },
+  "sampleReport": {
+    "pageTitle": "Interactive Instagram Analytics Sample Report",
+    "pageDescription": "Explore a complete DolphinRadar sample report featuring recent follows, unfollows, engagement cadence, AI Interest Cloud, and working CSV export.",
+    "kicker": "Interactive Demo Dashboard",
+    "heading": "Instagram Activity Analytics Sample Report",
+    "subtitle": "Every profile below is an illustrative demo dataset showing how DolphinRadar organizes public follow activity, likes, AI topic modeling, and CSV exports.",
+    "bottomCta": "Explore Free Instagram Toolkit →",
+    "demoProfileLabel": "Demo Profile:",
+    "exportCsvIdle": "Export CSV Report",
+    "exportCsvDone": "CSV Downloaded ✓",
+    "peakWindowLabel": "Peak Active Window",
+    "kpiFollowers": "Followers",
+    "kpiFollowing": "Following",
+    "kpiEngagement": "Engagement Rate",
+    "kpiDelta": "Weekly Follow Delta",
+    "tabsAria": "Report sections",
+    "tabs": {
+      "overview": "Overview & AI Insights",
+      "follows": "Recent Follows & Unfollows",
+      "engagements": "Likes & Comments",
+      "interests": "AI Interest Cloud"
+    },
+    "overview": {
+      "aiBadge": "AI Summary",
+      "aiTitle": "Key Behavioral Takeaways",
+      "cadenceBadge": "7-Day Cadence",
+      "cadenceTitle": "Observed Public Interactions",
+      "chartAria": "Weekly interaction bar chart"
+    },
+    "follows": {
+      "filterAll": "All Activity",
+      "filterFollowed": "New Follows",
+      "filterUnfollowed": "Unfollows",
+      "colAccount": "Account",
+      "colCategory": "Category",
+      "colEvent": "Event",
+      "colFollowers": "Followers",
+      "colDetected": "Detected",
+      "statusFollowed": "Followed",
+      "statusUnfollowed": "Unfollowed"
+    },
+    "engagements": {
+      "targetPrefix": "Target:"
+    },
+    "interests": {
+      "badge": "AI Topic Modeling",
+      "title": "Weighted Interest Cloud",
+      "subtitle": "Topics are clustered from public account categories, recent follows, and visible post interactions in this illustrative sample report."
+    },
+    "csvHeaders": ["Handle", "Display Name", "Category", "Action", "Detected At", "Followers", "Mutual Signal"],
+    "csvYes": "Yes",
+    "csvNo": "No"
+  },
+  "tools": {
+    "indexTitle": "Instagram Toolkit — Free Calculators, Trackers & Viewers",
+    "indexDescription": "Browse DolphinRadar's Instagram Toolkit: anonymous public story viewer, recent follower tracker, unfollower tracker, engagement calculator, hashtag generator, and shadowban checker.",
+    "indexKicker": "Instagram Toolkit",
+    "indexHeading": "All-in-One Instagram Utilities",
+    "indexSubtitle": "Fast, browser-based Instagram tools built for creators, brand marketers, and researchers. No Instagram login required.",
+    "launchCta": "Launch Tool →",
+    "breadcrumbHome": "Home",
+    "breadcrumbToolkit": "Toolkit",
+    "highlightsBadge": "Key Highlights",
+    "highlightsHeading": "What This Tool Helps You Check",
+    "howToBadge": "How It Works",
+    "howToHeading": "Quick 3-Step Guide",
+    "faqKicker": "Tool FAQ",
+    "faqHeadingPrefix": "Questions About",
+    "notFoundTitle": "Tool Not Found",
+    "calculator": {
+      "followersLabel": "Followers",
+      "likesLabel": "Avg Likes / Post",
+      "commentsLabel": "Avg Comments / Post",
+      "rateLabel": "Engagement Rate",
+      "tierLabel": "Benchmark Tier",
+      "reachLabel": "Est. Post Reach",
+      "tierExcellent": "Excellent (Top 10%)",
+      "tierStrong": "Strong",
+      "tierAverage": "Average",
+      "tierBelow": "Below Benchmark"
+    },
+    "hashtags": {
+      "placeholder": "Enter niche (e.g. travel, fitness, coffee, photography)",
+      "inputAria": "Hashtag topic",
+      "copyIdle": "Copy All Tags",
+      "copyDone": "Copied 15 Tags ✓",
+      "presetsLabel": "Presets:"
+    },
+    "shadowban": {
+      "handleLabel": "Public Instagram Handle (Optional)",
+      "handlePlaceholder": "@yourhandle",
+      "tagsLabel": "Recent Post Hashtags to Audit",
+      "runBtn": "Run Reach & Hashtag Audit",
+      "resultTitle": "Audit Result",
+      "resultForPrefix": "for",
+      "flaggedPrefix": "Flagged",
+      "flaggedMiddle": "spam-pattern hashtag(s):",
+      "cleanMsg": "No spam-pattern hashtags detected in your sample.",
+      "summaryTemplate": "Detected {count} hashtag(s). Recommended range is 5–12 relevant niche tags per post. Avoid repetitive engagement-pod tags to protect Explore distribution."
+    }
+  },
+  "pricing": {
+    "pageTitle": "Pricing & Plans",
+    "pageDescription": "Compare DolphinRadar Starter, Pro Growth, and Agency plans for public Instagram analytics, AI Interest Clouds, and CSV exports.",
+    "kicker": "Transparent Plans",
+    "heading": "Simple Pricing for Creators, Marketers & Agencies",
+    "subtitle": "Start by exploring our interactive sample report and free toolkit. Paid checkout will open once live billing integration is enabled for DolphinRadar.",
+    "annualSuffix": "/ month (billed annually)",
+    "monthlyPrefix": "or",
+    "monthlySuffix": "/month billed monthly",
+    "customHeading": "Need Custom Reporting or Have Billing Questions?",
+    "customPrefix": "Write to",
+    "customMiddle": "or review our",
+    "refundLinkText": "Refund Policy"
+  },
+  "faq": {
+    "pageTitle": "Help Center & Frequently Asked Questions",
+    "pageDescription": "Answers to common questions about DolphinRadar public Instagram analytics, privacy boundaries, CSV exports, and support.",
+    "kicker": "Help Center",
+    "heading": "Frequently Asked Questions",
+    "subtitle": "Everything you need to know about how DolphinRadar handles public Instagram analytics, privacy, and support.",
+    "contactCta": "Still Have Questions? Contact Support"
+  },
+  "legal": {
+    "effectiveDate": "Effective Date: December 2, 2026",
+    "about": {
+      "pageTitle": "About DolphinRadar",
+      "pageDescription": "Learn how DolphinRadar structures publicly available Instagram signals into clear analytics reports and free creator utilities.",
+      "badge": "About Us",
+      "heading": "About DolphinRadar",
+      "intro": "DolphinRadar is an independent web platform focused on making publicly available Instagram insights readable, structured, and privacy-respecting for marketers, creators, and researchers.",
+      "sec1Title": "What We Build",
+      "sec1Body": "Manual profile checks are slow and easy to misread. We organize public follow patterns, engagement benchmarks, AI-grouped topic tags, and everyday creator utilities into one fast browser workspace.",
+      "sec2Title": "Strict Public-Data Boundaries",
+      "sec2Bullets": [
+        "We never ask for your personal Instagram password or session cookies.",
+        "We do not access private accounts, close-friends lists, or direct messages.",
+        "DolphinRadar is independent and is not affiliated with Instagram or Meta."
+      ],
+      "sec3Title": "Contact",
+      "sec3Prefix": "For product feedback, partnership inquiries, or profile opt-out requests, email",
+      "sec3Suffix": "We reply within 1–2 business days.",
+      "cta": "Explore Interactive Sample Report →"
+    },
+    "contact": {
+      "pageTitle": "Contact & Support",
+      "pageDescription": "Reach the DolphinRadar support team for technical questions, billing help, or public profile opt-out requests.",
+      "badge": "Support",
+      "heading": "Contact DolphinRadar",
+      "intro": "Need help with a report, have a question about our Instagram Toolkit, or want to submit a privacy inquiry? Our support team handles all requests by email.",
+      "cardTitle": "Direct Support Email",
+      "cardNote": "Typical response time: within 1–2 business days. Please include the relevant page URL or public handle so we can help quickly.",
+      "optOutTitle": "Privacy & Opt-Out Requests",
+      "optOutPrefix": "If you own a public Instagram profile and would like to submit an inquiry regarding data handling or removal, email",
+      "optOutSuffix": "with the subject line Privacy Inquiry."
+    },
+    "privacy": {
+      "pageTitle": "Privacy Policy",
+      "pageDescription": "How DolphinRadar handles visitor data, public-profile queries, cookies, and privacy requests.",
+      "badge": "Legal",
+      "heading": "Privacy Policy",
+      "intro": "DolphinRadar (\"we\", \"our\", or \"us\") respects your privacy. This policy explains what information is collected when you visit https://www.dolphinradar.art and how it is used.",
+      "sections": [
+        {
+          "title": "1. Information We Do Not Collect",
+          "body": "We never request or store your personal Instagram login credentials, passwords, or private direct messages. Our tools are strictly limited to publicly accessible information and illustrative sample datasets."
+        },
+        {
+          "title": "2. Basic Technical & Support Data",
+          "body": "When you browse our site, standard server logs (such as IP address, browser type, and requested path) may be processed by our hosting provider to maintain reliability and prevent abuse. If you email support@dolphinradar.art, we use your message solely to respond to your request."
+        },
+        {
+          "title": "3. Cookies & Local Preferences",
+          "body": "Essential browser storage may be used to remember interface selections (such as selected sample tabs). See our Cookie Policy for details."
+        },
+        {
+          "title": "4. Your Rights & Contact",
+          "body": "To request access, correction, or deletion of any personal communication you have sent us, contact support@dolphinradar.art."
+        }
+      ]
+    },
+    "terms": {
+      "pageTitle": "Terms of Use",
+      "pageDescription": "Terms governing your use of DolphinRadar's web analytics previews and Instagram Toolkit utilities.",
+      "badge": "Legal",
+      "heading": "Terms of Use",
+      "intro": "By accessing https://www.dolphinradar.art, you agree to these Terms of Use. If you do not agree, please do not use the service.",
+      "sections": [
+        {
+          "title": "1. Permitted Use",
+          "body": "DolphinRadar provides informational analytics previews and browser-based social media utilities. You agree to use the service lawfully and never to harass, stalk, or attempt to bypass any third-party platform's privacy controls."
+        },
+        {
+          "title": "2. Independence Disclaimer",
+          "body": "DolphinRadar is an independent product and is not affiliated with, sponsored by, or endorsed by Instagram or Meta Platforms, Inc."
+        },
+        {
+          "title": "3. Illustrative Sample Data & Availability",
+          "body": "Sample reports displayed on the site use illustrative demo data to demonstrate layout and reporting capabilities. Service features and availability may change without prior notice."
+        },
+        {
+          "title": "4. Contact",
+          "body": "Questions about these terms can be sent to support@dolphinradar.art."
+        }
+      ]
+    },
+    "refund": {
+      "pageTitle": "Refund Policy",
+      "pageDescription": "Clear refund and cancellation policy for DolphinRadar subscriptions and digital analytics services.",
+      "badge": "Legal",
+      "heading": "Refund Policy",
+      "intro": "We aim to keep billing straightforward and transparent. Paid checkout is only enabled after live payment processing is activated on https://www.dolphinradar.art.",
+      "sections": [
+        {
+          "title": "1. Cancellation",
+          "body": "Once paid plans are active, you may cancel recurring billing at any time before your next renewal date to prevent future charges."
+        },
+        {
+          "title": "2. Refund Requests",
+          "body": "If you experience a duplicate charge, technical failure that prevented service delivery, or a billing discrepancy, email support@dolphinradar.art within 7 days of the transaction with your order reference. Eligible refunds are processed back to the original payment method."
+        }
+      ]
+    },
+    "cookie": {
+      "pageTitle": "Cookie Policy",
+      "pageDescription": "Details on essential cookies and browser storage used by DolphinRadar.",
+      "badge": "Legal",
+      "heading": "Cookie Policy",
+      "intro": "DolphinRadar uses minimal essential browser storage to ensure reliable page rendering, security, and smooth navigation across our toolkit and sample reports.",
+      "sections": [
+        {
+          "title": "1. Essential Storage",
+          "body": "Essential cookies and session state help deliver pages reliably via our Cloudflare edge network and preserve interface state during your visit."
+        },
+        {
+          "title": "2. Managing Cookies",
+          "body": "You can clear or block cookies anytime through your browser settings. For questions, contact support@dolphinradar.art."
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "badge": "404 Not Found",
+    "heading": "Page Not Found",
+    "body": "The page you requested does not exist or may have moved. You can return to the homepage or open our interactive sample report.",
+    "homeCta": "Back to Home",
+    "sampleCta": "Open Sample Report"
+  },
+  "api": {
+    "invalidUsername": "Please enter a valid public Instagram username or profile URL.",
+    "upstreamTimeout": "Upstream public-data provider timed out. Explore an interactive sample report instead.",
+    "providerNotConfigured": "Live Instagram lookup requires an authorized public-data provider to be connected. Try one of our interactive demo profiles (@wanderlust.maya, @studio.kairo, or @techcraft.lab) or open the full Sample Report."
+  },
+  "useCases": [
+    {
+      "eyebrow": "Influencer Marketing",
+      "title": "Find the Right Creator Before You Sign",
+      "description": "Go beyond vanity follower counts. Review recent follows, genuine comment threads, and AI-grouped interest tags to confirm a creator actually aligns with your brand.",
+      "bullets": [
+        "Spot competitor brand relationships early",
+        "Check engagement quality across Reels and posts",
+        "Export clean CSV summaries for client decks"
+      ]
+    },
+    {
+      "eyebrow": "Competitive Intelligence",
+      "title": "Stay Ahead of Competitor Campaigns",
+      "description": "Monitor which agencies, creators, photographers, and partner accounts your competitors start following so you catch upcoming product launches and trends earlier.",
+      "bullets": [
+        "Weekly follow & unfollow change logs",
+        "Interest Cloud shifts by niche",
+        "Zero login footprint on your brand account"
+      ]
+    },
+    {
+      "eyebrow": "Audience & Trend Research",
+      "title": "Understand Public Activity Patterns Fast",
+      "description": "Turn scattered public profile interactions into readable timelines, posting-time patterns, and topic summaries without spending hours manually scrolling.",
+      "bullets": [
+        "Structured weekly activity charts",
+        "AI-summarized behavioral highlights",
+        "Works cleanly on desktop and mobile"
+      ]
+    }
+  ],
+  "advantages": [
+    {
+      "title": "No Instagram Login Required",
+      "description": "Never hand over your Instagram password or session cookies. Explore analytics and toolkit features directly in your browser.",
+      "icon": "shield"
+    },
+    {
+      "title": "100% Anonymous Browsing",
+      "description": "Public profile checks never send alerts or appear in target viewer lists, keeping your competitive research completely private.",
+      "icon": "eye"
+    },
+    {
+      "title": "Public-Data Compliant",
+      "description": "Strictly designed for publicly accessible Instagram accounts. We do not bypass privacy settings or access private DMs.",
+      "icon": "check"
+    },
+    {
+      "title": "AI-Powered Insights & CSV Export",
+      "description": "Raw public signals are distilled into plain-English AI summaries, weighted interest clouds, and downloadable CSV reports.",
+      "icon": "spark"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is DolphinRadar and what does it track?",
+      "a": "DolphinRadar is a web-based Instagram analytics and toolkit platform focused on publicly available profile signals—including follow activity trends, public engagement patterns, AI-categorized interest tags, and free creator utilities like our engagement calculator and hashtag generator."
+    },
+    {
+      "q": "Do I need to log in with my own Instagram account?",
+      "a": "No. You never need to connect or enter your Instagram username or password to use DolphinRadar. This protects your personal account from third-party login flags or rate limits."
+    },
+    {
+      "q": "Can DolphinRadar analyze private Instagram accounts or read DMs?",
+      "a": "No. DolphinRadar strictly respects platform privacy boundaries. It only works with publicly visible Instagram information and cannot view private profiles, close-friends stories, or direct messages."
+    },
+    {
+      "q": "Will the tracked account know I checked their profile?",
+      "a": "No. Because DolphinRadar operates without connecting your personal Instagram identity, the target account receives no notification."
+    },
+    {
+      "q": "Can I preview a full report before signing up?",
+      "a": "Yes. You can open our full interactive Sample Report right now—complete with Overview charts, Recent Follows/Unfollows, Engagement logs, AI Interest Cloud, and a working CSV download."
+    },
+    {
+      "q": "How can I contact support or request data removal?",
+      "a": "Email our team anytime at support@dolphinradar.art. We respond within 1–2 business days for support questions, billing inquiries, or public-profile opt-out requests."
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "For individuals testing public profile insights",
+      "monthlyPrice": "$14.99",
+      "annualPrice": "$9.99",
+      "badge": "",
+      "features": [
+        "Track up to 3 public Instagram accounts",
+        "Weekly follow & unfollow activity summaries",
+        "AI Interest Cloud & topic categorization",
+        "Full access to all 6 Instagram Toolkit utilities",
+        "CSV data export"
+      ],
+      "cta": "Explore Sample First"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Growth",
+      "tagline": "Most popular for marketers, creators & researchers",
+      "monthlyPrice": "$29.99",
+      "annualPrice": "$19.99",
+      "badge": "Most Popular",
+      "features": [
+        "Track up to 15 public Instagram accounts",
+        "Priority refresh cadence & engagement logs",
+        "Deep AI behavioral insights & audience overlap",
+        "Unlimited CSV exports & shareable summaries",
+        "Priority email support (support@dolphinradar.art)"
+      ],
+      "cta": "Explore Sample First"
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "tagline": "For brand teams vetting influencers at scale",
+      "monthlyPrice": "$79.99",
+      "annualPrice": "$54.99",
+      "badge": "Best Value",
+      "features": [
+        "Track up to 50 public Instagram accounts",
+        "Multi-campaign watchlists & side-by-side audits",
+        "Client-ready CSV exports & custom reporting cadence",
+        "Dedicated onboarding & priority SLA",
+        "Full access to all Instagram Toolkit utilities"
+      ],
+      "cta": "Contact Sales"
+    }
+  ],
+  "toolkitItems": [
+    {
+      "slug": "anonymous-instagram-story-viewer",
+      "name": "Anonymous Instagram Story Viewer",
+      "shortTitle": "Story Viewer",
+      "badge": "Privacy Tool",
+      "description": "Preview public Instagram Stories and highlights without signing into an Instagram account or leaving a viewer footprint.",
+      "metaTitle": "Anonymous Instagram Story Viewer — View Public Stories Privately | DolphinRadar",
+      "metaDescription": "Check public Instagram Stories and highlights anonymously with DolphinRadar. No Instagram login required, zero viewer trace, public-account compliant.",
+      "mode": "lookup",
+      "highlights": [
+        "Works on public Instagram accounts without personal credentials",
+        "Clean desktop and mobile preview layout with zero login prompts",
+        "Pairs directly with weekly follow and engagement trend reports"
+      ],
+      "howToSteps": [
+        "Enter a public Instagram username or full profile URL in the search bar.",
+        "Review available public story signals or open an interactive sample profile.",
+        "Switch to the full analytics report to inspect broader posting cadence."
+      ],
+      "faqs": [
+        {
+          "q": "Can this tool view stories from private Instagram accounts?",
+          "a": "No. DolphinRadar only works with publicly accessible Instagram profiles and never bypasses privacy controls."
+        },
+        {
+          "q": "Does the account owner see my name in their viewer list?",
+          "a": "Because you never sign in with your personal Instagram credentials, your personal account is never exposed to the target profile."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-recent-follower-tracker",
+      "name": "Instagram Recent Follower Tracker",
+      "shortTitle": "Recent Follower Tracker",
+      "badge": "Follow Activity",
+      "description": "Monitor newly followed public accounts in chronological order to spot brand partnerships, creator collaborations, and shifting interests.",
+      "metaTitle": "Instagram Recent Follower Tracker — Chronological Follow Activity | DolphinRadar",
+      "metaDescription": "Track who a public Instagram account recently followed in chronological order. Spot brand partnerships, niche shifts, and competitor moves with DolphinRadar.",
+      "mode": "lookup",
+      "highlights": [
+        "Chronological follow timeline grouped by category and topic",
+        "Highlights mutual-signal accounts and high-authority follows",
+        "Exportable CSV summaries for agency and marketer workflows"
+      ],
+      "howToSteps": [
+        "Paste any public Instagram handle or select a sample creator profile.",
+        "Inspect newly detected follows alongside category and follower-tier tags.",
+        "Export the structured timeline as CSV for campaign vetting or research."
+      ],
+      "faqs": [
+        {
+          "q": "How often are follow activity snapshots organized?",
+          "a": "Reports compile observed public follow changes into structured periodic summaries so you can review trends without manual scrolling."
+        },
+        {
+          "q": "Do I need to install a browser extension or app?",
+          "a": "No. Everything runs in your browser on desktop or mobile with no extensions required."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-unfollowers-tracker",
+      "name": "Instagram Unfollower Tracker",
+      "shortTitle": "Unfollower Tracker",
+      "badge": "Audience Audit",
+      "description": "Identify public unfollow patterns and audience churn trends to keep brand collaborations and competitor watchlists accurate.",
+      "metaTitle": "Instagram Unfollower Tracker — Monitor Public Unfollow Trends | DolphinRadar",
+      "metaDescription": "Spot public Instagram unfollow patterns and follower retention shifts without sharing your Instagram password. Built for marketers and creators.",
+      "mode": "lookup",
+      "highlights": [
+        "Zero Instagram password sharing — protects your account from lockouts",
+        "Tracks net follow vs. unfollow ratios week over week",
+        "Helps agencies verify whether influencer partnerships remain active"
+      ],
+      "howToSteps": [
+        "Enter a public Instagram handle to inspect recent follow/unfollow deltas.",
+        "Compare weekly unfollows against new follows to gauge account cleanup or churn.",
+        "Download the full activity table to share with your marketing team."
+      ],
+      "faqs": [
+        {
+          "q": "Is using an unfollower tracker safe for my own Instagram account?",
+          "a": "Yes. Because DolphinRadar does not ask for your Instagram login or cookies, your personal account is never connected to automated scraping."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-engagement-calculator",
+      "name": "Instagram Engagement Rate Calculator",
+      "shortTitle": "Engagement Calculator",
+      "badge": "Free Calculator",
+      "description": "Calculate an Instagram profile's engagement rate instantly from followers, average likes, and comments, with creator-tier benchmarks.",
+      "metaTitle": "Instagram Engagement Rate Calculator — Instant Creator Benchmarks | DolphinRadar",
+      "metaDescription": "Calculate Instagram engagement rate in seconds. Compare likes, comments, and follower count against nano, micro, mid-tier, and macro creator benchmarks.",
+      "mode": "calculator",
+      "highlights": [
+        "Instant formula: (Avg Likes + Avg Comments) / Followers × 100",
+        "Automatic creator-tier benchmarking (Nano, Micro, Mid-Tier, Macro)",
+        "Helps brands evaluate fair sponsorship pricing before outreach"
+      ],
+      "howToSteps": [
+        "Enter the profile's follower count, average likes per post, and average comments.",
+        "View the calculated engagement percentage and tier rating immediately.",
+        "Use the benchmark guide to compare multiple creator candidates fairly."
+      ],
+      "faqs": [
+        {
+          "q": "What is considered a good Instagram engagement rate?",
+          "a": "Benchmarks vary by account size: accounts under 10K followers often see 4%–8%, mid-sized accounts (10K–100K) typically average 2%–5%, and large accounts above 100K average 1%–3%."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-hashtag-generator",
+      "name": "Instagram Hashtag Generator",
+      "shortTitle": "Hashtag Generator",
+      "badge": "Growth Tool",
+      "description": "Generate balanced sets of broad, niche, and community Instagram hashtags tailored to your topic and copy them in one click.",
+      "metaTitle": "Instagram Hashtag Generator — Balanced Niche & Reach Tags | DolphinRadar",
+      "metaDescription": "Generate relevant Instagram hashtags grouped by reach, niche intent, and community discovery. Copy clean hashtag sets in one click with DolphinRadar.",
+      "mode": "hashtags",
+      "highlights": [
+        "Mixes high-reach, mid-competition, and targeted niche tags automatically",
+        "Avoids spammy banned-tag patterns to protect post distribution",
+        "One-click copy ready for Reels, carousels, and captions"
+      ],
+      "howToSteps": [
+        "Type your post topic, product niche, or city (for example: coffee, fitness, travel).",
+        "Choose a reach mix or generate a balanced 15-tag set instantly.",
+        "Copy the full set or click individual tags to customize your caption."
+      ],
+      "faqs": [
+        {
+          "q": "How many hashtags should I use on Instagram posts?",
+          "a": "Most creators see the cleanest reach with 5 to 12 highly relevant hashtags rather than stuffing 30 generic tags."
+        }
+      ]
+    },
+    {
+      "slug": "instagram-shadowban-checker",
+      "name": "Instagram Shadowban & Reach Checker",
+      "shortTitle": "Shadowban Checker",
+      "badge": "Diagnostics",
+      "description": "Audit public profile signals, hashtag hygiene, and posting velocity to diagnose sudden drops in Instagram Explore or hashtag reach.",
+      "metaTitle": "Instagram Shadowban Checker — Audit Reach & Hashtag Risks | DolphinRadar",
+      "metaDescription": "Check common Instagram reach drop triggers including risky hashtags, rapid follow bursts, and profile completeness with DolphinRadar's diagnostic tool.",
+      "mode": "shadowban",
+      "highlights": [
+        "Screens captions and hashtags for known spammy or restricted patterns",
+        "Evaluates posting frequency and engagement-drop warning signs",
+        "Provides a practical recovery checklist for creators and brands"
+      ],
+      "howToSteps": [
+        "Enter a public username and optional sample hashtags from a recent post.",
+        "Run the public-signal risk audit to spot reach-limiting patterns.",
+        "Follow the actionable checklist to clean up captions and restore discovery."
+      ],
+      "faqs": [
+        {
+          "q": "Does Instagram confirm shadowbans through an official API?",
+          "a": "No. Instagram does not publish a shadowban flag. Instead, diagnostic checks inspect visible hashtag risks, account status signals, and engagement anomalies."
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { TOOLKIT_ITEMS } from "@/lib/sample-data";
 import { absoluteUrl } from "@/lib/site-config";
+import { getMessages } from "@/i18n";
+
+const { tools: t, toolkitItems } = getMessages("en");
 
 export const metadata: Metadata = {
-  title: "Instagram Toolkit — Free Calculators, Trackers & Viewers",
-  description:
-    "Browse DolphinRadar's Instagram Toolkit: anonymous public story viewer, recent follower tracker, unfollower tracker, engagement calculator, hashtag generator, and shadowban checker.",
+  title: t.indexTitle,
+  description: t.indexDescription,
   alternates: {
     canonical: absoluteUrl("/tools"),
   },
@@ -17,18 +18,15 @@ export default function ToolsIndexPage() {
     <section className="section">
       <div className="container">
         <div className="section-head">
-          <span className="section-kicker">Instagram Toolkit</span>
+          <span className="section-kicker">{t.indexKicker}</span>
           <h1 style={{ margin: "0 0 12px", fontSize: "clamp(28px, 4vw, 42px)", fontWeight: 800 }}>
-            All-in-One Instagram Utilities
+            {t.indexHeading}
           </h1>
-          <p>
-            Fast, browser-based Instagram tools built for creators, brand marketers, and
-            researchers. No Instagram login required.
-          </p>
+          <p>{t.indexSubtitle}</p>
         </div>
 
         <div className="grid-3">
-          {TOOLKIT_ITEMS.map((tool) => (
+          {toolkitItems.map((tool) => (
             <article
               key={tool.slug}
               className="card"
@@ -41,7 +39,7 @@ export default function ToolsIndexPage() {
               </div>
               <div>
                 <Link href={`/tools/${tool.slug}`} className="btn btn-primary btn-sm">
-                  Launch Tool →
+                  {t.launchCta}
                 </Link>
               </div>
             </article>

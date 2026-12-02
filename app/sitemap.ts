@@ -1,8 +1,9 @@
 import type { MetadataRoute } from "next";
-import { TOOLKIT_ITEMS } from "@/lib/sample-data";
 import { absoluteUrl } from "@/lib/site-config";
+import { getMessages } from "@/i18n";
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  const { toolkitItems } = getMessages("en");
   const now = new Date();
   const staticPaths = [
     "/",
@@ -25,7 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: p === "/" ? ("weekly" as const) : ("monthly" as const),
       priority: p === "/" ? 1 : p === "/sample-report" || p === "/tools" ? 0.9 : 0.7,
     })),
-    ...TOOLKIT_ITEMS.map((tool) => ({
+    ...toolkitItems.map((tool) => ({
       url: absoluteUrl(`/tools/${tool.slug}`),
       lastModified: now,
       changeFrequency: "weekly" as const,

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { PRICING_PLANS } from "@/lib/sample-data";
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
+import { getMessages } from "@/i18n";
+
+const { pricing: t, pricingPlans } = getMessages("en");
 
 export const metadata: Metadata = {
-  title: "Pricing & Plans",
-  description:
-    "Compare DolphinRadar Starter, Pro Growth, and Agency plans for public Instagram analytics, AI Interest Clouds, and CSV exports.",
+  title: t.pageTitle,
+  description: t.pageDescription,
   alternates: {
     canonical: absoluteUrl("/pricing"),
   },
@@ -17,18 +18,15 @@ export default function PricingPage() {
     <section className="section">
       <div className="container">
         <div className="section-head">
-          <span className="section-kicker">Transparent Plans</span>
+          <span className="section-kicker">{t.kicker}</span>
           <h1 style={{ margin: "0 0 12px", fontSize: "clamp(28px, 4vw, 42px)", fontWeight: 800 }}>
-            Simple Pricing for Creators, Marketers &amp; Agencies
+            {t.heading}
           </h1>
-          <p>
-            Start by exploring our interactive sample report and free toolkit. Paid checkout will
-            open once live billing integration is enabled for {SITE_CONFIG.brandName}.
-          </p>
+          <p>{t.subtitle}</p>
         </div>
 
         <div className="grid-3">
-          {PRICING_PLANS.map((plan) => (
+          {pricingPlans.map((plan) => (
             <article
               key={plan.id}
               className="card"
@@ -53,10 +51,10 @@ export default function PricingPage() {
                 <p style={{ marginBottom: 18 }}>{plan.tagline}</p>
                 <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 4 }}>
                   <strong style={{ fontSize: 34, letterSpacing: "-0.03em" }}>{plan.annualPrice}</strong>
-                  <span style={{ color: "var(--text-muted)", fontSize: 14 }}>/ month (billed annually)</span>
+                  <span style={{ color: "var(--text-muted)", fontSize: 14 }}>{t.annualSuffix}</span>
                 </div>
                 <div style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 18 }}>
-                  or {plan.monthlyPrice}/month billed monthly
+                  {t.monthlyPrefix} {plan.monthlyPrice}{t.monthlySuffix}
                 </div>
 
                 <ul className="bullet-list">
@@ -84,15 +82,15 @@ export default function PricingPage() {
           className="card"
           style={{ marginTop: 32, background: "var(--surface)", textAlign: "center" }}
         >
-          <h3>Need Custom Reporting or Have Billing Questions?</h3>
+          <h3>{t.customHeading}</h3>
           <p style={{ marginTop: 8 }}>
-            Write to{" "}
+            {t.customPrefix}{" "}
             <a href={`mailto:${SITE_CONFIG.contactEmail}`} style={{ color: "var(--primary)", fontWeight: 600 }}>
               {SITE_CONFIG.contactEmail}
             </a>{" "}
-            or review our{" "}
+            {t.customMiddle}{" "}
             <Link href="/refund-policy" style={{ color: "var(--primary)", textDecoration: "underline" }}>
-              Refund Policy
+              {t.refundLinkText}
             </Link>
             .
           </p>

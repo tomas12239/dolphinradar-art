@@ -1,7 +1,8 @@
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
-import { TOOLKIT_ITEMS } from "@/lib/sample-data";
+import { getMessages } from "@/i18n";
 
 export function GET() {
+  const { toolkitItems } = getMessages("en");
   const lines = [
     `# ${SITE_CONFIG.brandName}`,
     "",
@@ -15,7 +16,7 @@ export function GET() {
     `- Help Center & FAQ: ${absoluteUrl("/faq")}`,
     "",
     "## Toolkit Utilities",
-    ...TOOLKIT_ITEMS.map(
+    ...toolkitItems.map(
       (tool) => `- ${tool.name}: ${absoluteUrl(`/tools/${tool.slug}`)} — ${tool.description}`
     ),
     "",

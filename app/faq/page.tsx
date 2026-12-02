@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { HOME_FAQS } from "@/lib/sample-data";
-import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
+import { absoluteUrl } from "@/lib/site-config";
+import { getMessages } from "@/i18n";
+
+const { faq: t, faqs } = getMessages("en");
 
 export const metadata: Metadata = {
-  title: "Help Center & Frequently Asked Questions",
-  description:
-    "Answers to common questions about DolphinRadar public Instagram analytics, privacy boundaries, CSV exports, and support.",
+  title: t.pageTitle,
+  description: t.pageDescription,
   alternates: {
     canonical: absoluteUrl("/faq"),
   },
@@ -16,7 +17,7 @@ export default function FaqPage() {
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: HOME_FAQS.map((item) => ({
+    mainEntity: faqs.map((item) => ({
       "@type": "Question",
       name: item.q,
       acceptedAnswer: {
@@ -34,18 +35,15 @@ export default function FaqPage() {
       />
       <div className="container">
         <div className="section-head">
-          <span className="section-kicker">Help Center</span>
+          <span className="section-kicker">{t.kicker}</span>
           <h1 style={{ margin: "0 0 12px", fontSize: "clamp(28px, 4vw, 42px)", fontWeight: 800 }}>
-            Frequently Asked Questions
+            {t.heading}
           </h1>
-          <p>
-            Everything you need to know about how {SITE_CONFIG.brandName} handles public Instagram
-            analytics, privacy, and support.
-          </p>
+          <p>{t.subtitle}</p>
         </div>
 
         <div className="faq-list">
-          {HOME_FAQS.map((item, idx) => (
+          {faqs.map((item, idx) => (
             <details key={item.q} className="faq-item" open={idx < 2}>
               <summary>
                 <span>{item.q}</span>
@@ -58,7 +56,7 @@ export default function FaqPage() {
 
         <div style={{ textAlign: "center", marginTop: 36 }}>
           <Link href="/contact" className="btn btn-primary">
-            Still Have Questions? Contact Support
+            {t.contactCta}
           </Link>
         </div>
       </div>

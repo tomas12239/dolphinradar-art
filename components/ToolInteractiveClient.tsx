@@ -2,6 +2,7 @@
 
 import React, { useMemo, useState } from "react";
 import { HomeSearchWidget } from "./HomeSearchWidget";
+import { getMessages } from "@/i18n";
 
 const HASHTAG_PRESETS: Record<string, string[]> = {
   travel: [
@@ -31,16 +32,14 @@ export function ToolInteractiveClient({
 }: {
   mode: "lookup" | "hashtags" | "calculator" | "shadowban";
 }) {
-  // Calculator state
+  const { tools } = getMessages("en");
   const [followers, setFollowers] = useState("25000");
   const [avgLikes, setAvgLikes] = useState("920");
   const [avgComments, setAvgComments] = useState("48");
 
-  // Hashtag state
   const [topic, setTopic] = useState("travel");
   const [copied, setCopied] = useState(false);
 
-  // Shadowban checker state
   const [sbHandle, setSbHandle] = useState("");
   const [sbTags, setSbTags] = useState("#slowtravel #boutiquehotels #follow4follow");
   const [sbChecked, setSbChecked] = useState(false);
@@ -50,12 +49,12 @@ export function ToolInteractiveClient({
     const l = Math.max(0, Number(avgLikes) || 0);
     const c = Math.max(0, Number(avgComments) || 0);
     const rate = ((l + c) / f) * 100;
-    let tier = "Average";
-    if (rate >= 5) tier = "Excellent (Top 10%)";
-    else if (rate >= 3) tier = "Strong";
-    else if (rate < 1.2) tier = "Below Benchmark";
+    let tier = tools.calculator.tierAverage;
+    if (rate >= 5) tier = tools.calculator.tierExcellent;
+    else if (rate >= 3) tier = tools.calculator.tierStrong;
+    else if (rate < 1.2) tier = tools.calculator.tierBelow;
     return { rate: rate.toFixed(2), tier, estReach: Math.round((l + c) * 6.5).toLocaleString() };
-  }, [followers, avgLikes, avgComments]);
+  }, [followers, avgLikes, avgComments, tools.calculator]);
 
   const generatedTags = useMemo(() => {
     const key = topic.trim().toLowerCase();
@@ -85,7 +84,7 @@ export function ToolInteractiveClient({
         <div className="grid-3">
           <div>
             <label htmlFor="calc-followers" className="kpi-label" style={{ display: "block", marginBottom: 6 }}>
-              Followers
+              {tools.calculator.followersLabel}
             </label>
             <input
               id="calc-followers"
@@ -99,7 +98,7 @@ export function ToolInteractiveClient({
           </div>
           <div>
             <label htmlFor="calc-likes" className="kpi-label" style={{ display: "block", marginBottom: 6 }}>
-              Avg Likes / Post
+              {tools.calculator.likesLabel}
             </label>
             <input
               id="calc-likes"
@@ -113,7 +112,7 @@ export function ToolInteractiveClient({
           </div>
           <div>
             <label htmlFor="calc-comments" className="kpi-label" style={{ display: "block", marginBottom: 6 }}>
-              Avg Comments / Post
+              {tools.calculator.commentsLabel}
             </label>
             <input
               id="calc-comments"
@@ -129,15 +128,15 @@ export function ToolInteractiveClient({
 
         <div className="grid-3" style={{ marginTop: 20 }}>
           <div className="kpi-box">
-            <div className="kpi-label">Engagement Rate</div>
+            <div className="kpi-label">{tools.calculator.rateLabel}</div>
             <div className="kpi-value" style={{ color: "var(--primary)" }}>{calcResult.rate}%</div>
           </div>
           <div className="kpi-box">
-            <div className="kpi-label">Benchmark Tier</div>
+            <div className="kpi-label">{tools.calculator.tierLabel}</div>
             <div className="kpi-value" style={{ fontSize: 18 }}>{calcResult.tier}</div>
           </div>
           <div className="kpi-box">
-            <div className="kpi-label">Est. Post Reach</div>
+            <div className="kpi-label">{tools.calculator.reachLabel}</div>
             <div className="kpi-value">{calcResult.estReach}</div>
           </div>
         </div>
@@ -153,8 +152,8 @@ export function ToolInteractiveClient({
             type="text"
             value={topic}
             onChange={(e) => setTopic(e.target.value)}
-            placeholder="Enter niche (e.g. travel, fitness, coffee, photography)"
-            aria-label="Hashtag topic"
+            placeholder={tools.hashtags.placeholder}
+            aria-label={tools.hashtags.inputAria}
             style={{
               flex: 1,
               minWidth: 220,
@@ -172,12 +171,12 @@ export function ToolInteractiveClient({
               setTimeout(() => setCopied(false), 2500);
             }}
           >
-            {copied ? "Copied 15 Tags ✓" : "Copy All Tags"}
+            {copied ? tools.hashtags.copyDone : tools.hashtags.copyIdle}
           </button>
         </div>
 
         <div className="quick-chips" style={{ justifyContent: "flex-start", marginTop: 0, marginBottom: 16 }}>
-          <span>Presets:</span>
+          <span>{tools.hashtags.presetsLabel}</span>
           {Object.keys(HASHTAG_PRESETS).map((preset) => (
             <button key={preset} type="button" className="chip-btn" onClick={() => setTopic(preset)}>
               {preset}
@@ -201,12 +200,12 @@ export function ToolInteractiveClient({
       <div style={{ display: "grid", gap: 12 }}>
         <div>
           <label htmlFor="sb-handle" className="kpi-label" style={{ display: "block", marginBottom: 6 }}>
-            Public Instagram Handle (Optional)
+            {tools.shadowban.handleLabel}
           </label>
           <input
             id="sb-handle"
             type="text"
-            placeholder="@yourhandle"
+            placeholder={tools.shadowban.handlePlaceholder}
             value={sbHandle}
             onChange={(e) => setSbHandle(e.target.value)}
             style={{ width: "100%", border: "1px solid var(--border-strong)", borderRadius: 12, padding: "10px 12px" }}
@@ -214,7 +213,7 @@ export function ToolInteractiveClient({
         </div>
         <div>
           <label htmlFor="sb-tags" className="kpi-label" style={{ display: "block", marginBottom: 6 }}>
-            Recent Post Hashtags to Audit
+            {tools.shadowban.tagsLabel}
           </label>
           <textarea
             id="sb-tags"
@@ -226,21 +225,22 @@ export function ToolInteractiveClient({
         </div>
         <div>
           <button type="button" className="btn btn-primary" onClick={() => setSbChecked(true)}>
-            Run Reach &amp; Hashtag Audit
+            {tools.shadowban.runBtn}
           </button>
         </div>
 
         {sbChecked && (
           <div className="kpi-box" style={{ marginTop: 8 }}>
-            <div className="kpi-label">Audit Result {sbHandle ? `for ${sbHandle}` : ""}</div>
+            <div className="kpi-label">
+              {tools.shadowban.resultTitle} {sbHandle ? `${tools.shadowban.resultForPrefix} ${sbHandle}` : ""}
+            </div>
             <p style={{ margin: "8px 0 6px", fontSize: 15, fontWeight: 700 }}>
               {sbFindings.found.length > 0
-                ? `Flagged ${sbFindings.found.length} spam-pattern hashtag(s): ${sbFindings.found.map((x) => `#${x}`).join(", ")}`
-                : "No spam-pattern hashtags detected in your sample."}
+                ? `${tools.shadowban.flaggedPrefix} ${sbFindings.found.length} ${tools.shadowban.flaggedMiddle} ${sbFindings.found.map((x) => `#${x}`).join(", ")}`
+                : tools.shadowban.cleanMsg}
             </p>
             <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)" }}>
-              Detected {sbFindings.tagCount} hashtag(s). Recommended range is 5–12 relevant niche tags
-              per post. Avoid repetitive engagement-pod tags to protect Explore distribution.
+              {tools.shadowban.summaryTemplate.replace("{count}", String(sbFindings.tagCount))}
             </p>
           </div>
         )}

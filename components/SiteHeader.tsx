@@ -4,33 +4,34 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BrandLogo } from "./BrandLogo";
-
-const NAV_LINKS = [
-  { href: "/#features", label: "Features" },
-  { href: "/sample-report", label: "Sample Report" },
-  { href: "/tools", label: "Toolkit" },
-  { href: "/pricing", label: "Pricing" },
-  { href: "/faq", label: "Help Center" },
-];
+import { getMessages } from "@/i18n";
 
 export function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const { header } = getMessages("en");
+
+  const navLinks = [
+    { href: "/#features", label: header.nav.features },
+    { href: "/sample-report", label: header.nav.sampleReport },
+    { href: "/tools", label: header.nav.toolkit },
+    { href: "/pricing", label: header.nav.pricing },
+    { href: "/faq", label: header.nav.helpCenter },
+  ];
 
   return (
     <>
       <div className="top-banner">
-        Explore public Instagram analytics without logging in —{" "}
-        <Link href="/sample-report">Open interactive sample report →</Link>
+        {header.bannerPrefix} <Link href="/sample-report">{header.bannerCta}</Link>
       </div>
       <header className="site-header">
         <div className="container header-inner">
-          <Link href="/" className="brand-link" aria-label="DolphinRadar Home">
+          <Link href="/" className="brand-link" aria-label={header.homeAria}>
             <BrandLogo />
           </Link>
 
-          <nav className="nav-desktop" aria-label="Primary Navigation">
-            {NAV_LINKS.map((item) => {
+          <nav className="nav-desktop" aria-label={header.navAria}>
+            {navLinks.map((item) => {
               const active =
                 item.href !== "/#features" &&
                 (pathname === item.href || pathname.startsWith(`${item.href}/`));
@@ -48,17 +49,17 @@ export function SiteHeader() {
 
           <div className="header-actions">
             <Link href="/tools" className="btn btn-outline btn-sm">
-              Free Tools
+              {header.freeToolsCta}
             </Link>
             <Link href="/sample-report" className="btn btn-primary btn-sm">
-              View Sample
+              {header.viewSampleCta}
             </Link>
           </div>
 
           <button
             type="button"
             className="mobile-menu-btn"
-            aria-label={open ? "Close menu" : "Open menu"}
+            aria-label={open ? header.closeMenuAria : header.openMenuAria}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
           >
@@ -84,7 +85,7 @@ export function SiteHeader() {
 
         <div className={`mobile-drawer${open ? " open" : ""}`}>
           <div className="mobile-drawer-links">
-            {NAV_LINKS.map((item) => (
+            {navLinks.map((item) => (
               <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
                 {item.label}
               </Link>
@@ -95,7 +96,7 @@ export function SiteHeader() {
               style={{ marginTop: 6 }}
               onClick={() => setOpen(false)}
             >
-              Open Sample Report
+              {header.mobileSampleCta}
             </Link>
           </div>
         </div>

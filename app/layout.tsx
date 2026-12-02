@@ -4,6 +4,7 @@ import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
+import { getMessages } from "@/i18n";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -11,27 +12,29 @@ const inter = Inter({
   weight: ["400", "500", "600", "700", "800"],
 });
 
+const { meta } = getMessages("en");
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: {
-    default: SITE_CONFIG.siteTitle,
-    template: "%s | DolphinRadar",
+    default: meta.siteTitle,
+    template: meta.titleTemplate,
   },
-  description: SITE_CONFIG.shortDescription,
+  description: meta.shortDescription,
   alternates: {
     canonical: absoluteUrl("/"),
   },
   openGraph: {
     type: "website",
     url: absoluteUrl("/"),
-    siteName: SITE_CONFIG.brandName,
-    title: SITE_CONFIG.siteTitle,
-    description: SITE_CONFIG.shortDescription,
+    siteName: meta.brandName,
+    title: meta.siteTitle,
+    description: meta.shortDescription,
   },
   twitter: {
     card: "summary_large_image",
-    title: SITE_CONFIG.siteTitle,
-    description: SITE_CONFIG.shortDescription,
+    title: meta.siteTitle,
+    description: meta.shortDescription,
   },
 };
 
@@ -45,13 +48,13 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "WebSite",
-        name: SITE_CONFIG.siteTitle,
+        name: meta.siteTitle,
         url: absoluteUrl("/"),
-        description: SITE_CONFIG.shortDescription,
+        description: meta.shortDescription,
       },
       {
         "@type": "Organization",
-        name: SITE_CONFIG.brandName,
+        name: meta.brandName,
         url: absoluteUrl("/"),
         email: SITE_CONFIG.contactEmail,
       },

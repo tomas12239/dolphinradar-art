@@ -2,24 +2,24 @@ import React from "react";
 import Link from "next/link";
 import { BrandLogo } from "./BrandLogo";
 import { SITE_CONFIG } from "@/lib/site-config";
-import { TOOLKIT_ITEMS } from "@/lib/sample-data";
+import { getMessages } from "@/i18n";
 
 export function SiteFooter() {
+  const { footer, header, toolkitItems } = getMessages("en");
+
   return (
     <footer className="site-footer">
       <div className="container">
         <div className="footer-grid">
           <div>
-            <Link href="/" aria-label="DolphinRadar Home">
+            <Link href="/" aria-label={header.homeAria}>
               <BrandLogo inverted />
             </Link>
             <p style={{ marginTop: 14, fontSize: 14, lineHeight: 1.65, color: "#b5b3cc" }}>
-              All-in-one Instagram analytics and public activity toolkit. Designed strictly for
-              publicly available profiles—no Instagram login required, zero access to private
-              accounts or direct messages.
+              {footer.tagline}
             </p>
             <p style={{ marginTop: 12, fontSize: 14, color: "#d4d3e3" }}>
-              Support:{" "}
+              {footer.supportLabel}{" "}
               <a
                 href={`mailto:${SITE_CONFIG.contactEmail}`}
                 style={{ color: "#a79bff", textDecoration: "underline" }}
@@ -30,27 +30,27 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="footer-heading">Product</h2>
+            <h2 className="footer-heading">{footer.columns.product}</h2>
             <ul className="footer-links">
               <li>
-                <Link href="/sample-report">Analytics Sample Report</Link>
+                <Link href="/sample-report">{footer.links.sampleReport}</Link>
               </li>
               <li>
-                <Link href="/pricing">Pricing &amp; Plans</Link>
+                <Link href="/pricing">{footer.links.pricing}</Link>
               </li>
               <li>
-                <Link href="/tools">Instagram Toolkit</Link>
+                <Link href="/tools">{footer.links.toolkit}</Link>
               </li>
               <li>
-                <Link href="/faq">Help Center &amp; FAQ</Link>
+                <Link href="/faq">{footer.links.faq}</Link>
               </li>
             </ul>
           </div>
 
           <div>
-            <h2 className="footer-heading">Instagram Toolkit</h2>
+            <h2 className="footer-heading">{footer.columns.toolkit}</h2>
             <ul className="footer-links">
-              {TOOLKIT_ITEMS.map((tool) => (
+              {toolkitItems.map((tool) => (
                 <li key={tool.slug}>
                   <Link href={`/tools/${tool.slug}`}>{tool.shortTitle}</Link>
                 </li>
@@ -59,35 +59,33 @@ export function SiteFooter() {
           </div>
 
           <div>
-            <h2 className="footer-heading">Company &amp; Legal</h2>
+            <h2 className="footer-heading">{footer.columns.companyLegal}</h2>
             <ul className="footer-links">
               <li>
-                <Link href="/about">About DolphinRadar</Link>
+                <Link href="/about">{footer.links.about}</Link>
               </li>
               <li>
-                <Link href="/contact">Contact &amp; Opt-Out</Link>
+                <Link href="/contact">{footer.links.contact}</Link>
               </li>
               <li>
-                <Link href="/privacy">Privacy Policy</Link>
+                <Link href="/privacy">{footer.links.privacy}</Link>
               </li>
               <li>
-                <Link href="/terms">Terms of Use</Link>
+                <Link href="/terms">{footer.links.terms}</Link>
               </li>
               <li>
-                <Link href="/refund-policy">Refund Policy</Link>
+                <Link href="/refund-policy">{footer.links.refund}</Link>
               </li>
               <li>
-                <Link href="/cookie-policy">Cookie Policy</Link>
+                <Link href="/cookie-policy">{footer.links.cookie}</Link>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="footer-bottom">
-          <span>© 2026 {SITE_CONFIG.brandName}. All rights reserved.</span>
-          <span>
-            Independent analytics platform. Not affiliated with or endorsed by Instagram or Meta.
-          </span>
+          <span>{footer.copyright}</span>
+          <span>{footer.disclaimer}</span>
         </div>
       </div>
     </footer>
