@@ -317,6 +317,15 @@
       "flaggedMiddle": "spam-pattern hashtag(s):",
       "cleanMsg": "No spam-pattern hashtags detected in your sample.",
       "summaryTemplate": "Detected {count} hashtag(s). Recommended range is 5–12 relevant niche tags per post. Avoid repetitive engagement-pod tags to protect Explore distribution."
+    },
+    "sectionLabels": {
+      "steps": "Step-by-Step Guide",
+      "why": "Key Advantages",
+      "compare": "Side-by-Side Comparison",
+      "compareLeft": "Core Concept",
+      "compareRight": "Key Distinction",
+      "case": "Practical Walkthrough",
+      "notice": "Data Boundaries & Trust"
     }
   },
   "pricing": {

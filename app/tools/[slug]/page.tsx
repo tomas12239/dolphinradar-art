@@ -166,7 +166,7 @@ export default async function ToolDetailPage({
               <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
                 <div className="container">
                   <div className="section-head">
-                    <span className="section-kicker">Step-by-Step Guide</span>
+                    <span className="section-kicker">{t.sectionLabels.steps}</span>
                     <h2>{sec.heading}</h2>
                     {sec.paragraphs?.[0] && <p>{sec.paragraphs[0]}</p>}
                   </div>
@@ -189,7 +189,7 @@ export default async function ToolDetailPage({
               <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
                 <div className="container">
                   <div className="section-head">
-                    <span className="section-kicker">Key Advantages</span>
+                    <span className="section-kicker">{t.sectionLabels.why}</span>
                     <h2>{sec.heading}</h2>
                     {sec.paragraphs?.[0] && <p>{sec.paragraphs[0]}</p>}
                   </div>
@@ -211,20 +211,25 @@ export default async function ToolDetailPage({
 
           if (variant === "compare") {
             const paras = sec.paragraphs || [];
+            const vsMatch = sec.heading.split(/\s+vs\.?\s+/i);
+            const leftLabel =
+              vsMatch.length === 2 ? vsMatch[0].replace(/^Understanding\s+/i, "").trim() : t.sectionLabels.compareLeft;
+            const rightLabel =
+              vsMatch.length === 2 ? vsMatch[1].split(":")[0].trim() : t.sectionLabels.compareRight;
             return (
               <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
                 <div className="container">
                   <div className="section-head">
-                    <span className="section-kicker">Side-by-Side Comparison</span>
+                    <span className="section-kicker">{t.sectionLabels.compare}</span>
                     <h2>{sec.heading}</h2>
                   </div>
                   <div className="compare-split">
                     <div className="compare-pane">
-                      <span className="badge">Concept A</span>
+                      <span className="badge">{leftLabel}</span>
                       <p>{paras[0]}</p>
                     </div>
                     <div className="compare-pane compare-pane-alt">
-                      <span className="badge">Concept B &amp; Context</span>
+                      <span className="badge">{rightLabel}</span>
                       <p>{paras.slice(1).join(" ")}</p>
                     </div>
                   </div>
@@ -238,7 +243,7 @@ export default async function ToolDetailPage({
               <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
                 <div className="container" style={{ maxWidth: 900 }}>
                   <div className="section-head" style={{ marginBottom: 24 }}>
-                    <span className="section-kicker">Practical Walkthrough</span>
+                    <span className="section-kicker">{t.sectionLabels.case}</span>
                     <h2>{sec.heading}</h2>
                   </div>
                   <div className="callout-case">
@@ -256,7 +261,7 @@ export default async function ToolDetailPage({
               <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
                 <div className="container" style={{ maxWidth: 920 }}>
                   <div className="section-head" style={{ marginBottom: 24 }}>
-                    <span className="section-kicker">Data Boundaries &amp; Trust</span>
+                    <span className="section-kicker">{t.sectionLabels.notice}</span>
                     <h2>{sec.heading}</h2>
                   </div>
                   <div className="notice-box">
