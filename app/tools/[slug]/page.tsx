@@ -32,6 +32,30 @@ interface RichToolItem {
 const { tools: t, toolkitItems } = getMessages("en");
 const typedItems = toolkitItems as unknown as RichToolItem[];
 
+function classifySection(sec: RichSection): "steps" | "why" | "compare" | "case" | "notice" | "editorial" | "cards" {
+  const h = sec.heading.toLowerCase();
+  const hasItems = Boolean(sec.items && sec.items.length > 0);
+  if (hasItems && (h.startsWith("how ") || sec.items!.some((i) => i.title.startsWith("Step ")))) {
+    return "steps";
+  }
+  if (hasItems && h.startsWith("why ")) {
+    return "why";
+  }
+  if (!hasItems && (h.includes(" vs.") || h.includes(" vs ") || h.includes("difference"))) {
+    return "compare";
+  }
+  if (!hasItems && (h.includes("example") || h.includes("formula") || h.includes("calculation") || h.includes("for brands") || h.includes("churn"))) {
+    return "case";
+  }
+  if (!hasItems && (h.includes("limitation") || h.includes("privacy") || h.includes("accuracy") || h.includes("coverage") || h.includes("guarantee"))) {
+    return "notice";
+  }
+  if (!hasItems) {
+    return "editorial";
+  }
+  return "cards";
+}
+
 export function generateStaticParams() {
   return typedItems.map((item) => ({ slug: item.slug }));
 }
@@ -114,44 +138,163 @@ export default async function ToolDetailPage({
       </section>
 
       {tool.richSections && tool.richSections.length > 0 ? (
-        tool.richSections.map((sec, idx) => (
-          <section
-            key={sec.heading}
-            className={`section${idx % 2 === 0 ? " section-tinted" : ""}`}
-          >
-            <div className="container" style={{ maxWidth: sec.items ? 1160 : 880 }}>
-              <div className="section-head" style={{ marginBottom: 28 }}>
-                <h2>{sec.heading}</h2>
-              </div>
-              {sec.paragraphs && sec.paragraphs.length > 0 && (
-                <div className="card" style={{ padding: "28px 30px", marginBottom: sec.items ? 22 : 0 }}>
-                  {sec.paragraphs.map((p, pIdx) => (
-                    <p
-                      key={p}
-                      style={{
-                        fontSize: 16,
-                        lineHeight: 1.75,
-                        marginBottom: pIdx === sec.paragraphs!.length - 1 ? 0 : 12,
-                      }}
-                    >
-                      {p}
-                    </p>
-                  ))}
+        tool.richSections.map((sec, idx) => {
+          const variant = classifySection(sec);
+          const tinted = idx % 2 === 0;
+
+          if (variant === "editorial") {
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container">
+                  <div className="editorial-split">
+                    <div>
+                      <span className="section-kicker">{tool.shortTitle}</span>
+                      <h2>{sec.heading}</h2>
+                    </div>
+                    <div className="editorial-copy">
+                      {(sec.paragraphs || []).map((p) => (
+                        <p key={p}>{p}</p>
+                      ))}
+                    </div>
+                  </div>
                 </div>
-              )}
-              {sec.items && sec.items.length > 0 && (
-                <div className={sec.items.length === 3 ? "grid-3" : "grid-2"}>
-                  {sec.items.map((item) => (
+              </section>
+            );
+          }
+
+          if (variant === "steps") {
+            const count = sec.items?.length || 3;
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container">
+                  <div className="section-head">
+                    <span className="section-kicker">Step-by-Step Guide</span>
+                    <h2>{sec.heading}</h2>
+                    {sec.paragraphs?.[0] && <p>{sec.paragraphs[0]}</p>}
+                  </div>
+                  <div className={`timeline-grid${count === 4 ? " timeline-grid-4" : ""}`}>
+                    {sec.items!.map((item, sIdx) => (
+                      <div key={item.title} className="timeline-step">
+                        <span className="step-circle">0{sIdx + 1}</span>
+                        <h3>{item.title.replace(/^Step\s+\d+:\s*/i, "")}</h3>
+                        <p>{item.body}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </section>
+            );
+          }
+
+          if (variant === "why") {
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container">
+                  <div className="section-head">
+                    <span className="section-kicker">Key Advantages</span>
+                    <h2>{sec.heading}</h2>
+                    {sec.paragraphs?.[0] && <p>{sec.paragraphs[0]}</p>}
+                  </div>
+                  <div className="checklist-grid">
+                    {sec.items!.map((item) => (
+                      <div key={item.title} className="checklist-row">
+                        <span className="checklist-icon" aria-hidden="true">✓</span>
+                        <div>
+                          <h3>{item.title}</h3>
+                          <p>{item.body}</p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </section>
+            );
+          }
+
+          if (variant === "compare") {
+            const paras = sec.paragraphs || [];
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container">
+                  <div className="section-head">
+                    <span className="section-kicker">Side-by-Side Comparison</span>
+                    <h2>{sec.heading}</h2>
+                  </div>
+                  <div className="compare-split">
+                    <div className="compare-pane">
+                      <span className="badge">Concept A</span>
+                      <p>{paras[0]}</p>
+                    </div>
+                    <div className="compare-pane compare-pane-alt">
+                      <span className="badge">Concept B &amp; Context</span>
+                      <p>{paras.slice(1).join(" ")}</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            );
+          }
+
+          if (variant === "case") {
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container" style={{ maxWidth: 900 }}>
+                  <div className="section-head" style={{ marginBottom: 24 }}>
+                    <span className="section-kicker">Practical Walkthrough</span>
+                    <h2>{sec.heading}</h2>
+                  </div>
+                  <div className="callout-case">
+                    {(sec.paragraphs || []).map((p) => (
+                      <p key={p}>{p}</p>
+                    ))}
+                  </div>
+                </div>
+              </section>
+            );
+          }
+
+          if (variant === "notice") {
+            return (
+              <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+                <div className="container" style={{ maxWidth: 920 }}>
+                  <div className="section-head" style={{ marginBottom: 24 }}>
+                    <span className="section-kicker">Data Boundaries &amp; Trust</span>
+                    <h2>{sec.heading}</h2>
+                  </div>
+                  <div className="notice-box">
+                    <ul className="notice-list">
+                      {(sec.paragraphs || []).map((p) => (
+                        <li key={p}>
+                          <span style={{ color: "var(--primary)", fontWeight: 800 }}>•</span>
+                          <span>{p}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+              </section>
+            );
+          }
+
+          return (
+            <section key={sec.heading} className={`section${tinted ? " section-tinted" : ""}`}>
+              <div className="container">
+                <div className="section-head">
+                  <h2>{sec.heading}</h2>
+                  {sec.paragraphs?.[0] && <p>{sec.paragraphs[0]}</p>}
+                </div>
+                <div className={sec.items && sec.items.length === 3 ? "grid-3" : "grid-2"}>
+                  {(sec.items || []).map((item) => (
                     <article key={item.title} className="card">
                       <h3>{item.title}</h3>
                       <p>{item.body}</p>
                     </article>
                   ))}
                 </div>
-              )}
-            </div>
-          </section>
-        ))
+              </div>
+            </section>
+          );
+        })
       ) : (
         <section className="section section-tinted">
           <div className="container">
