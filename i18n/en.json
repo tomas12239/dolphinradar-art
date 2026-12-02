@@ -1,9 +1,9 @@
 {
   "meta": {
     "brandName": "DolphinRadar",
-    "siteTitle": "DolphinRadar — Online Instagram Activity Tracker, Likes & Following Viewer",
+    "siteTitle": "DolphinRadar — Instagram Activity Tracker & Analytics Tool Online",
     "titleTemplate": "%s | DolphinRadar",
-    "shortDescription": "Use DolphinRadar online to check public Instagram recent followers, following order, likes, comments, and stories anonymously—no Instagram login, Chrome extension, or APK needed."
+    "shortDescription": "Explore public Instagram activity, follower trends, engagement insights, and CSV sample reports with DolphinRadar. Try our online Instagram activity tracker without login."
   },
   "header": {
     "bannerPrefix": "Explore public Instagram analytics without logging in —",
@@ -47,70 +47,143 @@
     "disclaimer": "Independent analytics platform. Not affiliated with or endorsed by Instagram or Meta."
   },
   "home": {
-    "eyebrow": "Anonymous Public Instagram Tracker",
-    "h1Line1": "DolphinRadar Instagram Tracker",
-    "h1Line2": "See Follows, Likes & Stories Privately",
+    "eyebrow": "DolphinRadar · Browser-Based Public Instagram Analytics",
+    "h1Line1": "Instagram Activity Tracker",
+    "h1Line2": "& Public Profile Analyzer",
     "leadBrand": "DolphinRadar",
-    "leadBody": "tracks public Instagram follows, likes, comments, and stories right in your browser—no login, extension, or APK needed.",
+    "leadBody": "organizes public Instagram follower trends, engagement patterns, and CSV activity reports in one online dashboard—no Instagram login required.",
     "trustBadges": [
-      "No Login",
-      "100% Anonymous",
+      "No Instagram Login",
+      "Browser-Based",
       "Public Data Only",
-      "Free Sample"
+      "Free Interactive Demo"
     ],
     "previewSection": {
-      "kicker": "Interactive Online Preview",
-      "heading": "Inside a DolphinRadar Instagram Activity Report",
-      "subtitle": "See how DolphinRadar organizes recent follows, unfollows, public likes, comments, and AI Interest Clouds in chronological order—test every tab and CSV export free right in your browser."
+      "kicker": "Interactive Sample Report",
+      "heading": "Inside an Online Instagram Activity Report",
+      "subtitle": "Preview how DolphinRadar structures periodic snapshots of recent follows, unfollows, public likes, comments, AI Interest Clouds, and CSV exports—clearly labeled demo data."
+    },
+    "whatIsSection": {
+      "kicker": "Product Definition",
+      "heading": "What Is an Instagram Activity Tracker?",
+      "paragraphs": [
+        "An Instagram activity tracker is an online analytics tool that organizes observable public Instagram data into structured reports. It helps creators, marketers, and researchers understand follower trends, visible engagement, and public profile activity without manually reviewing individual posts.",
+        "DolphinRadar brings follower growth analysis, engagement insights, activity timelines, and downloadable CSV reports together in one browser-based workspace—without asking for your Instagram password or session cookies.",
+        "Explore the interactive sample report above to see how public Instagram activity data is organized for influencer research, campaign planning, and Instagram competitor analysis."
+      ]
     },
     "featuresSection": {
-      "kicker": "Built for Real Search Scenarios",
-      "heading": "What You Can Check with DolphinRadar",
-      "subtitle": "Instagram scrambles following lists and hides chronological order in the app. DolphinRadar turns public profile signals into clear timelines for everyday curiosity, creator vetting, and competitor research."
-    },
-    "advantagesSection": {
-      "kicker": "Safe, Anonymous & Browser-Only",
-      "heading": "Why Users Choose DolphinRadar Over Login Apps & Extensions",
-      "subtitle": "Third-party APKs and Chrome extensions ask for your Instagram session cookie and put your account at risk. DolphinRadar runs online with zero login required."
+      "kicker": "What You Can Analyze",
+      "heading": "Explore Instagram Activity, Engagement & Audience Insights",
+      "subtitle": "Built around observable public profile data, periodic snapshots, and structured analytics reports for teams and individuals."
     },
     "howToSection": {
-      "kicker": "Works on Desktop & Mobile",
-      "heading": "How to Track Public Activity with DolphinRadar in 3 Steps",
-      "subtitle": "Monitor public Instagram following order, likes, comments, and story previews cleanly without installing anything.",
+      "kicker": "How It Works",
+      "heading": "How to Analyze Public Instagram Activity in 3 Steps",
+      "subtitle": "Go from a public Instagram handle to an organized activity timeline and CSV report directly in your desktop or mobile browser.",
       "steps": [
         {
           "badge": "Step 01",
-          "title": "Enter Any Public Username or Link",
-          "description": "Type a public Instagram handle or paste a profile URL into DolphinRadar. No Instagram login, browser extension, or mobile APK is ever required."
+          "title": "Enter a Public Username",
+          "description": "Type any public Instagram handle or paste a profile URL into DolphinRadar. No Instagram login, Chrome extension, or APK install is required."
         },
         {
           "badge": "Step 02",
-          "title": "Browse Chronological Follows, Likes & Comments",
-          "description": "Review newly followed accounts in order, spot unfollows, inspect visible post likes and comment topics, and read DolphinRadar AI interest summaries."
+          "title": "Review Structured Insights",
+          "description": "Inspect follower growth trends, visible likes and comments, activity history, and AI-summarized topic patterns in one clean analytics dashboard."
         },
         {
           "badge": "Step 03",
-          "title": "Export Clean CSV Data Anytime",
-          "description": "Download structured DolphinRadar CSV spreadsheets for influencer outreach, brand monitoring, or weekly audience comparisons."
+          "title": "Export CSV & Share Reports",
+          "description": "Download structured CSV reports for spreadsheet analysis, influencer shortlists, competitor tracking, or client presentations."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "kicker": "Why Choose DolphinRadar",
+      "heading": "Why Choose Our Online Instagram Activity Tracker?",
+      "subtitle": "Browser-based Instagram analytics built around account safety, readable dashboards, and transparent public-data boundaries."
+    },
+    "whoSection": {
+      "kicker": "Who Is It For?",
+      "heading": "Who Can Benefit from Instagram Activity Analytics?",
+      "subtitle": "Designed for marketers, brands, creators, agencies, and researchers who need structured public Instagram metrics without manual tracking.",
+      "audiences": [
+        {
+          "title": "Influencer Marketing Teams",
+          "description": "Run Instagram influencer research and engagement analysis to evaluate creator content, visible audience trends, and brand fit before signing a campaign."
+        },
+        {
+          "title": "Social Media Managers",
+          "description": "Review Instagram engagement reports, posting cadence, and public profile metrics to guide content calendars and performance analysis."
+        },
+        {
+          "title": "Brands & Businesses",
+          "description": "Support Instagram competitor analysis and brand monitoring by tracking publicly visible collaborations, follows, and audience shifts."
+        },
+        {
+          "title": "Marketing Agencies",
+          "description": "Use Instagram analytics for agencies to manage multiple accounts, shortlist creators, and export clean CSV performance reporting for clients."
+        },
+        {
+          "title": "Content Creators",
+          "description": "Monitor Instagram follower growth analysis and engagement patterns across niches to benchmark formats and refine content strategy."
+        },
+        {
+          "title": "Social Media Researchers",
+          "description": "Work with organized public profile data, periodic snapshots, and downloadable CSV reports for responsible social media engagement research."
+        }
+      ]
+    },
+    "dataCoverageSection": {
+      "kicker": "Transparency & Boundaries",
+      "heading": "Instagram Data Coverage, Accuracy & Limitations",
+      "subtitle": "Clear boundaries on what public Instagram analytics tools can and cannot see.",
+      "cards": [
+        {
+          "badge": "Public Data Only",
+          "title": "Observable Public Signals",
+          "body": "DolphinRadar is designed strictly around publicly accessible Instagram information. Data availability depends on what Instagram makes publicly visible at the time of each snapshot."
+        },
+        {
+          "badge": "Periodic Snapshots",
+          "title": "Timing & Completeness",
+          "body": "Activity reports compare observable changes across reporting intervals. A report may not capture every interaction, and a detected change does not always equal the exact minute an action occurred."
+        },
+        {
+          "badge": "Interactive Preview",
+          "title": "Demo vs. Live Data",
+          "body": "Interactive sample reports on this site use clearly labeled demo profiles to illustrate dashboard structure and CSV export format. Sample data should not be read as live Instagram activity."
+        },
+        {
+          "badge": "Zero Private Access",
+          "title": "Strict Privacy Boundaries",
+          "body": "We never access private Instagram accounts, direct messages (DMs), close-friends Stories, or hidden account activity. Live reporting intervals will be published as production data feeds are enabled."
         }
       ]
     },
     "toolkitSection": {
-      "kicker": "10 Free Online Instagram Utilities",
-      "heading": "Explore the Free DolphinRadar Instagram Toolkit",
-      "subtitle": "Open dedicated DolphinRadar tools for anonymous story and highlight viewing, recent follower and following order checks, likes and comment logs, engagement rates, hashtags, and reach audits.",
-      "openPrefix": "Try"
+      "kicker": "Free Instagram Toolkit",
+      "heading": "10 Free Online Instagram Tools & Viewers",
+      "subtitle": "Use dedicated DolphinRadar utilities for engagement rate calculations, profile analysis, following and follower checks, likes and comment views, hashtags, and reach diagnostics.",
+      "openPrefix": "Open"
+    },
+    "pricingSection": {
+      "kicker": "Pricing & Plans",
+      "heading": "Transparent Plans for Individuals, Teams & Agencies",
+      "subtitle": "Start with our free interactive sample report and 10 online tools. Paid multi-account plans open once live billing is activated.",
+      "viewAllCta": "Compare Full Pricing & Refund Policy →"
     },
     "faqSection": {
-      "kicker": "Honest Answers to Common Searches",
-      "heading": "DolphinRadar Frequently Asked Questions",
-      "subtitle": "Clear answers on whether DolphinRadar is free to try, how public following order and likes tracking work, and strict privacy boundaries."
+      "kicker": "Frequently Asked Questions",
+      "heading": "20 Answers About Instagram Activity Trackers & Public Analytics",
+      "subtitle": "Straightforward answers covering accuracy, free access, login safety, CSV exports, agency use cases, and privacy boundaries."
     },
     "ctaSection": {
-      "heading": "Try the Free DolphinRadar Sample Report Online",
-      "body": "Test the full DolphinRadar activity dashboard, following order table, and free engagement calculator right now—no account signup and zero Instagram login required.",
-      "primaryCta": "Open DolphinRadar Sample",
-      "secondaryCta": "Explore 10 Free Tools"
+      "heading": "Explore the Interactive Instagram Activity Report Now",
+      "body": "Inspect our sample analytics dashboard, test CSV export, or run our free engagement rate calculator—no Instagram login required.",
+      "primaryCta": "Explore Sample Report",
+      "secondaryCta": "Try Free Instagram Tools"
     }
   },
   "searchWidget": {
@@ -392,90 +465,168 @@
   },
   "useCases": [
     {
-      "eyebrow": "Recent Followers & Following Order",
-      "title": "See Who Someone Recently Followed in Chronological Order",
-      "description": "Stop guessing what Instagram's scrambled following order means. DolphinRadar logs newly followed public accounts and unfollows week by week so you spot changes immediately.",
+      "eyebrow": "Follower & Audience Trends",
+      "title": "Instagram Follower Growth Analysis",
+      "description": "Understand how public follower counts, recent follows, and audience changes evolve across periodic snapshots to support creator and brand research.",
       "bullets": [
-        "Chronological recent followers & unfollowers log",
-        "Category and follower-tier tags on each new follow",
-        "Zero Instagram login, extension, or APK required"
+        "Historical comparison of follower and following deltas",
+        "Category tags on newly followed public profiles",
+        "Built for Instagram follower tracker workflows"
       ]
     },
     {
-      "eyebrow": "Public Likes, Comments & Stories",
-      "title": "Check Public Likes, Comment Activity & Stories Anonymously",
-      "description": "Monitor which posts, creators, and topics a public profile interacts with most—plus preview public Instagram stories, highlights, and profile stats without leaving a viewer trace.",
+      "eyebrow": "Visible Interactions",
+      "title": "Public Instagram Engagement Analysis",
+      "description": "Explore how visible likes, comments, and post interactions can be organized into structured engagement reports for content performance analysis.",
       "bullets": [
-        "Organized public likes and comment viewer log",
-        "Anonymous story, highlight, and profile preview",
-        "AI Interest Cloud maps shifting hobbies and niches"
+        "Structured likes and comment viewer timeline",
+        "Engagement rate and posting-cadence benchmarks",
+        "Distinguish real conversations from passive likes"
       ]
     },
     {
-      "eyebrow": "Influencer Vetting & Competitor Tracking",
-      "title": "Audit Creators & Monitor Competitor Campaigns Faster",
-      "description": "Brands and agencies use DolphinRadar to verify genuine engagement, spot rival brand partnerships early, and export clean CSV activity sheets for campaign decks.",
+      "eyebrow": "Structured Dashboards",
+      "title": "Instagram Activity Reports",
+      "description": "Review an interactive online Instagram analytics dashboard featuring activity timelines, engagement metrics, and public profile summaries.",
       "bullets": [
-        "Verify real comment depth vs. passive likes",
-        "Track competitor agency and creator follows",
-        "One-click CSV export for team and client reports"
+        "All public signals organized in one clean view",
+        "Works as an online Instagram activity checker",
+        "Zero manual scrolling through scrambled lists"
+      ]
+    },
+    {
+      "eyebrow": "Topic Intelligence",
+      "title": "AI-Powered Content Insights",
+      "description": "Discover how AI-generated summaries organize observable content topics, engagement patterns, and creator interests into practical marketing insights.",
+      "bullets": [
+        "Weighted AI Interest Cloud by niche and trend",
+        "Plain-English behavioral takeaways per profile",
+        "Supports Instagram audience analysis and vetting"
+      ]
+    },
+    {
+      "eyebrow": "Spreadsheet Ready",
+      "title": "Export Instagram Analytics to CSV",
+      "description": "Download structured CSV sample reports for spreadsheet analysis, Instagram campaign analysis, marketing reports, and client presentations.",
+      "bullets": [
+        "One-click CSV export from the report dashboard",
+        "Clean columns for handles, categories, and dates",
+        "Ready for Excel, Google Sheets, and agency decks"
       ]
     }
   ],
   "advantages": [
     {
       "title": "No Instagram Login Required",
-      "description": "Never hand over your Instagram password or session cookies. Explore analytics and toolkit features directly in your browser.",
+      "description": "Explore our Instagram activity tracker without login—never share your Instagram password or session cookies.",
       "icon": "shield"
     },
     {
-      "title": "100% Anonymous Browsing",
-      "description": "Public profile checks never send alerts or appear in target viewer lists, keeping your competitive research completely private.",
+      "title": "Easy-to-Explore Activity Reports",
+      "description": "Review an interactive analytics dashboard that presents Instagram activity and engagement metrics in a clean, readable format.",
       "icon": "eye"
     },
     {
-      "title": "Public-Data Compliant",
-      "description": "Strictly designed for publicly accessible Instagram accounts. We do not bypass privacy settings or access private DMs.",
+      "title": "Built for Marketing & Creator Research",
+      "description": "Designed around Instagram influencer research, competitor analysis, audience trends, and campaign planning.",
+      "icon": "spark"
+    },
+    {
+      "title": "Browser-Based Instagram Tools",
+      "description": "Access our online Instagram toolkit from desktop or mobile browsers without installing an APK or Chrome extension.",
+      "icon": "globe"
+    },
+    {
+      "title": "Transparent Data Boundaries",
+      "description": "Built strictly for publicly accessible profiles. No access to private accounts, direct messages, or restricted content.",
       "icon": "check"
     },
     {
-      "title": "AI-Powered Insights & CSV Export",
-      "description": "Raw public signals are distilled into plain-English AI summaries, weighted interest clouds, and downloadable CSV reports.",
-      "icon": "spark"
+      "title": "Structured CSV Sample Reports",
+      "description": "Preview exportable Instagram analytics reports ready for spreadsheets, research workflows, and client presentations.",
+      "icon": "file"
     }
   ],
   "faqs": [
     {
-      "q": "What is DolphinRadar and what public Instagram activity can it track?",
-      "a": "DolphinRadar is an online Instagram activity tracker, analyzer, and anonymous public viewer. It organizes publicly visible signals—including recent followers and following order changes, unfollows, public likes and comments, story previews, and AI interest clouds—plus free tools like an engagement rate calculator and hashtag generator."
+      "q": "What is an Instagram activity tracker?",
+      "a": "An Instagram activity tracker is a web-based analytics tool that organizes publicly visible profile data—such as follower trends, recent follows, visible likes, and comment patterns—into structured activity reports."
     },
     {
-      "q": "Is DolphinRadar free to use online?",
-      "a": "Yes—you can explore the full interactive DolphinRadar sample report, test CSV exports, and use our free Instagram Engagement Calculator, Hashtag Generator, and Shadowban Checker online right away without creating an account."
+      "q": "How does an Instagram activity tracker work?",
+      "a": "Instead of connecting to your personal Instagram account, a public Instagram tracker compares observable public profile snapshots over time and presents changes inside an online dashboard."
     },
     {
-      "q": "Is DolphinRadar safe? Do I need an Instagram login, Chrome extension, or APK?",
-      "a": "No login, no Chrome extension, and no APK download is ever required. Because DolphinRadar never asks for your Instagram password or session cookie, your personal Instagram account stays completely isolated from third-party login flags."
+      "q": "Is the Instagram activity tracker free?",
+      "a": "You can explore the interactive DolphinRadar sample report, test CSV exports, and use our free online tools—including the Instagram Engagement Rate Calculator, Hashtag Generator, and Reach Checker—for free without signing up."
     },
     {
-      "q": "How does DolphinRadar check Instagram following order and recent followers?",
-      "a": "Inside the Instagram app, following lists are often reordered algorithmically. DolphinRadar focuses on structured periodic snapshots of public accounts so newly added follows and unfollows appear in clear chronological order with category tags."
+      "q": "Do I need an Instagram account to use it?",
+      "a": "No. You do not need an Instagram account, password, or login cookie to use DolphinRadar's online viewer or free Instagram tools."
     },
     {
-      "q": "Can DolphinRadar find someone's public Instagram likes and comments?",
-      "a": "Yes for publicly accessible profiles. DolphinRadar groups visible post likes, comment interactions, and recurring topics into a readable engagement timeline and AI Interest Cloud."
+      "q": "Can I use the tracker online without downloading an app?",
+      "a": "Yes. DolphinRadar is 100% browser-based and works on desktop and mobile browsers with no APK download or Chrome extension required."
     },
     {
-      "q": "Can DolphinRadar track private Instagram accounts or read direct messages?",
-      "a": "No. DolphinRadar strictly operates on publicly available Instagram information only. It cannot unlock private accounts, view close-friends stories, or access private DMs."
+      "q": "What public Instagram data can I analyze?",
+      "a": "Depending on public availability, public Instagram analytics tools focus on follower and following counts, observable follow changes, visible post likes and comments, engagement rates, and public story previews."
     },
     {
-      "q": "Will someone know if I check their public profile or stories with DolphinRadar?",
-      "a": "No. Because DolphinRadar does not connect to your personal Instagram account, browsing public profiles or stories leaves no viewer trace and sends no notification."
+      "q": "Can I analyze Instagram follower growth?",
+      "a": "Yes. Structured follower growth analysis compares follower counts and net follow/unfollow deltas across reporting periods so creators and marketers can track audience changes."
     },
     {
-      "q": "How can I contact DolphinRadar support or request profile data removal?",
-      "a": "Email support@dolphinradar.art anytime. Our team responds within 1–2 business days for product support, billing questions, or public-profile opt-out requests."
+      "q": "What is an Instagram activity report?",
+      "a": "An Instagram activity report is a structured summary combining follower metrics, recent follow/unfollow logs, visible engagement items, AI-grouped interest tags, and downloadable CSV data."
+    },
+    {
+      "q": "How accurate are Instagram activity trackers?",
+      "a": "Accuracy depends on what Instagram makes publicly visible at each snapshot. Public trackers provide useful directional insights, but they may not capture every interaction or the exact minute an action occurred."
+    },
+    {
+      "q": "How often is Instagram analytics data updated?",
+      "a": "In production, public Instagram trackers rely on periodic snapshots rather than real-time private feeds. Exact refresh intervals will be published alongside live production plans."
+    },
+    {
+      "q": "Can I export Instagram analytics to CSV?",
+      "a": "Yes. You can test working CSV export directly inside our interactive Sample Report to see the exact column format for Excel or Google Sheets."
+    },
+    {
+      "q": "How can I calculate Instagram engagement rate?",
+      "a": "Use our free Instagram Engagement Rate Calculator with the standard formula: (Average Likes + Average Comments) ÷ Followers × 100, complete with nano, micro, mid-tier, and macro benchmarks."
+    },
+    {
+      "q": "Can I use Instagram analytics for influencer research?",
+      "a": "Yes. Influencer marketing teams review engagement rates, comment quality, and topic clusters to verify audience alignment and spot rival brand partnerships before outreach."
+    },
+    {
+      "q": "Is this tool suitable for Instagram competitor analysis?",
+      "a": "Yes. Brands use public Instagram activity reports to monitor competitor posting cadence, newly followed creators or agencies, and shifting content themes."
+    },
+    {
+      "q": "Can marketing agencies analyze multiple accounts?",
+      "a": "Yes. Our planned Pro Growth and Agency tiers are structured for multi-account watchlists, campaign shortlists, and client-ready CSV performance reporting."
+    },
+    {
+      "q": "What is the difference between a follower and following?",
+      "a": "Followers are accounts that subscribe to a profile's posts, whereas following refers to the list of accounts that the profile itself has chosen to follow."
+    },
+    {
+      "q": "Can this tool access private Instagram accounts?",
+      "a": "No. DolphinRadar strictly respects privacy controls and cannot view private Instagram accounts, private follower lists, or restricted content."
+    },
+    {
+      "q": "Can Instagram analytics reveal hidden activity?",
+      "a": "No. Public Instagram analytics tools cannot read direct messages (DMs), close-friends Stories, saved collections, or any non-public activity."
+    },
+    {
+      "q": "Is the sample report based on live data?",
+      "a": "No. The interactive sample report uses clearly labeled illustrative demo profiles so you can inspect the dashboard layout, tabs, and CSV export format safely."
+    },
+    {
+      "q": "How can I request the removal of my public profile data?",
+      "a": "Email support@dolphinradar.art with the subject line Privacy Inquiry and your public handle. Our team responds within 1–2 business days."
     }
   ],
   "pricingPlans": [
