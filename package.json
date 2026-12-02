@@ -1,0 +1,35 @@
+{
+  "name": "dolphinradar-art",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -p 4332",
+    "build": "node scripts/remove-appledouble.mjs && next build --webpack && node scripts/remove-appledouble.mjs",
+    "start": "next start -p 4332",
+    "typecheck": "tsc --noEmit",
+    "build:worker": "node --import ./scripts/exfat-build-compat.mjs ./node_modules/@opennextjs/cloudflare/dist/cli/index.js build && node scripts/remove-appledouble.mjs",
+    "deploy": "pnpm run build:worker && node scripts/check-build-secrets.mjs && opennextjs-cloudflare deploy",
+    "preview:worker": "pnpm run build:worker && opennextjs-cloudflare preview"
+  },
+  "dependencies": {
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@opennextjs/cloudflare": "1.20.19"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "wrangler": "4.169.1"
+  },
+  "packageManager": "pnpm@10.13.1",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "workerd",
+      "sharp"
+    ]
+  }
+}
