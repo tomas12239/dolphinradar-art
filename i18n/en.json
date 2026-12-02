@@ -342,119 +342,381 @@
     "contactCta": "Still Have Questions? Contact Support"
   },
   "legal": {
-    "effectiveDate": "Effective Date: December 2, 2026",
+    "effectiveDate": "Effective Date: December 2, 2026 · Last Updated: December 2, 2026",
+    "summaryLabel": "At a Glance",
+    "relatedPoliciesLabel": "Related Policies & Pages",
+    "contactActionText": "Email support@dolphinradar.art",
     "about": {
       "pageTitle": "About Us",
-      "pageDescription": "Learn how DolphinRadar structures publicly available Instagram signals into clear analytics reports and free creator utilities.",
-      "badge": "About Us",
+      "pageDescription": "Learn how DolphinRadar builds transparent, browser-based public Instagram analytics, interactive sample reports, and 10 free creator utilities without login.",
+      "badge": "About DolphinRadar",
       "heading": "About DolphinRadar",
-      "intro": "DolphinRadar is an independent web platform focused on making publicly available Instagram insights readable, structured, and privacy-respecting for marketers, creators, and researchers.",
-      "sec1Title": "What We Build",
-      "sec1Body": "Manual profile checks are slow and easy to misread. We organize public follow patterns, engagement benchmarks, AI-grouped topic tags, and everyday creator utilities into one fast browser workspace.",
-      "sec2Title": "Strict Public-Data Boundaries",
-      "sec2Bullets": [
-        "We never ask for your personal Instagram password or session cookies.",
-        "We do not access private accounts, close-friends lists, or direct messages.",
-        "DolphinRadar is independent and is not affiliated with Instagram or Meta."
+      "intro": "DolphinRadar is an independent, browser-based Instagram activity analytics platform built for marketers, creators, agencies, and researchers who want clearer public profile insights without handing over Instagram passwords or installing risky apps.",
+      "summaryPoints": [
+        "Independent web platform hosted at https://www.dolphinradar.art — not affiliated with or endorsed by Instagram or Meta.",
+        "Designed strictly around publicly accessible Instagram profiles and transparent periodic snapshots.",
+        "Zero Instagram password, session cookie, browser extension, or mobile APK required.",
+        "Direct human support and public-profile privacy inquiries handled via support@dolphinradar.art within 1–2 business days."
       ],
-      "sec3Title": "Contact",
-      "sec3Prefix": "For product feedback, partnership inquiries, or profile opt-out requests, email",
-      "sec3Suffix": "We reply within 1–2 business days.",
+      "sections": [
+        {
+          "title": "1. Why We Built DolphinRadar",
+          "paragraphs": [
+            "Evaluating public Instagram accounts manually is slow, error-prone, and difficult to document. Inside the standard Instagram app, following lists are reordered dynamically, multi-post engagement averages require manual spreadsheets, and reviewing competitor campaigns often risks accidental taps from a personal or company account.",
+            "DolphinRadar brings observable public profile metrics, chronological snapshot comparisons, engagement calculators, and structured CSV reporting into one calm browser workspace."
+          ]
+        },
+        {
+          "title": "2. What DolphinRadar Offers Today",
+          "paragraphs": [
+            "We believe in being completely transparent about what is live right now versus what is planned for production billing."
+          ],
+          "bullets": [
+            "Interactive Activity Sample Report: Inspect multi-tab demo dashboards covering follower deltas, recent follows and unfollows, visible likes and comments, AI Interest Clouds, and working CSV downloads.",
+            "10 Free Browser-Based Instagram Utilities: Including the Instagram Engagement Rate Calculator, Hashtag Generator, Shadowban & Reach Audit, Anonymous Story Viewer preview, Follower & Unfollower Trackers, Following Viewer, Likes Viewer, Comment Viewer, and Profile Viewer.",
+            "Clear Methodological Guides: Every tool page publishes transparent formulas, worked numerical examples, and explicit data accuracy boundaries rather than inflated promises."
+          ]
+        },
+        {
+          "title": "3. Who Uses DolphinRadar",
+          "bullets": [
+            "Influencer Marketing Teams vetting creator engagement rates, comment depth, and niche fit before sponsorship outreach.",
+            "Brands & Small Businesses monitoring public competitor campaigns, Story formats, and recurring customer questions in public comments.",
+            "Marketing Agencies preparing consistent, spreadsheet-ready CSV summaries across multiple public accounts.",
+            "Content Creators & Researchers studying follower growth rates, audience retention, and topic trends without compromising account security."
+          ]
+        },
+        {
+          "title": "4. Strict Public-Data & Privacy Standards",
+          "paragraphs": [
+            "Account safety and platform boundaries are non-negotiable parts of our architecture."
+          ],
+          "bullets": [
+            "No Instagram Credentials: We never ask for your Instagram username, password, two-factor codes, or session cookies.",
+            "Public Scope Only: DolphinRadar cannot unlock private Instagram accounts, Close Friends Stories, hidden like counts, or direct messages (DMs).",
+            "Honest Labeling: Sample reports are clearly marked as illustrative demo datasets, and snapshot comparisons always distinguish observation dates from exact event timestamps."
+          ]
+        },
+        {
+          "title": "5. Independence & Contact",
+          "paragraphs": [
+            "DolphinRadar is an independent analytics product and is not affiliated with, sponsored by, or endorsed by Instagram or Meta Platforms, Inc.",
+            "For product questions, agency inquiries, technical feedback, or public-profile opt-out requests, email support@dolphinradar.art. We reply within 1–2 business days."
+          ]
+        }
+      ],
       "cta": "Explore Interactive Sample Report →"
     },
     "contact": {
       "pageTitle": "Contact & Support",
-      "pageDescription": "Reach the DolphinRadar support team for technical questions, billing help, or public profile opt-out requests.",
-      "badge": "Support",
+      "pageDescription": "Reach the DolphinRadar support team at support@dolphinradar.art for technical help, billing questions, or public profile opt-out requests.",
+      "badge": "Support & Privacy Desk",
       "heading": "Contact DolphinRadar",
-      "intro": "Need help with a report, have a question about our Instagram Toolkit, or want to submit a privacy inquiry? Our support team handles all requests by email.",
+      "intro": "Need help with an analytics report, have feedback on one of our 10 Instagram tools, or want to submit a billing or privacy request? Email our support team directly.",
       "cardTitle": "Direct Support Email",
-      "cardNote": "Typical response time: within 1–2 business days. Please include the relevant page URL or public handle so we can help quickly.",
-      "optOutTitle": "Privacy & Opt-Out Requests",
-      "optOutPrefix": "If you own a public Instagram profile and would like to submit an inquiry regarding data handling or removal, email",
-      "optOutSuffix": "with the subject line Privacy Inquiry."
+      "cardNote": "Typical response time: within 1–2 business days. Please include the relevant page URL, public handle, or order reference so we can help you quickly.",
+      "optOutTitle": "Privacy & Public-Profile Opt-Out Requests",
+      "optOutPrefix": "If you own a public Instagram profile and would like to submit a data-handling or removal inquiry, email",
+      "optOutSuffix": "with the subject line Privacy Inquiry and your public handle."
     },
     "privacy": {
       "pageTitle": "Privacy Policy",
-      "pageDescription": "How DolphinRadar handles visitor data, public-profile queries, cookies, and privacy requests.",
-      "badge": "Legal",
+      "pageDescription": "Read DolphinRadar's Privacy Policy covering what we do not collect, technical server logs, browser storage, public data scope, and GDPR/CCPA rights.",
+      "badge": "Legal · Privacy",
       "heading": "Privacy Policy",
-      "intro": "DolphinRadar (\"we\", \"our\", or \"us\") respects your privacy. This policy explains what information is collected when you visit https://www.dolphinradar.art and how it is used.",
+      "intro": "DolphinRadar (\"we\", \"our\", or \"us\") operates https://www.dolphinradar.art. This Privacy Policy explains clearly what data is processed when you browse our website or use our tools, what we strictly never collect, and how you can exercise your privacy rights.",
+      "summaryPoints": [
+        "We never request, collect, or store your Instagram password, session cookies, or private messages.",
+        "We do not access private Instagram accounts, Close Friends Stories, or restricted audience data.",
+        "We do not sell your personal information to data brokers or third-party advertisers.",
+        "You can request access, correction, deletion, or public-profile opt-out anytime via support@dolphinradar.art."
+      ],
       "sections": [
         {
-          "title": "1. Information We Do Not Collect",
-          "body": "We never request or store your personal Instagram login credentials, passwords, or private direct messages. Our tools are strictly limited to publicly accessible information and illustrative sample datasets."
+          "title": "1. Information We Strictly Do Not Collect",
+          "paragraphs": [
+            "DolphinRadar is engineered so you can explore public Instagram analytics and free utilities without exposing your personal social media accounts."
+          ],
+          "bullets": [
+            "No Instagram login credentials, passwords, authentication tokens, or browser session cookies.",
+            "No access to private Instagram accounts, private follower lists, Close Friends Stories, or direct messages (DMs).",
+            "No background device tracking via mobile APKs or invasive browser extensions."
+          ]
         },
         {
-          "title": "2. Basic Technical & Support Data",
-          "body": "When you browse our site, standard server logs (such as IP address, browser type, and requested path) may be processed by our hosting provider to maintain reliability and prevent abuse. If you email support@dolphinradar.art, we use your message solely to respond to your request."
+          "title": "2. Technical & Operational Data",
+          "paragraphs": [
+            "When you visit https://www.dolphinradar.art, standard web infrastructure logs may be processed automatically by our edge hosting provider (Cloudflare) to deliver pages reliably, mitigate DDoS attacks, and prevent automated abuse."
+          ],
+          "bullets": [
+            "Network metadata such as IP address, approximate region, HTTP status code, requested path, and timestamp.",
+            "Browser type, viewport dimensions, and user-agent string used solely for compatibility and security.",
+            "User-entered tool inputs (such as calculator numbers, hashtag keywords, or public handles typed into lookup fields) processed to render your immediate result."
+          ]
         },
         {
-          "title": "3. Cookies & Local Preferences",
-          "body": "Essential browser storage may be used to remember interface selections (such as selected sample tabs). See our Cookie Policy for details."
+          "title": "3. Information You Voluntarily Provide",
+          "paragraphs": [
+            "If you email support@dolphinradar.art with a support question, partnership inquiry, refund request, or privacy notice, we collect your email address and the contents of your message solely to respond and resolve your request.",
+            "If optional account sign-in or paid checkout is activated in the future, billing details (such as payment card numbers) will be handled exclusively by PCI-compliant payment processors—never stored on our servers."
+          ]
         },
         {
-          "title": "4. Your Rights & Contact",
-          "body": "To request access, correction, or deletion of any personal communication you have sent us, contact support@dolphinradar.art."
+          "title": "4. Public Profile Information & Illustrative Sample Data",
+          "paragraphs": [
+            "Interactive sample reports on DolphinRadar use clearly labeled illustrative demo profiles to demonstrate dashboard layouts and CSV exports. Any future live public-profile lookup functionality operates strictly on publicly accessible information made visible by account owners on Instagram.",
+            "We do not combine public profile observations with private personal dossiers or non-public platform data."
+          ]
+        },
+        {
+          "title": "5. Cookies & Local Browser Storage",
+          "paragraphs": [
+            "We use minimal essential browser storage to ensure reliable page delivery, protect against abuse, and preserve active UI selections (such as your chosen sample profile tab). See our Cookie Policy for full details and browser opt-out instructions."
+          ]
+        },
+        {
+          "title": "6. How We Use Information",
+          "bullets": [
+            "To operate, secure, and maintain fast page rendering on desktop and mobile browsers.",
+            "To respond to customer support, technical bug reports, billing questions, and privacy opt-out inquiries.",
+            "To enforce our Terms of Use and detect abusive scraping or denial-of-service traffic.",
+            "We never sell personal contact information or rent email addresses to third parties."
+          ]
+        },
+        {
+          "title": "7. Data Retention & Security",
+          "paragraphs": [
+            "Infrastructure security logs are retained only for short operational windows necessary for reliability and abuse prevention. Support email correspondence is retained only as long as reasonably necessary to resolve your inquiry or satisfy legal/accounting obligations.",
+            "All traffic to DolphinRadar is encrypted in transit via HTTPS/TLS, and we apply strict access controls to support inboxes and deployment environments."
+          ]
+        },
+        {
+          "title": "8. Your Privacy Rights (GDPR, UK GDPR & CCPA)",
+          "paragraphs": [
+            "Depending on your jurisdiction—including the European Economic Area, United Kingdom, and California—you may have the right to:"
+          ],
+          "bullets": [
+            "Request confirmation of whether we hold personal data relating to you and obtain a copy.",
+            "Request correction of inaccurate information or deletion of support communications.",
+            "Submit a public-profile opt-out or removal inquiry if you are the owner of a public Instagram handle.",
+            "Object to or restrict certain processing activities where applicable under local law."
+          ]
+        },
+        {
+          "title": "9. Children's Privacy",
+          "paragraphs": [
+            "DolphinRadar is intended for general audiences aged 13 and older (or 16 and older where required by local data protection law). We do not knowingly collect personal information from children. If you believe a child has submitted personal data via email, contact us immediately for deletion."
+          ]
+        },
+        {
+          "title": "10. Policy Updates & Contact",
+          "paragraphs": [
+            "We may update this Privacy Policy as new product features (such as live data feeds or billing) launch. Material changes will be reflected by updating the Effective Date at the top of this page.",
+            "To exercise any privacy right or ask questions, email support@dolphinradar.art with the subject line Privacy Inquiry. We respond within 1–2 business days."
+          ]
         }
       ]
     },
     "terms": {
       "pageTitle": "Terms of Use",
-      "pageDescription": "Terms governing your use of DolphinRadar's web analytics previews and Instagram Toolkit utilities.",
-      "badge": "Legal",
+      "pageDescription": "Read DolphinRadar's Terms of Use governing browser-based Instagram analytics previews, 10 free tools, prohibited conduct, billing terms, and disclaimers.",
+      "badge": "Legal · Terms",
       "heading": "Terms of Use",
-      "intro": "By accessing https://www.dolphinradar.art, you agree to these Terms of Use. If you do not agree, please do not use the service.",
+      "intro": "Welcome to DolphinRadar (https://www.dolphinradar.art). By accessing or using our website, interactive sample reports, or free Instagram utilities (collectively, the \"Service\"), you agree to be bound by these Terms of Use.",
+      "summaryPoints": [
+        "Use DolphinRadar lawfully for public research, content planning, and analytics only—zero harassment, stalking, or privacy bypasses.",
+        "DolphinRadar is an independent service and is not affiliated with Instagram or Meta Platforms, Inc.",
+        "Interactive sample reports demonstrate dashboard layouts using illustrative demo data; no live reach or sales outcomes are guaranteed.",
+        "Paid plans and recurring subscriptions are only billed once live checkout is explicitly enabled and confirmed by you."
+      ],
       "sections": [
         {
-          "title": "1. Permitted Use",
-          "body": "DolphinRadar provides informational analytics previews and browser-based social media utilities. You agree to use the service lawfully and never to harass, stalk, or attempt to bypass any third-party platform's privacy controls."
+          "title": "1. Eligibility & Acceptance",
+          "paragraphs": [
+            "You must be at least 13 years old (or the minimum legal age in your country) to use the Service. If you access DolphinRadar on behalf of a business, brand, or agency, you represent that you have authority to bind that organization to these Terms."
+          ]
         },
         {
-          "title": "2. Independence Disclaimer",
-          "body": "DolphinRadar is an independent product and is not affiliated with, sponsored by, or endorsed by Instagram or Meta Platforms, Inc."
+          "title": "2. Scope of Service (Preview vs. Future Live Features)",
+          "paragraphs": [
+            "DolphinRadar currently provides free browser-based utilities (including our Engagement Rate Calculator, Hashtag Generator, and Reach Audit) alongside clearly labeled interactive sample activity reports.",
+            "Where future live public-profile tracking, scheduled reports, or paid subscription tiers are introduced, exact feature limits, refresh intervals, and pricing will be clearly displayed prior to any purchase."
+          ]
         },
         {
-          "title": "3. Illustrative Sample Data & Availability",
-          "body": "Sample reports displayed on the site use illustrative demo data to demonstrate layout and reporting capabilities. Service features and availability may change without prior notice."
+          "title": "3. Acceptable Use & Prohibited Conduct",
+          "paragraphs": [
+            "You agree to use DolphinRadar responsibly and in compliance with all applicable laws. You must not:"
+          ],
+          "bullets": [
+            "Use the Service to harass, stalk, intimidate, dox, or infringe the privacy or legal rights of any individual.",
+            "Attempt to bypass privacy settings, access private Instagram accounts, harvest private DMs, or perform automated account actions (such as mass following or unfollowing).",
+            "Run automated bots, DDoS attacks, reverse-engineering scripts, or unauthorized scraping against DolphinRadar's infrastructure.",
+            "Misrepresent illustrative sample reports or third-party estimates as official Instagram Insights or verified legal proof."
+          ]
         },
         {
-          "title": "4. Contact",
-          "body": "Questions about these terms can be sent to support@dolphinradar.art."
+          "title": "4. Independence & Non-Affiliation Disclaimer",
+          "paragraphs": [
+            "DolphinRadar is an independent web application. We are not affiliated with, authorized by, maintained by, sponsored by, or endorsed by Instagram or Meta Platforms, Inc. All third-party product names and trademarks belong to their respective owners and are used strictly for descriptive identification."
+          ]
+        },
+        {
+          "title": "5. Data Accuracy & Analytical Limitations",
+          "paragraphs": [
+            "Public social media metrics depend on third-party platform visibility, observation intervals, and account settings. Accordingly, DolphinRadar makes no guarantee that any public snapshot captures every interaction, reflects exact event timestamps, or identifies fake followers or internal platform enforcement decisions.",
+            "Calculators, hashtag suggestions, and reach checklists are provided for informational and educational planning purposes only."
+          ]
+        },
+        {
+          "title": "6. Pricing, Future Billing & Refunds",
+          "paragraphs": [
+            "Free preview features and utilities carry no charge. If paid plans are enabled in the future, prices, billing cycles, and plan limits will be presented transparently before checkout. Cancellations and refund eligibility are governed by our Refund Policy."
+          ]
+        },
+        {
+          "title": "7. Intellectual Property",
+          "paragraphs": [
+            "All original site code, interface design, SVG graphics, documentation, and editorial copy published on https://www.dolphinradar.art belong to DolphinRadar and may not be bulk-copied or resold as a competing service without prior written consent. You are welcome to export sample CSV reports for your own internal review or evaluation."
+          ]
+        },
+        {
+          "title": "8. Service Availability & Modifications",
+          "paragraphs": [
+            "We may add, modify, suspend, or discontinue any tool, preview dataset, or feature at any time to maintain performance, security, or platform compliance."
+          ]
+        },
+        {
+          "title": "9. Disclaimer of Warranties",
+          "paragraphs": [
+            "THE SERVICE IS PROVIDED \"AS IS\" AND \"AS AVAILABLE\" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. WE DO NOT GUARANTEE UNINTERRUPTED ACCESS OR SPECIFIC FOLLOWER, REACH, OR REVENUE OUTCOMES."
+          ]
+        },
+        {
+          "title": "10. Limitation of Liability",
+          "paragraphs": [
+            "TO THE MAXIMUM EXTENT PERMITTED BY LAW, DOLPHINRADAR SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, PROFITS, OR GOODWILL ARISING FROM YOUR USE OF OR INABILITY TO USE THE SERVICE."
+          ]
+        },
+        {
+          "title": "11. Changes to Terms & Contact",
+          "paragraphs": [
+            "We may revise these Terms periodically by posting an updated version on this page. Continued use of the Service after updates take effect constitutes acceptance of the revised Terms.",
+            "Questions regarding these Terms can be sent to support@dolphinradar.art."
+          ]
         }
       ]
     },
     "refund": {
       "pageTitle": "Refund Policy",
-      "pageDescription": "Clear refund and cancellation policy for DolphinRadar subscriptions and digital analytics services.",
-      "badge": "Legal",
+      "pageDescription": "Clear 14-day refund policy, cancellation rules, billing error protection, and step-by-step support process for DolphinRadar.",
+      "badge": "Legal · Billing & Refunds",
       "heading": "Refund Policy",
-      "intro": "We aim to keep billing straightforward and transparent. Paid checkout is only enabled after live payment processing is activated on https://www.dolphinradar.art.",
+      "intro": "We believe digital software billing should be fair, transparent, and easy to understand. This Refund Policy explains our current preview status, how subscription cancellations work once paid plans open, and how to request a refund.",
+      "summaryPoints": [
+        "Current status: All preview tools and interactive sample reports are 100% free—no credit card is collected today.",
+        "14-day first-purchase refund window once live paid plans launch, subject to fair-use verification.",
+        "Full prompt refund for duplicate charges, unauthorized billing errors, or verified technical delivery failures.",
+        "Simple email cancellation and refund requests via support@dolphinradar.art — reviewed within 1–2 business days."
+      ],
       "sections": [
         {
-          "title": "1. Cancellation",
-          "body": "Once paid plans are active, you may cancel recurring billing at any time before your next renewal date to prevent future charges."
+          "title": "1. Current Preview & Free Access Status",
+          "paragraphs": [
+            "At this stage, DolphinRadar's interactive sample reports and 10 online utilities are free to explore without a credit card or checkout. Paid plans shown on our Pricing page represent planned tiers and will only incur charges after live payment processing is enabled and you explicitly complete checkout."
+          ]
         },
         {
-          "title": "2. Refund Requests",
-          "body": "If you experience a duplicate charge, technical failure that prevented service delivery, or a billing discrepancy, email support@dolphinradar.art within 7 days of the transaction with your order reference. Eligible refunds are processed back to the original payment method."
+          "title": "2. 14-Day Refund Window for First-Time Purchases",
+          "paragraphs": [
+            "Once live paid subscriptions or report packages are available, first-time customers may request a full refund within 14 calendar days of the initial payment if the live service does not match the documented scope or fails to deliver the advertised public-data reporting features.",
+            "Requests are reviewed fairly based on account usage and delivery records so genuine customers are protected without enabling bulk-export abuse."
+          ]
+        },
+        {
+          "title": "3. Billing Errors, Duplicate Charges & Technical Failures",
+          "paragraphs": [
+            "Regardless of plan type, you are always eligible for a prompt refund if any of the following occur:"
+          ],
+          "bullets": [
+            "You were billed twice for the same order due to a payment gateway or network retry error.",
+            "You were charged after submitting a timely cancellation request prior to your renewal date.",
+            "A verified platform outage or technical defect prevented you from accessing paid features during your billing period."
+          ]
+        },
+        {
+          "title": "4. Subscription Cancellations & Renewals",
+          "paragraphs": [
+            "Recurring plans may be canceled at any time before the next scheduled renewal date. When you cancel, automatic renewal stops immediately and you retain access through the end of the current paid billing period.",
+            "Partial refunds are generally not issued for unused days remaining in an already-started renewal cycle unless required by applicable consumer protection law."
+          ]
+        },
+        {
+          "title": "5. How to Request a Refund (Step by Step)",
+          "bullets": [
+            "Step 1: Email support@dolphinradar.art with the subject line Refund Request.",
+            "Step 2: Include your checkout email address, transaction date, order or invoice ID, and a brief note explaining the reason.",
+            "Step 3: Our support team reviews your request and replies within 1–2 business days.",
+            "Step 4: Approved refunds are issued directly back to your original payment method. Depending on your card issuer or bank, funds typically appear within 5–10 business days."
+          ]
+        },
+        {
+          "title": "6. Chargebacks & Direct Resolution",
+          "paragraphs": [
+            "If you notice an unfamiliar or unexpected charge, please email support@dolphinradar.art before opening a bank or payment-provider dispute. Direct email requests are almost always resolved significantly faster than formal chargeback investigations."
+          ]
+        },
+        {
+          "title": "7. Statutory Consumer Rights",
+          "paragraphs": [
+            "Nothing in this Refund Policy limits mandatory statutory rights you may have under consumer protection laws in your country or state of residence."
+          ]
         }
       ]
     },
     "cookie": {
       "pageTitle": "Cookie Policy",
       "pageDescription": "Learn how DolphinRadar uses essential browser storage and cookies to deliver fast, reliable public Instagram analytics and free online tools.",
-      "badge": "Legal",
+      "badge": "Legal · Cookies",
       "heading": "Cookie Policy",
-      "intro": "DolphinRadar uses minimal essential browser storage to ensure reliable page rendering, security, and smooth navigation across our toolkit and sample reports.",
+      "intro": "This Cookie Policy explains how DolphinRadar (https://www.dolphinradar.art) uses cookies and similar browser storage technologies when you visit our website.",
+      "summaryPoints": [
+        "Minimal essential storage only—focused on security, edge performance, and smooth tool interactions.",
+        "We never harvest your Instagram session cookies or cross-site social login tokens.",
+        "You can clear or block cookies anytime directly in Chrome, Safari, Firefox, or Edge settings."
+      ],
       "sections": [
         {
-          "title": "1. Essential Storage",
-          "body": "Essential cookies and session state help deliver pages reliably via our Cloudflare edge network and preserve interface state during your visit."
+          "title": "1. What Are Cookies & Browser Storage?",
+          "paragraphs": [
+            "Cookies are small text files stored by your browser when you visit a website. Modern web apps may also use lightweight local browser storage (such as sessionStorage or localStorage) to remember temporary interface states without sending data to external servers."
+          ]
         },
         {
-          "title": "2. Managing Cookies",
-          "body": "You can clear or block cookies anytime through your browser settings. For questions, contact support@dolphinradar.art."
+          "title": "2. Types of Storage DolphinRadar Uses",
+          "bullets": [
+            "Strictly Necessary & Security Cookies: Used by our edge infrastructure provider (Cloudflare) to protect against automated abuse, verify legitimate browser traffic, and keep pages fast and reliable.",
+            "Interface State & Preferences: Lightweight client-side state used while you switch tabs in the interactive Sample Report, adjust calculator inputs, or filter follow tables."
+          ]
+        },
+        {
+          "title": "3. What We Do Not Use",
+          "bullets": [
+            "We never access, read, or request your Instagram.com session cookies.",
+            "We do not inject intrusive third-party ad-retargeting networks across our free tools."
+          ]
+        },
+        {
+          "title": "4. Managing or Disabling Cookies",
+          "paragraphs": [
+            "Most browsers let you view, delete, or block cookies through Settings → Privacy & Security. Blocking strictly necessary security cookies may affect edge protection checks, but all informational pages and calculators remain readable."
+          ]
+        },
+        {
+          "title": "5. Updates & Contact",
+          "paragraphs": [
+            "If we introduce optional privacy-friendly analytics or login sessions in the future, this Cookie Policy will be updated transparently before activation. For questions, email support@dolphinradar.art."
+          ]
         }
       ]
     }
