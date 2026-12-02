@@ -47,16 +47,16 @@
     "disclaimer": "Independent analytics platform. Not affiliated with or endorsed by Instagram or Meta."
   },
   "home": {
-    "eyebrow": "DolphinRadar · Online Instagram Activity Tracker & Anonymous Viewer",
-    "h1Line1": "DolphinRadar: Track Public Instagram Activity Online",
-    "h1Line2": "Check Recent Followers, Following Order, Likes, Comments & Stories",
+    "eyebrow": "Anonymous Public Instagram Tracker",
+    "h1Line1": "DolphinRadar Instagram Tracker",
+    "h1Line2": "See Follows, Likes & Stories Privately",
     "leadBrand": "DolphinRadar",
-    "leadBody": "is a browser-based Instagram activity tracker and anonymous public viewer. See who a public account recently followed in chronological order, inspect visible likes and comments, preview stories and highlights privately, and export CSV reports—without your Instagram password, a Chrome extension, or an APK download.",
+    "leadBody": "tracks public Instagram follows, likes, comments, and stories right in your browser—no login, extension, or APK needed.",
     "trustBadges": [
-      "No Login or Password",
-      "No Extension or APK",
-      "Free Online Demo & Tools",
-      "Public Accounts Only"
+      "No Login",
+      "100% Anonymous",
+      "Public Data Only",
+      "Free Sample"
     ],
     "previewSection": {
       "kicker": "Interactive Online Preview",
