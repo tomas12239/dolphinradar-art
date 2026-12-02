@@ -22,7 +22,7 @@
   "vars": {
     "SITE_URL": "https://www.dolphinradar.art",
     "CONTACT_EMAIL": "support@dolphinradar.art",
-    "SITE_INDEXING_ENABLED": "false"
+    "SITE_INDEXING_ENABLED": "true"
   },
   "observability": {
     "enabled": true
