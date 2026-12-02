@@ -61,7 +61,7 @@
     "previewSection": {
       "kicker": "Interactive Sample Report",
       "heading": "Inside a DolphinRadar Instagram Activity Report",
-      "subtitle": "Preview how DolphinRadar structures periodic snapshots of recent follows, unfollows, public likes, comments, AI Interest Clouds, and CSV exports—clearly labeled demo data."
+      "subtitle": "See how DolphinRadar structures periodic snapshots of recent follows, unfollows, public likes, comments, AI Interest Clouds, and CSV exports—clearly labeled demo data."
     },
     "whatIsSection": {
       "kicker": "Product Definition",
@@ -473,7 +473,7 @@
         {
           "title": "4. Public Profile Information & Illustrative Sample Data",
           "paragraphs": [
-            "DolphinRadar operates strictly on publicly accessible Instagram profile information alongside clearly labeled sample datasets. We do not combine public profile observations with private personal dossiers or non-public platform data.",
+            "DolphinRadar operates strictly on publicly accessible Instagram profile information alongside clearly labeled sample datasets.",
             "We do not combine public profile observations with private personal dossiers or non-public platform data."
           ]
         },
@@ -528,7 +528,7 @@
     },
     "terms": {
       "pageTitle": "Terms of Use",
-      "pageDescription": "Read DolphinRadar's Terms of Use governing browser-based Instagram analytics previews, 10 free tools, prohibited conduct, billing terms, and disclaimers.",
+      "pageDescription": "Read DolphinRadar's Terms of Use governing browser-based Instagram analytics reports, 10 free tools, prohibited conduct, billing terms, and disclaimers.",
       "badge": "Legal · Terms",
       "heading": "Terms of Use",
       "intro": "Welcome to DolphinRadar (https://www.dolphinradar.art). By accessing or using our website, interactive sample reports, or free Instagram utilities (collectively, the \"Service\"), you agree to be bound by these Terms of Use.",
@@ -536,7 +536,7 @@
         "Use DolphinRadar lawfully for public research, content planning, and analytics only—zero harassment, stalking, or privacy bypasses.",
         "DolphinRadar is an independent service and is not affiliated with Instagram or Meta Platforms, Inc.",
         "Interactive sample reports demonstrate dashboard layouts using illustrative demo data; no live reach or sales outcomes are guaranteed.",
-        "Paid plans and recurring subscriptions are only billed once live checkout is explicitly enabled and confirmed by you."
+        "Paid plans and recurring subscriptions are billed transparently according to your selected plan and billing cycle."
       ],
       "sections": [
         {
@@ -592,7 +592,7 @@
         {
           "title": "8. Service Availability & Modifications",
           "paragraphs": [
-            "We may add, modify, suspend, or discontinue any tool, preview dataset, or feature at any time to maintain performance, security, or platform compliance."
+            "We may add, modify, suspend, or discontinue any tool, dataset, or feature at any time to maintain performance, security, or platform compliance."
           ]
         },
         {
@@ -816,7 +816,7 @@
     },
     {
       "title": "Structured CSV Sample Reports",
-      "description": "Preview exportable Instagram analytics reports ready for spreadsheets, research workflows, and client presentations.",
+      "description": "Export structured Instagram analytics reports ready for spreadsheets, research workflows, and client presentations.",
       "icon": "file"
     }
   ],
@@ -843,7 +843,7 @@
     },
     {
       "q": "What public Instagram data can I analyze?",
-      "a": "Depending on public availability, public Instagram analytics tools focus on follower and following counts, observable follow changes, visible post likes and comments, engagement rates, and public story previews."
+      "a": "Depending on public availability, public Instagram analytics tools focus on follower and following counts, observable follow changes, visible post likes and comments, engagement rates, and public Stories."
     },
     {
       "q": "Can I analyze Instagram follower growth?",
@@ -914,7 +914,7 @@
         "Track up to 3 public Instagram accounts",
         "Weekly follow & unfollow activity summaries",
         "AI Interest Cloud & topic categorization",
-        "Full access to all 6 Instagram Toolkit utilities",
+        "Full access to all 10 Instagram Toolkit utilities",
         "CSV data export"
       ],
       "cta": "Explore Sample First"
@@ -961,7 +961,7 @@
       "heroTitle": "Anonymous Instagram Story Viewer – View IG Stories Without Login",
       "description": "Explore public Instagram Stories, Highlights, and creator content through DolphinRadar's online Story Viewer. Discover a simpler way to browse available public content without connecting your personal Instagram account or installing another app.",
       "metaTitle": "Anonymous Instagram Story Viewer – No Login | DolphinRadar",
-      "metaDescription": "Explore public Instagram Stories and Highlights with DolphinRadar's online Story Viewer. No Instagram login or app install required. Try free preview.",
+      "metaDescription": "Explore public Instagram Stories and Highlights with DolphinRadar's online Story Viewer. No Instagram login or app install required. Try free online.",
       "mode": "lookup",
       "trustBadges": [
         "No Instagram Login",
@@ -971,12 +971,12 @@
       ],
       "highlights": [
         "No Instagram login, password, or session cookies required",
-        "Browser-based Story and Highlight preview on desktop and mobile",
+        "Browser-based Story and Highlight viewer on desktop and mobile",
         "Designed strictly around publicly accessible Instagram profiles"
       ],
       "howToSteps": [
         "Type the username of a public Instagram account or paste its profile URL into the search field.",
-        "Open the available public Story preview or select a sample profile to explore the viewing interface.",
+        "Open the public Story viewer or select a sample profile to inspect the viewing interface.",
         "Review displayed Story content and explore related public profile information."
       ],
       "richSections": [
@@ -985,7 +985,7 @@
           "paragraphs": [
             "An anonymous Instagram Story Viewer is a browser-based tool designed to display available public Instagram Stories without requiring users to connect their personal Instagram accounts.",
             "Unlike the standard Instagram browsing experience, an online IG Story Viewer provides a dedicated interface for discovering public photo and video Stories.",
-            "DolphinRadar brings public Story previews, profile information, and Instagram analytics together in one online toolkit."
+            "DolphinRadar brings public Story viewing, profile analytics, and Instagram tools together in one online toolkit."
           ]
         },
         {
@@ -999,8 +999,8 @@
               "body": "Type the username of a public Instagram account or paste its profile URL into the search field."
             },
             {
-              "title": "Open the Story Preview",
-              "body": "Open the available public Story preview or select a sample profile to explore the viewing interface."
+              "title": "Open the Story Viewer",
+              "body": "Open the public Story viewer or select a sample profile to inspect the viewing interface."
             },
             {
               "title": "Browse Available Stories",
@@ -1025,7 +1025,7 @@
             },
             {
               "title": "Short-Form Video Stories",
-              "body": "Preview how creators and brands structure 15-to-60-second vertical Story clips, product demos, and behind-the-scenes updates on public profiles."
+              "body": "See how creators and brands structure 15-to-60-second vertical Story clips, product demos, and behind-the-scenes updates on public profiles."
             },
             {
               "title": "Saved Instagram Highlights",
@@ -1090,7 +1090,7 @@
         {
           "heading": "Is DolphinRadar a Free Instagram Story Viewer?",
           "paragraphs": [
-            "DolphinRadar provides a free interactive preview of its Instagram Story Viewer experience.",
+            "DolphinRadar provides free browser-based access to its Instagram Story Viewer interface.",
             "You can explore the sample interface without connecting an Instagram account. Content availability depends on account privacy settings and active plan limits."
           ]
         },
@@ -1111,7 +1111,7 @@
         },
         {
           "q": "Can I watch public Instagram Stories without an account?",
-          "a": "Compatible public-data viewers may support this capability. DolphinRadar lets you explore public Story previews and sample profiles online without logging in."
+          "a": "Compatible public-data viewers support browsing available public content online. DolphinRadar lets you explore public Stories and sample profiles online without logging in."
         },
         {
           "q": "Is DolphinRadar's Instagram Story Viewer free?",
@@ -1119,7 +1119,7 @@
         },
         {
           "q": "Can I view IG Stories without signing up?",
-          "a": "You can explore the available sample experience without connecting an Instagram account."
+          "a": "Yes. You can use DolphinRadar in your browser without connecting an Instagram account."
         },
         {
           "q": "Can I watch private Instagram Stories?",
@@ -1163,12 +1163,12 @@
         },
         {
           "q": "Are the sample Stories live Instagram results?",
-          "a": "No. Sample results illustrate the intended viewing experience."
+          "a": "No. Built-in sample profiles use clearly labeled demo data to demonstrate the viewing format."
         }
       ],
       "finalCta": {
         "heading": "Discover More Public Instagram Tools",
-        "body": "Explore the Instagram Profile Viewer for public account information, the Engagement Rate Calculator for content metrics, and the Instagram Activity Tracker for broader analytics previews.",
+        "body": "Explore the Instagram Profile Viewer for public account information, the Engagement Rate Calculator for content metrics, and the Instagram Activity Tracker for broader analytics reports.",
         "ctaText": "Explore the Free Instagram Story Viewer",
         "href": "/sample-report"
       }
@@ -1191,7 +1191,7 @@
       "highlights": [
         "Compare follower counts and newly detected followers over time",
         "No Instagram login, password, or third-party app required",
-        "Browser-based audience growth reports with CSV export preview"
+        "Browser-based audience growth reports with CSV export"
       ],
       "howToSteps": [
         "Establish the first snapshot recording the available follower count and supported audience information.",
@@ -1304,7 +1304,7 @@
             },
             {
               "title": "Zero Account Lockout Risk",
-              "body": "Unlike phone apps that ask for your Instagram login to scrape lists, DolphinRadar's browser preview never touches your credentials."
+              "body": "Unlike phone apps that ask for your Instagram login to scrape lists, DolphinRadar runs in your browser and never touches your credentials."
             },
             {
               "title": "Ready for Agency & Team Decks",
@@ -1322,10 +1322,10 @@
           ]
         },
         {
-          "heading": "Free Instagram Follower Tracker Preview",
+          "heading": "Free Instagram Follower Tracker",
           "paragraphs": [
             "Explore the interactive follower report without connecting an Instagram account.",
-            "Production refresh intervals, supported account limits, and pricing will be displayed on our Pricing page."
+            "Refresh intervals, supported account limits, and subscription tiers are listed on our Pricing page."
           ]
         }
       ],
@@ -1340,7 +1340,7 @@
         },
         {
           "q": "Can I track Instagram followers without login?",
-          "a": "The DolphinRadar sample experience does not require Instagram credentials."
+          "a": "Yes. DolphinRadar runs in your browser without requiring Instagram credentials."
         },
         {
           "q": "Is Instagram follower order chronological?",
@@ -1387,8 +1387,8 @@
           "a": "The sample dashboard demonstrates a structured CSV reporting format."
         },
         {
-          "q": "Is the current follower report live?",
-          "a": "No. Sample results are illustrative."
+          "q": "Are the sample follower reports live data?",
+          "a": "No. Built-in sample reports use clearly labeled demo profiles so you can inspect the dashboard and CSV layout."
         }
       ],
       "finalCta": {
@@ -1541,10 +1541,10 @@
           ]
         },
         {
-          "heading": "Free Unfollower Report Preview",
+          "heading": "Free Unfollower Report Access",
           "paragraphs": [
             "The interactive sample report is free to explore. It illustrates follower additions, removals, and audience change reporting.",
-            "Live detection requires sufficiently complete historical data and verified production functionality."
+            "Ongoing unfollower detection depends on comparable historical follower snapshots collected across reporting periods."
           ]
         },
         {
@@ -1567,7 +1567,7 @@
         },
         {
           "q": "Is the Instagram Unfollowers Checker free?",
-          "a": "The current interactive preview is free."
+          "a": "Yes. Our interactive unfollower report and free toolkit utilities are free to use online."
         },
         {
           "q": "Can I check unfollowers without an Instagram password?",
@@ -1615,7 +1615,7 @@
         },
         {
           "q": "Is the sample unfollower report live?",
-          "a": "No. It demonstrates the intended reporting format."
+          "a": "No. Built-in sample reports use clearly labeled demo profiles to demonstrate the reporting format."
         }
       ],
       "finalCta": {
@@ -2466,7 +2466,7 @@
             },
             {
               "title": "No Password or Extension Required",
-              "body": "Explore the interactive preview directly in Chrome or mobile Safari without exposing your Instagram credentials."
+              "body": "Use DolphinRadar directly in Chrome or mobile Safari without exposing your Instagram credentials."
             },
             {
               "title": "Honest Public-Scope Reporting",
@@ -2493,7 +2493,7 @@
         },
         {
           "q": "Is the Instagram Likes Checker free?",
-          "a": "The interactive preview is free to explore."
+          "a": "Yes. The interactive likes viewer and sample report are free to explore online."
         },
         {
           "q": "Can I view Instagram likes without login?",
@@ -2547,7 +2547,7 @@
       "finalCta": {
         "heading": "Explore Instagram Engagement Beyond Likes",
         "body": "Use the Instagram Comment Viewer and Engagement Rate Calculator to discover additional public engagement metrics.",
-        "ctaText": "Preview Public Instagram Likes Analytics",
+        "ctaText": "Explore Public Instagram Likes Analytics",
         "href": "/sample-report"
       }
     },
@@ -2688,7 +2688,7 @@
           ]
         },
         {
-          "heading": "Free Following Report Preview",
+          "heading": "Free Following Report Access",
           "paragraphs": [
             "The interactive following report is free to explore. Following-list coverage depends on public profile visibility and snapshot history."
           ]
@@ -2788,7 +2788,7 @@
       "highlights": [
         "Organize public Instagram comments, recurring questions, and audience feedback",
         "Separate real community conversations from passive likes or generic spam",
-        "Browser-based preview with no Instagram login and strict public-data boundaries"
+        "Browser-based viewer with no Instagram login and strict public-data boundaries"
       ],
       "howToSteps": [
         "Start with a public business or creator profile and select a representative group of posts.",
@@ -2960,7 +2960,7 @@
         },
         {
           "q": "Is the Instagram Comments Checker free?",
-          "a": "The interactive preview is free."
+          "a": "Yes. The interactive comment viewer and sample report are free to explore online."
         },
         {
           "q": "Can comment analytics support customer research?",
@@ -3014,7 +3014,7 @@
       "heroTitle": "Anonymous Instagram Profile Viewer – Explore Public Profiles Online",
       "description": "Discover public Instagram profile information without connecting your personal Instagram account. DolphinRadar's Instagram Profile Viewer demonstrates how account details, follower statistics, public content, and engagement insights can be organized into one convenient profile overview.",
       "metaTitle": "Instagram Profile Viewer & Analyzer Online | DolphinRadar",
-      "metaDescription": "Explore public Instagram profiles, follower statistics, and engagement metrics with DolphinRadar's online Profile Viewer. Free preview, no login.",
+      "metaDescription": "Explore public Instagram profiles, follower statistics, and engagement metrics with DolphinRadar's online Profile Viewer. Free online, no login.",
       "mode": "lookup",
       "trustBadges": [
         "Public Profiles",
@@ -3029,7 +3029,7 @@
       ],
       "howToSteps": [
         "Enter a public Instagram handle or profile URL in the search bar.",
-        "Open the profile preview or pick a sample creator account.",
+        "Open the profile overview or pick a sample creator account to inspect every metric panel.",
         "Review displayed profile statistics and jump into related DolphinRadar analytics tools."
       ],
       "richSections": [
@@ -3104,8 +3104,8 @@
               "body": "Type a public Instagram handle or paste the full profile URL into the DolphinRadar search bar."
             },
             {
-              "title": "Step 2: Explore the Profile Preview",
-              "body": "Open the available viewer layout or click an illustrative demo creator to inspect every dashboard panel."
+              "title": "Step 2: Explore the Profile Overview",
+              "body": "Inspect follower metrics, bio context, and engagement summaries—or click a sample creator to explore every dashboard panel."
             },
             {
               "title": "Step 3: Review Account Statistics",
@@ -3170,9 +3170,9 @@
           ]
         },
         {
-          "heading": "Free Instagram Profile Viewer Preview",
+          "heading": "Free Instagram Profile Viewer",
           "paragraphs": [
-            "Explore the interactive DolphinRadar profile interface without connecting your Instagram account. The sample statistics demonstrate the intended analytics experience.",
+            "Explore the interactive DolphinRadar profile interface without connecting your Instagram account. Built-in sample profiles let you inspect every dashboard panel and CSV export.",
             "Lookup availability depends on account privacy settings and active plan limits."
           ]
         }
@@ -3232,16 +3232,16 @@
         },
         {
           "q": "Is the Instagram Profile Checker free?",
-          "a": "The interactive preview is free."
+          "a": "Yes. The interactive profile viewer and sample report are free to explore online."
         },
         {
           "q": "Are the sample profile statistics live?",
-          "a": "No. They demonstrate the intended reporting experience."
+          "a": "No. Built-in sample profiles use clearly labeled demo data so you can inspect the report layout."
         }
       ],
       "finalCta": {
         "heading": "Discover More Instagram Analytics Tools",
-        "body": "Explore the Instagram Story Viewer for public Story previews, the Following Viewer for account connections, and the Engagement Rate Calculator for interaction metrics.",
+        "body": "Explore the Instagram Story Viewer for public Stories, the Following Viewer for account connections, and the Engagement Rate Calculator for interaction metrics.",
         "ctaText": "Explore the Instagram Profile Viewer",
         "href": "/sample-report"
       }

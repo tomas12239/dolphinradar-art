@@ -21,7 +21,7 @@ export function GET() {
     "",
     "## Which page answers my question?",
     "",
-    `- **Where can I inspect a sample report and test CSV export?** Open [Sample Report](${absoluteUrl("/sample-report")}) or the homepage [Interactive Preview](${absoluteUrl("/#preview")}).`,
+    `- **Where can I inspect a sample report and test CSV export?** Open [Sample Report](${absoluteUrl("/sample-report")}) or the homepage [Interactive Sample Report](${absoluteUrl("/#preview")}).`,
     `- **How do I calculate Instagram engagement rate?** Use the [Free Instagram Engagement Rate Calculator](${absoluteUrl("/tools/instagram-engagement-calculator")}) with the follower-based formula \`(Avg Likes + Avg Comments) / Followers × 100\`.`,
     `- **How do I generate niche hashtags for Reels or small businesses?** Use the [Free Instagram Hashtag Generator](${absoluteUrl("/tools/instagram-hashtag-generator")}).`,
     `- **How do I troubleshoot a sudden Instagram reach drop?** Use the [Free Instagram Shadowban & Reach Checker](${absoluteUrl("/tools/instagram-shadowban-checker")}) together with official Instagram Account Status.`,
