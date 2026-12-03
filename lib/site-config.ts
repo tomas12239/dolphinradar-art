@@ -10,6 +10,7 @@ export const SITE_CONFIG = {
   siteUrl: process.env.SITE_URL || "https://www.dolphinradar.art",
   contactEmail: process.env.CONTACT_EMAIL || "support@dolphinradar.art",
   ogImagePath: "/og-dolphinradar.png",
+  gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-B2YVKC3TJB",
   entityMode: "brand_only" as const,
 };
 
