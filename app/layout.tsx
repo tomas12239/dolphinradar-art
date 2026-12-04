@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { GoogleOneTap } from "@/components/GoogleOneTap";
 import { GoogleTranslateDomGuard } from "@/components/google-translate-dom-guard";
 import { SITE_CONFIG, absoluteUrl, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
@@ -71,6 +72,7 @@ gtag('config', '${SITE_CONFIG.gaMeasurementId}');`}
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
         <GoogleTranslateDomGuard />
+        <GoogleOneTap />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

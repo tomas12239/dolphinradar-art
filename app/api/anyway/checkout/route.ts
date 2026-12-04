@@ -1,0 +1,169 @@
+export const runtime = "nodejs";
+
+import { randomBytes } from "node:crypto";
+import { createAnywayCheckoutSession, isAnywayCheckoutReady } from "@/lib/anyway";
+import { getCurrentUser, resolveAppOrigin } from "@/lib/auth-session";
+import { getPaymentProduct } from "@/lib/payment-catalog";
+import {
+  sbInsert,
+  sbSelect,
+  sbUpdate,
+  tableName,
+  type SiteOrder,
+} from "@/lib/supabase-rest";
+
+function makeOrderNo(): string {
+  const stamp = Date.now().toString(36).toUpperCase();
+  const rand = randomBytes(4).toString("hex").toUpperCase();
+  return `ORD_${stamp}_${rand}`;
+}
+
+export async function POST(req: Request) {
+  let createdOrderNo: string | undefined;
+  try {
+    if (!isAnywayCheckoutReady()) {
+      return Response.json(
+        { code: 503, message: "Checkout is currently unavailable" },
+        { status: 503 },
+      );
+    }
+
+    const user = await getCurrentUser();
+    if (!user) {
+      return Response.json(
+        { code: 401, message: "Please sign in with Google to continue" },
+        { status: 401 },
+      );
+    }
+
+    const body = (await req.json().catch(() => ({}))) as {
+      product_id?: string;
+      checkout_attempt_id?: string;
+    };
+    const productId = typeof body.product_id === "string" ? body.product_id.trim() : "";
+    const product = getPaymentProduct(productId);
+    if (!product) {
+      return Response.json({ code: 400, message: "Invalid product_id" }, { status: 400 });
+    }
+
+    const attemptId =
+      typeof body.checkout_attempt_id === "string" &&
+      /^[A-Za-z0-9_-]{8,80}$/.test(body.checkout_attempt_id.trim())
+        ? body.checkout_attempt_id.trim()
+        : `att_${randomBytes(12).toString("hex")}`;
+
+    const existing = await sbSelect<SiteOrder>(
+      tableName("orders"),
+      `user_uuid=eq.${encodeURIComponent(user.uuid)}&checkout_attempt_id=eq.${encodeURIComponent(attemptId)}&select=*&limit=1`,
+    );
+    if (existing[0]) {
+      if (existing[0].product_id !== product.product_id) {
+        return Response.json({ code: 409, message: "Checkout attempt conflict" }, { status: 409 });
+      }
+      if (existing[0].checkout_url) {
+        return Response.json(
+          {
+            code: 0,
+            data: {
+              order_no: existing[0].order_no,
+              session_id: existing[0].anyway_checkout_session_id || existing[0].order_no,
+              checkout_url: existing[0].checkout_url,
+            },
+          },
+          { status: 200 },
+        );
+      }
+      if (existing[0].anyway_status === "failed") {
+        return Response.json(
+          { code: 502, message: "Previous checkout attempt failed; please retry" },
+          { status: 502 },
+        );
+      }
+    }
+
+    const orderNo = makeOrderNo();
+    createdOrderNo = orderNo;
+    const now = new Date().toISOString();
+
+    await sbInsert(tableName("orders"), {
+      order_no: orderNo,
+      user_uuid: user.uuid,
+      user_email: user.email,
+      product_id: product.product_id,
+      product_name: product.name,
+      amount_cents: product.amount_cents,
+      currency: product.currency,
+      interval: product.interval,
+      credits: product.credits,
+      status: "created",
+      checkout_attempt_id: attemptId,
+      anyway_status: "creating",
+      created_at: now,
+      updated_at: now,
+    });
+
+    const baseUrl = resolveAppOrigin(req);
+    const successUrl = `${baseUrl}/pay-success/${encodeURIComponent(orderNo)}`;
+    const cancelUrl = `${baseUrl}/pricing`;
+
+    const { product: anywayProduct, sessionId, checkoutUrl } =
+      await createAnywayCheckoutSession({
+        localProductId: product.product_id,
+        orderNo,
+        userUuid: user.uuid,
+        customerEmail: user.email,
+        amountCents: product.amount_cents,
+        currency: product.currency,
+        interval: product.interval,
+        successUrl,
+        cancelUrl,
+        checkoutAttemptId: attemptId,
+      });
+
+    await sbUpdate(
+      tableName("orders"),
+      `order_no=eq.${encodeURIComponent(orderNo)}`,
+      {
+        anyway_product_id: anywayProduct.productId,
+        anyway_checkout_session_id: sessionId,
+        checkout_url: checkoutUrl,
+        anyway_status: "ready",
+        updated_at: new Date().toISOString(),
+      },
+    );
+
+    return Response.json(
+      {
+        code: 0,
+        data: {
+          order_no: orderNo,
+          session_id: sessionId,
+          checkout_url: checkoutUrl,
+        },
+      },
+      { status: 200 },
+    );
+  } catch (err) {
+    const message = err instanceof Error ? err.message : "Checkout failed";
+    console.error("[Anyway][Checkout] failed:", message);
+    if (createdOrderNo) {
+      try {
+        await sbUpdate(
+          tableName("orders"),
+          `order_no=eq.${encodeURIComponent(createdOrderNo)}`,
+          {
+            anyway_status: "failed",
+            error_message: message.slice(0, 240),
+            updated_at: new Date().toISOString(),
+          },
+        );
+      } catch {
+        // Best-effort failure marker; never fall back to fixed payment link.
+      }
+    }
+    return Response.json(
+      { code: 502, message: "Checkout session could not be started" },
+      { status: 502 },
+    );
+  }
+}

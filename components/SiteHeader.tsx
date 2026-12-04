@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BrandLogo } from "./BrandLogo";
+import { AuthHeaderControls } from "./AuthHeaderControls";
 import { getMessages } from "@/i18n";
 
 export function SiteHeader() {
@@ -48,11 +49,12 @@ export function SiteHeader() {
           </nav>
 
           <div className="header-actions">
+            <AuthHeaderControls />
             <Link href="/tools" className="btn btn-outline btn-sm">
-              {header.freeToolsCta}
+              <span>{header.freeToolsCta}</span>
             </Link>
             <Link href="/sample-report" className="btn btn-primary btn-sm">
-              {header.viewSampleCta}
+              <span>{header.viewSampleCta}</span>
             </Link>
           </div>
 
@@ -85,6 +87,7 @@ export function SiteHeader() {
 
         <div className={`mobile-drawer${open ? " open" : ""}`}>
           <div className="mobile-drawer-links">
+            <AuthHeaderControls mobile />
             {navLinks.map((item) => (
               <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
                 {item.label}

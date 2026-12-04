@@ -2,13 +2,14 @@ import React from "react";
 import Link from "next/link";
 import { HomeSearchWidget } from "@/components/HomeSearchWidget";
 import { PageVisualBanner } from "@/components/PageVisualBanner";
+import { PricingCardsClient } from "@/components/PricingCardsClient";
 import { SampleReportClient } from "@/components/SampleReportClient";
 import { absoluteUrl } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
 export default function HomePage() {
   const m = getMessages("en");
-  const { home, useCases, advantages, toolkitItems, pricingPlans, pricing, faqs, meta } = m;
+  const { home, useCases, advantages, toolkitItems, faqs, meta } = m;
 
   const homeJsonLd = {
     "@context": "https://schema.org",
@@ -263,52 +264,7 @@ export default function HomePage() {
             <h2>{home.pricingSection.heading}</h2>
             <p>{home.pricingSection.subtitle}</p>
           </div>
-          <div className="grid-3">
-            {pricingPlans.map((plan) => (
-              <article
-                key={plan.id}
-                className="card"
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  justifyContent: "space-between",
-                  gap: 18,
-                  borderColor: plan.id === "pro" ? "var(--primary)" : undefined,
-                }}
-              >
-                <div>
-                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
-                    <h3 style={{ margin: 0 }}>{plan.name}</h3>
-                    {plan.badge && (
-                      <span className="badge" style={{ marginBottom: 0 }}>
-                        {plan.badge}
-                      </span>
-                    )}
-                  </div>
-                  <p style={{ marginBottom: 14 }}>{plan.tagline}</p>
-                  <div style={{ display: "flex", alignItems: "baseline", gap: 6, marginBottom: 14 }}>
-                    <strong style={{ fontSize: 30, letterSpacing: "-0.02em" }}>{plan.annualPrice}</strong>
-                    <span style={{ fontSize: 13, color: "var(--text-muted)" }}>{pricing.annualSuffix}</span>
-                  </div>
-                  <ul className="bullet-list">
-                    {plan.features.map((feat) => (
-                      <li key={feat}>
-                        <span className="bullet-dot">✓</span>
-                        <span>{feat}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <Link
-                  href={plan.id === "agency" ? "/contact" : "/sample-report"}
-                  className={`btn ${plan.id === "pro" ? "btn-primary" : "btn-secondary"}`}
-                  style={{ width: "100%" }}
-                >
-                  <span>{plan.cta}</span>
-                </Link>
-              </article>
-            ))}
-          </div>
+          <PricingCardsClient compact />
           <div style={{ textAlign: "center", marginTop: 26 }}>
             <Link href="/pricing" className="btn btn-outline btn-sm">
               <span>{home.pricingSection.viewAllCta}</span>

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageVisualBanner } from "@/components/PageVisualBanner";
+import { PricingCardsClient } from "@/components/PricingCardsClient";
 import { SITE_CONFIG, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
-const { pricing: t, pricingPlans } = getMessages("en");
+const { pricing: t } = getMessages("en");
 
 export const metadata: Metadata = buildPageMetadata({
   path: "/pricing",
@@ -26,58 +27,7 @@ export default function PricingPage() {
 
         <PageVisualBanner path="/pricing" compact />
 
-        <div className="grid-3">
-          {pricingPlans.map((plan) => (
-            <article
-              key={plan.id}
-              className="card"
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                justifyContent: "space-between",
-                gap: 20,
-                borderColor: plan.id === "pro" ? "var(--primary)" : undefined,
-                boxShadow: plan.id === "pro" ? "var(--shadow-primary)" : undefined,
-              }}
-            >
-              <div>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-                  <h2 style={{ margin: 0, fontSize: 22 }}>{plan.name}</h2>
-                  {plan.badge && (
-                    <span className="badge" style={{ marginBottom: 0 }}>
-                      {plan.badge}
-                    </span>
-                  )}
-                </div>
-                <p style={{ marginBottom: 18 }}>{plan.tagline}</p>
-                <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 4 }}>
-                  <strong style={{ fontSize: 34, letterSpacing: "-0.03em" }}>{plan.annualPrice}</strong>
-                  <span style={{ color: "var(--text-muted)", fontSize: 14 }}>{t.annualSuffix}</span>
-                </div>
-                <div style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 18 }}>
-                  {t.monthlyPrefix} {plan.monthlyPrice}{t.monthlySuffix}
-                </div>
-
-                <ul className="bullet-list">
-                  {plan.features.map((feat) => (
-                    <li key={feat}>
-                      <span className="bullet-dot">✓</span>
-                      <span>{feat}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              <Link
-                href={plan.id === "agency" ? "/contact" : "/sample-report"}
-                className={`btn ${plan.id === "pro" ? "btn-primary" : "btn-secondary"}`}
-                style={{ width: "100%" }}
-              >
-                {plan.cta}
-              </Link>
-            </article>
-          ))}
-        </div>
+        <PricingCardsClient />
 
         <div
           className="card"
