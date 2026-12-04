@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { ToolInteractiveClient } from "@/components/ToolInteractiveClient";
 import { absoluteUrl, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
@@ -134,6 +135,10 @@ export default async function ToolDetailPage({
           <ToolInteractiveClient mode={tool.mode as "lookup" | "hashtags" | "calculator" | "shadowban"} />
         </div>
       </section>
+
+      <div className="container" style={{ paddingTop: 28, paddingBottom: 8 }}>
+        <PageVisualBanner path={`/tools/${tool.slug}`} compact />
+      </div>
 
       {tool.richSections && tool.richSections.length > 0 ? (
         tool.richSections.map((sec, idx) => {

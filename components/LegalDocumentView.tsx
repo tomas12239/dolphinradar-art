@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
@@ -72,6 +73,8 @@ export function LegalDocumentView({
         </p>
       )}
       <p style={{ fontSize: 17, lineHeight: 1.75, color: "var(--text-secondary)" }}>{intro}</p>
+
+      <PageVisualBanner path={path} compact />
 
       {summaryPoints && summaryPoints.length > 0 && (
         <div className="callout-case" style={{ margin: "24px 0 32px" }}>

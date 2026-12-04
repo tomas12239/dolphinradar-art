@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SampleReportClient } from "@/components/SampleReportClient";
 import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
@@ -28,6 +29,8 @@ export default async function SampleReportPage({
           </h1>
           <p>{t.subtitle}</p>
         </div>
+
+        <PageVisualBanner path="/sample-report" compact />
 
         <h2 style={{ fontSize: 20, margin: "0 0 16px", color: "var(--text-secondary)", fontWeight: 700 }}>
           {t.tabs.overview}

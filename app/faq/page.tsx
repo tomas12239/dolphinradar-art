@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
@@ -39,6 +40,8 @@ export default function FaqPage() {
           </h1>
           <p>{t.subtitle}</p>
         </div>
+
+        <PageVisualBanner path="/faq" compact />
 
         <div className="faq-list">
           {faqs.map((item, idx) => (

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SITE_CONFIG, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
@@ -22,6 +23,8 @@ export default function PricingPage() {
           </h1>
           <p>{t.subtitle}</p>
         </div>
+
+        <PageVisualBanner path="/pricing" compact />
 
         <div className="grid-3">
           {pricingPlans.map((plan) => (

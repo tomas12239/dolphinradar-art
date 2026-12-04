@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { HomeSearchWidget } from "@/components/HomeSearchWidget";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SampleReportClient } from "@/components/SampleReportClient";
 import { absoluteUrl } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
@@ -92,6 +93,7 @@ export default function HomePage() {
             <span className="section-kicker">{home.whatIsSection.kicker}</span>
             <h2>{home.whatIsSection.heading}</h2>
           </div>
+          <PageVisualBanner path="/" priority />
           <div className="card" style={{ padding: "30px 32px" }}>
             {home.whatIsSection.paragraphs.map((para, idx) => (
               <p

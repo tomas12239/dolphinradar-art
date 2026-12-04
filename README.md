@@ -17,5 +17,5 @@ pnpm run deploy
 ```
 
 ## Notes
-- Custom domain (`www.dolphinradar.art`) is intentionally **not** bound in `wrangler.jsonc` until preview approval.
+- Production custom domains (`www.dolphinradar.art` + 301 apex `dolphinradar.art`) are managed via Cloudflare Workers Builds (`main` branch auto-deploy).
 - Live upstream Instagram lookup can be enabled later via `INSTAGRAM_PROVIDER_ENDPOINT` (HTTPS) + `INSTAGRAM_PROVIDER_TOKEN` Wrangler secrets.

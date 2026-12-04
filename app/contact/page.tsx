@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SITE_CONFIG, buildPageMetadata } from "@/lib/site-config";
 import { getMessages } from "@/i18n";
 
@@ -16,6 +17,7 @@ export default function ContactPage() {
       <span className="badge">{t.badge}</span>
       <h1>{t.heading}</h1>
       <p>{t.intro}</p>
+      <PageVisualBanner path="/contact" compact />
       <div className="card" style={{ marginTop: 24 }}>
         <h2 style={{ marginTop: 0 }}>{t.cardTitle}</h2>
         <p style={{ fontSize: 18, fontWeight: 700, color: "var(--primary)", marginBottom: 8 }}>
