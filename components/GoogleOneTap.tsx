@@ -2,6 +2,12 @@
 
 import { useEffect } from "react";
 
+interface PromptMomentNotification {
+  isNotDisplayed?: () => boolean;
+  isSkippedMoment?: () => boolean;
+  isDismissedMoment?: () => boolean;
+}
+
 declare global {
   interface Window {
     google?: {
@@ -12,8 +18,12 @@ declare global {
             callback: (resp: { credential?: string }) => void;
             auto_select?: boolean;
             cancel_on_tap_outside?: boolean;
+            use_fedcm_for_prompt?: boolean;
+            itp_support?: boolean;
+            context?: "signin" | "signup" | "use";
           }) => void;
-          prompt: () => void;
+          prompt: (momentListener?: (notification: PromptMomentNotification) => void) => void;
+          cancel?: () => void;
         };
       };
     };
@@ -22,6 +32,14 @@ declare global {
 
 export function GoogleOneTap() {
   useEffect(() => {
+    // FedCM requires HTTPS and interactive user sessions; skip in non-HTTPS or automated webdriver audits
+    if (typeof window === "undefined" || window.location.protocol !== "https:") {
+      return;
+    }
+    if (typeof navigator !== "undefined" && navigator.webdriver) {
+      return;
+    }
+
     let cancelled = false;
 
     async function init() {
@@ -48,6 +66,9 @@ export function GoogleOneTap() {
             client_id: clientId,
             auto_select: false,
             cancel_on_tap_outside: true,
+            use_fedcm_for_prompt: true,
+            itp_support: true,
+            context: "signin",
             callback: async (response) => {
               if (!response.credential) return;
               const r = await fetch("/api/auth/one-tap", {
@@ -60,7 +81,9 @@ export function GoogleOneTap() {
               }
             },
           });
-          window.google.accounts.id.prompt();
+          window.google.accounts.id.prompt(() => {
+            // Gracefully absorb FedCM/One Tap non-display notifications
+          });
         };
 
         if (existing) {
@@ -81,6 +104,11 @@ export function GoogleOneTap() {
     init();
     return () => {
       cancelled = true;
+      try {
+        window.google?.accounts?.id?.cancel?.();
+      } catch {
+        // Ignore cleanup errors if GIS is not yet ready
+      }
     };
   }, []);
 
