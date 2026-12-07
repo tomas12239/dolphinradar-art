@@ -3,7 +3,8 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { DEMO_PROFILES, type DemoProfileReport } from "@/lib/sample-data";
-import { getMessages } from "@/i18n";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n";
 
 interface AnalyzeResponse {
   status: "demo" | "live" | "provider_not_configured" | "error";
@@ -12,8 +13,13 @@ interface AnalyzeResponse {
   profile?: DemoProfileReport;
 }
 
-export function HomeSearchWidget() {
-  const { searchWidget: t } = getMessages("en");
+export function HomeSearchWidget({
+  locale = DEFAULT_LOCALE,
+  t,
+}: {
+  locale?: Locale;
+  t: Messages["searchWidget"];
+}) {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [result, setResult] = useState<AnalyzeResponse | null>(null);
@@ -23,7 +29,9 @@ export function HomeSearchWidget() {
     if (!cleaned) return;
     setLoading(true);
     try {
-      const res = await fetch(`/api/analyze?username=${encodeURIComponent(cleaned)}`);
+      const res = await fetch(
+        `/api/analyze?username=${encodeURIComponent(cleaned)}&locale=${encodeURIComponent(locale)}`,
+      );
       const data = (await res.json()) as AnalyzeResponse;
       setResult(data);
     } catch {
@@ -40,6 +48,8 @@ export function HomeSearchWidget() {
     e.preventDefault();
     void runAnalyze(input || DEMO_PROFILES[0].handle);
   }
+
+  const sampleHref = localizePath("/sample-report", locale);
 
   return (
     <div>
@@ -83,7 +93,7 @@ export function HomeSearchWidget() {
       </div>
 
       <p className="hero-sample-link">
-        {t.samplePrompt} <Link href="/sample-report">{t.sampleLink}</Link>
+        {t.samplePrompt} <Link href={sampleHref}>{t.sampleLink}</Link>
       </p>
 
       {result && (
@@ -97,7 +107,9 @@ export function HomeSearchWidget() {
                   </span>
                   <div>
                     <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-                      <strong style={{ fontSize: 18 }}>@{result.profile.handle}</strong>
+                      <strong style={{ fontSize: 18 }} dir="ltr">
+                        @{result.profile.handle}
+                      </strong>
                       <span className="badge" style={{ marginBottom: 0 }}>
                         {result.status === "demo" ? t.demoBadge : t.liveBadge}
                       </span>
@@ -108,7 +120,10 @@ export function HomeSearchWidget() {
                   </div>
                 </div>
                 <Link
-                  href={`/sample-report?handle=${encodeURIComponent(result.profile.handle)}`}
+                  href={localizePath(
+                    `/sample-report?handle=${encodeURIComponent(result.profile.handle)}`,
+                    locale,
+                  )}
                   className="btn btn-primary btn-sm"
                 >
                   {t.openFullReport}
@@ -126,13 +141,13 @@ export function HomeSearchWidget() {
                 </div>
                 <div className="kpi-box">
                   <div className="kpi-label">{t.kpiNewFollows}</div>
-                  <div className="kpi-value" style={{ color: "var(--success)" }}>
+                  <div className="kpi-value" style={{ color: "var(--success)" }} dir="ltr">
                     +{result.profile.weeklyNewFollows}
                   </div>
                 </div>
                 <div className="kpi-box">
                   <div className="kpi-label">{t.kpiUnfollows}</div>
-                  <div className="kpi-value" style={{ color: "var(--danger)" }}>
+                  <div className="kpi-value" style={{ color: "var(--danger)" }} dir="ltr">
                     -{result.profile.weeklyUnfollows}
                   </div>
                 </div>
@@ -162,7 +177,7 @@ export function HomeSearchWidget() {
                     {result.message}
                   </p>
                 </div>
-                <Link href="/sample-report" className="btn btn-primary btn-sm">
+                <Link href={sampleHref} className="btn btn-primary btn-sm">
                   {t.exploreDemoBtn}
                 </Link>
               </div>

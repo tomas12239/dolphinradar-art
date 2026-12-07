@@ -1,0 +1,3347 @@
+{
+  "meta": {
+    "brandName": "DolphinRadar",
+    "siteTitle": "DolphinRadar — Instagram aktivitet tracker & analysverktyg",
+    "titleTemplate": "%s | DolphinRadar",
+    "shortDescription": "Analysera Instagram-konto, följartrender, engagemang och Instagram aktivitetsrapport i CSV med DolphinRadar. Instagram-analys online utan inloggning."
+  },
+  "header": {
+    "bannerPrefix": "Utforska offentlig Instagram-analys online utan inloggning —",
+    "bannerCta": "Öppna interaktiv exempelrapport →",
+    "homeAria": "DolphinRadar startsida",
+    "navAria": "Huvudnavigering",
+    "openMenuAria": "Öppna meny",
+    "closeMenuAria": "Stäng meny",
+    "nav": {
+      "features": "Funktioner",
+      "sampleReport": "Exempelrapport",
+      "toolkit": "Verktyg",
+      "pricing": "Priser",
+      "helpCenter": "Hjälpcenter"
+    },
+    "freeToolsCta": "Gratis verktyg",
+    "viewSampleCta": "Visa exempel",
+    "mobileSampleCta": "Öppna exempelrapport"
+  },
+  "footer": {
+    "tagline": "Komplett Instagram-analys och gratis Instagram-verktyg i webbläsaren för offentlig aktivitet. Byggd uteslutande för offentligt tillgängliga profiler – ingen inloggning på Instagram krävs, och ingen åtkomst till privata konton eller direktmeddelanden.",
+    "supportLabel": "Support:",
+    "columns": {
+      "product": "Produkt",
+      "toolkit": "Instagram-verktyg",
+      "companyLegal": "Företag & juridik"
+    },
+    "links": {
+      "sampleReport": "Exempelrapport för analys",
+      "pricing": "Priser & planer",
+      "toolkit": "Instagram-verktyg",
+      "faq": "Hjälpcenter & vanliga frågor",
+      "about": "Om DolphinRadar",
+      "contact": "Kontakt & borttagning",
+      "privacy": "Integritetspolicy",
+      "terms": "Användarvillkor",
+      "refund": "Återbetalningspolicy",
+      "cookie": "Cookiepolicy"
+    },
+    "copyright": "© 2026 DolphinRadar. Alla rättigheter förbehållna.",
+    "disclaimer": "Oberoende analysplattform. Inte ansluten till eller godkänd av Instagram eller Meta."
+  },
+  "home": {
+    "eyebrow": "DolphinRadar · Webbläsarbaserad offentlig Instagram-analys",
+    "h1Line1": "DolphinRadar Instagram aktivitet tracker",
+    "h1Line2": "& verktyg för att analysera Instagram-konto",
+    "leadBrand": "DolphinRadar",
+    "leadBody": "samlar offentliga följartrender, engagemangsmönster och Instagram aktivitetsrapport i CSV på en och samma översikt – för trygg Instagram-analys online utan inloggning.",
+    "trustBadges": [
+      "Ingen Instagram-inloggning",
+      "Direkt i webbläsaren",
+      "Endast offentlig data",
+      "Gratis verktyg & demo"
+    ],
+    "previewSection": {
+      "kicker": "Interaktiv exempelrapport",
+      "heading": "Inuti en DolphinRadar Instagram aktivitetsrapport",
+      "subtitle": "Se hur DolphinRadar strukturerar periodiska ögonblicksbilder över vem någon följer på Instagram, avföljare, offentliga gilla-markeringar, kommentarer, AI-intressemoln och CSV-export – tydligt märkt som demodata."
+    },
+    "whatIsSection": {
+      "kicker": "Produktöversikt",
+      "heading": "Vad är DolphinRadar Instagram aktivitet tracker?",
+      "paragraphs": [
+        "En Instagram aktivitet tracker är ett onlineverktyg som organiserar synlig, offentlig Instagram-data i strukturerade rapporter. Verktyget hjälper kreatörer, marknadsförare och analytiker att analysera Instagram-konto, förstå följartillväxt, se engagemang och följa offentlig aktivitet utan att manuellt bläddra igenom enskilda inlägg.",
+        "DolphinRadar samlar spårning av följartillväxt, engagemangsinsikter, aktivitetstidslinjer och nedladdningsbar Instagram aktivitetsrapport i CSV på en samlad arbetsyta i webbläsaren – utan att någonsin be om ditt Instagram-lösenord eller sessionscookies.",
+        "Utforska den interaktiva exempelrapporten ovan för att se hur offentlig Instagram-data organiseras för influencer-analys på Instagram för varumärken, kampanjplanering och konkurrentanalys på Instagram för byråer."
+      ]
+    },
+    "featuresSection": {
+      "kicker": "Vad du kan analysera",
+      "heading": "Utforska Instagram-aktivitet och målgruppsinsikter med DolphinRadar",
+      "subtitle": "Byggd kring observerbar offentlig profildata, periodiska ögonblicksbilder och tydliga analysrapporter för både team och privatpersoner."
+    },
+    "howToSection": {
+      "kicker": "Så fungerar det",
+      "heading": "Så analyserar du offentlig Instagram-aktivitet med DolphinRadar",
+      "subtitle": "Gå från ett offentligt Instagram-användarnamn till en ordnad aktivitetstidslinje och CSV-rapport direkt i datorns eller mobilens webbläsare.",
+      "steps": [
+        {
+          "badge": "Steg 01",
+          "title": "Ange ett offentligt användarnamn",
+          "description": "Skriv in ett offentligt Instagram-användarnamn eller klistra in en profillänk i DolphinRadar. Ingen inloggning på Instagram, inget Chrome-tillägg och ingen appinstallation behövs."
+        },
+        {
+          "badge": "Steg 02",
+          "title": "Granska strukturerade insikter",
+          "description": "Undersök följartillväxt, synliga gilla-markeringar och kommentarer, aktivitetshistorik och AI-sammanfattade ämnestrender i en ren och lättläst analyspanel."
+        },
+        {
+          "badge": "Steg 03",
+          "title": "Exportera CSV och dela rapporter",
+          "description": "Exportera Instagram-statistik till CSV för vidare analys i kalkylark, urvalslistor för influencers, konkurrentbevakning eller kundpresentationer."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "kicker": "Varför välja DolphinRadar",
+      "heading": "Varför välja DolphinRadar för Instagram-analys online utan inloggning?",
+      "subtitle": "Webbläsarbaserad Instagram-analys skapad med kontosäkerhet, överskådliga dashboards och transparenta gränser för offentlig data i fokus."
+    },
+    "whoSection": {
+      "kicker": "För vem passar det?",
+      "heading": "Vem har nytta av DolphinRadar Instagram-analys?",
+      "subtitle": "Utformat för marknadsförare, varumärken, kreatörer, byråer och analytiker som behöver strukturerad Instagram-statistik utan manuellt arbete.",
+      "audiences": [
+        {
+          "title": "Influencer marketing-team",
+          "description": "Gör influencer-analys på Instagram för varumärken och mät engagemangsgrad, publiktrender och varumärkesmatchning innan ni tecknar samarbeten."
+        },
+        {
+          "title": "Social media managers",
+          "description": "Följ engagemangsrapporter, publiceringstakt och offentliga kontosiffror för att styra innehållskalendrar och utvärdera resultat."
+        },
+        {
+          "title": "Varumärken och företag",
+          "description": "Stärk konkurrentanalys och varumärkesbevakning genom att följa synliga samarbeten, nya följningar och förändringar i målgruppen."
+        },
+        {
+          "title": "Marknadsföringsbyråer",
+          "description": "Använd konkurrentanalys på Instagram för byråer för att hantera flera konton, välja ut kreatörer och exportera Instagram-statistik till CSV åt kunder."
+        },
+        {
+          "title": "Innehållskreatörer",
+          "description": "Spåra följartillväxt på Instagram och jämför engagemangsmönster i din nisch för att utvärdera format och finslipa innehållsstrategin."
+        },
+        {
+          "title": "Analytiker och forskare",
+          "description": "Arbeta med strukturerad offentlig profildata, periodiska ögonblicksbilder och nedladdningsbara CSV-rapporter för ansvarsfull analys av sociala medier."
+        }
+      ]
+    },
+    "dataCoverageSection": {
+      "kicker": "Transparens & gränser",
+      "heading": "Datatäckning, noggrannhet och begränsningar i DolphinRadar",
+      "subtitle": "Tydliga besked om vad verktyg för offentlig Instagram-analys kan och inte kan visa.",
+      "cards": [
+        {
+          "badge": "Endast offentlig data",
+          "title": "Observerbara offentliga signaler",
+          "body": "DolphinRadar är utformat uteslutande kring offentligt tillgänglig Instagram-information. Vilken data som syns beror på vad Instagram visar offentligt vid varje ögonblicksbild."
+        },
+        {
+          "badge": "Periodiska ögonblicksbilder",
+          "title": "Tidpunkt och fullständighet",
+          "body": "Aktivitetsrapporter jämför synliga förändringar mellan olika mätintervall. En rapport fångar inte nödvändigtvis varje enskild interaktion, och upptäckt tidpunkt motsvarar inte alltid exakt minut då händelsen inträffade."
+        },
+        {
+          "badge": "Exempelrapporter",
+          "title": "Exempelprofiler kontra bevakade konton",
+          "body": "Interaktiva exempelrapporter använder tydligt märkta demoprofiler så att du kan granska exakt hur dashboarden och CSV-exporten fungerar innan du spårar egna offentliga konton."
+        },
+        {
+          "badge": "Ingen privat åtkomst",
+          "title": "Strikt integritetsskydd",
+          "body": "DolphinRadar kommer aldrig åt privata Instagram-konton, direktmeddelanden (DM), Stories för Nära vänner eller dold kontoaktivitet."
+        }
+      ]
+    },
+    "toolkitSection": {
+      "kicker": "Gratis Instagram-verktyg",
+      "heading": "10 gratis Instagram-verktyg i webbläsaren från DolphinRadar",
+      "subtitle": "Använd specialiserade verktyg för att se Instagram stories anonymt, se vem som avföljer på Instagram, se vem någon följer på Instagram, beräkna engagemangsgrad, skapa hashtaggar och göra Instagram shadowban test.",
+      "openPrefix": "Öppna"
+    },
+    "pricingSection": {
+      "kicker": "Priser & planer",
+      "heading": "DolphinRadar priser och planer för enskilda användare och byråer",
+      "subtitle": "Börja med våra gratis Instagram-verktyg i webbläsaren och interaktiva exempelrapporter, eller välj Starter, Pro Growth eller Agency för löpande bevakning av offentliga konton.",
+      "viewAllCta": "Jämför alla priser & återbetalningspolicy →"
+    },
+    "faqSection": {
+      "kicker": "Vanliga frågor",
+      "heading": "Vanliga frågor om DolphinRadar (20 svar)",
+      "subtitle": "Raka svar om noggrannhet, kostnadsfri åtkomst, säkerhet utan inloggning, CSV-export, byråanvändning och integritetsgränser."
+    },
+    "ctaSection": {
+      "heading": "Utforska din interaktiva DolphinRadar aktivitetsrapport nu",
+      "body": "Testa vår exempelrapport, prova att exportera Instagram-statistik till CSV eller kör vår kostnadsfria Instagram engagemangsgrad kalkylator – helt utan inloggning.",
+      "primaryCta": "Utforska exempelrapport",
+      "secondaryCta": "Prova gratis Instagram-verktyg"
+    }
+  },
+  "searchWidget": {
+    "formAria": "Analysera Instagram-konto",
+    "inputAria": "Instagram-användarnamn eller profillänk",
+    "placeholder": "Ange Instagram-användarnamn eller profillänk (t.ex. @wanderlust.maya)",
+    "submitIdle": "Analysera nu",
+    "submitLoading": "Analyserar...",
+    "quickDemoLabel": "Testa en snabb demo:",
+    "samplePrompt": "Vill du se alla diagram och CSV-export först?",
+    "sampleLink": "Öppna fullständig exempelrapport →",
+    "demoBadge": "Interaktiv demorapport",
+    "liveBadge": "Offentlig ögonblicksbild",
+    "openFullReport": "Öppna full rapport →",
+    "kpiFollowers": "Följare",
+    "kpiEngagement": "Engagemang",
+    "kpiNewFollows": "Nya följningar (7 d)",
+    "kpiUnfollows": "Avföljningar (7 d)",
+    "aiHighlightTitle": "AI-beteendeinsikt",
+    "noticeBadge": "Offentlig sökning",
+    "noticeHeadingPrefix": "Anpassad livesökning för @",
+    "noticeHeadingSuffix": "kräver en aktiv spårningsplats",
+    "noticeFallbackHandle": "konto",
+    "exploreDemoBtn": "Öppna exempelrapport →",
+    "networkError": "Det går inte att nå analysverktyget just nu. Försök igen om en stund eller öppna en exempelrapport."
+  },
+  "sampleReport": {
+    "pageTitle": "Interaktiv Instagram aktivitetsrapport – Exempelrapport",
+    "pageDescription": "Utforska en komplett DolphinRadar exempelrapport med nya följningar, avföljare, engagemangstakt, AI-intressemoln och fungerande CSV-export.",
+    "kicker": "Interaktiv demodashboard",
+    "heading": "Instagram aktivitetsrapport – Exempelrapport",
+    "subtitle": "Varje profil nedan är ett illustrativt demodataset som visar hur DolphinRadar organiserar offentliga följningar, gilla-markeringar, AI-ämnesanalys och Instagram aktivitetsrapport i CSV.",
+    "bottomCta": "Utforska gratis Instagram-verktyg →",
+    "demoProfileLabel": "Demoprofil:",
+    "exportCsvIdle": "Exportera CSV-rapport",
+    "exportCsvDone": "CSV nedladdad ✓",
+    "peakWindowLabel": "Mest aktiva tidsfönster",
+    "kpiFollowers": "Följare",
+    "kpiFollowing": "Följer",
+    "kpiEngagement": "Engagemangsgrad",
+    "kpiDelta": "Veckans följförändring",
+    "tabsAria": "Rapportavsnitt",
+    "tabs": {
+      "overview": "Översikt & AI-insikter",
+      "follows": "Nya följningar & avföljningar",
+      "engagements": "Gilla-markeringar & kommentarer",
+      "interests": "AI-intressemoln"
+    },
+    "overview": {
+      "aiBadge": "AI-sammanfattning",
+      "aiTitle": "Viktigaste beteendeinsikterna",
+      "cadenceBadge": "7-dagarsrytm",
+      "cadenceTitle": "Observerade offentliga interaktioner",
+      "chartAria": "Stapeldiagram över veckans interaktioner"
+    },
+    "follows": {
+      "filterAll": "All aktivitet",
+      "filterFollowed": "Nya följningar",
+      "filterUnfollowed": "Avföljningar",
+      "colAccount": "Konto",
+      "colCategory": "Kategori",
+      "colEvent": "Händelse",
+      "colFollowers": "Följare",
+      "colDetected": "Upptäckt",
+      "statusFollowed": "Började följa",
+      "statusUnfollowed": "Avföljde"
+    },
+    "engagements": {
+      "targetPrefix": "Mål:"
+    },
+    "interests": {
+      "badge": "AI-ämnesmodellering",
+      "title": "Viktat intressemoln",
+      "subtitle": "Ämnen grupperas utifrån offentliga kontokategorier, nya följningar och synliga inläggsinteraktioner i denna illustrativa exempelrapport."
+    },
+    "csvHeaders": [
+      "Användarnamn",
+      "Visningsnamn",
+      "Kategori",
+      "Händelse",
+      "Upptäckt tidpunkt",
+      "Följare",
+      "Ömsesidig signal"
+    ],
+    "csvYes": "Ja",
+    "csvNo": "Nej"
+  },
+  "tools": {
+    "indexTitle": "Gratis Instagram-verktyg i webbläsaren — Spårare & kalkylatorer",
+    "indexDescription": "Utforska DolphinRadars 10 gratis Instagram-verktyg: se Instagram stories anonymt, spåra följare och avföljare, Instagram engagemangsgrad kalkylator, hashtag generator och shadowban test.",
+    "indexKicker": "Instagram-verktyg",
+    "indexHeading": "Alla gratis Instagram-verktyg på ett ställe",
+    "indexSubtitle": "Snabba, webbläsarbaserade Instagram-verktyg byggda för kreatörer, varumärken och analytiker. Ingen inloggning på Instagram krävs.",
+    "launchCta": "Starta verktyg →",
+    "breadcrumbHome": "Startsida",
+    "breadcrumbToolkit": "Verktyg",
+    "highlightsBadge": "Viktigaste fördelarna",
+    "highlightsHeading": "Det här hjälper verktyget dig att kontrollera",
+    "howToBadge": "Så fungerar det",
+    "howToHeading": "Snabbguide i 3 steg",
+    "faqKicker": "Vanliga frågor om verktyget",
+    "faqHeadingPrefix": "Frågor om",
+    "notFoundTitle": "Verktyget hittades inte",
+    "calculator": {
+      "followersLabel": "Instagram-följare",
+      "likesLabel": "Genomsnittliga likes per inlägg",
+      "commentsLabel": "Genomsnittliga kommentarer per inlägg",
+      "rateLabel": "Engagemangsgrad",
+      "tierLabel": "Riktvärdesnivå",
+      "reachLabel": "Beräknad räckvidd per inlägg",
+      "tierExcellent": "Utmärkt (Topp 10 %)",
+      "tierStrong": "Stark",
+      "tierAverage": "Genomsnittlig",
+      "tierBelow": "Under riktvärde"
+    },
+    "hashtags": {
+      "placeholder": "Ange ditt ämne, sökord eller din nisch",
+      "inputAria": "Ämne för hashtaggar",
+      "copyIdle": "Kopiera alla hashtaggar",
+      "copyDone": "Kopierade 15 hashtaggar ✓",
+      "presetsLabel": "Förval:"
+    },
+    "shadowban": {
+      "handleLabel": "Offentligt Instagram-användarnamn (valfritt)",
+      "handlePlaceholder": "@dittkonto",
+      "tagsLabel": "Hashtaggar från senaste inlägg att granska",
+      "runBtn": "Kör räckvidds- och hashtaggranskning",
+      "resultTitle": "Granskningsresultat",
+      "resultForPrefix": "för",
+      "flaggedPrefix": "Flaggade",
+      "flaggedMiddle": "hashtag(gar) med spammönster:",
+      "cleanMsg": "Inga hashtaggar med spammönster hittades i ditt urval.",
+      "summaryTemplate": "Hittade {count} hashtag(gar). Rekommenderat intervall är 5–12 relevanta nischhashtaggar per inlägg. Undvik upprepade follow-for-follow-taggar för att skydda spridningen på Utforska."
+    },
+    "sectionLabels": {
+      "steps": "Steg-för-steg-guide",
+      "why": "Viktiga fördelar",
+      "compare": "Jämförelse sida vid sida",
+      "compareLeft": "Grundbegrepp",
+      "compareRight": "Viktig skillnad",
+      "case": "Praktiskt exempel",
+      "notice": "Datagränser & transparens"
+    }
+  },
+  "pricing": {
+    "pageTitle": "Priser & planer",
+    "pageDescription": "Jämför DolphinRadar Starter, Pro Growth och Agency för offentlig Instagram-analys, AI-intressemoln och CSV-export.",
+    "kicker": "Transparenta planer",
+    "heading": "Tydliga priser för kreatörer, marknadsförare & byråer",
+    "subtitle": "Testa våra gratis Instagram-verktyg och interaktiva exempelrapporter, eller välj Starter, Pro Growth eller Agency för löpande bevakning av flera offentliga konton.",
+    "annualSuffix": "/ månad (årsfakturering)",
+    "monthlyPrefix": "eller",
+    "monthlySuffix": "/månad vid månadsvis betalning",
+    "customHeading": "Behöver du anpassad rapportering eller har frågor om fakturering?",
+    "customPrefix": "Skriv till",
+    "customMiddle": "eller läs vår",
+    "refundLinkText": "Återbetalningspolicy"
+  },
+  "faq": {
+    "pageTitle": "Hjälpcenter & vanliga frågor",
+    "pageDescription": "Svar på vanliga frågor om DolphinRadar Instagram-analys online utan inloggning, integritetsgränser, CSV-export och support.",
+    "kicker": "Hjälpcenter",
+    "heading": "Vanliga frågor",
+    "subtitle": "Allt du behöver veta om hur DolphinRadar hanterar offentlig Instagram-analys, integritet och kundsupport.",
+    "contactCta": "Har du fler frågor? Kontakta supporten"
+  },
+  "legal": {
+    "effectiveDate": "Gäller från: 2 december 2026 · Senast uppdaterad: 2 december 2026",
+    "summaryLabel": "Kort sammanfattning",
+    "relatedPoliciesLabel": "Relaterade policyer & sidor",
+    "contactActionText": "Mejla support@dolphinradar.art",
+    "about": {
+      "pageTitle": "Om oss",
+      "pageDescription": "Läs om hur DolphinRadar bygger transparent, webbläsarbaserad Instagram-analys online utan inloggning, interaktiva exempelrapporter och 10 gratis Instagram-verktyg.",
+      "badge": "Om DolphinRadar",
+      "heading": "Om DolphinRadar",
+      "intro": "DolphinRadar är en oberoende, webbläsarbaserad plattform för att analysera Instagram-konto och offentlig aktivitet. Den är byggd för marknadsförare, kreatörer, byråer och analytiker som vill ha tydliga profilinsikter utan att lämna ut Instagram-lösenord eller installera osäkra appar.",
+      "summaryPoints": [
+        "Oberoende webbplattform på https://www.dolphinradar.art – inte ansluten till eller godkänd av Instagram eller Meta.",
+        "Utformad strikt kring offentligt tillgängliga Instagram-profiler och transparenta periodiska ögonblicksbilder.",
+        "Kräver inget Instagram-lösenord, inga sessionscookies, inga webbläsartillägg och ingen mobil-APK.",
+        "Direkt personlig support och hantering av integritetsförfrågningar via support@dolphinradar.art inom 1–2 arbetsdagar."
+      ],
+      "sections": [
+        {
+          "title": "1. Varför vi byggde DolphinRadar",
+          "paragraphs": [
+            "Att manuellt granska offentliga Instagram-konton är tidskrävande, lätt att göra fel på och svårt att dokumentera. I den vanliga Instagram-appen kastas följar- och följlistor om dynamiskt, snitt för engagemang över flera inlägg kräver manuella kalkylark och konkurrentbevakning innebär ofta risk för oavsiktliga klick från ett personligt konto eller företagskonto.",
+            "DolphinRadar samlar observerbara offentliga profilsiffror, kronologiska jämförelser av ögonblicksbilder, engagemangskalkylatorer och strukturerad CSV-rapportering i en lugn och tydlig arbetsyta i webbläsaren."
+          ]
+        },
+        {
+          "title": "2. Vad DolphinRadar erbjuder i dag",
+          "paragraphs": [
+            "DolphinRadar kombinerar strukturerade aktivitetsöversikter med 10 fokuserade gratis Instagram-verktyg i webbläsaren, byggda enbart för offentligt tillgängliga Instagram-konton."
+          ],
+          "bullets": [
+            "Interaktiv exempelrapport för aktivitet: Granska demodashboards med flera flikar för följarförändringar, nya följningar och avföljningar, synliga gilla-markeringar och kommentarer, AI-intressemoln samt fungerande CSV-nedladdning.",
+            "10 gratis Instagram-verktyg i webbläsaren: Inklusive Instagram engagemangsgrad kalkylator, Instagram hashtag generator, Instagram shadowban test, anonym Instagram story viewer, följare- och avföljare-tracker, verktyg för att se vem någon följer, gilla-markeringar, kommentarer och profilvisare.",
+            "Tydliga metodguider: Varje verktygssida redovisar öppna formler, uträknade sifferexempel och klara gränser för datanoggrannhet i stället för överdrivna löften."
+          ]
+        },
+        {
+          "title": "3. Vilka som använder DolphinRadar",
+          "bullets": [
+            "Influencer marketing-team som genomför influencer-analys på Instagram för varumärken genom att granska engagemangsgrad, kommentarsdjup och nischpassning före samarbeten.",
+            "Varumärken och småföretag som följer konkurrenters offentliga kampanjer, Story-format och återkommande kundfrågor i offentliga kommentarer.",
+            "Marknadsföringsbyråer som tar fram konsekventa, kalkylarksklara CSV-sammanställningar över flera offentliga konton.",
+            "Innehållskreatörer och analytiker som studerar följartillväxt, publikens kvarhållande och ämnestrender utan att äventyra kontosäkerheten."
+          ]
+        },
+        {
+          "title": "4. Strikta principer för offentlig data & integritet",
+          "paragraphs": [
+            "Kontosäkerhet och respekt för plattformens gränser är icke-förhandlingsbara grundpelare i vår arkitektur."
+          ],
+          "bullets": [
+            "Inga Instagram-inloggningsuppgifter: Vi ber aldrig om ditt Instagram-användarnamn, lösenord, tvåfaktorskoder eller sessionscookies.",
+            "Endast offentlig räckvidd: DolphinRadar kan inte låsa upp privata Instagram-konton, Stories för Nära vänner, dolda gilla-antal eller direktmeddelanden (DM).",
+            "Ärlig märkning: Exempelrapporter är tydligt märkta som illustrativa demodataset, och jämförelser av ögonblicksbilder skiljer alltid mellan observationsdatum och exakt tidpunkt för en händelse."
+          ]
+        },
+        {
+          "title": "5. Oberoende & kontakt",
+          "paragraphs": [
+            "DolphinRadar är en oberoende analysprodukt och är inte ansluten till, sponsrad av eller godkänd av Instagram eller Meta Platforms, Inc.",
+            "Vid produktfrågor, byråförfrågningar, teknisk återkoppling eller begäran om borttagning av en offentlig profil, mejla support@dolphinradar.art. Vi svarar inom 1–2 arbetsdagar."
+          ]
+        }
+      ],
+      "cta": "Utforska interaktiv exempelrapport →"
+    },
+    "contact": {
+      "pageTitle": "Kontakt & support",
+      "pageDescription": "Kontakta DolphinRadars supportteam på support@dolphinradar.art för teknisk hjälp, fakturafrågor eller borttagning av offentlig profil.",
+      "badge": "Support & integritet",
+      "heading": "Kontakta DolphinRadar",
+      "intro": "Behöver du hjälp med en analysrapport, har du synpunkter på något av våra 10 Instagram-verktyg eller vill du skicka en fakturerings- eller integritetsförfrågan? Mejla vårt supportteam direkt.",
+      "cardTitle": "Direkt e-post till supporten",
+      "cardNote": "Normal svarstid: inom 1–2 arbetsdagar. Bifoga gärna aktuell sidlänk, offentligt användarnamn eller orderreferens så kan vi hjälpa dig snabbare.",
+      "optOutTitle": "Integritetsärenden & borttagning av offentlig profil",
+      "optOutPrefix": "Om du äger en offentlig Instagram-profil och vill skicka en förfrågan om datahantering eller borttagning, mejla",
+      "optOutSuffix": "med ämnesraden Privacy Inquiry och ditt offentliga användarnamn."
+    },
+    "privacy": {
+      "pageTitle": "Integritetspolicy",
+      "pageDescription": "Läs DolphinRadars integritetspolicy om vilken data vi aldrig samlar in, tekniska serverloggar, lokal webbläsarlagring, offentlig data och dina GDPR-/CCPA-rättigheter.",
+      "badge": "Juridik · Integritet",
+      "heading": "Integritetspolicy",
+      "intro": "DolphinRadar (\"vi\", \"vår\" eller \"oss\") driver https://www.dolphinradar.art. Denna integritetspolicy förklarar tydligt vilken data som behandlas när du besöker webbplatsen eller använder våra verktyg, vad vi strikt aldrig samlar in och hur du utövar dina integritetsrättigheter.",
+      "summaryPoints": [
+        "Vi begär, samlar in eller lagrar aldrig ditt Instagram-lösenord, dina sessionscookies eller privata meddelanden.",
+        "Vi får inte åtkomst till privata Instagram-konton, Stories för Nära vänner eller begränsad publikdata.",
+        "Vi säljer aldrig dina personuppgifter till datamäklare eller tredjepartsannonsörer.",
+        "Du kan när som helst begära registerutdrag, rättelse, radering eller borttagning av offentlig profil via support@dolphinradar.art."
+      ],
+      "sections": [
+        {
+          "title": "1. Uppgifter vi strikt inte samlar in",
+          "paragraphs": [
+            "DolphinRadar är konstruerat så att du kan utforska offentlig Instagram-analys och gratis verktyg utan att exponera dina personliga konton i sociala medier."
+          ],
+          "bullets": [
+            "Inga inloggningsuppgifter till Instagram, inga lösenord, autentiseringstoken eller sessionscookies.",
+            "Ingen åtkomst till privata Instagram-konton, privata följarlistor, Stories för Nära vänner eller direktmeddelanden (DM).",
+            "Ingen bakgrundsspårning av enheter via mobil-APK:er eller påträngande webbläsartillägg."
+          ]
+        },
+        {
+          "title": "2. Teknisk och operativ data",
+          "paragraphs": [
+            "När du besöker https://www.dolphinradar.art kan standardiserade nätverksloggar behandlas automatiskt av vår drift- och edgeleverantör (Cloudflare) för att leverera sidor tillförlitligt, skydda mot DDoS-attacker och hindra automatiserat missbruk."
+          ],
+          "bullets": [
+            "Nätverksmetadata såsom IP-adress, ungefärlig region, HTTP-statuskod, begärd sökväg och tidsstämpel.",
+            "Webbläsartyp, skärmstorlek och user-agent-sträng som enbart används för kompatibilitet och säkerhet.",
+            "Inmatningar som du själv gör i verktygen (t.ex. siffror i kalkylatorn, hashtagsökord eller offentliga användarnamn i sökfält) och som behandlas för att visa ditt omedelbara resultat."
+          ]
+        },
+        {
+          "title": "3. Uppgifter du lämnar frivilligt",
+          "paragraphs": [
+            "Om du mejlar support@dolphinradar.art med en supportfråga, samarbetsförfrågan, begäran om återbetalning eller ett integritetsärende samlar vi in din e-postadress och meddelandets innehåll enbart för att besvara och lösa ditt ärende.",
+            "När du tecknar en betald plan hanteras betalningsuppgifter (som kortnummer) uteslutande av PCI-certifierade betalleverantörer och lagras aldrig på våra egna servrar."
+          ]
+        },
+        {
+          "title": "4. Offentlig profilinformation & illustrativ exempeldata",
+          "paragraphs": [
+            "DolphinRadar arbetar strikt med offentligt tillgänglig Instagram-profilinformation samt tydligt märkta exempeldataset.",
+            "Vi kombinerar inte offentliga profilobservationer med privata personakter eller icke-offentlig plattformsdata."
+          ]
+        },
+        {
+          "title": "5. Cookies & lokal lagring i webbläsaren",
+          "paragraphs": [
+            "Vi använder minimal nödvändig webbläsarlagring för att säkerställa stabil sidleverans, skydda mot missbruk och komma ihåg aktiva gränssnittsval (som vald flik i exempelrapporten). Se vår Cookiepolicy för fullständiga detaljer och instruktioner om hur du stänger av cookies."
+          ]
+        },
+        {
+          "title": "6. Hur vi använder uppgifter",
+          "bullets": [
+            "För att driva, säkra och upprätthålla snabb sidladdning i webbläsare på dator och mobil.",
+            "För att besvara kundsupport, felrapporter, fakturafrågor och integritets- eller borttagningsförfrågningar.",
+            "För att upprätthålla våra Användarvillkor och upptäcka otillåten skrapning eller överbelastningsförsök.",
+            "Vi säljer aldrig personliga kontaktuppgifter och hyr aldrig ut e-postadresser till tredje part."
+          ]
+        },
+        {
+          "title": "7. Lagringstid & säkerhet",
+          "paragraphs": [
+            "Säkerhetsloggar i infrastrukturen sparas endast under korta operativa tidsfönster som behövs för driftstabilitet och skydd mot missbruk. E-postkorrespondens med supporten lagras bara så länge som rimligen krävs för att lösa ditt ärende eller uppfylla rättsliga och bokföringsmässiga krav.",
+            "All trafik till DolphinRadar krypteras under överföring med HTTPS/TLS, och vi tillämpar strikt behörighetsstyrning för supportinkorgar och driftsmiljöer."
+          ]
+        },
+        {
+          "title": "8. Dina integritetsrättigheter (GDPR, UK GDPR & CCPA)",
+          "paragraphs": [
+            "Beroende på var du bor – inklusive inom EES/EU, Storbritannien och Kalifornien – kan du ha rätt att:"
+          ],
+          "bullets": [
+            "Begära bekräftelse på om vi behandlar personuppgifter om dig samt få en kopia av uppgifterna.",
+            "Begära rättelse av felaktiga uppgifter eller radering av supportkonversationer.",
+            "Skicka in en begäran om undantag eller borttagning av offentlig profil om du är innehavare av ett offentligt Instagram-konto.",
+            "Invända mot eller begära begränsning av viss personuppgiftsbehandling där tillämplig lag ger den rätten."
+          ]
+        },
+        {
+          "title": "9. Barns integritet",
+          "paragraphs": [
+            "DolphinRadar riktar sig till en allmän publik som är minst 13 år (eller 16 år där lokal dataskyddslagstiftning kräver det). Vi samlar inte medvetet in personuppgifter från barn. Om du tror att ett barn har skickat personuppgifter via e-post, kontakta oss omedelbart för radering."
+          ]
+        },
+        {
+          "title": "10. Policyuppdateringar & kontakt",
+          "paragraphs": [
+            "Vi kan uppdatera denna integritetspolicy löpande i takt med att plattformen utvecklas. Väsentliga ändringar framgår av uppdaterat giltighetsdatum högst upp på sidan.",
+            "För att utöva någon integritetsrättighet eller ställa frågor, mejla support@dolphinradar.art med ämnesraden Privacy Inquiry. Vi svarar inom 1–2 arbetsdagar."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "pageTitle": "Användarvillkor",
+      "pageDescription": "Läs DolphinRadars användarvillkor för webbläsarbaserade Instagram-analysrapporter, 10 gratis verktyg, otillåten användning, fakturering och ansvarsfriskrivningar.",
+      "badge": "Juridik · Villkor",
+      "heading": "Användarvillkor",
+      "intro": "Välkommen till DolphinRadar (https://www.dolphinradar.art). Genom att besöka eller använda vår webbplats, våra interaktiva exempelrapporter eller våra gratis Instagram-verktyg (tillsammans \"Tjänsten\") godkänner du att bindas av dessa Användarvillkor.",
+      "summaryPoints": [
+        "Använd DolphinRadar lagligt för offentlig analys, innehållsplanering och research – inga trakasserier, ingen stalkning och inga försök att kringgå integritetsskydd.",
+        "DolphinRadar är en oberoende tjänst och har ingen koppling till Instagram eller Meta Platforms, Inc.",
+        "Interaktiva exempelrapporter visar rapportlayouten med illustrativ demodata; ingen viss räckvidd eller försäljning garanteras.",
+        "Betalda planer och löpande prenumerationer faktureras transparent enligt vald plan och faktureringsperiod."
+      ],
+      "sections": [
+        {
+          "title": "1. Behörighet & godkännande",
+          "paragraphs": [
+            "Du måste vara minst 13 år gammal (eller uppnå lägsta lagliga ålder i ditt land) för att använda Tjänsten. Om du använder DolphinRadar för ett företags, varumärkes eller en byrås räkning intygar du att du har behörighet att binda organisationen till dessa villkor."
+          ]
+        },
+        {
+          "title": "2. Tjänstens omfattning",
+          "paragraphs": [
+            "DolphinRadar erbjuder webbläsarbaserade Instagram-verktyg (inklusive Instagram engagemangsgrad kalkylator, Hashtag Generator och Räckviddsgranskning), interaktiva exempelrapporter samt analysplaner för offentliga profiler.",
+            "Plangränser, uppdateringsintervall och priser redovisas tydligt på vår prissida före varje köp."
+          ]
+        },
+        {
+          "title": "3. Tillåten användning & förbjudet beteende",
+          "paragraphs": [
+            "Du förbinder dig att använda DolphinRadar ansvarsfullt och i enlighet med gällande lagstiftning. Du får inte:"
+          ],
+          "bullets": [
+            "Använda Tjänsten för att trakassera, förfölja, skrämma, hänga ut (doxa) eller kränka någon persons privatliv eller lagliga rättigheter.",
+            "Försöka kringgå sekretessinställningar, komma åt privata Instagram-konton, samla in privata meddelanden (DM) eller utföra automatiserade kontoåtgärder (såsom massföljning eller massavföljning).",
+            "Köra automatiserade botar, DDoS-attacker, reverse engineering-skript eller otillåten skrapning mot DolphinRadars infrastruktur.",
+            "Framställa illustrativa exempelrapporter eller tredjepartsuppskattningar som officiell Instagram Insights-data eller verifierat juridiskt bevis."
+          ]
+        },
+        {
+          "title": "4. Friskrivning om oberoende & avsaknad av koppling",
+          "paragraphs": [
+            "DolphinRadar är en oberoende webbapplikation. Vi är inte anslutna till, auktoriserade av, drivna av, sponsrade av eller godkända av Instagram eller Meta Platforms, Inc. Alla tredjepartsproduktnamn och varumärken tillhör sina respektive ägare och används enbart i beskrivande syfte."
+          ]
+        },
+        {
+          "title": "5. Datanoggrannhet & analytiska begränsningar",
+          "paragraphs": [
+            "Offentlig statistik i sociala medier beror på tredjepartsplattformens synlighet, observationsintervall och kontoinställningar. DolphinRadar garanterar därför inte att en offentlig ögonblicksbild fångar varje interaktion, visar exakta händelsetider eller kan fastställa fejkföljare eller plattformens interna åtgärder.",
+            "Kalkylatorer, hashtagförslag och checklistor för räckvidd tillhandahålls enbart i informativt och planerande syfte."
+          ]
+        },
+        {
+          "title": "6. Priser, fakturering & återbetalning",
+          "paragraphs": [
+            "Våra grundläggande webbläsarverktyg och interaktiva exempelrapporter är kostnadsfria att använda. Betalda Starter-, Pro Growth- och Agency-planer faktureras transparent enligt vald faktureringsperiod. Uppsägning och återbetalning regleras i vår Återbetalningspolicy."
+          ]
+        },
+        {
+          "title": "7. Immateriella rättigheter",
+          "paragraphs": [
+            "All originalkod, gränssnittsdesign, SVG-grafik, dokumentation och redaktionell text som publiceras på https://www.dolphinradar.art tillhör DolphinRadar och får inte masskopieras eller säljas vidare som en konkurrerande tjänst utan skriftligt förhandsgodkännande. Du är välkommen att exportera CSV-exempelrapporter för egen intern utvärdering."
+          ]
+        },
+        {
+          "title": "8. Tillgänglighet & ändringar i tjänsten",
+          "paragraphs": [
+            "Vi kan när som helst lägga till, ändra, pausa eller avveckla verktyg, dataset eller funktioner för att upprätthålla prestanda, säkerhet eller plattformsefterlevnad."
+          ]
+        },
+        {
+          "title": "9. Garantifriskrivning",
+          "paragraphs": [
+            "TJÄNSTEN TILLHANDAHÅLLS \"I BEFINTLIGT SKICK\" OCH \"I MÅN AV TILLGÅNG\" UTAN NÅGRA GARANTIER AV NÅGOT SLAG, VARKEN UTTRYCKLIGA ELLER UNDERFÖRSTÅDDA, INKLUSIVE UNDERFÖRSTÅDDA GARANTIER OM SÄLJBARHET, LÄMPLIGHET FÖR ETT VISST ÄNDAMÅL ELLER ICKE-INTRÅNG. VI GARANTERAR INTE OAVBRUTEN ÅTKOMST ELLER SPECIFIKA RESULTAT GÄLLANDE FÖLJARE, RÄCKVIDD ELLER INTÄKTER."
+          ]
+        },
+        {
+          "title": "10. Ansvarsbegränsning",
+          "paragraphs": [
+            "I DEN UTSTRÄCKNING SOM TILLÅTS ENLIGT GÄLLANDE LAG SKA DOLPHINRADAR INTE ANSVARA FÖR NÅGRA INDIREKTA SKADOR, TILLFÄLLIGA SKADOR, FÖLJDSKADOR ELLER STRAFFSKADESTÅND, ELLER FÖR FÖRLUST AV DATA, VINST ELLER GOODWILL SOM UPPSTÅR TILL FÖLJD AV DIN ANVÄNDNING AV ELLER OFÖRMÅGA ATT ANVÄNDA TJÄNSTEN."
+          ]
+        },
+        {
+          "title": "11. Ändringar av villkoren & kontakt",
+          "paragraphs": [
+            "Vi kan revidera dessa villkor löpande genom att publicera en uppdaterad version på denna sida. Fortsatt användning av Tjänsten efter att ändringarna trätt i kraft innebär att du godkänner de reviderade villkoren.",
+            "Frågor om dessa Användarvillkor kan skickas till support@dolphinradar.art."
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "pageTitle": "Återbetalningspolicy",
+      "pageDescription": "Tydlig 14 dagars återbetalningspolicy, regler för uppsägning, skydd vid dubbla debiteringar och supportprocess steg för steg hos DolphinRadar.",
+      "badge": "Juridik · Fakturering & återbetalning",
+      "heading": "Återbetalningspolicy",
+      "intro": "Vi håller fakturering för digital mjukvara rättvis, transparent och enkel. Denna återbetalningspolicy beskriver vår 14-dagars återbetalningsgaranti för förstaköp, hur du säger upp en prenumeration och hur du får hjälp vid faktureringsfrågor.",
+      "summaryPoints": [
+        "14 dagars återbetalningsfönster för förstaköp om tjänsten inte motsvarar den dokumenterade omfattningen för offentlig data.",
+        "Full och snabb återbetalning vid dubbeldebitering, faktureringsfel eller verifierade tekniska leveransfel.",
+        "Säg upp löpande planer när som helst före nästa förnyelsedatum – inga dolda uppsägningsavgifter.",
+        "Personlig fakturasupport via support@dolphinradar.art med svar inom 1–2 arbetsdagar."
+      ],
+      "sections": [
+        {
+          "title": "1. 14 dagars återbetalningsfönster vid förstaköp",
+          "paragraphs": [
+            "Förstagångskunder kan begära full återbetalning inom 14 kalenderdagar från den första betalningen om tjänsten inte motsvarar den beskrivna omfattningen för offentlig data eller inte levererar utlovade rapportfunktioner.",
+            "Ärenden granskas rättvist utifrån kontoaktivitet och leveransloggar så att seriösa kunder skyddas mot fakturaproblem samtidigt som massnedladdningsmissbruk förhindras."
+          ]
+        },
+        {
+          "title": "2. Faktureringsfel, dubbeldebiteringar & tekniska fel",
+          "paragraphs": [
+            "Oavsett vald plan har du rätt till full och skyndsam återbetalning om något av följande inträffar:"
+          ],
+          "bullets": [
+            "Du debiterades två gånger för samma beställning på grund av ett fel i betalningsväxeln eller nätverket.",
+            "Du debiterades trots att du i tid lämnat in en uppsägning före ditt förnyelsedatum.",
+            "Ett verifierat driftavbrott eller tekniskt fel hindrade dig från att använda betalda funktioner under din betalperiod."
+          ]
+        },
+        {
+          "title": "3. Uppsägning av prenumeration & förnyelser",
+          "paragraphs": [
+            "Du kan säga upp en löpande prenumeration när som helst före nästa planerade förnyelsedatum. Efter uppsägning stoppas automatisk förnyelse direkt och du behåller tillgången fram till slutet av din innevarande betalda period.",
+            "Delåterbetalningar ges normalt inte för outnyttjade dagar inom en redan påbörjad förnyelseperiod, om inte tvingande konsumentskyddslagstiftning kräver annat."
+          ]
+        },
+        {
+          "title": "4. Så begär du återbetalning",
+          "bullets": [
+            "Steg 1: Mejla support@dolphinradar.art med ämnesraden Refund Request.",
+            "Steg 2: Ange e-postadressen du använde i kassan, transaktionsdatum, order- eller fakturanummer samt en kort beskrivning.",
+            "Steg 3: Vårt supportteam granskar din begäran och svarar inom 1–2 arbetsdagar.",
+            "Steg 4: Godkända återbetalningar skickas tillbaka till din ursprungliga betalningsmetod och syns normalt inom 5–10 bankdagar beroende på bank eller kortutgivare."
+          ]
+        },
+        {
+          "title": "5. Direkt lösning före kortreklamation",
+          "paragraphs": [
+            "Om du ser en oväntad eller okänd debitering ber vi dig mejla support@dolphinradar.art innan du öppnar en kortreklamation (chargeback) hos banken. Direkta e-postärenden löses betydligt snabbare än formella korttvister."
+          ]
+        },
+        {
+          "title": "6. Lagstadgade konsumenträttigheter",
+          "paragraphs": [
+            "Ingenting i denna återbetalningspolicy begränsar tvingande lagstadgade rättigheter du har enligt konsumentskyddslagstiftningen i det land eller den delstat där du bor."
+          ]
+        }
+      ]
+    },
+    "cookie": {
+      "pageTitle": "Cookiepolicy",
+      "pageDescription": "Läs om hur DolphinRadar använder nödvändig webbläsarlagring och cookies för snabb, säker Instagram-analys och gratis onlineverktyg.",
+      "badge": "Juridik · Cookies",
+      "heading": "Cookiepolicy",
+      "intro": "Denna cookiepolicy förklarar hur DolphinRadar (https://www.dolphinradar.art) använder cookies och liknande webbläsarlagring när du besöker vår webbplats.",
+      "summaryPoints": [
+        "Endast minimal nödvändig lagring – inriktad på säkerhet, snabb sidladdning och smidiga verktygsinteraktioner.",
+        "Vi samlar aldrig in dina Instagram-sessionscookies eller inloggningstoken från andra webbplatser.",
+        "Du kan när som helst rensa eller blockera cookies direkt i inställningarna i Chrome, Safari, Firefox eller Edge."
+      ],
+      "sections": [
+        {
+          "title": "1. Vad är cookies och webbläsarlagring?",
+          "paragraphs": [
+            "Cookies är små textfiler som sparas av din webbläsare när du besöker en webbplats. Moderna webbappar kan också använda lättviktig lokal webbläsarlagring (som sessionStorage eller localStorage) för att komma ihåg tillfälliga gränssnittsval utan att skicka data till externa servrar."
+          ]
+        },
+        {
+          "title": "2. Vilken typ av lagring DolphinRadar använder",
+          "bullets": [
+            "Strikt nödvändiga säkerhetscookies: Används av vår edgeleverantör (Cloudflare) för att skydda mot automatiserat missbruk, verifiera legitim webbläsartrafik och hålla sidor snabba och stabila.",
+            "Gränssnittstillstånd & preferenser: Lättviktig lagring på klientsidan medan du byter flik i den interaktiva exempelrapporten, justerar värden i kalkylatorn eller filtrerar följtabeller."
+          ]
+        },
+        {
+          "title": "3. Vad vi inte använder",
+          "bullets": [
+            "Vi läser, begär eller kommer aldrig åt dina sessionscookies från Instagram.com.",
+            "Vi bäddar inte in påträngande tredjepartsnätverk för annonsretargeting i våra kostnadsfria verktyg."
+          ]
+        },
+        {
+          "title": "4. Hantera eller stänga av cookies",
+          "paragraphs": [
+            "De flesta webbläsare låter dig visa, radera eller blockera cookies under Inställningar → Integritet och säkerhet. Om du blockerar strikt nödvändiga säkerhetscookies kan edge-skyddet påverkas, men alla informationssidor och kalkylatorer förblir fullt läsbara."
+          ]
+        },
+        {
+          "title": "5. Uppdateringar & kontakt",
+          "paragraphs": [
+            "Vi ser över denna cookiepolicy regelbundet för att säkerställa att den speglar hur vi faktiskt använder webbläsarlagring. Vid frågor, mejla support@dolphinradar.art."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "badge": "404 Sidan hittades inte",
+    "heading": "Sidan hittades inte",
+    "body": "Sidan du begärde finns inte eller kan ha flyttats. Du kan gå tillbaka till startsidan eller öppna vår interaktiva exempelrapport.",
+    "homeCta": "Tillbaka till startsidan",
+    "sampleCta": "Öppna exempelrapport"
+  },
+  "api": {
+    "invalidUsername": "Ange ett giltigt offentligt Instagram-användarnamn eller en profillänk.",
+    "upstreamTimeout": "Tidsgränsen överskreds mot datakällan för offentlig profildata. Utforska en interaktiv exempelrapport i stället.",
+    "providerNotConfigured": "Livesökningar av offentliga profiler kräver aktiva spårningsplatser. Prova @wanderlust.maya, @studio.kairo eller @techcraft.lab direkt nu, eller mejla support@dolphinradar.art för anpassad bevakning."
+  },
+  "useCases": [
+    {
+      "eyebrow": "Följar- & publiktrender",
+      "title": "Spåra följartillväxt på Instagram",
+      "description": "Förstå hur offentliga följarantal, nya följningar och publikförändringar utvecklas mellan periodiska ögonblicksbilder för att stärka kreatörs- och varumärkesanalysen.",
+      "bullets": [
+        "Historisk jämförelse av förändringar i följare och följda konton",
+        "Kategoritaggar på nyföljda offentliga profiler",
+        "Anpassad för arbetsflöden med Instagram följare tracker"
+      ]
+    },
+    {
+      "eyebrow": "Synliga interaktioner",
+      "title": "Analys av offentligt Instagram-engagemang",
+      "description": "Se hur synliga gilla-markeringar, kommentarer och inläggsinteraktioner kan samlas i tydliga engagemangsrapporter för utvärdering av innehåll.",
+      "bullets": [
+        "Strukturerad tidslinje för gilla-markeringar och kommentarer",
+        "Riktvärden för engagemangsgrad och publiceringstakt",
+        "Skilj verkliga samtal från passiva likes"
+      ]
+    },
+    {
+      "eyebrow": "Strukturerade översikter",
+      "title": "Instagram aktivitetsrapporter online",
+      "description": "Utforska en interaktiv dashboard för Instagram-analys online utan inloggning med aktivitetstidslinjer, engagemangstal och offentliga profilsammanfattningar.",
+      "bullets": [
+        "Alla offentliga signaler samlade i en ren vy",
+        "Fungerar som en Instagram aktivitet tracker i webbläsaren",
+        "Slipp manuellt skrollande i omkastade listor"
+      ]
+    },
+    {
+      "eyebrow": "Ämnesintelligens",
+      "title": "AI-drivna innehållsinsikter",
+      "description": "Upptäck hur AI-genererade sammanfattningar organiserar synliga innehållsämnen, engagemangsmönster och kreatörsintressen i konkreta marknadsinsikter.",
+      "bullets": [
+        "Viktat AI-intressemoln uppdelat på nisch och trend",
+        "Lättlästa beteendesammanfattningar per profil",
+        "Stöder influencer-analys på Instagram för varumärken"
+      ]
+    },
+    {
+      "eyebrow": "Redo för kalkylark",
+      "title": "Exportera Instagram-statistik till CSV",
+      "description": "Ladda ner strukturerad Instagram aktivitetsrapport i CSV för analys i kalkylark, kampanjuppföljning, marknadsrapporter och kundpresentationer.",
+      "bullets": [
+        "CSV-export med ett klick direkt från rapportpanelen",
+        "Tydliga kolumner för användarnamn, kategorier och datum",
+        "Klart för Excel, Google Sheets och byråpresentationer"
+      ]
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Ingen Instagram-inloggning krävs",
+      "description": "Använd vår Instagram aktivitet tracker helt utan inloggning – dela aldrig ditt Instagram-lösenord eller dina sessionscookies.",
+      "icon": "shield"
+    },
+    {
+      "title": "Lättlästa aktivitetsrapporter",
+      "description": "Granska en interaktiv analysdashboard som presenterar offentlig Instagram-aktivitet och engagemangstal i ett rent och tydligt format.",
+      "icon": "eye"
+    },
+    {
+      "title": "Byggd för marknadsföring & kreatörsanalys",
+      "description": "Utformad för influencer-analys på Instagram för varumärken, konkurrentanalys, målgruppstrender och kampanjplanering.",
+      "icon": "spark"
+    },
+    {
+      "title": "Gratis Instagram-verktyg i webbläsaren",
+      "description": "Kom åt hela verktygslådan från datorn eller mobilen utan att installera någon app, APK-fil eller webbläsartillägg.",
+      "icon": "globe"
+    },
+    {
+      "title": "Transparenta datagränser",
+      "description": "Byggd strikt för offentligt tillgängliga profiler. Ingen åtkomst till privata konton, direktmeddelanden eller begränsat innehåll.",
+      "icon": "check"
+    },
+    {
+      "title": "Strukturerad Instagram aktivitetsrapport CSV",
+      "description": "Exportera Instagram-statistik till CSV i färdiga tabeller för kalkylark, analysflöden och kundrapporter.",
+      "icon": "file"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Vad är en Instagram aktivitet tracker?",
+      "a": "En Instagram aktivitet tracker är ett webbaserat analysverktyg som samlar synlig, offentlig profildata – som följartillväxt, nya följningar, offentliga gilla-markeringar och kommentarsmönster – i strukturerade aktivitetsrapporter."
+    },
+    {
+      "q": "Hur fungerar en Instagram aktivitet tracker utan inloggning?",
+      "a": "I stället för att koppla upp sig mot ditt personliga Instagram-konto jämför verktyget observerbara offentliga ögonblicksbilder över tid och visar förändringarna överskådligt i en dashboard online."
+    },
+    {
+      "q": "Är DolphinRadar Instagram aktivitet tracker gratis?",
+      "a": "Du kan utforska den interaktiva exempelrapporten, testa CSV-export och använda våra gratis Instagram-verktyg i webbläsaren – inklusive Instagram engagemangsgrad kalkylator, hashtag generator och Instagram shadowban test – helt utan konto."
+    },
+    {
+      "q": "Behöver jag ett eget Instagram-konto för att använda verktyget?",
+      "a": "Nej. Du behöver varken Instagram-konto, lösenord eller inloggningscookie för att se Instagram-profil utan konto eller använda DolphinRadars kostnadsfria verktyg."
+    },
+    {
+      "q": "Kan jag använda verktyget online utan att ladda ner en app?",
+      "a": "Ja. DolphinRadar fungerar till 100 % i webbläsaren på både dator och mobil, så du kan exempelvis se vem som avföljt på Instagram utan app eller webbläsartillägg."
+    },
+    {
+      "q": "Vilken offentlig Instagram-data kan jag analysera?",
+      "a": "Beroende på vad som visas offentligt fokuserar verktygen på antal följare och följda konton, observerbara följförändringar, synliga likes och kommentarer, engagemangsgrad samt offentliga Stories."
+    },
+    {
+      "q": "Kan jag spåra följartillväxt på Instagram?",
+      "a": "Ja. Med vår Instagram följare tracker kan du jämföra följarantal och nettoförändringar mellan mätperioder så att kreatörer och marknadsförare enkelt ser hur målgruppen utvecklas."
+    },
+    {
+      "q": "Vad innehåller en Instagram aktivitetsrapport?",
+      "a": "En Instagram aktivitetsrapport sammanställer följarsiffror, loggar över nya följningar och avföljningar, synliga interaktioner, AI-grupperade intresseämnen samt nedladdningsbar CSV-data."
+    },
+    {
+      "q": "Hur exakta är verktyg för att spåra Instagram-aktivitet?",
+      "a": "Noggrannheten beror på vilken information Instagram gör offentligt synlig vid varje ögonblicksbild. Offentliga analysverktyg ger värdefulla trendsignaler men fångar inte alltid varje enskild interaktion eller exakt klockslag."
+    },
+    {
+      "q": "Hur ofta uppdateras analysdatan för Instagram?",
+      "a": "DolphinRadar sammanställer periodiska ögonblicksbilder av offentliga profiler till strukturerade vecko- och kampanjrapporter i stället för att förlita sig på privata realtidsflöden."
+    },
+    {
+      "q": "Kan jag exportera Instagram-statistik till CSV?",
+      "a": "Ja. Du kan testa fungerande CSV-export direkt i vår interaktiva exempelrapport för att granska det färdiga kolumnformatet för Excel och Google Sheets."
+    },
+    {
+      "q": "Hur beräknar man engagemangsgrad på Instagram?",
+      "a": "Använd vår kostnadsfria Instagram engagemangsgrad kalkylator med standardformeln: (Genomsnittliga likes + Genomsnittliga kommentarer) ÷ Följare × 100, komplett med tydliga riktvärdesnivåer."
+    },
+    {
+      "q": "Passar verktyget för influencer-analys på Instagram för varumärken?",
+      "a": "Ja. Influencer marketing-team granskar engagemangsgrad, kommentarernas kvalitet och ämneskluster för att bedöma målgruppsmatchning och upptäcka konkurrerande samarbeten före kontakt."
+    },
+    {
+      "q": "Kan man använda DolphinRadar för konkurrentanalys på Instagram för byråer?",
+      "a": "Ja. Varumärken och byråer använder offentliga aktivitetsrapporter för att följa konkurrenters publiceringsrytm, se vem någon följer på Instagram och upptäcka nya innehållsteman."
+    },
+    {
+      "q": "Kan marknadsföringsbyråer analysera flera Instagram-konton samtidigt?",
+      "a": "Ja. Pro Growth stöder upp till 15 offentliga konton och Agency stöder upp till 50 offentliga konton med kampanjlistor och kundklara CSV-exporter."
+    },
+    {
+      "q": "Vad är skillnaden mellan följare och konton som någon följer?",
+      "a": "Följare är konton som prenumererar på en profils inlägg, medan konton som någon följer (följer-listan) är de profiler som kontot självt har valt att följa."
+    },
+    {
+      "q": "Kan DolphinRadar komma åt privata Instagram-konton?",
+      "a": "Nej. DolphinRadar respekterar alltid Instagrams integritetsinställningar och kan inte visa privata konton, privata följarlistor eller låst innehåll."
+    },
+    {
+      "q": "Kan Instagram-analys avslöja dold aktivitet eller meddelanden?",
+      "a": "Nej. Verktyg för offentlig Instagram-analys kan aldrig läsa direktmeddelanden (DM), Stories för Nära vänner, sparade samlingar eller annan icke-offentlig aktivitet."
+    },
+    {
+      "q": "Är exempelrapporten baserad på livedata?",
+      "a": "Nej. Den interaktiva exempelrapporten använder tydligt märkta demoprofiler så att du tryggt kan utforska layout, flikar och CSV-exportformat."
+    },
+    {
+      "q": "Hur begär jag borttagning av min offentliga profildata?",
+      "a": "Mejla support@dolphinradar.art med ämnesraden Privacy Inquiry och ditt offentliga användarnamn. Vårt team svarar inom 1–2 arbetsdagar."
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "För enskilda användare som testar offentlig profilanalys",
+      "monthlyPrice": "$14.99",
+      "annualPrice": "$9.99",
+      "badge": "",
+      "features": [
+        "Bevaka upp till 3 offentliga Instagram-konton",
+        "Veckovisa sammanfattningar av nya följningar & avföljningar",
+        "AI-intressemoln & ämneskategorisering",
+        "Full tillgång till alla 10 gratis Instagram-verktyg",
+        "Exportera Instagram-statistik till CSV"
+      ],
+      "cta": "Utforska exempel först"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Growth",
+      "tagline": "Mest populär för marknadsförare, kreatörer & analytiker",
+      "monthlyPrice": "$29.99",
+      "annualPrice": "$19.99",
+      "badge": "Mest populär",
+      "features": [
+        "Bevaka upp till 15 offentliga Instagram-konton",
+        "Prioriterad uppdateringstakt & engagemangsloggar",
+        "Fördjupade AI-beteendeinsikter & publiköverlapp",
+        "Obegränsad CSV-export & delbara sammanfattningar",
+        "Prioriterad e-postsupport (support@dolphinradar.art)"
+      ],
+      "cta": "Utforska exempel först"
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "tagline": "För varumärkesteam och byråer som utvärderar influencers i skala",
+      "monthlyPrice": "$79.99",
+      "annualPrice": "$54.99",
+      "badge": "Bäst värde",
+      "features": [
+        "Bevaka upp till 50 offentliga Instagram-konton",
+        "Bevakningslistor för flera kampanjer & jämförande granskningar",
+        "Kundklara CSV-exporter & anpassat rapportintervall",
+        "Dedikerad onboarding & prioriterad SLA",
+        "Full tillgång till alla Instagram-verktyg"
+      ],
+      "cta": "Kontakta säljteamet"
+    }
+  ],
+  "toolkitItems": [
+    {
+      "slug": "anonymous-instagram-story-viewer",
+      "name": "Se Instagram Stories anonymt",
+      "shortTitle": "Story Viewer",
+      "badge": "Integritetsverktyg",
+      "heroTitle": "Se Instagram Stories anonymt – Anonym Instagram Story Viewer utan konto",
+      "description": "Utforska offentliga Instagram Stories, Höjdpunkter och kreatörsinnehåll med DolphinRadars anonym Instagram story viewer. Ett enklare sätt att se Instagram stories anonymt direkt i webbläsaren – utan inloggning och utan att installera någon app.",
+      "metaTitle": "Se Instagram Stories anonymt utan konto | DolphinRadar",
+      "metaDescription": "Se Instagram stories anonymt och bläddra i offentliga Höjdpunkter med DolphinRadars anonym Instagram story viewer. Gratis i webbläsaren utan inloggning.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Ingen Instagram-inloggning",
+        "Gratis online",
+        "Direkt i webbläsaren",
+        "Endast offentliga profiler"
+      ],
+      "highlights": [
+        "Inget Instagram-konto, lösenord eller sessionscookies krävs",
+        "Webbläsarbaserad visning av offentliga Stories och Höjdpunkter på dator och mobil",
+        "Byggd uteslutande för offentligt tillgängliga Instagram-profiler"
+      ],
+      "howToSteps": [
+        "Skriv in användarnamnet för ett offentligt Instagram-konto eller klistra in profillänken i sökfältet.",
+        "Öppna visningen för offentliga Stories eller välj en exempelprofil för att se hur gränssnittet fungerar.",
+        "Granska visade Stories och utforska tillhörande offentlig profilinformation."
+      ],
+      "richSections": [
+        {
+          "heading": "Vad är en anonym Instagram Story Viewer?",
+          "paragraphs": [
+            "En anonym Instagram story viewer är ett webbaserat verktyg byggt för att visa tillgängliga offentliga Instagram Stories utan att du behöver koppla upp ditt personliga Instagram-konto.",
+            "Till skillnad från den vanliga Instagram-appen ger en Story Viewer i webbläsaren ett avskalat gränssnitt för att se offentliga foto- och video-Stories utan konto.",
+            "DolphinRadar samlar verktyget för att se Instagram stories anonymt tillsammans med profilanalys och övriga gratis Instagram-verktyg i webbläsaren."
+          ]
+        },
+        {
+          "heading": "Så kan du se Instagram Stories anonymt utan inloggning",
+          "paragraphs": [
+            "Utforska verktyget i tre enkla steg. Du behöver varken Instagram-lösenord eller appinstallation för att komma igång."
+          ],
+          "items": [
+            {
+              "title": "Ange ett Instagram-användarnamn",
+              "body": "Skriv in användarnamnet för ett offentligt Instagram-konto eller klistra in profillänken direkt i sökfältet."
+            },
+            {
+              "title": "Öppna Story Viewer",
+              "body": "Öppna visningsläget för offentliga Stories eller välj en inbyggd exempelprofil för att testa gränssnittet."
+            },
+            {
+              "title": "Bläddra bland tillgängliga Stories",
+              "body": "Titta på visat Story-innehåll och hoppa vidare till relaterad offentlig profilstatistik när du vill fördjupa dig."
+            }
+          ]
+        },
+        {
+          "heading": "Se Instagram Höjdpunkter (Highlights) online",
+          "paragraphs": [
+            "Instagram Stories är tillfälliga inlägg, medan Höjdpunkter (Highlights) är utvalda Stories som kreatörer och företag sparar permanent på sin profil.",
+            "Vår visning för Instagram Höjdpunkter samlar tillgängliga offentliga samlingar sida vid sida med aktiva 24-timmars Stories.",
+            "Utforska hur varumärken visar produkter, hur kreatörer strukturerar reseguider och hur företag lyfter viktiga nyheter genom Instagram Höjdpunkter."
+          ]
+        },
+        {
+          "heading": "Vad kan du utforska med vår IG Story Viewer?",
+          "items": [
+            {
+              "title": "Aktiva offentliga foto-Stories",
+              "body": "Granska offentliga bild-Stories i fullformat i en ren webbläsarvy – utan risk för feltryck, stressig autobläddring eller inloggningsrutor."
+            },
+            {
+              "title": "Korta video-Stories",
+              "body": "Se hur kreatörer och varumärken bygger upp 15–60 sekunders vertikala klipp, produktdemos och inblickar bakom kulisserna på offentliga konton."
+            },
+            {
+              "title": "Sparade Instagram Höjdpunkter",
+              "body": "Bläddra i permanenta Höjdpunkter sorterade efter tema – som priser, vanliga frågor, lanseringar eller guider – långt efter att 24-timmarsfönstret löpt ut."
+            },
+            {
+              "title": "Profil- och aktivitetskontext",
+              "body": "Kombinera offentlig Story-visning med biografi, följarantal och engagemangssiffror så att du förstår hela kontot bakom varje Story."
+            }
+          ]
+        },
+        {
+          "heading": "Varför använda DolphinRadars Story Viewer online?",
+          "items": [
+            {
+              "title": "Håll research åtskild från ditt privata flöde",
+              "body": "Studera konkurrenters lanseringar och kreatörers Story-format utan att påverka din egen Instagram-algoritm eller råka klicka från ett arbetskonto."
+            },
+            {
+              "title": "Inga inloggningscookies eller riskfyllda appar",
+              "body": "Använd verktyget direkt i Chrome, Safari eller mobilens webbläsare utan Instagram-lösenord, tillägg eller tredjepartsappar."
+            },
+            {
+              "title": "Byggd för både Stories och Höjdpunkter",
+              "body": "Gå igenom tillfälliga 24-timmarsinlägg sida vid sida med bestående Höjdpunkter i en störningsfri arbetsyta på dator eller mobil."
+            },
+            {
+              "title": "Ärliga gränser för offentlig data",
+              "body": "Strikt begränsad till offentligt tillgängliga profiler – påstår aldrig att den låser upp privata konton, Nära vänner-Stories eller raderat material."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Story Viewer för varumärken, kreatörer och marknadsförare",
+          "items": [
+            {
+              "title": "Varumärkesanalys i Stories",
+              "body": "Se hur offentliga varumärken presenterar produktlanseringar, kampanjer och nyheter i Story-formatet."
+            },
+            {
+              "title": "Konkurrentanalys av Stories",
+              "body": "Granska offentliga företags berättarformat och hitta innehållsidéer som är relevanta för din egen bransch."
+            },
+            {
+              "title": "Kreatörs- och influencer-research",
+              "body": "Förstå hur kreatörer organiserar visuellt material, produktgenomgångar och offentliga Höjdpunkter inför samarbeten."
+            },
+            {
+              "title": "Kreativ inspiration",
+              "body": "Upptäck offentliga Story-upplägg som kan inspirera din egen innehållsstrategi och kampanjplanering."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Stories kontra Höjdpunkter",
+          "paragraphs": [
+            "Instagram Stories försvinner normalt efter 24 timmar om de inte tas bort tidigare eller sparas som Höjdpunkter.",
+            "Höjdpunkter kan ligga kvar synliga på en offentlig profil långt efter att den ursprungliga 24-timmarsperioden har löpt ut.",
+            "En offentlig Story Viewer kan inte återskapa raderat material eller garantera åtkomst till utgångna Stories."
+          ]
+        },
+        {
+          "heading": "Är DolphinRadar en gratis Instagram Story Viewer?",
+          "paragraphs": [
+            "DolphinRadar erbjuder kostnadsfri webbläsaråtkomst till sitt gränssnitt för Instagram Story Viewer.",
+            "Du kan utforska exempelgränssnittet utan att ansluta ett Instagram-konto. Vilket innehåll som är tillgängligt beror på kontots sekretessinställningar och aktiva plangränser."
+          ]
+        },
+        {
+          "heading": "Tillgänglighet och integritet för offentliga Stories",
+          "paragraphs": [
+            "Verktyget är avsett enbart för offentligt tillgängligt Instagram-innehåll.",
+            "Det kan inte låsa upp privata konton, Stories för Nära vänner, begränsade Höjdpunkter eller raderat material.",
+            "Att använda en visare utan egen Instagram-inloggning innebär inte automatiskt en garanti för att alla typer av visningsloggar på plattformsnivå saknas.",
+            "Exempelinnehållet visar hur visningsgränssnittet fungerar och utgör inte verifierade liveresultat från Instagram."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är en anonym Instagram Story Viewer?",
+          "a": "Det är ett webbgränssnitt som visar tillgängliga offentliga Stories utan att du behöver logga in på ett eget Instagram-konto."
+        },
+        {
+          "q": "Kan man se Instagram story anonymt utan konto?",
+          "a": "Ja, verktyg för offentlig data låter dig bläddra i tillgängligt offentligt innehåll online. Med DolphinRadar kan du utforska offentliga Stories och exempelprofiler direkt i webbläsaren utan inloggning."
+        },
+        {
+          "q": "Är DolphinRadars Instagram Story Viewer gratis?",
+          "a": "Du kan testa visaren och de inbyggda exempelprofilerna helt gratis."
+        },
+        {
+          "q": "Kan jag titta på IG Stories utan att registrera mig?",
+          "a": "Ja. Du kan använda DolphinRadar i webbläsaren utan att koppla ett Instagram-konto."
+        },
+        {
+          "q": "Kan jag se privata Instagram Stories?",
+          "a": "Nej. Privat innehåll ligger helt utanför vad verktyget stöder."
+        },
+        {
+          "q": "Kan jag se Stories för Nära vänner anonymt?",
+          "a": "Nej. Stories för Nära vänner är begränsat och inte offentligt tillgängligt."
+        },
+        {
+          "q": "Kan jag se Instagram Höjdpunkter online?",
+          "a": "Ja, gränssnittet är byggt för att stödja offentliga Höjdpunkter där de är offentligt tillgängliga."
+        },
+        {
+          "q": "Kan jag se utgångna Instagram Stories?",
+          "a": "Generellt inte, om inte materialet har sparats som en offentlig Höjdpunkt på profilen."
+        },
+        {
+          "q": "Kräver Instagram Story Viewer någon app?",
+          "a": "Nej. Verktyget körs direkt i din webbläsare på dator eller mobil."
+        },
+        {
+          "q": "Garanterar visning utan inloggning fullständig anonymitet?",
+          "a": "Nej. Att slippa koppla ditt personliga konto och att inga plattformsnivåspår förekommer är två olika påståenden."
+        },
+        {
+          "q": "Varför är en Instagram Story inte tillgänglig?",
+          "a": "Den kan ha gått ut efter 24 timmar, tagits bort av kreatören eller fått ändrade sekretessinställningar."
+        },
+        {
+          "q": "Kan jag använda Story Viewer på mobilen?",
+          "a": "Ja. Webbplatsen är mobilanpassad och fungerar direkt i mobilens webbläsare."
+        },
+        {
+          "q": "Kan verktyget användas för varumärkes- och konkurrentanalys?",
+          "a": "Ja, offentligt Story-innehåll passar utmärkt för ansvarsfull marknads- och innehållsresearch."
+        },
+        {
+          "q": "Visar verktyget privata Instagram-meddelanden (DM)?",
+          "a": "Nej."
+        },
+        {
+          "q": "Är exempel-Stories riktiga liveresultat från Instagram?",
+          "a": "Nej. Inbyggda exempelprofiler använder tydligt märkt demodata för att visa hur visningsläget ser ut."
+        }
+      ],
+      "finalCta": {
+        "heading": "Upptäck fler verktyg för offentlig Instagram-analys",
+        "body": "Utforska vår Instagram profilvisare för kontodata, Instagram engagemangsgrad kalkylator för nyckeltal och Instagram aktivitet tracker för kompletta analysrapporter.",
+        "ctaText": "Utforska gratis Instagram Story Viewer",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-recent-follower-tracker",
+      "name": "Instagram följare tracker",
+      "shortTitle": "Följare Tracker",
+      "badge": "Följaraktivitet",
+      "heroTitle": "Instagram följare tracker – Spåra följartillväxt och nya följare",
+      "description": "Förstå hur en publik utvecklas med vår webbläsarbaserade Instagram följare tracker. Spåra följartillväxt på Instagram, se nyupptäckta följare, gör historiska jämförelser och ladda ner rapporter i CSV – utan att koppla ditt personliga konto.",
+      "metaTitle": "Instagram följare tracker – Följartillväxt | DolphinRadar",
+      "metaDescription": "Spåra följartillväxt på Instagram, nya följare och förändringar i följarantal med DolphinRadars Instagram följare tracker. Ingen inloggning krävs.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Följarkoll online",
+        "Inget Instagram-lösenord",
+        "Offentliga datarapporter"
+      ],
+      "highlights": [
+        "Jämför följarantal och nyupptäckta följare över tid",
+        "Ingen inloggning på Instagram, inget lösenord och ingen tredjepartsapp",
+        "Webbläsarbaserade tillväxtrapporter med export till CSV"
+      ],
+      "howToSteps": [
+        "Skapa en första baslinje som dokumenterar aktuellt följarantal och tillgänglig publikdata.",
+        "Jämför senare ögonblicksbilder mot utgångsläget över tid.",
+        "Granska tillkomna följare, bortfall och nettotillväxt i tydliga rapportperioder."
+      ],
+      "richSections": [
+        {
+          "heading": "Så spårar du följartillväxt på Instagram",
+          "items": [
+            {
+              "title": "Steg 1: Ange ett offentligt Instagram-användarnamn",
+              "body": "Börja med valfritt offentligt Instagram-konto eller klistra in profillänken – ingen inloggning eller appnedladdning krävs."
+            },
+            {
+              "title": "Steg 2: Sätt en utgångsmätning (baslinje)",
+              "body": "Dokumentera startantalet följare och tillgänglig publikögonblicksbild så att framtida förändringar mäts mot en verklig referenspunkt."
+            },
+            {
+              "title": "Steg 3: Jämför tillväxt mellan perioder",
+              "body": "Följ nettotillskott, procentuell tillväxt och nyupptäckta följare över veckor eller kampanjer i en enda strukturerad tidslinje."
+            }
+          ]
+        },
+        {
+          "heading": "Vad kan en Instagram följare tracker visa?",
+          "items": [
+            {
+              "title": "Nyupptäckta offentliga följare",
+              "body": "Lyft fram nytillkomna konton mellan jämförbara ögonblicksbilder så att du snabbt ser nya branschkontakter, fans eller plötsliga tillväxttoppar."
+            },
+            {
+              "title": "Period-för-period-förändringar",
+              "body": "Jämför exakta följarantal mellan veckor eller kampanjfönster för att se om kontot växer snabbare, planar ut eller tappar fart."
+            },
+            {
+              "title": "Balans mellan tillskott och bortfall",
+              "body": "Se nettotillväxt sida vid sida med registrerade avhopp när listhistorik finns, så att en oförändrad totalsiffra inte döljer hög omsättning."
+            },
+            {
+              "title": "Kronologisk tillväxttidslinje",
+              "body": "Förvandla spridda manuella kontroller till en prydlig historisk logg som du kan exportera till CSV för kundrapporter och kampanjutvärderingar."
+            }
+          ]
+        },
+        {
+          "heading": "Hur fungerar en spårare för följartillväxt på Instagram?",
+          "items": [
+            {
+              "title": "Steg 1: Spara en baslinjebild",
+              "body": "Registrera det offentliga kontots inledande följarantal och tillgängliga listdata som utgångspunkt innan förändringar mäts."
+            },
+            {
+              "title": "Steg 2: Jämför efterföljande ögonblicksbilder",
+              "body": "Matcha nyare mätningar mot baslinjen så att nya följare och nettoförskjutningar loggas objektivt i stället för att gissa utifrån appens sortering."
+            },
+            {
+              "title": "Steg 3: Granska tidslinje & exportera CSV",
+              "body": "Analysera tillväxttakten mellan rapportfönster och ladda ner strukturerade tabeller att koppla ihop med engagemang och kampanjdatum."
+            }
+          ]
+        },
+        {
+          "heading": "Räkneexempel: Följartillväxt på Instagram",
+          "paragraphs": [
+            "En kreatör har 15 000 följare i början av en kampanj och 15 600 följare när kampanjen avslutas. Nettotillväxten är 600 följare.",
+            "Tillväxttakten beräknas som: (15 600 − 15 000) ÷ 15 000 × 100 = 4 %.",
+            "Kontot hade alltså 4 % nettotillväxt under mätperioden. Nettotillväxten ensam visar dock inte exakt hur många enskilda följningar respektive avföljningar som skedde däremellan."
+          ]
+        },
+        {
+          "heading": "Instagram-följare kontra konton som profilen följer",
+          "paragraphs": [
+            "Följare (followers) är konton som följer en profil. Följer (following) avser konton som profilen själv följer.",
+            "En Instagram följare tracker fokuserar på inkommande publikrelationer, medan verktyget för att se vem någon följer på Instagram riktar in sig på utgående kopplingar.",
+            "När du skiljer tydligt på dessa två väljer du alltid rätt analysverktyg för din frågeställning."
+          ]
+        },
+        {
+          "heading": "Följaranalys för marknadsföring och kreatörstillväxt",
+          "items": [
+            {
+              "title": "Målgruppsanalys för influencers",
+              "body": "Bedöm hur ett kontos publik utvecklas tillsammans med offentliga engagemangstal när du utvärderar tänkbara samarbeten."
+            },
+            {
+              "title": "Tillväxtuppföljning för kreatörer",
+              "body": "Jämför följartillväxten över olika publiceringsperioder och innehållsserier."
+            },
+            {
+              "title": "Kampanjuppföljning",
+              "body": "Studera hur målgruppen reagerar i samband med lanseringar, tävlingar och marknadskampanjer."
+            },
+            {
+              "title": "Rapportering i sociala medier",
+              "body": "Sammanställ följarantal och tillväxtsiffror snyggt för interna möten eller kundpresentationer."
+            }
+          ]
+        },
+        {
+          "heading": "Varför använda vårt verktyg för följartillväxt?",
+          "items": [
+            {
+              "title": "Se bortom statiska följarsiffror",
+              "body": "En enstaka siffra på en profil säger inget om trenden. Jämförelser över tid visar om kontot har stark fart framåt eller har stannat av."
+            },
+            {
+              "title": "Tydlig koppling till kampanjlyft",
+              "body": "Ställ tillväxtprocenten mot produktsläpp, Reels-satsningar eller samarbeten för att se vad som faktiskt gav resultat."
+            },
+            {
+              "title": "Noll risk för spärrat konto",
+              "body": "Till skillnad från mobilappar som kräver din Instagram-inloggning körs DolphinRadar i webbläsaren och rör aldrig dina inloggningsuppgifter."
+            },
+            {
+              "title": "Färdigt för byrå- och teampresentationer",
+              "body": "Kombinera tillväxtkurvor med engagemangsdata och nedladdningsbara CSV-sammanställningar i stället för manuella skärmdumpar varje vecka."
+            }
+          ]
+        },
+        {
+          "heading": "Hur exakt är spårning av Instagram-följare?",
+          "paragraphs": [
+            "Noggrannheten beror på datatäckning, om kontot är offentligt samt hur ofta ögonblicksbilder samlas in.",
+            "En nyupptäckt följare behöver inte ha tryckt på Följ exakt i den minut som förändringen registrerades.",
+            "Ofullständiga följarlistor, raderade konton och ändrade sekretessinställningar kan påverka historiska jämförelser.",
+            "Exempelrapporter använder märkta demoprofiler för att visa dashboardens struktur och CSV-formatet."
+          ]
+        },
+        {
+          "heading": "Gratis Instagram följare tracker",
+          "paragraphs": [
+            "Utforska den interaktiva följarrapporten utan att koppla ett Instagram-konto.",
+            "Uppdateringsintervall, antal konton som stöds och abonnemangsnivåer hittar du på vår prissida."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är en Instagram följare tracker?",
+          "a": "Det är ett analysverktyg som samlar tillgängliga följarantal, publikförändringar och historisk tillväxt i överskådliga rapporter."
+        },
+        {
+          "q": "Kan jag se nya följare på Instagram?",
+          "a": "Nyupptäckta följare kan identifieras när det finns jämförbara ögonblicksbilder av den offentliga följarlistan."
+        },
+        {
+          "q": "Kan jag spåra följartillväxt på Instagram utan inloggning?",
+          "a": "Ja. DolphinRadar körs direkt i webbläsaren och kräver aldrig ditt Instagram-lösenord."
+        },
+        {
+          "q": "Visas Instagrams följarlista i kronologisk ordning?",
+          "a": "Nej, den aktuella listordningen i appen ska inte tolkas som en tillförlitlig kronologisk tidslinje."
+        },
+        {
+          "q": "Kan jag se exakt klockslag när någon började följa?",
+          "a": "Inte nödvändigtvis. Tidpunkten för observationen och den exakta händelsetiden kan skilja sig åt."
+        },
+        {
+          "q": "Vad är följartillväxt (follower growth rate)?",
+          "a": "Det är den procentuella förändringen i antal följare mellan två mättillfällen."
+        },
+        {
+          "q": "Kan följartillväxten vara negativ?",
+          "a": "Ja. Negativ tillväxt innebär att det registrerade antalet följare har minskat under perioden."
+        },
+        {
+          "q": "Kan följaranalys användas vid influencer-analys?",
+          "a": "Ja. Tillväxtmönster ger viktig kontext tillsammans med engagemangsgrad och innehållskvalitet."
+        },
+        {
+          "q": "Kan följartillväxt avslöja fejkföljare?",
+          "a": "Nej. Tillväxtsiffror ensamma kan inte bevisa om en publik består av äkta konton."
+        },
+        {
+          "q": "Kan jag analysera privata följarlistor?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag hämta följarhistorik från tiden innan spårningen startade?",
+          "a": "Endast om jämförbara historiska mätningar redan har sparats tidigare."
+        },
+        {
+          "q": "Behöver jag installera en app för följarspårningen?",
+          "a": "Nej. Verktyget är till 100 % webbläsarbaserat."
+        },
+        {
+          "q": "Kan jag jämföra följarantal mellan olika kampanjer?",
+          "a": "Ja, så länge konsekventa mätpunkter finns för respektive period."
+        },
+        {
+          "q": "Kan jag exportera Instagram-statistik till CSV?",
+          "a": "Ja, exempeldashboarden visar exakt hur det strukturerade CSV-rapportformatet fungerar."
+        },
+        {
+          "q": "Är exempelrapporterna för följare baserade på livedata?",
+          "a": "Nej. Inbyggda exempelrapporter använder tydligt märkta demoprofiler så att du kan testa dashboard och CSV-export."
+        }
+      ],
+      "finalCta": {
+        "heading": "Få full koll på din Instagram-publik",
+        "body": "Kombinera Instagram följare tracker med verktyget för att se vem som avföljer på Instagram och vår Instagram engagemangsgrad kalkylator för en komplett bild.",
+        "ctaText": "Utforska Instagram följaranalys",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-unfollowers-tracker",
+      "name": "Se vem som avföljer på Instagram",
+      "shortTitle": "Avföljare Tracker",
+      "badge": "Publikgranskning",
+      "heroTitle": "Se vem som avföljer på Instagram – Utan lösenord eller app",
+      "description": "Utforska följarbortfall, publikförändringar och kvarhållandetrender med DolphinRadars verktyg för att se vem som avföljer på Instagram. Upptäck hur historiska följarjämförelser avslöjar avföljare på Instagram utan lösenord.",
+      "metaTitle": "Se vem som avföljer på Instagram utan lösenord | DolphinRadar",
+      "metaDescription": "Se vem som avföljer på Instagram, följ tappade följare och analysera publikens lojalitet online med DolphinRadar – utan lösenord eller app.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Inget Instagram-lösenord",
+        "Rapporter online",
+        "Gratis åtkomst i webbläsaren"
+      ],
+      "highlights": [
+        "Jämför historiska följarögonblicksbilder utan att dela ditt Instagram-lösenord",
+        "Följ avföljare, nya följare, nettoförändringar och publikbortfall (churn)",
+        "Webbläsarbaserade rapporter – ingen app och inga riskfyllda automatiska avföljningar"
+      ],
+      "howToSteps": [
+        "Börja med en inledande baslinjebild av den offentliga följarlistan.",
+        "Jämför senare ögonblicksbilder för att se vilka konton som fallit bort mellan mätningarna.",
+        "Granska avföljningar tillsammans med tillväxt och engagemang för rätt kontext."
+      ],
+      "richSections": [
+        {
+          "heading": "Så kan du se vem som avföljt på Instagram utan app",
+          "items": [
+            {
+              "title": "Steg 1: Spara en startbild av följarlistan",
+              "body": "En enskild aktuell lista visar inte vem som lämnade tidigare – börja med att registrera en baslinje för den offentliga profilens följare."
+            },
+            {
+              "title": "Steg 2: Gör en uppföljande jämförelse",
+              "body": "Jämför en nyare ögonblicksbild mot baslinjen för att markera konton som inte längre finns med i listan."
+            },
+            {
+              "title": "Steg 3: Granska tappade följare bredvid nya tillskott",
+              "body": "Titta på registrerade avföljare tillsammans med nykomna följare och nettotillväxt för att bedöma den verkliga publiklojaliteten."
+            }
+          ]
+        },
+        {
+          "heading": "Följ tappade Instagram-följare över tid",
+          "items": [
+            {
+              "title": "Registrerat följarbortfall",
+              "body": "Identifiera konton som fanns i en tidigare ögonblicksbild men saknas i en senare jämförbar lista, i en ren och strukturerad logg."
+            },
+            {
+              "title": "Tillväxt kontra bortfall sida vid sida",
+              "body": "Ställ nya följare mot avföljare under samma period så att du ser hur stor del av tillväxten som äts upp av omsättning."
+            },
+            {
+              "title": "Nettotrend för kvarhållande",
+              "body": "Mät om din målgrupp stannar kvar efter ett ämnesbyte, ändrad publiceringstakt eller en betald kampanj."
+            },
+            {
+              "title": "Periodvis historik",
+              "body": "Följ förändringar vecka för vecka eller månad för månad i stället för gissningar och spridda manuella kontroller."
+            }
+          ]
+        },
+        {
+          "heading": "Hur fungerar ett verktyg för avföljare på Instagram?",
+          "items": [
+            {
+              "title": "Steg 1: Lås fast en baslinjelista",
+              "body": "Samla in en första jämförbar ögonblicksbild – eftersom en nuvarande följarlista ensam aldrig kan visa historiska avhopp."
+            },
+            {
+              "title": "Steg 2: Jämför senare ögonblicksbilder",
+              "body": "Matcha nyare observationer mot utgångsläget för att lyfta fram bortfall, samtidigt som du tar hänsyn till avaktiverade konton eller bytta användarnamn."
+            },
+            {
+              "title": "Steg 3: Tolka bortfallet med sammanhang",
+              "body": "Kombinera avföljarantalet med publiceringsrytm och engagemangsgrad för att skilja normal omsättning från innehållsproblem."
+            }
+          ]
+        },
+        {
+          "heading": "Så analyserar du publikbortfall (churn) på Instagram",
+          "paragraphs": [
+            "Publikbortfall (audience churn) beskriver hur stor andel av följarna som lämnar kontot under en viss rapportperiod.",
+            "Om ett konto till exempel börjar med 10 000 följare och tappar 200 under perioden blir den illustrativa bortfallsgraden 2 %, räknat på startantalet följare.",
+            "Om samma konto samtidigt får 300 nya följare är nettotillväxten 100 följare. Genom att se bortfall och nyanskaffning tillsammans får du en mycket klarare bild av utvecklingen."
+          ]
+        },
+        {
+          "heading": "Avföljare kontra konton som inte följer tillbaka",
+          "paragraphs": [
+            "Avföljare är konton som tidigare följde profilen men som inte längre finns med i en senare jämförbar följarlista.",
+            "Konton som inte följer tillbaka behöver däremot aldrig ha följt profilen från början.",
+            "Det är två helt olika nyckeltal som kräver olika jämförelser."
+          ]
+        },
+        {
+          "heading": "Analys av publiklojalitet för kreatörer och varumärken",
+          "paragraphs": [
+            "Ett följarbortfall visar i sig inte varför en enskild person valde att sluta följa."
+          ],
+          "items": [
+            {
+              "title": "Utvärdering av innehållsformat",
+              "body": "Se om publikförändringar sammanfaller med nya inläggsformat eller ändrade publiceringstider."
+            },
+            {
+              "title": "Kampanjuppföljning",
+              "body": "Jämför inflödet av nya följare med hur många som lämnar direkt efter kampanjer eller tävlingar."
+            },
+            {
+              "title": "Långsiktig kreatörsförvaltning",
+              "body": "Följ hur väl kontot behåller sin kärnpublik över kvartal och säsonger."
+            },
+            {
+              "title": "Byrårapportering",
+              "body": "Strukturera tillgängliga publikobservationer i tydliga underlag för behörig kundrapportering."
+            }
+          ]
+        },
+        {
+          "heading": "Varför kolla avföljare på Instagram utan lösenord?",
+          "items": [
+            {
+              "title": "Skydda kontot mot inloggningsvarningar",
+              "body": "Mobilappar för massavföljning utlöser ofta säkerhetskontroller eller tillfälliga spärrar på Instagram. DolphinRadar ber aldrig om lösenord eller cookies."
+            },
+            {
+              "title": "Skilj verkliga avföljare från icke-följare",
+              "body": "Undvik missvisande listor över konton som inte följer tillbaka och fokusera på faktisk förändring mellan ögonblicksbilder."
+            },
+            {
+              "title": "Enbart analys – ingen riskfylld automatisering",
+              "body": "Utformat enbart för rapportering och analys, helt utan automatiska avföljningar som bryter mot plattformens regler."
+            },
+            {
+              "title": "Kombinera bortfall med engagemang",
+              "body": "Granska avföljare ihop med engagemangsgrad och tillväxt så att du inte överreagerar på normala veckovisa svängningar."
+            }
+          ]
+        },
+        {
+          "heading": "Gratis exempelrapport för avföljare",
+          "paragraphs": [
+            "Den interaktiva exempelrapporten är gratis att utforska. Den visar hur nytillkomna följare, avföljningar och nettoförändringar presenteras.",
+            "Löpande detektering av avföljare bygger alltid på jämförbara historiska ögonblicksbilder insamlade över flera rapportperioder."
+          ]
+        },
+        {
+          "heading": "Noggrannhet och begränsningar vid avföljarspårning",
+          "paragraphs": [
+            "Ett verktyg för avföljare kan inte återskapa fullständig historik från en enda nuvarande ögonblicksbild.",
+            "Hur användbara jämförelserna blir beror på mätfrekvens och datans fullständighet.",
+            "Verktyget låser inte upp privata konton och utför inga automatiska avföljningar. Exempelrapporterna är illustrativa och inte livespårning."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är ett verktyg för att se vem som avföljer på Instagram?",
+          "a": "Det är ett analysverktyg som jämför historiska ögonblicksbilder av en följarlista för att identifiera möjliga avföljningar över tid."
+        },
+        {
+          "q": "Kan jag se vem som avföljde mig innan spårningen började?",
+          "a": "Bara om det redan finns jämförbara tidigare följardata sparade från den perioden."
+        },
+        {
+          "q": "Är verktyget för avföljare på Instagram gratis?",
+          "a": "Ja. Vår interaktiva exempelrapport och våra grundläggande webbläsarverktyg är gratis att utforska online."
+        },
+        {
+          "q": "Kan jag se avföljare på Instagram utan lösenord?",
+          "a": "Ja, DolphinRadar kräver inga inloggningsuppgifter till Instagram."
+        },
+        {
+          "q": "Kan jag se exakt klockslag när någon avföljde?",
+          "a": "Jämförelser av ögonblicksbilder visar i regel när förändringen upptäcktes snarare än exakt minut för själva händelsen."
+        },
+        {
+          "q": "Är avföljare samma sak som konton som inte följer tillbaka?",
+          "a": "Nej. Avföljare har tidigare följt kontot och sedan slutat, medan konton som inte följer tillbaka kanske aldrig har följt dig."
+        },
+        {
+          "q": "Skickar Instagram aviseringar om enskilda avföljningar?",
+          "a": "Nej, Instagram skickar i regel inga notiser när enskilda konton slutar följa."
+        },
+        {
+          "q": "Kan verktyget komma åt privata följarlistor?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan verktyget automatiskt avfölja Instagram-konton åt mig?",
+          "a": "Nej. Det är byggt uteslutande för analys och rapportering."
+        },
+        {
+          "q": "Kan raderade eller avaktiverade konton visas som avföljare?",
+          "a": "Ja. Ett konto som saknas i en senare lista kan ha avföljt, avaktiverats, raderats eller ändrat användarnamn."
+        },
+        {
+          "q": "Vad betyder publikbortfall (audience churn) på Instagram?",
+          "a": "Det beskriver hur många följare ett konto tappar under en vald rapportperiod."
+        },
+        {
+          "q": "Är tappade följare alltid ett dåligt tecken?",
+          "a": "Nej. Publikförändringar behöver alltid tolkas i sitt sammanhang, till exempel vid nischförtydligande."
+        },
+        {
+          "q": "Kan jag jämföra avföljningar med engagemangsgrad?",
+          "a": "Ja. Tillsammans ger de en mycket tydligare bild av innehållets genomslag."
+        },
+        {
+          "q": "Visar en avföljarrapport varför någon slutade följa?",
+          "a": "Nej. En förändring i en lista kan inte förklara en enskild persons motiv."
+        },
+        {
+          "q": "Är exempelrapporten för avföljare livedata?",
+          "a": "Nej. Inbyggda exempelrapporter använder tydligt märkta demoprofiler för att demonstrera rapportformatet."
+        }
+      ],
+      "finalCta": {
+        "heading": "Förstå avföljningar och följartillväxt tillsammans",
+        "body": "Utforska vår Instagram följare tracker för tillväxttrender och Instagram engagemangsgrad kalkylator för att mäta innehållets gensvar.",
+        "ctaText": "Utforska analys av avföljare",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-engagement-calculator",
+      "name": "Instagram engagemangsgrad kalkylator",
+      "shortTitle": "Engagemangskalkylator",
+      "badge": "Gratis kalkylator",
+      "heroTitle": "Gratis Instagram engagemangsgrad kalkylator online",
+      "description": "Beräkna engagement rate på Instagram direkt med antal följare, snittantal likes och snittantal kommentarer. Vår kostnadsfria Instagram engagemangsgrad kalkylator hjälper kreatörer, varumärken och marknadsteam att jämföra innehåll och utvärdera influencers.",
+      "metaTitle": "Instagram engagemangsgrad kalkylator – Gratis | DolphinRadar",
+      "metaDescription": "Beräkna engagement rate på Instagram direkt med följare, snitt-likes och kommentarer. Gratis Instagram engagemangsgrad kalkylator med tydlig formel och exempel.",
+      "mode": "calculator",
+      "trustBadges": [
+        "Gratis onlinekalkylator",
+        "Ingen inloggning",
+        "Resultat direkt",
+        "Öppen formel"
+      ],
+      "highlights": [
+        "Räkna ut engagemangsgrad direkt utan att koppla något Instagram-konto",
+        "Transparent följarbaserad formel med omedelbar procentberäkning",
+        "Jämför kreatörer och konkurrenter utifrån exakt samma beräkningsgrund"
+      ],
+      "howToSteps": [
+        "Ange antal Instagram-följare, genomsnittliga likes per inlägg och genomsnittliga kommentarer per inlägg.",
+        "Se din följarbaserade engagemangsgrad direkt tillsammans med riktvärdesnivå.",
+        "Jämför liknande konton genom att använda samma antal representativa inlägg."
+      ],
+      "richSections": [
+        {
+          "heading": "Hur beräknar man engagemangsgrad på Instagram?",
+          "items": [
+            {
+              "title": "Steg 1: Ange offentligt följarantal",
+              "body": "Fyll i kontots nuvarande totala antal följare som konsekvent nämnare när du jämför kreatörer i liknande storleksklass."
+            },
+            {
+              "title": "Steg 2: Fyll i snitt för likes och kommentarer",
+              "body": "Ange genomsnittligt antal synliga gilla-markeringar och kommentarer för ett representativt urval av senaste inlägg eller Reels – exkludera extrema avvikare vid behov."
+            },
+            {
+              "title": "Steg 3: Jämför riktvärden direkt",
+              "body": "Läs av den följarbaserade engagemangsgraden direkt och jämför flera kreatörer sida vid sida med exakt samma formel."
+            }
+          ]
+        },
+        {
+          "heading": "Formel för engagemangsgrad på Instagram",
+          "paragraphs": [
+            "Engagemangsgrad (%) = (Genomsnittliga likes + Genomsnittliga kommentarer) ÷ Följare × 100",
+            "Detta följarbaserade mått visar de genomsnittliga synliga interaktionerna i förhållande till kontots totala publikstorlek.",
+            "Formeln är särskilt praktisk när du vill jämföra offentliga kreatörsprofiler där privat räckvidds- och visningsdata inte är tillgänglig."
+          ]
+        },
+        {
+          "heading": "Räkneexempel för engagement rate på Instagram",
+          "paragraphs": [
+            "Anta att en Instagram-kreatör har 20 000 följare, i snitt 780 likes per inlägg och 60 kommentarer per inlägg.",
+            "Det totala genomsnittliga engagemanget är 840 interaktioner. Engagemangsgrad = 840 ÷ 20 000 × 100.",
+            "Den beräknade engagemangsgraden blir då 4,2 %."
+          ]
+        },
+        {
+          "heading": "Vad är en bra engagemangsgrad på Instagram?",
+          "paragraphs": [
+            "Vad som räknas som en bra engagemangsgrad på Instagram beror på publikstorlek, bransch, innehållsformat, mätperiod och vald beräkningsmetod.",
+            "En engagemangsgrad på 4 % kan vara stark i många sammanhang, men bör inte ses som en universell gräns. Jämför alltid konton med liknande följarantal och format enligt samma formel.",
+            "För tillförlitliga branschjämförelser bör du utgå från studier med tydligt angivna urvalsstorlekar, datum och mätmetoder."
+          ]
+        },
+        {
+          "heading": "Engagemangsmåtten på Instagram förklarade",
+          "items": [
+            {
+              "title": "Följarantal (nämnare)",
+              "body": "Total publikstorlek som normaliserar interaktionerna så att en kreatör med 15 000 följare och en med 150 000 följare kan jämföras rättvist i procent."
+            },
+            {
+              "title": "Genomsnittliga synliga likes",
+              "body": "Medelvärdet för synliga gilla-markeringar över ett konsekvent urval av nya inlägg – visar grundläggande visuell dragningskraft i flödet."
+            },
+            {
+              "title": "Genomsnittliga offentliga kommentarer",
+              "body": "Medelvärdet för kommentarer på samma inlägg – ofta en starkare signal på äkta förtroende och köpintresse än enbart likes."
+            },
+            {
+              "title": "Samlad engagemangsgrad (%)",
+              "body": "Snittantal likes plus kommentarer dividerat med följare gånger 100 – ger varumärken ett snabbt, repeterbart nyckeltal för influencerlistor."
+            }
+          ]
+        },
+        {
+          "heading": "Engagemangsgrad per följare kontra räckvidd och visningar",
+          "paragraphs": [
+            "Följarbaserad engagemangsgrad jämför interaktioner med totalt antal följare. Räckviddsbaserad engagemangsgrad jämför med antal nådda konton, medan visningsbaserad jämför med antalet visningar.",
+            "Formlerna mäter olika delar av prestationen och deras procentsatser ska därför inte blandas utan hänsyn till nämnaren.",
+            "DolphinRadars kalkylator använder den etablerade följarbaserade formeln."
+          ]
+        },
+        {
+          "heading": "Engagemangskalkylator för marknads- och influencerteam",
+          "items": [
+            {
+              "title": "Granskning av influencers före kontakt",
+              "body": "Sålla bort uppblåsta följarantal på några sekunder genom att se om kreatörens senaste inlägg faktiskt skapar proportionerliga likes och samtal."
+            },
+            {
+              "title": "Rimlighetsbedömning av samarbeten",
+              "body": "Jämför engagemangsgraden mellan utvalda kreatörer innan ni förhandlar arvode, så att kampanjbudgeten går till aktiva publiker."
+            },
+            {
+              "title": "Konkurrentjämförelse av innehåll",
+              "body": "Mät hur konkurrerande varumärken presterar på Reels kontra karuseller med exakt samma följarbaserade formel på offentliga inlägg."
+            },
+            {
+              "title": "Kundklara kampanjrapporter",
+              "body": "Lyft in transparenta och kontrollerbara engagemangstal i byråpresentationer utan krångliga kalkylarksformler."
+            }
+          ]
+        },
+        {
+          "heading": "Varför använda vår gratis Instagram engagemangsgrad kalkylator?",
+          "items": [
+            {
+              "title": "Konsekvent äpplen-med-äpplen-formel",
+              "body": "Slipp blanda räckvidds- och följarbaserade siffror mellan olika kreatörer – varje uträkning följer en och samma öppna formel."
+            },
+            {
+              "title": "Direkta resultat utan registrering",
+              "body": "Få liveuppdaterad uträkning medan du skriver, helt utan betalvägg, e-postkrav eller Instagram-inloggning."
+            },
+            {
+              "title": "Fungerar för inlägg, karuseller och Reels",
+              "body": "Lägg in snittvärden för Reels eller karuseller för att se vilket format som ger högst procentuell utväxling i din målgrupp."
+            },
+            {
+              "title": "Byggd för ärliga jämförelser",
+              "body": "Redovisar tydligt måttets gränser – påstår aldrig att följarbaserad engagemangsgrad ersätter privata Insights eller bevisar följaräkthet."
+            }
+          ]
+        },
+        {
+          "heading": "Så får du mer träffsäkra engagemangsberäkningar",
+          "items": [
+            {
+              "title": "Använd ett konsekvent inläggsurval",
+              "body": "Räkna snittet på lika många nya inlägg (till exempel de senaste 10–12 opinnade inläggen) för varje konto du jämför."
+            },
+            {
+              "title": "Exkludera dolda gilla-antal",
+              "body": "Skriv aldrig noll för inlägg där kreatören dolt antalet likes – hoppa över de inläggen eller notera dem separat så att snittet inte snedvrids."
+            },
+            {
+              "title": "Separera virala extremvärden",
+              "body": "En enstaka viral Reel kan fördubbla snittet; kontrollera gärna medianen bredvid medelvärdet innan ni tecknar avtal."
+            },
+            {
+              "title": "Jämför inom samma format",
+              "body": "Jämför Reels med Reels och stillbildskaruseller med karuseller, och håll alltid följarbaserad och räckviddsbaserad engagemangsgrad åtskilda."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är en Instagram engagemangsgrad kalkylator?",
+          "a": "Det är ett verktyg som beräknar hur stor procentandel interaktioner ett konto får i förhållande till ett valt publikmått."
+        },
+        {
+          "q": "Hur beräknar man engagemangsgrad på Instagram?",
+          "a": "Lägg ihop genomsnittliga likes och genomsnittliga kommentarer, dividera med antalet följare och multiplicera med 100."
+        },
+        {
+          "q": "Är denna Instagram engagemangsgrad kalkylator gratis?",
+          "a": "Ja, kalkylatorn är helt gratis att använda online i webbläsaren."
+        },
+        {
+          "q": "Vad är en Instagram ER-kalkylator?",
+          "a": "ER står för Engagement Rate (engagemangsgrad). En ER-kalkylator räknar ut detta nyckeltal automatiskt."
+        },
+        {
+          "q": "Behöver jag logga in på Instagram?",
+          "a": "Nej. Kalkylatorn bygger på de siffror du själv matar in."
+        },
+        {
+          "q": "Är 5 % engagemangsgrad bra?",
+          "a": "Det är ofta starkt i många nischer, men en rättvis bedömning beror alltid på följarantal och bransch."
+        },
+        {
+          "q": "Kan jag beräkna engagemangsgrad för Instagram Reels?",
+          "a": "Ja. Mata in snittet för likes och kommentarer på dina Reels i samma följarbaserade formel."
+        },
+        {
+          "q": "Ingår sparningar och delningar i beräkningen?",
+          "a": "Nej. Den här kalkylatorn baseras på offentligt synliga likes och kommentarer."
+        },
+        {
+          "q": "Kan engagemangsgrad avslöja fejkföljare?",
+          "a": "Nej. Engagemangsgrad ensam kan inte bekräfta om följarna är äkta."
+        },
+        {
+          "q": "Kan engagemangsgraden överstiga 100 %?",
+          "a": "Ja. Genomsnittliga interaktioner kan bli fler än antalet följare, särskilt när inlägg når många icke-följare."
+        },
+        {
+          "q": "Är engagemangsgrad samma sak som räckvidd?",
+          "a": "Nej. Räckvidd mäter hur många unika konton som exponeras för ett inlägg."
+        },
+        {
+          "q": "Kan jag använda kalkylatorn för konkurrentanalys?",
+          "a": "Ja, så länge du har jämförbara offentliga siffror för respektive konto."
+        },
+        {
+          "q": "Hur många Instagram-inlägg bör jag räkna med?",
+          "a": "Välj ett konsekvent och representativt antal nya inlägg, till exempel 10–12 stycken."
+        },
+        {
+          "q": "Vad händer om följarantalet är noll?",
+          "a": "Då är följarbaserad engagemangsgrad odefinierad eftersom man inte kan dividera med noll."
+        },
+        {
+          "q": "Kan man förutsäga försäljning utifrån engagemangsgrad?",
+          "a": "Nej. Engagemang är bara en av flera faktorer bakom kommersiella resultat."
+        }
+      ],
+      "finalCta": {
+        "heading": "Beräkna engagemangsgrad före din nästa Instagram-kampanj",
+        "body": "Använd DolphinRadars kostnadsfria Instagram engagemangsgrad kalkylator för att jämföra kreatörer, utvärdera innehåll och bygga mer träffsäkra rapporter.",
+        "ctaText": "Beräkna engagemangsgrad nu",
+        "href": "#calc-followers"
+      }
+    },
+    {
+      "slug": "instagram-hashtag-generator",
+      "name": "Gratis Instagram hashtag generator",
+      "shortTitle": "Hashtag Generator",
+      "badge": "Tillväxtverktyg",
+      "heroTitle": "Gratis Instagram hashtag generator för Reels och inlägg",
+      "description": "Hitta relevanta hashtaggar för Reels och inlägg, karuseller eller företagskampanjer. Använd vår gratis Instagram hashtag generator för att få ämnesbaserade förslag, pricksäkra nischtaggar och tydligare bildtexter.",
+      "metaTitle": "Gratis Instagram hashtag generator för Reels | DolphinRadar",
+      "metaDescription": "Skapa relevanta hashtaggar för Reels och inlägg efter sökord, nisch eller ämne. Gratis Instagram hashtag generator i webbläsaren för kreatörer och företag.",
+      "mode": "hashtags",
+      "trustBadges": [
+        "Gratis onlineverktyg",
+        "Ämnesbaserade förslag",
+        "Kopiera med ett klick"
+      ],
+      "highlights": [
+        "Skapa ämnesbaserade hashtaggar efter sökord, nisch eller innehållsformat",
+        "Kopiera med ett klick för Reels, bildinlägg, karuseller och kampanjer",
+        "100 % i webbläsaren utan Instagram-inloggning eller konto"
+      ],
+      "howToSteps": [
+        "Beskriv ditt innehåll med ett sökord, en produktkategori eller ett tydligt ämne.",
+        "Granska förslagen och välj hashtaggar som matchar din målgrupp.",
+        "Anpassa urvalet och kopiera taggarna direkt till din Instagram-bildtext."
+      ],
+      "richSections": [
+        {
+          "heading": "Skapa Instagram-hashtaggar utifrån sökord",
+          "paragraphs": [
+            "Börja med ett sökord som träffsäkert beskriver ditt inlägg. DolphinRadars Instagram hashtag generator organiserar relaterade förslag i tydliga ämnesgrupper.",
+            "Utforska både bredare kategorier, specifika nischtaggar och relevanta community-uttryck innan du klistrar in hashtaggarna i bildtexten."
+          ]
+        },
+        {
+          "heading": "Instagram hashtag generator för Reels och inlägg",
+          "items": [
+            {
+              "title": "Hashtaggar för Reels",
+              "body": "Hitta hashtaggidéer för korta videor, lärorika Reels, kreativa guider och produktdemonstrationer."
+            },
+            {
+              "title": "Fotoinlägg på Instagram",
+              "body": "Utforska hashtaggar som tydligt beskriver foto, livsstil, mode, inredning eller produktbilder."
+            },
+            {
+              "title": "Karusellinlägg",
+              "body": "Få ämnesanpassade förslag för utbildande karuseller, checklistor, samlingar och steg-för-steg-guider."
+            },
+            {
+              "title": "Varumärkeskampanjer",
+              "body": "Ta fram träffsäkra hashtaggar för produktlanseringar, säsongsutskick och marknadskampanjer."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram-hashtaggar för småföretag",
+          "paragraphs": [
+            "Småföretag kan använda ämnesspecifika hashtaggar för att beskriva produkter, tjänster, branscher och lokala sammanhang. Nedanstående exempel är illustrativa idéer och inte verifierad trenddata."
+          ],
+          "items": [
+            {
+              "title": "Kaféer & kafferosterier",
+              "body": "#specialkaffe #kafferosteri #kaffebryggning #lokaltkaffe"
+            },
+            {
+              "title": "Träning & hälsa",
+              "body": "#styrketräning #träningsstudio #personligträning #rörlighetsträning"
+            },
+            {
+              "title": "Modevarumärken",
+              "body": "#minimalistisktmode #vardagsstil #modedesign #outfitinspiration"
+            },
+            {
+              "title": "Skönhet & hudvård",
+              "body": "#hudvårdsrutin #skönhetstips #sminkinspiration #skönhetscommunity"
+            }
+          ]
+        },
+        {
+          "heading": "Så använder du vår gratis Instagram hashtag generator",
+          "items": [
+            {
+              "title": "Steg 1: Ange ditt kärnämne",
+              "body": "Skriv en konkret produkt, nisch eller ett tema (som specialkaffe eller minimalistiskt mode) i stället för ett alltför vagt ord."
+            },
+            {
+              "title": "Steg 2: Gå igenom grupperade förslag",
+              "body": "Skanna den genererade mixen av breda, nischade och community-inriktade hashtaggar för att hitta uttryck som din målgrupp faktiskt söker på."
+            },
+            {
+              "title": "Steg 3: Korta ner till 5–12 relevanta taggar",
+              "body": "Ta bort sådant som inte passar bilden så att bildtexten hänger ihop tydligt med innehållet och Instagrams ämnesklassificering."
+            },
+            {
+              "title": "Steg 4: Kopiera & klistra in snyggt",
+              "body": "Använd kopieringsknappen med ett klick för att flytta ditt utvalda set direkt in i din Reel, karusell eller bildtext."
+            }
+          ]
+        },
+        {
+          "heading": "Så hittar du relevanta hashtaggar för Instagram",
+          "items": [
+            {
+              "title": "Steg 1: Beskriv det som faktiskt syns",
+              "body": "Utgå från motivet och budskapet i bilden eller din Reel – specifika ämnen fungerar bättre än generiska samlingsord."
+            },
+            {
+              "title": "Steg 2: Blanda nisch- och communitytaggar",
+              "body": "Kombinera 2–3 bredare kategoritaggar med 5–8 fokuserade nisch-, bransch- eller ortsspecifika hashtaggar."
+            },
+            {
+              "title": "Steg 3: Rensa bort orelevanta trendtaggar",
+              "body": "Stryk virala taggar som saknar koppling till inlägget så att Instagram visar ditt innehåll för rätt typ av publik."
+            }
+          ]
+        },
+        {
+          "heading": "Breda hashtaggar kontra nischtaggar och communitytaggar",
+          "paragraphs": [
+            "Breda hashtaggar beskriver stora kategorier som resor, träning eller mode. Nischtaggar beskriver mer specifika intressen som specialkaffe, skandinavisk inredning eller arkitekturfoto.",
+            "Communitytaggar samlar gemensamma intressen eller yrkesgrupper. Välj en balanserad kombination utifrån vad inlägget faktiskt handlar om."
+          ]
+        },
+        {
+          "heading": "Vem har nytta av vår Instagram hashtag generator?",
+          "items": [
+            {
+              "title": "Kreatörer & Reels-skapare",
+              "body": "Spara tid vid daglig publicering genom att ta fram fräscha, ämnesanpassade hashtaggset för guider, vloggar och korta Reels."
+            },
+            {
+              "title": "Småföretagare",
+              "body": "Bygg prydliga produkt-, tjänste- och lokaltaggar för kaféer, studior, butiker och lokala varumärken."
+            },
+            {
+              "title": "Social media managers",
+              "body": "Håll kampanjvokabulären konsekvent i månadens innehållskalender utan att klistra in samma uttjatade taggblock på varje inlägg."
+            },
+            {
+              "title": "Marknadsföringsbyråer",
+              "body": "Ta fram nischade hashtaggrupper för lanseringar och flera kundkonton direkt i webbläsaren."
+            }
+          ]
+        },
+        {
+          "heading": "Varför välja DolphinRadars gratis hashtag generator?",
+          "items": [
+            {
+              "title": "Slipp upprepade kopiera-klistra-vanor",
+              "body": "Att återanvända exakt samma 30 generiska taggar försämrar tydligheten. Skapa fräscha, inläggsanpassade kombinationer på några sekunder."
+            },
+            {
+              "title": "Balanserad mix av bredd och nisch",
+              "body": "Kombinerar sökbara kategoriord med riktade nisch- och communitytaggar så att inlägget når läsare som verkligen är intresserade."
+            },
+            {
+              "title": "Inga spammiga follow-for-follow-taggar",
+              "body": "Undviker lågkvalitativa utbytestaggar som mest lockar botar i stället för riktiga kunder och engagerade följare."
+            },
+            {
+              "title": "Snabbt i webbläsaren utan inloggning",
+              "body": "Generera och kopiera färdiga taggset med ett klick på dator eller mobil utan att logga in på Instagram."
+            }
+          ]
+        },
+        {
+          "heading": "Garanterar Instagram-hashtaggar större räckvidd?",
+          "paragraphs": [
+            "Nej. Hashtaggar garanterar varken fler visningar, högre engagemang, fler följare eller mer försäljning. Innehållets relevans, originalitet, målgruppens intresse, bildtextens kvalitet och Instagrams rekommendationssystem påverkar alla resultatet.",
+            "Följ Instagrams aktuella publiceringsgränser och prioritera ett fokuserat urval av relevanta taggar. Förslagen är ämnesidéer och inte verifierade livesiffror för sökvolym eller trendstatus."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är en Instagram hashtag generator?",
+          "a": "Det är ett verktyg som föreslår relevanta hashtaggar utifrån ett ämne, en nisch eller ett sökord."
+        },
+        {
+          "q": "Är DolphinRadars Instagram hashtag generator gratis?",
+          "a": "Ja, verktyget är helt gratis att använda online i webbläsaren."
+        },
+        {
+          "q": "Kan jag använda hashtag-generatorn utan att registrera mig?",
+          "a": "Ja, verktyget kräver ingen inloggning eller koppling till något Instagram-konto."
+        },
+        {
+          "q": "Kan jag skapa hashtaggar för Instagram Reels?",
+          "a": "Ja. Skriv in ett ämne eller sökord som beskriver din Reel."
+        },
+        {
+          "q": "Kan småföretag använda verktyget?",
+          "a": "Ja. Ange en produktkategori, bransch eller tjänst för anpassade förslag."
+        },
+        {
+          "q": "Är alla föreslagna hashtaggar trendande just nu?",
+          "a": "Nej. Ämnesbaserade förslag är inte samma sak som verifierad realtidsdata om trender."
+        },
+        {
+          "q": "Ger hashtaggar garanterat fler följare?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag kopiera alla genererade hashtaggar på en gång?",
+          "a": "Ja, det finns en kopieringsknapp med ett klick direkt i gränssnittet."
+        },
+        {
+          "q": "Är nischhashtaggar bättre än breda hashtaggar?",
+          "a": "Ingen av dem är alltid bäst – det viktigaste är hur väl taggen matchar innehållet."
+        },
+        {
+          "q": "Bör jag använda exakt samma hashtaggar på varje inlägg?",
+          "a": "Nej, anpassa helst hashtaggarna efter varje enskilt inläggs motiv och tema."
+        },
+        {
+          "q": "Kan jag ta fram hashtaggar för en produktlansering?",
+          "a": "Ja. Skriv in produktkategorin eller kampanjtemat i sökfältet."
+        },
+        {
+          "q": "Publicerar verktyget automatiskt inlägg på Instagram?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag använda platsbaserade hashtaggar?",
+          "a": "Ja, när platsen stämmer med ditt företag, evenemang eller motiv."
+        },
+        {
+          "q": "Ersätter hashtaggar Instagram SEO?",
+          "a": "Nej. Tydliga bildtexter, kontots profilering och innehållskvalitet spelar också stor roll."
+        },
+        {
+          "q": "Behöver jag ladda ner en app för att skapa hashtaggar?",
+          "a": "Nej. Verktyget fungerar direkt i webbläsaren."
+        }
+      ],
+      "finalCta": {
+        "heading": "Skapa mer relevant Instagram-innehåll",
+        "body": "Generera hashtaggar för Reels och inlägg och använd sedan vår Instagram engagemangsgrad kalkylator för att mäta utfallet.",
+        "ctaText": "Skapa gratis Instagram-hashtaggar",
+        "href": "#top"
+      }
+    },
+    {
+      "slug": "instagram-shadowban-checker",
+      "name": "Instagram shadowban test",
+      "shortTitle": "Shadowban Test",
+      "badge": "Diagnostik",
+      "heroTitle": "Instagram shadowban test – Kontrollera räckvidd och synlighet",
+      "description": "Upplever du ett plötsligt tapp i räckvidd på Instagram, färre Reels-visningar eller sämre synlighet? Använd vårt kostnadsfria Instagram shadowban test för att kontrollera räckvidd på Instagram, granska hashtaggar och få praktiska felsökningssteg.",
+      "metaTitle": "Gratis Instagram shadowban test & räckvidd | DolphinRadar",
+      "metaDescription": "Oroar du dig för minskad räckvidd på Instagram? Gör ett gratis Instagram shadowban test för att granska hashtaggar, synlighet och felsökning med DolphinRadar.",
+      "mode": "shadowban",
+      "trustBadges": [
+        "Gratis onlinegranskning",
+        "Inget Instagram-lösenord",
+        "Felsökning av räckvidd"
+      ],
+      "highlights": [
+        "Granska hashtaggarnas relevans och upprepade taggmönster",
+        "Praktisk felsökningschecklista kombinerad med officiell Kontostatus i Instagram",
+        "Webbläsarbaserad räckviddskontroll utan att ange Instagram-lösenord"
+      ],
+      "howToSteps": [
+        "Ange aktuellt offentligt användarnamn och hashtaggar från dina senaste inlägg.",
+        "Kör granskningen för att upptäcka möjliga risksignaler och konkreta åtgärder.",
+        "Bekräfta kontospecifika begränsningar via Instagrams officiella Kontostatus och Statistik (Insights)."
+      ],
+      "richSections": [
+        {
+          "heading": "Så gör du ett Instagram shadowban test steg för steg",
+          "items": [
+            {
+              "title": "Steg 1: Öppna officiell Kontostatus i Instagram",
+              "body": "Gå först till Inställningar → Kontostatus i Instagram-appen för att se eventuella bekräftade borttagningar eller begränsningar för rekommendationer."
+            },
+            {
+              "title": "Steg 2: Kör en offentlig hashtagg- och signalkontroll",
+              "body": "Testa dina senaste hashtaggar i DolphinRadar för att hitta taggar med spammönster eller upprepade taggvanor."
+            },
+            {
+              "title": "Steg 3: Jämför flera nya inlägg",
+              "body": "Granska räckvidden bland icke-följare på 5–10 liknande inlägg eller Reels för att skilja normala svängningar från ett verkligt räckviddstapp."
+            }
+          ]
+        },
+        {
+          "heading": "Vad är en Instagram shadowban?",
+          "paragraphs": [
+            "Shadowban är ett informellt uttryck som används när ett konto upplever kraftigt minskad synlighet eller begränsad spridning av sina inlägg.",
+            "Räckvidden på Instagram kan förändras på grund av behörighet för rekommendationer, plattformens riktlinjer, målgruppens intresse och helt normala svängningar i engagemang.",
+            "Minskad räckvidd innebär därför inte automatiskt att kontot har drabbats av en shadowban."
+          ]
+        },
+        {
+          "heading": "Tecken på minskad synlighet på Instagram",
+          "paragraphs": [
+            "Möjliga varningssignaler är lägre räckvidd bland icke-följare på jämförbara inlägg, färre visningar på liknande Reels, mindre trafik från Utforska, sjunkande engagemang över flera publiceringar samt meddelanden i Kontostatus om rekommendationsbehörighet.",
+            "Dessa signaler motiverar vidare felsökning men ska inte betraktas som ett slutgiltigt bevis på begränsningar."
+          ]
+        },
+        {
+          "heading": "Varför sjönk min räckvidd på Instagram plötsligt?",
+          "items": [
+            {
+              "title": "Begränsning i rekommendationsbehörighet",
+              "body": "En enskild gränsfall-Reel, återpublicerad video med vattenstämpel eller flaggad bildtext kan tillfälligt ta bort kontot från rekommendationer till icke-följare."
+            },
+            {
+              "title": "Spammiga eller upprepade hashtaggar",
+              "body": "Att klistra in orelevanta trendtaggar eller utbytestaggar (som #follow4follow) förvirrar ämnesindexeringen och kan försämra spridningen."
+            },
+            {
+              "title": "Förändrad tittartid och kvarhållande",
+              "body": "Om tittartid, sparningar eller delningar faller på nyare inlägg jämfört med tidigare format drar Instagram naturligt ner spridningen bortom dina följare."
+            },
+            {
+              "title": "Normala format- och säsongssvängningar",
+              "body": "Att byta från Reels till stillbilder eller publicera under lugnare perioder ger ofta tillfälliga dippar som inte har med straff från plattformen att göra."
+            }
+          ]
+        },
+        {
+          "heading": "Så kontrollerar du Kontostatus på Instagram",
+          "items": [
+            {
+              "title": "Steg 1: Gå till kontoinställningarna",
+              "body": "Öppna den officiella Instagram-appen, tryck på profilmenyn och skrolla ner till Kontostatus under Hjälp och support."
+            },
+            {
+              "title": "Steg 2: Granska rekommendationsbehörighet",
+              "body": "Kontrollera de gröna bockarna eller varningarna under Borttaget innehåll, Det som inte kan rekommenderas och Funktioner du inte kan använda."
+            },
+            {
+              "title": "Steg 3: Följ Instagrams granskningssteg",
+              "body": "Redigera eller ta bort flaggade inlägg vid behov, begär en omprövning för berättigade beslut och använd DolphinRadars checklista för att undvika upprepning."
+            }
+          ]
+        },
+        {
+          "heading": "Vad hjälper vår räckviddsgranskning dig att kontrollera?",
+          "items": [
+            {
+              "title": "Riskfyllda och spammiga hashtaggar",
+              "body": "Skanna hashtaggarna i dina senaste inlägg efter kända utbytesfraser, överlastning (>15–20 taggar) och upprepade block som skadar upptäckbarheten."
+            },
+            {
+              "title": "Checklista för officiell Kontostatus",
+              "body": "Gå metodiskt igenom exakt de skärmar i Instagrams inställningar där faktiska rekommendationsbegränsningar och borttagningar meddelas."
+            },
+            {
+              "title": "Tydlighet i bildtext och ämne",
+              "body": "Kontrollera att dina bildtexter och taggar stämmer med din faktiska visuella nisch så att Instagrams rankningssystem vet vilken publik som ska testas."
+            },
+            {
+              "title": "Kontext över flera inlägg",
+              "body": "Jämför räckvidden över 5–10 liknande inlägg eller Reels i stället för att dra förhastade slutsatser av ett enstaka långsammare inlägg."
+            }
+          ]
+        },
+        {
+          "heading": "Så använder du DolphinRadars Instagram shadowban test",
+          "items": [
+            {
+              "title": "Steg 1: Ange användarnamn och senaste hashtaggar",
+              "body": "Klistra in ditt offentliga användarnamn och det exakta hashtaggblocket från ett inlägg eller en Reel som fått lägre räckvidd än vanligt."
+            },
+            {
+              "title": "Steg 2: Kör risk- och hygienskanningen",
+              "body": "Se direkt om några spammönster, för många hashtaggar eller vanliga räckviddshinder flaggas."
+            },
+            {
+              "title": "Steg 3: Dubbelkolla i Kontostatus",
+              "body": "Verifiera officiell rekommendationsbehörighet i Instagrams Inställningar → Kontostatus och tillämpa åtgärdslistan."
+            }
+          ]
+        },
+        {
+          "heading": "Återhämtning av räckvidd på Instagram: Praktiska nästa steg",
+          "paragraphs": [
+            "Granska officiella kontomeddelanden, se över Instagrams aktuella riktlinjer för innehåll och rekommendationer, ta bort orelevanta eller vilseledande hashtaggar, prioritera originellt och engagerande material, jämför liknande inlägg över flera perioder och använd Instagrams egen omprövningsfunktion vid behov.",
+            "Inget tredjepartsverktyg kan garantera återställd räckvidd eller ökad spridning."
+          ]
+        },
+        {
+          "heading": "Vem har nytta av att kontrollera räckvidd på Instagram?",
+          "items": [
+            {
+              "title": "Innehållskreatörer",
+              "body": "Gör en snabb kontogenomgång för att felsöka plötsliga förändringar i synlighet och räckvidd."
+            },
+            {
+              "title": "Reels-skapare",
+              "body": "Felsök Reels-prestanda och tagghygien när videovisningarna plötsligt sjunker."
+            },
+            {
+              "title": "Social media managers",
+              "body": "Granska hashtaggvanor och publiceringsrutiner över flera företags- och varumärkeskonton."
+            },
+            {
+              "title": "Marknadsteam",
+              "body": "Hitta möjliga orsaker till minskad synlighet innan ni gör om hela kampanjstrategin."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är ett Instagram shadowban test?",
+          "a": "Det är ett kompletterande diagnosverktyg som hjälper dig att undersöka möjliga synlighets-, hashtagg- och räckviddsproblem."
+        },
+        {
+          "q": "Kan verktyget bekräfta säkert att Instagram shadowbannat mig?",
+          "a": "Nej. Offentlig data via tredjepartsverktyg kan aldrig säkert fastställa Instagrams interna modereringsbeslut."
+        },
+        {
+          "q": "Är DolphinRadars Instagram shadowban test gratis?",
+          "a": "Ja, onlinegranskningen av räckvidd och hashtaggar är helt kostnadsfri."
+        },
+        {
+          "q": "Var ser jag officiella begränsningar på mitt Instagram-konto?",
+          "a": "Direkt i Instagram-appen under Inställningar → Kontostatus."
+        },
+        {
+          "q": "Varför får mina Instagram Reels färre visningar?",
+          "a": "Vanliga orsaker är innehållets tittartid, målgruppens intresse, ändrad rekommendationsbehörighet samt normala svängningar."
+        },
+        {
+          "q": "Betyder lågt engagemang alltid att kontot är begränsat?",
+          "a": "Nej."
+        },
+        {
+          "q": "Beror alla räckviddsproblem på hashtaggar?",
+          "a": "Nej. Räckvidd påverkas av många olika faktorer, bland annat innehållsformat och kvarhållande."
+        },
+        {
+          "q": "Kan ett shadowban test återställa min räckvidd?",
+          "a": "Nej, verktyget hjälper dig felsöka men ändrar inte kontots status hos Instagram."
+        },
+        {
+          "q": "Hur länge varar en Instagram shadowban?",
+          "a": "Det finns ingen fast eller generell tidsgräns för synlighetsproblem på Instagram."
+        },
+        {
+          "q": "Behöver jag ange mitt Instagram-lösenord?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag se en annan persons privata kontostatus eller varningar?",
+          "a": "Nej."
+        },
+        {
+          "q": "Hittar testet alla begränsade hashtaggar på Instagram?",
+          "a": "Inget tredjepartsverktyg kan garantera en helt komplett eller realtidsuppdaterad lista över plattformens interna begränsningar."
+        },
+        {
+          "q": "Är rekommendationsbehörighet samma sak som engagemangsgrad?",
+          "a": "Nej. Rekommendationsbehörighet handlar om möjlig spridning till icke-följare, medan engagemangsgrad mäter interaktioner."
+        },
+        {
+          "q": "Ersätter verktyget Instagrams egen Kontostatus?",
+          "a": "Nej. Det fungerar som kompletterande vägledning och hashtaggkontroll."
+        },
+        {
+          "q": "Garanteras återställd räckvidd efter felsökningen?",
+          "a": "Nej."
+        }
+      ],
+      "finalCta": {
+        "heading": "Få bättre koll på räckvidd och innehållsresultat",
+        "body": "Använd vår Instagram hashtag generator för fräscha ämnesförslag och Instagram engagemangsgrad kalkylator för att mäta synliga interaktioner.",
+        "ctaText": "Gör Instagram räckviddsgranskning",
+        "href": "#sb-handle"
+      }
+    },
+    {
+      "slug": "instagram-likes-viewer",
+      "name": "Visa gilla-markeringar på Instagram",
+      "shortTitle": "Likes Viewer",
+      "badge": "Aktivitetsvisare",
+      "heroTitle": "Visa gilla-markeringar på Instagram – Offentliga likes & interaktioner",
+      "description": "Förstå offentliga likes och interaktioner med vårt webbverktyg för att visa gilla-markeringar på Instagram. Se hur synliga gilla-antal, snittinteraktioner och inläggsengagemang kan samlas i tydliga analysrapporter utan inloggning.",
+      "metaTitle": "Visa gilla-markeringar på Instagram online | DolphinRadar",
+      "metaDescription": "Visa gilla-markeringar på Instagram, granska offentliga likes och interaktioner samt genomsnitt per inlägg direkt i webbläsaren. Ingen inloggning krävs.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Offentliga likes",
+        "Direkt i webbläsaren",
+        "Inget Instagram-lösenord",
+        "Gratis online"
+      ],
+      "highlights": [
+        "Sammanställ synliga gilla-antal och genomsnittliga likes per inlägg",
+        "Jämför engagemang mellan format utan att logga in på Instagram",
+        "Tydliga gränser kring dolda gilla-antal och privat gilla-historik"
+      ],
+      "howToSteps": [
+        "Välj ett konsekvent urval av offentliga inlägg eller en demoprofil.",
+        "Notera synliga gilla-antal utan att räkna dolda siffror som noll.",
+        "Jämför genomsnittliga likes tillsammans med kommentarer och engagemangsgrad."
+      ],
+      "richSections": [
+        {
+          "heading": "Så kan du visa gilla-markeringar på Instagram online",
+          "items": [
+            {
+              "title": "Steg 1: Ange ett offentligt användarnamn",
+              "body": "Skriv in ett offentligt Instagram-användarnamn eller en profillänk i DolphinRadar – ingen egen Instagram-inloggning begärs."
+            },
+            {
+              "title": "Steg 2: Öppna översikten för likes & engagemang",
+              "body": "Granska synliga gilla-antal per inlägg och snittvärden över senaste offentliga inlägg i en prydlig tabell i webbläsaren."
+            },
+            {
+              "title": "Steg 3: Koppla ihop likes med kommentarer & ER",
+              "body": "Titta på gilla-markeringar tillsammans med offentliga kommentarer och engagemangsgrad för att bedöma publikens verkliga gensvar."
+            }
+          ]
+        },
+        {
+          "heading": "Vad kan du utforska med analys av offentliga Instagram-likes?",
+          "items": [
+            {
+              "title": "Synliga gilla-antal på inläggsnivå",
+              "body": "Granska synliga likes över ett kontos senaste offentliga inlägg i en samlad vy utan att klicka fram och tillbaka mellan enskilda rutor."
+            },
+            {
+              "title": "Riktvärden för genomsnittliga likes",
+              "body": "Räkna fram ett stabilt medelvärde över en jämn grupp inlägg så att en enstaka viral succé inte förvränger bilden av normal räckvidd."
+            },
+            {
+              "title": "Likes tillsammans med kommentarskontext",
+              "body": "Ställ synliga gilla-markeringar mot kommentarsaktivitet för att se om följarna bara dubbelklickar förbi eller faktiskt deltar i samtal."
+            },
+            {
+              "title": "Prestation per format och tema",
+              "body": "Se vilka ämnen, bildkaruseller eller Reels som återkommande får starkast synliga reaktioner för innehålls- och konkurrentanalys."
+            }
+          ]
+        },
+        {
+          "heading": "Kan man se någons fullständiga gilla-historik på Instagram?",
+          "paragraphs": [
+            "En fullständig personlig gilla-historik är i regel inte tillgänglig via offentliga Instagram-profiler. Synliga interaktioner på enskilda inlägg utgör bara en del av ett kontos aktivitet.",
+            "Ett verktyg för att visa gilla-markeringar på Instagram kan inte garantera insyn i varje inlägg en person gillat eller visa privata interaktionsloggar."
+          ]
+        },
+        {
+          "heading": "Så analyserar du likes på Instagram-inlägg",
+          "items": [
+            {
+              "title": "Steg 1: Välj ett representativt urval",
+              "body": "Utgå från en konsekvent grupp nya offentliga inlägg (t.ex. de senaste 5–12 inläggen) i stället för att döma ett konto efter en enstaka fullträff."
+            },
+            {
+              "title": "Steg 2: Uteslut dolda gilla-antal",
+              "body": "Räkna bara inlägg med synliga gilla-antal och behandla aldrig dolda siffror som noll, så att medelvärdet blir korrekt."
+            },
+            {
+              "title": "Steg 3: Jämför med kommentarer och ER",
+              "body": "Dividera totalt antal synliga likes med antal giltiga inlägg, och sätt sedan snittet i relation till kommentarer och följarbaserad engagemangsgrad."
+            }
+          ]
+        },
+        {
+          "heading": "Räkneexempel för analys av Instagram-likes",
+          "paragraphs": [
+            "Anta att fem utvalda inlägg har 120, 180, 150, 210 respektive 240 synliga likes. Totalt antal synliga likes blir 900.",
+            "Genomsnittet per inlägg är då 900 ÷ 5 = 180 likes. Det ger en mycket stabilare utgångspunkt än att bedöma ett enda inlägg isolerat."
+          ]
+        },
+        {
+          "heading": "Analys av gilla-markeringar för marknadsföring och kreatörer",
+          "items": [
+            {
+              "title": "Engagemangsanalys för kreatörer",
+              "body": "Granska genomsnittliga offentliga interaktioner som en pusselbit i utvärderingen av innehållsprestanda."
+            },
+            {
+              "title": "Innehållsanalys för varumärken",
+              "body": "Ta reda på vilka offentliga inläggsteman som skapar starkast synligt gensvar i branschen."
+            },
+            {
+              "title": "Utvärdering av influencerkampanjer",
+              "body": "Jämför konsekventa interaktionssiffror när du sållar bland tänkbara kreatörssamarbeten."
+            },
+            {
+              "title": "Innehållsstrategi",
+              "body": "Studera skillnader i synligt gensvar mellan fotoinlägg, karuseller och Reels."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram-likes kontra engagemangsgrad",
+          "paragraphs": [
+            "Antal likes mäter en enskild typ av interaktion, medan engagemangsgrad ställer genomsnittliga interaktioner i relation till ett publikmått som följarantal eller räckvidd.",
+            "Ett inlägg med fler likes har alltså inte automatiskt högre engagemangsgrad. Använd vår Instagram engagemangsgrad kalkylator för att räkna ut jämförbara procentsatser."
+          ]
+        },
+        {
+          "heading": "Varför visa gilla-markeringar på Instagram utan inloggning?",
+          "items": [
+            {
+              "title": "Ingen risk för oavsiktliga dubbelklick",
+              "body": "När du granskar konkurrenter eller kreatörer i en separat webbläsarmiljö eliminerar du risken att råka gilla ett gammalt inlägg från ditt eget konto."
+            },
+            {
+              "title": "Snabbare jämförelse över flera inlägg",
+              "body": "Se strukturerade snitt och sammanfattningar sida vid sida i stället för att räkna för hand i ett anteckningsblock."
+            },
+            {
+              "title": "Inget lösenord eller webbläsartillägg",
+              "body": "Använd DolphinRadar direkt i Chrome eller Safari på mobilen utan att exponera dina Instagram-uppgifter."
+            },
+            {
+              "title": "Ärlig offentlig rapportering",
+              "body": "Skiljer tydligt mellan synliga likes på inlägg och privat gilla-historik, vilket ger realistiska och korrekta underlag."
+            }
+          ]
+        },
+        {
+          "heading": "Tillgänglighet och begränsningar för offentliga likes",
+          "paragraphs": [
+            "Gilla-antal kan vara dolda eller otillgängliga på grund av sekretessinställningar, borttaget innehåll eller åtkomstbegränsningar. Att en siffra saknas betyder inte att inlägget har noll likes.",
+            "Verktyget låser inte upp begränsade inlägg och ger ingen fullständig privat interaktionshistorik. Exempelrapporter använder märkta demoprofiler för att visa layouten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är ett verktyg för att visa gilla-markeringar på Instagram?",
+          "a": "Det är ett webbgränssnitt som presenterar tillgängliga offentliga likes och engagemangsdata i överskådlig form."
+        },
+        {
+          "q": "Kan jag se varje inlägg någon har gillat på Instagram?",
+          "a": "Nej. En komplett personlig gilla-historik går inte att hämta tillförlitligt från offentliga profiler."
+        },
+        {
+          "q": "Är verktyget för offentliga Instagram-likes gratis?",
+          "a": "Ja. Den interaktiva likes-visaren och exempelrapporten är gratis att utforska online."
+        },
+        {
+          "q": "Kan jag visa gilla-markeringar på Instagram utan inloggning?",
+          "a": "Ja, gränssnittet kräver inga inloggningsuppgifter till Instagram."
+        },
+        {
+          "q": "Kan jag ta fram dolda gilla-antal på Instagram?",
+          "a": "Nej. Om en kreatör har valt att dölja antalet likes kan siffran inte återskapas tillförlitligt."
+        },
+        {
+          "q": "Kan jag se likes på privata inlägg?",
+          "a": "Nej."
+        },
+        {
+          "q": "Hur räknar jag ut genomsnittliga likes på Instagram?",
+          "a": "Dividera det totala antalet synliga likes med antalet giltiga inlägg i urvalet."
+        },
+        {
+          "q": "Är likes samma sak som engagemang?",
+          "a": "Nej. Gilla-markeringar är bara en av flera former av engagemang."
+        },
+        {
+          "q": "Hur jämför jag engagemang mellan olika Instagram-inlägg?",
+          "a": "Använd lika stora urval av nya inlägg och jämförbara interaktionsmått."
+        },
+        {
+          "q": "Kan gilla-antal avslöja fejkföljare?",
+          "a": "Nej. Antal likes ensamt kan inte bevisa om en publik är äkta."
+        },
+        {
+          "q": "Vad visar en engagemangsöversikt på Instagram?",
+          "a": "Den sammanställer tillgängliga interaktionsmått som synliga likes och offentliga kommentarer."
+        },
+        {
+          "q": "Kan en Likes Viewer visa vem som besökt ett inlägg?",
+          "a": "Nej. Visningar, profilbesök och likes är skilda saker."
+        },
+        {
+          "q": "Passar verktyget för influencer-analys?",
+          "a": "Ja, offentliga interaktionsmått ger ett bra underlag vid utvärdering av kreatörer."
+        },
+        {
+          "q": "Varför kan likes saknas i en rapport?",
+          "a": "Synlighetsinställningar eller insamlingsbegränsningar hos plattformen kan påverka tillgängligheten."
+        },
+        {
+          "q": "Är de visade exempel-likes livedata?",
+          "a": "Nej. Exempelsiffrorna visar hur rapportgränssnittet fungerar."
+        }
+      ],
+      "finalCta": {
+        "heading": "Utforska Instagram-engagemang bortom enbart likes",
+        "body": "Kombinera med verktyget för att analysera kommentarer på Instagram och vår Instagram engagemangsgrad kalkylator för en djupare bild.",
+        "ctaText": "Utforska analys av Instagram-likes",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-following-viewer",
+      "name": "Se vem någon följer på Instagram",
+      "shortTitle": "Följer-visare",
+      "badge": "Följlista",
+      "heroTitle": "Se vem någon följer på Instagram – Utforska offentliga följlistor",
+      "description": "Utforska offentlig information om vilka konton en profil följer med vårt onlineverktyg för att se vem någon följer på Instagram. Få överblick över kontokopplingar, antal följda konton och historiska listjämförelser utan att logga in.",
+      "metaTitle": "Se vem någon följer på Instagram online | DolphinRadar",
+      "metaDescription": "Se vem någon följer på Instagram, utforska offentliga kontokopplingar och jämför ändringar över tid direkt i webbläsaren. Ingen inloggning krävs.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Offentliga följlistor",
+        "Direkt i webbläsaren",
+        "Inget Instagram-lösenord"
+      ],
+      "highlights": [
+        "Överskådliga listor över vilka offentliga konton en profil följer direkt i webbläsaren",
+        "Jämför historiska ögonblicksbilder utan att dela ditt Instagram-lösenord",
+        "Tydlig skillnad mellan konton profilen följer (utgående) och följare (inkommande)"
+      ],
+      "howToSteps": [
+        "Ange ett offentligt användarnamn eller välj en interaktiv exempelprofil.",
+        "Granska tillgängliga ögonblicksbilder över utgående kontokopplingar.",
+        "Jämför historiska mätpunkter för att upptäcka nyföljda eller borttagna konton."
+      ],
+      "richSections": [
+        {
+          "heading": "Så kan du se vem någon följer på Instagram online",
+          "items": [
+            {
+              "title": "Steg 1: Klistra in ett offentligt Instagram-användarnamn",
+              "body": "Skriv in valfritt offentligt användarnamn eller profillänk i vår följer-visare utan att logga in på ditt eget Instagram-konto."
+            },
+            {
+              "title": "Steg 2: Bläddra i den strukturerade tabellen",
+              "body": "Se tillgängliga utgående kontokopplingar, kategorier och totalt antal följda konton rent och överskådligt på dator eller mobil."
+            },
+            {
+              "title": "Steg 3: Jämför ögonblicksbilder & exportera CSV",
+              "body": "Använd periodiska mätningar för att upptäcka nya följningar över tid och exportera prydliga CSV-tabeller för fortsatt research."
+            }
+          ]
+        },
+        {
+          "heading": "Visas Instagrams följer-lista i kronologisk ordning?",
+          "paragraphs": [
+            "Man bör inte utgå från att Instagrams lista över följda konton visas i exakt kronologisk ordning. Sorteringen kan variera beroende på gränssnitt, tillgänglig data och plattformens algoritmer.",
+            "Tillförlitlig historisk analys kräver jämförbara ögonblicksbilder över tid snarare än antaganden utifrån var ett konto råkar hamna i en enskild aktuell lista."
+          ]
+        },
+        {
+          "heading": "Så jämför du vilka konton någon följer över tid",
+          "items": [
+            {
+              "title": "Steg 1: Spara en första ögonblicksbild",
+              "body": "Skapa en baslinje av den offentliga profilens tillgängliga följlista i stället för att lita på appens omkastade sortering."
+            },
+            {
+              "title": "Steg 2: Jämför efterföljande ögonblicksbilder",
+              "body": "Matcha nyare mätningar mot utgångsläget för att objektivt lyfta fram nya följningar eller borttagna konton."
+            },
+            {
+              "title": "Steg 3: Exportera & bedöm med sammanhang",
+              "body": "Ladda ner strukturerade CSV-tabeller och se nya kontakter som researchsignaler – med tydlig skillnad mellan upptäcktsdatum och exakt följtidpunkt."
+            }
+          ]
+        },
+        {
+          "heading": "Vilken information kan vår följer-visare presentera?",
+          "items": [
+            {
+              "title": "Offentlig lista över följda konton",
+              "body": "Granska vilka offentliga kreatörer, varumärken och branschkonton en profil följer i en sökbar tabell i stället för ett trångt mobilfönster."
+            },
+            {
+              "title": "Antal följda konton & kvotkontext",
+              "body": "Titta på totalt antal följda konton bredvid antalet följare för att se om profilen väljer konton selektivt eller följer brett."
+            },
+            {
+              "title": "Tidsstämplade ögonblicksbilder",
+              "body": "Spara ordnade observationer vid bestämda datum så att du har en tydlig baslinje för framtida tillägg och ändringar."
+            },
+            {
+              "title": "Kategori- och branschsignaler",
+              "body": "Gruppera utgående följningar efter nisch (byråer, fotografer, partnervarumärken) för snabbare kreatörssökning och konkurrentanalys."
+            }
+          ]
+        },
+        {
+          "heading": "Se vem någon följer kontra Instagram följare tracker",
+          "paragraphs": [
+            "Verktyget för att se vem någon följer på Instagram fokuserar på utgående följningar, medan vår Instagram följare tracker fokuserar på den inkommande offentliga följarlistan och publiktillväxt.",
+            "Vårt verktyg för avföljare jämför i sin tur historiska följarobservationer för att upptäcka möjliga bortfall. Varje verktyg löser ett eget analysbehov."
+          ]
+        },
+        {
+          "heading": "Analys av offentliga följlistor för varumärken och byråer",
+          "paragraphs": [
+            "Att ett konto följer ett annat bevisar inte personliga relationer, sponsring eller affärsavtal. Bekräfta alltid sådana uppgifter via oberoende källor."
+          ],
+          "items": [
+            {
+              "title": "Upptäck nya kreatörer",
+              "body": "Utforska synliga branschkopplingar för att hitta relevanta kreatörer, nischprofiler och företagskonton."
+            },
+            {
+              "title": "Förstudie inför varumärkessamarbeten",
+              "body": "Använd offentlig kontodata som en första källa när du kartlägger samarbeten och intresseområden."
+            },
+            {
+              "title": "Nätverksanalys i din bransch",
+              "body": "Förstå offentligt synliga kopplingar mellan organisationer, byråer och yrkesnätverk."
+            }
+          ]
+        },
+        {
+          "heading": "Varför se vem någon följer på Instagram utan inloggning?",
+          "items": [
+            {
+              "title": "Slipp gissa utifrån appens omkastade ordning",
+              "body": "Instagram ändrar ordningen i följlistor dynamiskt i appen. Jämförelser av ögonblicksbilder ger struktur i stället för spekulationer."
+            },
+            {
+              "title": "Håll konkurrentanalysen avskild",
+              "body": "Granska offentliga rapporter i webbläsaren utan att koppla upp ditt företags Instagram-konto eller lämna sessionsspår."
+            },
+            {
+              "title": "Smidigare arbetsflöde på dator & CSV",
+              "body": "Gå igenom utgående varumärkes- och kreatörskontakter på stor skärm och exportera CSV-listor i stället för att skrolla i evigheter på mobilen."
+            },
+            {
+              "title": "Tydlig åtskillnad från följare",
+              "body": "Håller isär utgående följningar från inkommande följartillväxt så att ditt team aldrig blandar ihop nyckeltalen."
+            }
+          ]
+        },
+        {
+          "heading": "Gratis exempelrapport för följlistor",
+          "paragraphs": [
+            "Den interaktiva rapporten är kostnadsfri att utforska. Hur mycket av listan som visas beror på profilens offentliga synlighet och sparad ögonblicksbildshistorik."
+          ]
+        },
+        {
+          "heading": "Noggrannhet och begränsningar för följlistor",
+          "paragraphs": [
+            "Offentliga följlistor kan vara ofullständiga eller otillgängliga. Raderade eller avaktiverade konton, ändrade sekretessinställningar och bytta användarnamn kan påverka historiska jämförelser.",
+            "En enskild aktuell lista kan aldrig ensam visa exakta historiska klockslag. DolphinRadars exempeldashboard använder illustrativa observationer."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad gör verktyget för att se vem någon följer på Instagram?",
+          "a": "Det är ett onlinegränssnitt som organiserar tillgänglig offentlig information om vilka konton en profil följer."
+        },
+        {
+          "q": "Kan jag se vem någon följer på Instagram utan inloggning?",
+          "a": "Ja, du kan utforska DolphinRadar direkt i webbläsaren utan att koppla något personligt Instagram-konto."
+        },
+        {
+          "q": "Är Instagrams följer-listor alltid kronologiska?",
+          "a": "Nej, inte tillförlitligt."
+        },
+        {
+          "q": "Hur ser jag nya följningar på ett offentligt Instagram-konto?",
+          "a": "Genom att jämföra historiska ögonblicksbilder över tid när tillräcklig offentlig listdata finns tillgänglig."
+        },
+        {
+          "q": "Kan jag se exakt tidpunkt när någon började följa ett konto?",
+          "a": "Inte utifrån en enskild aktuell lista."
+        },
+        {
+          "q": "Vad är en ögonblicksbild av en följlista?",
+          "a": "En registrerad observation av tillgänglig information om följda konton vid en viss tidpunkt."
+        },
+        {
+          "q": "Kan jag se vem privata konton följer?",
+          "a": "Nej."
+        },
+        {
+          "q": "Är följer (following) samma sak som följare (followers)?",
+          "a": "Nej. Följer avser konton som profilen själv valt att följa (utgående kontakter)."
+        },
+        {
+          "q": "Bevisar en följning att det finns ett affärssamarbete?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan följlistor hjälpa vid kreatörssökning?",
+          "a": "Ja, offentliga kontakter mellan kreatörer och företag ger ofta värdefull första kontext vid research."
+        },
+        {
+          "q": "Kan antalet följda konton variera mellan mätningar?",
+          "a": "Ja, både aktiva val och ändrad kontotillgänglighet påverkar siffran."
+        },
+        {
+          "q": "Kan jag jämföra tidigare följlistor?",
+          "a": "Endast när jämförbara historiska ögonblicksbilder har samlats in tidigare."
+        },
+        {
+          "q": "Kräver verktyget någon mobilapp?",
+          "a": "Nej. Det är till 100 % webbläsarbaserat."
+        },
+        {
+          "q": "Är verktyget för att se vem någon följer gratis?",
+          "a": "Du kan utforska exempeldashboarden och de grundläggande webbläsarverktygen helt gratis."
+        },
+        {
+          "q": "Är exempelrapporten för följlistor livedata?",
+          "a": "Nej. Den är illustrativ demodata."
+        }
+      ],
+      "finalCta": {
+        "heading": "Utforska fler publikverktyg för Instagram",
+        "body": "Använd vår Instagram följare tracker för tillväxt, vår Instagram profilvisare för kontodata och engagemangskalkylatorn för interaktionstal.",
+        "ctaText": "Utforska rapporter över följda konton",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-comment-viewer",
+      "name": "Analysera kommentarer på Instagram",
+      "shortTitle": "Kommentarsvisare",
+      "badge": "Engagemangslogg",
+      "heroTitle": "Analysera kommentarer på Instagram – Offentliga kommentarer & insikter",
+      "description": "Förstå samtalen på Instagram bortom likes och följarantal. Vårt webbverktyg för att analysera kommentarer på Instagram visar hur offentliga kommentarer, kundfrågor och målgruppsrespons kan organiseras i tydliga engagemangsrapporter.",
+      "metaTitle": "Analysera kommentarer på Instagram online | DolphinRadar",
+      "metaDescription": "Utforska och analysera kommentarer på Instagram, återkommande publikfrågor och samhällsengagemang med DolphinRadar – direkt i webbläsaren utan inloggning.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Offentliga kommentarer",
+        "Direkt i webbläsaren",
+        "Inget Instagram-lösenord"
+      ],
+      "highlights": [
+        "Sammanställ offentliga Instagram-kommentarer, återkommande frågor och publikfeedback",
+        "Skilj äkta community-samtal från passiva likes eller generiskt spam",
+        "Webbläsarbaserad visare utan Instagram-inloggning och med strikt offentlig räckvidd"
+      ],
+      "howToSteps": [
+        "Utgå från en offentlig företags- eller kreatörsprofil och välj ett representativt urval inlägg.",
+        "Gruppera återkommande produktfrågor, kundinvändningar och publikreaktioner.",
+        "Granska ton och sammanhang manuellt – särskilt när det gäller humor, ironi eller flerspråkiga svar."
+      ],
+      "richSections": [
+        {
+          "heading": "Så visar och analyserar du offentliga kommentarer på Instagram",
+          "items": [
+            {
+              "title": "Steg 1: Ange en offentlig profil eller välj demo",
+              "body": "Skriv in ett offentligt Instagram-användarnamn eller klicka på en interaktiv exempelprofil direkt i webbläsaren – inget lösenord krävs."
+            },
+            {
+              "title": "Steg 2: Öppna det offentliga kommentarsflödet",
+              "body": "Bläddra bland synliga kommentarer, samtalsämnen och tillhörande inlägg i en ren panel utan störande mobilskroll."
+            },
+            {
+              "title": "Steg 3: Kombinera kommentarer med engagemangstal",
+              "body": "Titta på samtalsdjupet bredvid likes och följarantal för att skilja verklig kundrespons från slentrianmässiga tryck."
+            }
+          ]
+        },
+        {
+          "heading": "Varför Instagram-kommentarer är så värdefulla",
+          "items": [
+            {
+              "title": "Avslöjar ofiltrerade köpfrågor",
+              "body": "Till skillnad från passiva likes lyfter offentliga kommentarer fram konkreta frågor om pris, storlek, ingredienser och leverans som direkt förbättrar produktsidor."
+            },
+            {
+              "title": "Visar verkligt community-förtroende",
+              "body": "Genomtänkta svar och följdfrågor visar om en kreatörs publik faktiskt litar på rekommendationerna eller bara skrollar förbi."
+            },
+            {
+              "title": "Ger färdiga innehållsidéer",
+              "body": "Återkommande frågor i kommentarsfälten ger marknadsteamet självklara ämnen för kommande Reels, karuseller och FAQ-sidor."
+            },
+            {
+              "title": "Volym ensamt räcker aldrig",
+              "body": "Råa kommentarssiffror kan blåsas upp av tävlingar eller botar – att läsa de faktiska samtalen håller analysen ärlig."
+            }
+          ]
+        },
+        {
+          "heading": "Vad kan ett verktyg för att analysera kommentarer på Instagram hjälpa dig med?",
+          "items": [
+            {
+              "title": "Strukturerade offentliga kommentarer",
+              "body": "Granska synliga kommentarer bredvid respektive inlägg i en prydlig webbläsarvy i stället för att trycka \"Visa fler kommentarer\" om och om igen i mobilen."
+            },
+            {
+              "title": "Kommentarsvolym och andelar",
+              "body": "Följ antalet synliga kommentarer över flera inlägg och ställ dem mot likes för att se vilka inlägg som väckte äkta diskussion."
+            },
+            {
+              "title": "Återkommande kundfeedback",
+              "body": "Fånga upp upprepade frågor om pris, tillgänglighet, passform och funktionsönskemål som annars lätt försvinner i långa trådar."
+            },
+            {
+              "title": "Mönster hos publik och kreatör",
+              "body": "Se vilka ämnen som engagerar mest och hur kreatören svarar sina följare under lanseringar och kampanjer."
+            }
+          ]
+        },
+        {
+          "heading": "Så analyserar du kommentarer på Instagram-inlägg",
+          "items": [
+            {
+              "title": "Steg 1: Välj ett representativt urval",
+              "body": "Välj en relevant offentlig varumärkes- eller kreatörsprofil och granska kommentarer över flera inlägg snarare än en enda viral tråd."
+            },
+            {
+              "title": "Steg 2: Gruppera återkommande teman",
+              "body": "Samla liknande produktfrågor, invändningar och beröm i kategorier så att mönstren blir tydliga för produkt-, support- och innehållsteam."
+            },
+            {
+              "title": "Steg 3: Bedöm ton och kontext manuellt",
+              "body": "Läs viktiga trådar med mänskligt omdöme – särskilt vid humor, sarkasm, slang eller flerspråkiga diskussioner."
+            }
+          ]
+        },
+        {
+          "heading": "Exempel: Kommentarsanalys på Instagram för varumärken",
+          "paragraphs": [
+            "Tänk dig att ett varumärke lanserar en ny hudvårdsprodukt i ett Instagram-inlägg. De offentliga kommentarerna innehåller ofta frågor om ingredienser, lagerstatus, pris och hudtyper.",
+            "Genom att gruppera de återkommande frågorna får företaget direkt och användbar kampanjfeedback som kan förbättra produktbeskrivningar, kundkommunikation och kommande inlägg.",
+            "Detta är ett illustrativt exempel och inte en verklig kundrapport."
+          ]
+        },
+        {
+          "heading": "Kommentarsanalys för social listening och influencer-vetting",
+          "items": [
+            {
+              "title": "Kundinsikter & FAQ-underlag",
+              "body": "Identifiera vanliga produktfrågor och hinder i offentliga samtal så att du kan besvara dem i bildtexter och på landningssidor."
+            },
+            {
+              "title": "Kvalitetskontroll av influencers",
+              "body": "Titta bortom antalet kommentarer för att se om följarna ställer genuina frågor eller mest lämnar generiskt emojispam."
+            },
+            {
+              "title": "Bevakning av lanseringar och varumärke",
+              "body": "Följ offentliga reaktioner på nya produktsläpp, prisändringar och säsongskampanjer i en samlad arbetsyta."
+            },
+            {
+              "title": "Redaktionell innehållsplanering",
+              "body": "Förvandla återkommande frågor ur kommentarsfälten till träffsäkra Reels, karuseller och instruktionsinlägg."
+            }
+          ]
+        },
+        {
+          "heading": "Kommentarskvalitet kontra kommentarsvolym",
+          "paragraphs": [
+            "Många kommentarer betyder inte automatiskt hög kvalitet i publikkontakten. Vissa kommentarer kan vara upprepade, reklaminriktade, orelevanta eller automatgenererade.",
+            "Meningsfull kommentarsanalys väger därför in relevans, sammanhang och återkommande teman tillsammans med själva antalet. Undvik att behandla automatiska tolkningar som bekräftade fakta om enskilda personer."
+          ]
+        },
+        {
+          "heading": "Varför analysera kommentarer på Instagram utan inloggning?",
+          "items": [
+            {
+              "title": "Läs långa trådar utan mobilkrångel",
+              "body": "Gå igenom offentliga diskussioner lugnt på dator eller mobilwebb utan att tappa platsen i Instagram-appen."
+            },
+            {
+              "title": "Håll varumärkesresearch helt separat",
+              "body": "Granska konkurrenters lanseringar och kreatörers kommentarsfält utan att logga in på ditt personliga konto eller företagskonto."
+            },
+            {
+              "title": "Kombinera kommentarer med likes & ER",
+              "body": "Bedöm samtalsdjupet sida vid sida med gilla-antal och engagemangsgrad i samma DolphinRadar-miljö."
+            },
+            {
+              "title": "Tydlig avgränsning till offentlig data",
+              "body": "Byggd strikt kring offentligt synliga kommentarer – påstår aldrig åtkomst till DM, privata inlägg eller raderade kommentarer."
+            }
+          ]
+        },
+        {
+          "heading": "Datatäckning och begränsningar för offentliga kommentarer",
+          "paragraphs": [
+            "Verktyget kommer inte åt privata inlägg, direktmeddelanden, borttagna kommentarer eller begränsade konversationer. Alla offentliga kommentarer ingår inte nödvändigtvis i varje datainsamling.",
+            "Verktyget kan inte garantera en komplett historik över allt ett enskilt konto kommenterat på hela Instagram. Exempelrapporter använder märkta demoprofiler för att visa layouten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är ett verktyg för att analysera kommentarer på Instagram?",
+          "a": "Det är ett webbgränssnitt som strukturerar tillgängliga offentliga Instagram-kommentarer för enklare överblick och analys."
+        },
+        {
+          "q": "Kan jag läsa och analysera kommentarer på Instagram utan att logga in?",
+          "a": "Ja, DolphinRadar kräver ingen personlig Instagram-inloggning."
+        },
+        {
+          "q": "Kan jag se alla kommentarer någon har skrivit på hela Instagram?",
+          "a": "Nej. En fullständig kontoövergripande kommentarshistorik kan inte antas vara offentligt tillgänglig."
+        },
+        {
+          "q": "Kan jag återskapa raderade Instagram-kommentarer?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag se kommentarer på privata inlägg?",
+          "a": "Nej."
+        },
+        {
+          "q": "Är verktyget för offentliga kommentarer gratis?",
+          "a": "Ja. Den interaktiva kommentarsvisaren och exempelrapporten är gratis att utforska online."
+        },
+        {
+          "q": "Kan kommentarsanalys hjälpa i kundresearch?",
+          "a": "Ja. Offentlig kundfeedback i kommentarsfälten ger ofta mycket konkret affärsnytta."
+        },
+        {
+          "q": "Kan kommentarsvisaren användas för social listening?",
+          "a": "Ja, tillgängliga offentliga diskussioner är ett bra komplement i avgränsad omvärldsbevakning."
+        },
+        {
+          "q": "Kan kommentarer avslöja falskt engagemang?",
+          "a": "Kommentarer kan ge starka ledtrådar men kan inte ensamma slutgiltigt bevisa äkthet."
+        },
+        {
+          "q": "Förstår automatisk analys alltid ironi och sarkasm?",
+          "a": "Nej, inte konsekvent. Mänsklig bedömning är fortfarande avgörande."
+        },
+        {
+          "q": "Kan jag analysera flerspråkiga kommentarer?",
+          "a": "Det beror på språkstöd och vilken offentlig data som finns tillgänglig."
+        },
+        {
+          "q": "Ingår alltid varenda offentlig kommentar i en rapport?",
+          "a": "Inte nödvändigtvis. Tillgänglighet och insamlingsgränser kan påverka hur många kommentarer som täcks in."
+        },
+        {
+          "q": "Är antal kommentarer samma sak som sentiment?",
+          "a": "Nej. Antal mäter volym, medan sentiment försöker tolka stämning och tonläge."
+        },
+        {
+          "q": "Kan jag komma åt direktmeddelanden (DM) på Instagram?",
+          "a": "Nej."
+        },
+        {
+          "q": "Är exempelrapporterna för kommentarer livedata?",
+          "a": "Nej. Exempelresultaten är illustrativ demodata."
+        }
+      ],
+      "finalCta": {
+        "heading": "Förstå offentligt Instagram-engagemang på djupet",
+        "body": "Kombinera kommentarsanalys med verktyget för att visa gilla-markeringar på Instagram och vår Instagram engagemangsgrad kalkylator.",
+        "ctaText": "Utforska Instagram kommentarsanalys",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-profile-viewer",
+      "name": "Se Instagram-profil anonymt utan konto",
+      "shortTitle": "Profilvisare",
+      "badge": "Anonym visning",
+      "heroTitle": "Se Instagram-profil anonymt utan konto – Instagram profilvisare online",
+      "description": "Se Instagram-profil utan konto och utforska offentlig kontodata utan att koppla din egen Instagram. DolphinRadars Instagram profilvisare online visar hur biografi, följarstatistik, offentligt innehåll och engagemangsinsikter samlas i en tydlig översikt.",
+      "metaTitle": "Se Instagram-profil anonymt utan konto | DolphinRadar",
+      "metaDescription": "Se Instagram-profil anonymt utan konto med DolphinRadars Instagram profilvisare online. Granska följarstatistik, biografi och engagemang helt utan inloggning.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Offentliga profiler",
+        "Gratis online",
+        "Direkt i webbläsaren",
+        "Ingen Instagram-inloggning"
+      ],
+      "highlights": [
+        "Se offentlig biografi, statistik för följare och följda konton samt engagemangsöversikt snyggt samlat",
+        "Inga inloggningsväggar, inga appinstallationer och fullt stöd för dator och mobil",
+        "Kopplas direkt vidare till följer-visaren, engagemangskalkylatorn och aktivitetsrapporter"
+      ],
+      "howToSteps": [
+        "Ange ett offentligt Instagram-användarnamn eller en profillänk i sökfältet.",
+        "Öppna profilöversikten eller välj en exempelkreatör för att granska varje nyckeltalspanel.",
+        "Studera profilstatistiken och hoppa vidare till närliggande analysverktyg i DolphinRadar."
+      ],
+      "richSections": [
+        {
+          "heading": "Så kan du se Instagram-profil utan konto eller inloggning",
+          "items": [
+            {
+              "title": "Steg 1: Ange ett Instagram-användarnamn eller en länk",
+              "body": "Klistra in valfritt offentligt Instagram-användarnamn i sökfältet – helt utan appuppmaningar och inloggningsväggar."
+            },
+            {
+              "title": "Steg 2: Öppna den offentliga profilöversikten",
+              "body": "Granska biografitext, antal följare och följda konton samt synliga engagemangshöjdpunkter på en ren skärm i webbläsaren."
+            },
+            {
+              "title": "Steg 3: Fördjupa dig i aktivitetsrapporter",
+              "body": "Gå direkt från profilöversikten vidare till Story Viewer, följer-visaren eller den fullständiga interaktiva exempelrapporten."
+            }
+          ]
+        },
+        {
+          "heading": "Vad är en Instagram profilvisare online?",
+          "paragraphs": [
+            "En Instagram profilvisare online är ett webbverktyg som strukturerar offentligt tillgänglig information om ett Instagram-konto. En offentlig profilsökning kan omfatta användarnamn, biografi, antal följare, antal följda konton och andra tillgängliga profiluppgifter.",
+            "Till skillnad från interna verktyg för privata konton håller sig en offentlig profilvisare strikt till information som legitimt visas offentligt."
+          ]
+        },
+        {
+          "heading": "Så granskar du statistik för en Instagram-profil",
+          "paragraphs": [
+            "Vår Instagram profilvisare online lyfter fram sex centrala nyckeltal på kontonivå."
+          ],
+          "items": [
+            {
+              "title": "Offentlig kontoinformation",
+              "body": "Läs användarnamn, visningsnamn, kategorietiketter och fullständig biografi i ett rent sidhuvud på dator eller mobil utan inloggningsrutor."
+            },
+            {
+              "title": "Antal följare",
+              "body": "Granska det registrerade offentliga följarantalet som utgångspunkt för att bedöma kreatörens räckvidd och storlek."
+            },
+            {
+              "title": "Antal följda konton",
+              "body": "Se hur många konton profilen själv följer för att avgöra om kontot kurerar selektivt eller följer brett."
+            },
+            {
+              "title": "Indikatorer på offentligt innehåll",
+              "body": "Studera synligt inläggsantal, publiceringsrytm och aktuella ämnen bland de senaste offentliga inläggen."
+            },
+            {
+              "title": "Beräknade engagemangsmått",
+              "body": "Se hur synliga likes och kommentarer i förhållande till följarantalet ger jämförbar engagemangsgrad."
+            },
+            {
+              "title": "Strukturerad kontoöversikt",
+              "body": "Samla biografi, aktivitetsförändringar och AI-ämnessammanfattningar på ett ställe så att du kan bedöma en profil på några sekunder."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram profilvisare kontra verktyg för att analysera Instagram-konto",
+          "paragraphs": [
+            "En Instagram profilvisare visar i första hand tillgänglig offentlig kontoinformation, medan ett analysverktyg för Instagram-konto tolkar statistiken för att stödja målgrupps- och innehållsresearch.",
+            "Ett analysverktyg kan beräkna engagemangsgrad, jämföra offentliga nyckeltal och sammanfatta återkommande teman när tillräcklig data finns. DolphinRadar förenar båda i en sammanhängande arbetsyta."
+          ]
+        },
+        {
+          "heading": "Så använder du vår Instagram profilvisare online",
+          "items": [
+            {
+              "title": "Steg 1: Sök på ett offentligt användarnamn",
+              "body": "Skriv ett offentligt Instagram-användarnamn eller klistra in hela profillänken i DolphinRadars sökfält."
+            },
+            {
+              "title": "Steg 2: Utforska profilöversikten",
+              "body": "Se följarsiffror, biografi och engagemangssammanfattning – eller klicka på en exempelkreatör för att utforska alla paneler."
+            },
+            {
+              "title": "Steg 3: Granska kontostatistiken",
+              "body": "Kontrollera följarantal, antal följda konton, profilens positionering och synliga interaktioner i en och samma vy."
+            },
+            {
+              "title": "Steg 4: Hoppa vidare till relaterade verktyg",
+              "body": "Fortsätt direkt in i Instagram engagemangsgrad kalkylator, följer-visaren eller den fullständiga exempelrapporten."
+            }
+          ]
+        },
+        {
+          "heading": "Profilanalys för influencer-analys på Instagram för varumärken",
+          "paragraphs": [
+            "Offentlig profilanalys visar inte privat målgruppsdemografi, faktisk försäljning eller garanterad följaräkthet."
+          ],
+          "items": [
+            {
+              "title": "Influencer-research",
+              "body": "Utforska offentliga kreatörsprofiler, innehållsinriktning och tillgängliga engagemangstal innan ni planerar varumärkessamarbeten."
+            },
+            {
+              "title": "Hitta nya kreatörer",
+              "body": "Identifiera relevanta offentliga profiler snabbare genom att skanna biografier, nischkategorier och synliga ämnen."
+            },
+            {
+              "title": "Varumärkesanalys",
+              "body": "Se hur företag presenterar produkter, tjänster och varumärkesidentitet i sina offentliga biografier och Höjdpunkter."
+            },
+            {
+              "title": "Konkurrentanalys",
+              "body": "Jämför kontopositionering, innehållsformat och synliga interaktionssiffror mellan konkurrerande varumärken."
+            }
+          ]
+        },
+        {
+          "heading": "Varför se Instagram-profil anonymt utan konto med DolphinRadar?",
+          "items": [
+            {
+              "title": "Slipp inloggningsväggar",
+              "body": "Undvik Instagrams återkommande inloggningsrutor på webben och läs offentliga profilöversikter smidigt utan lösenord eller cookies."
+            },
+            {
+              "title": "Alla viktiga siffror i en översikt",
+              "body": "Se biografi, förhållande mellan följare och följda konton samt engagemang sida vid sida i stället för att hoppa mellan flikar."
+            },
+            {
+              "title": "Kopplad till 9 kompletterande verktyg",
+              "body": "Gå sömlöst från en profilöversikt vidare till Story Viewer, följer-visaren, kommentarsvisaren eller engagemangskalkylatorn."
+            },
+            {
+              "title": "Tydliga gränser för offentlig data",
+              "body": "Strikt begränsad till offentligt tillgängliga konton – påstår aldrig att den kan visa profilbesökare, privata Insights eller låsta profiler."
+            }
+          ]
+        },
+        {
+          "heading": "Vad kan offentlig Instagram-profildata visa?",
+          "paragraphs": [
+            "Offentlig kontoinformation hjälper dig förstå hur en kreatör eller ett företag presenterar sig online. Synliga följarantal, profiltexter och offentliga interaktioner ger värdefull researchkontext.",
+            "Däremot går det inte att hämta privata Instagram Insights, direktmeddelanden, listor över profilbesökare, dold publikdata eller begränsat innehåll från en offentlig profilsökning."
+          ]
+        },
+        {
+          "heading": "Gratis Instagram profilvisare online",
+          "paragraphs": [
+            "Utforska DolphinRadars interaktiva profilgränssnitt utan att ansluta ett eget Instagram-konto. Inbyggda exempelprofiler låter dig granska varje panel och testa CSV-export.",
+            "Tillgängligheten för anpassade sökningar beror på kontots sekretessinställningar och aktiva plangränser."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Vad är en Instagram profilvisare?",
+          "a": "Det är ett webbverktyg byggt för att presentera tillgänglig offentlig information om ett Instagram-konto."
+        },
+        {
+          "q": "Kan jag se Instagram-profil utan konto eller inloggning?",
+          "a": "Ja, du kan utforska DolphinRadar direkt i webbläsaren utan att koppla ett Instagram-konto."
+        },
+        {
+          "q": "Fungerar den anonyma profilvisaren direkt online?",
+          "a": "Ja. Verktyget är till 100 % webbläsarbaserat."
+        },
+        {
+          "q": "Kan jag se privata Instagram-profiler?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag se vem som besöker min Instagram-profil?",
+          "a": "Nej. Offentlig profildata kan inte visa någon lista över profilbesökare."
+        },
+        {
+          "q": "Vad är ett verktyg för att analysera Instagram-konto?",
+          "a": "Det tolkar tillgänglig profil- och engagemangsstatistik för att ge snabbare överblick över prestation och ämnen."
+        },
+        {
+          "q": "Kan jag analysera Instagram-konto utan registrering?",
+          "a": "Ja, du kan utforska våra webbläsarverktyg och exempelrapporter utan att koppla ett Instagram-konto."
+        },
+        {
+          "q": "Kan jag se följarstatistik på en offentlig profil?",
+          "a": "Ja, offentliga följarantal visas där de är tillgängliga."
+        },
+        {
+          "q": "Kan jag komma åt privata Instagram Insights?",
+          "a": "Nej."
+        },
+        {
+          "q": "Kan jag utforska offentliga profiler i mobilen?",
+          "a": "Ja. Webbplatsen fungerar utmärkt i mobilens webbläsare."
+        },
+        {
+          "q": "Hjälper profilanalys vid influencer-research?",
+          "a": "Ja, offentlig kontodata ger ett bra första underlag när du jämför tänkbara kreatörer."
+        },
+        {
+          "q": "Kan en profilvisare avslöja privat kontoaktivitet?",
+          "a": "Nej."
+        },
+        {
+          "q": "Garanterar offentlig profilanalys exakt målgruppsdemografi?",
+          "a": "Nej. Privat demografisk publikdata kräver behörig åtkomst till kontots egen statistik."
+        },
+        {
+          "q": "Är Instagram profilvisaren gratis?",
+          "a": "Ja. Den interaktiva profilvisaren och exempelrapporten är gratis att utforska online."
+        },
+        {
+          "q": "Är exempelprofilernas statistik livedata?",
+          "a": "Nej. Inbyggda exempelprofiler använder tydligt märkt demodata så att du kan granska rapportens upplägg."
+        }
+      ],
+      "finalCta": {
+        "heading": "Upptäck fler verktyg för Instagram-analys",
+        "body": "Utforska vår anonym Instagram story viewer för offentliga Stories, följer-visaren för kontokopplingar och vår Instagram engagemangsgrad kalkylator.",
+        "ctaText": "Utforska Instagram profilvisare",
+        "href": "/sample-report"
+      }
+    }
+  ],
+  "ui": {
+    "languageLabel": "Språk",
+    "switchLanguageAria": "Byt språk",
+    "auth": {
+      "signIn": "Logga in",
+      "signOut": "Logga ut",
+      "creditsUnit": "krediter",
+      "creditsShort": "kr",
+      "balanceLabel": "Saldo:",
+      "plans": "Planer",
+      "pageTitle": "Logga in | DolphinRadar",
+      "pageDescription": "Logga in med Google för att hantera krediter, sparade bevakningslistor för offentliga profiler och planuppgraderingar på DolphinRadar.",
+      "heading": "Logga in på DolphinRadar",
+      "lead": "Logga in med Google för att låsa upp 20 välkomstkrediter, synkronisera din analysyta och uppgradera till Starter, Pro Growth eller Agency. Våra gratis verktyg är alltid öppna utan inloggning.",
+      "errorTemplate": "Inloggningen slutfördes inte ({error}). Försök igen.",
+      "continueWithGoogle": "Fortsätt med Google",
+      "legalPrefix": "Genom att logga in godkänner du våra",
+      "legalAnd": "och vår",
+      "termsLink": "Användarvillkor",
+      "privacyLink": "Integritetspolicy"
+    },
+    "pricingControls": {
+      "annualToggle": "Årsbetalning (Spara upp till 33 %)",
+      "monthlyToggle": "Månadsbetalning",
+      "monthlyUnit": "/ månad",
+      "saveAnnualTemplate": "Spara med årsbetalning ({price}/mån)",
+      "ctaStarter": "Kom igång med Starter",
+      "ctaPro": "Uppgradera till Pro Growth",
+      "ctaAgency": "Prenumerera på Agency",
+      "checkoutLoading": "Startar säker kassa...",
+      "checkoutError": "Det gick inte att starta kassasessionen",
+      "checkoutFailed": "Betalningen misslyckades"
+    },
+    "paySuccess": {
+      "pageTitle": "Orderstatus | DolphinRadar",
+      "pageDescription": "Serververifierad orderbekräftelse och kreditsaldo på DolphinRadar.",
+      "confirmingHeading": "Bekräftar din beställning...",
+      "orderRefPrefix": "Orderreferens:",
+      "lookupHeading": "Ordersökning",
+      "lookupFallback": "Logga in med samma Google-konto som du använde i kassan för att se din orderstatus.",
+      "signInToView": "Logga in för att se order",
+      "backToPricing": "Tillbaka till priser",
+      "badgeConfirmed": "Betalning bekräftad",
+      "badgeProcessing": "Betalning behandlas",
+      "activatedTemplate": "{product} aktiverad",
+      "waitingHeading": "Väntar på betalningsbekräftelse",
+      "paidDesc": "Din betalning har verifierats och dina DolphinRadar-krediter har uppdaterats automatiskt.",
+      "pendingDesc": "Din betalning slutförs just nu av vår betalningsleverantör. Sidan uppdateras automatiskt.",
+      "orderRefLabel": "Orderreferens:",
+      "planLabel": "Plan:",
+      "amountLabel": "Belopp:",
+      "creditsIncludedLabel": "Krediter som ingår:",
+      "currentBalanceLabel": "Aktuellt saldo:",
+      "openToolkitCta": "Öppna Instagram-verktyg",
+      "returnHomeCta": "Tillbaka till startsidan"
+    },
+    "sampleLabels": {
+      "trendRising": "stigande",
+      "trendSteady": "stabil",
+      "trendNew": "ny",
+      "typeLike": "Gilla",
+      "typeComment": "Kommentar",
+      "typeReel": "Reel-interaktion",
+      "days": {
+        "Mon": "Mån",
+        "Tue": "Tis",
+        "Wed": "Ons",
+        "Thu": "Tor",
+        "Fri": "Fre",
+        "Sat": "Lör",
+        "Sun": "Sön"
+      }
+    }
+  },
+  "pageVisualAlts": {
+    "/": "Översikt över DolphinRadar Instagram aktivitet tracker som visar veckopuls och offentlig Instagram-analys utan inloggning",
+    "/sample-report": "Interaktiv DolphinRadar Instagram aktivitetsrapport med 7-dagars värmekarta och AI-intressemoln samt CSV-export",
+    "/tools": "Översikt över alla 10 gratis Instagram-verktyg i webbläsaren från DolphinRadar för profilanalys och anonym visning",
+    "/pricing": "Jämförelse av DolphinRadars transparenta prisplaner Starter, Pro Growth och Agency",
+    "/faq": "Översikt över DolphinRadars hjälpcenter med svar om analys utan inloggning, integritetsgränser och borttagning",
+    "/about": "DolphinRadars oberoende arkitektur för offentlig Instagram-analys och transparent mätmetodik",
+    "/contact": "DolphinRadars direkta e-postsupport och flöde för integritets- och borttagningsärenden",
+    "/privacy": "DolphinRadars integritetsskydd utan Instagram-lösenord anpassat efter GDPR och CCPA",
+    "/terms": "Sammanfattning av DolphinRadars användarvillkor med fokus på oberoende status och ansvarsfull analys av offentlig data",
+    "/refund-policy": "DolphinRadars tydliga återbetalningsprocess i fyra steg från begäran till återbetalning",
+    "/cookie-policy": "DolphinRadars minimala cookieinställningar med nödvändig sessionshantering och utan annonsspårning",
+    "/tools/anonymous-instagram-story-viewer": "DolphinRadar anonym Instagram story viewer för att se Instagram stories anonymt i hög kvalitet utan inloggning",
+    "/tools/instagram-recent-follower-tracker": "DolphinRadar Instagram följare tracker som visar 7-dagars offentlig följartillväxt på Instagram",
+    "/tools/instagram-unfollowers-tracker": "DolphinRadar verktyg för att se vem som avföljer på Instagram med kurvor för bibehållna följare kontra bortfall",
+    "/tools/instagram-engagement-calculator": "DolphinRadar Instagram engagemangsgrad kalkylator med mätare för genomsnittliga likes och kommentarer per inlägg",
+    "/tools/instagram-hashtag-generator": "DolphinRadar gratis Instagram hashtag generator med balanserade kluster för breda, nischade och upptäcktsinriktade hashtaggar",
+    "/tools/instagram-shadowban-checker": "DolphinRadar Instagram shadowban test med diagnostisk radar som granskar hashtaggar, synlighet och räckvidd",
+    "/tools/instagram-likes-viewer": "DolphinRadar verktyg för att visa gilla-markeringar på Instagram över mest gillade offentliga karuseller, Reels och foton",
+    "/tools/instagram-following-viewer": "DolphinRadar verktyg för att se vem någon följer på Instagram med nätverksvy över offentliga kontokopplingar",
+    "/tools/instagram-comment-viewer": "DolphinRadar verktyg för att analysera kommentarer på Instagram med strukturerade trådar och målgruppston",
+    "/tools/instagram-profile-viewer": "DolphinRadar profilvisare för att se Instagram-profil anonymt utan konto med biografi, följarstatistik och bildrutnät"
+  }
+}

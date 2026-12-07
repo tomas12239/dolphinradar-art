@@ -1,8 +1,8 @@
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
-import { getMessages } from "@/i18n";
+import { loadMessages } from "@/i18n";
 
-export function GET() {
-  const { home, useCases, advantages, toolkitItems, pricingPlans, faqs } = getMessages("en");
+export async function GET() {
+  const { home, useCases, advantages, toolkitItems, pricingPlans, faqs } = await loadMessages("en");
 
   const lines: string[] = [
     `# ${SITE_CONFIG.brandName}: Full Product, Methodology, and Website Overview`,

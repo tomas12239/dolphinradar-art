@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
-import { getMessages } from "@/i18n";
-
-const m = getMessages("en");
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  LOCALE_META,
+  localizePath,
+  type Locale,
+} from "@/i18n/config";
 
 export interface PageVisualAsset {
   src: string;
@@ -95,15 +99,21 @@ export const PAGE_VISUALS: Record<string, PageVisualAsset> = {
   },
 };
 
-export function getPageVisual(path: string): PageVisualAsset {
+export function getPageVisual(
+  path: string,
+  localizedAlts?: Record<string, string>,
+): PageVisualAsset {
   const clean = path === "/" ? "/" : path.replace(/\/+$/, "");
-  return PAGE_VISUALS[clean] || PAGE_VISUALS["/"];
+  const base = PAGE_VISUALS[clean] || PAGE_VISUALS["/"];
+  const alt = localizedAlts?.[clean] || base.alt;
+  return { src: base.src, alt };
 }
 
 export const SITE_CONFIG = {
-  brandName: m.meta.brandName,
-  siteTitle: m.meta.siteTitle,
-  shortDescription: m.meta.shortDescription,
+  brandName: "DolphinRadar",
+  siteTitle: "DolphinRadar — Instagram Activity Tracker & Analytics Tool",
+  shortDescription:
+    "Explore public Instagram activity, follower trends, engagement insights, and CSV sample reports with DolphinRadar. No Instagram login required.",
   siteUrl: process.env.SITE_URL || "https://www.dolphinradar.art",
   contactEmail: process.env.CONTACT_EMAIL || "support@dolphinradar.art",
   ogImagePath: "/images/pages/home-overview.jpg",
@@ -117,36 +127,53 @@ export function absoluteUrl(path: string): string {
   return cleanPath === "/" ? `${base}/` : `${base}${cleanPath}`;
 }
 
+export function buildLanguageAlternates(basePath: string): Record<string, string> {
+  const cleanBase = basePath === "/" ? "/" : basePath.replace(/\/+$/, "");
+  const languages: Record<string, string> = {};
+  for (const loc of LOCALES) {
+    languages[loc] = absoluteUrl(localizePath(cleanBase, loc));
+  }
+  languages["x-default"] = absoluteUrl(cleanBase);
+  return languages;
+}
+
 export function buildPageMetadata({
   path,
+  locale = DEFAULT_LOCALE,
   title,
   description,
   isHome = false,
   ogImagePath,
+  visualAlt,
+  titleTemplate = "%s | DolphinRadar",
 }: {
   path: string;
+  locale?: Locale;
   title: string;
   description: string;
   isHome?: boolean;
   ogImagePath?: string;
+  visualAlt?: string;
+  titleTemplate?: string;
 }): Metadata {
-  const url = absoluteUrl(path);
-  const visual = getPageVisual(path);
+  const cleanBase = path === "/" ? "/" : path.replace(/\/+$/, "");
+  const localizedRoute = localizePath(cleanBase, locale);
+  const url = absoluteUrl(localizedRoute);
+  const visual = getPageVisual(cleanBase);
   const ogImageUrl = absoluteUrl(ogImagePath || visual.src);
   const fullTitle = isHome ? title : `${title} | ${SITE_CONFIG.brandName}`;
+  const ogLocale = LOCALE_META[locale]?.ogLocale || "en_US";
 
   return {
-    title: isHome ? { default: title, template: m.meta.titleTemplate } : title,
+    title: isHome ? { default: title, template: titleTemplate } : title,
     description,
     alternates: {
       canonical: url,
-      languages: {
-        en: url,
-        "x-default": url,
-      },
+      languages: buildLanguageAlternates(cleanBase),
     },
     openGraph: {
       type: "website",
+      locale: ogLocale,
       url,
       siteName: SITE_CONFIG.brandName,
       title: fullTitle,
@@ -156,7 +183,7 @@ export function buildPageMetadata({
           url: ogImageUrl,
           width: 1200,
           height: 630,
-          alt: visual.alt || fullTitle,
+          alt: visualAlt || visual.alt || fullTitle,
         },
       ],
     },

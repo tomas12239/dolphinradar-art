@@ -3246,5 +3246,102 @@
         "href": "/sample-report"
       }
     }
-  ]
+  ],
+  "ui": {
+    "languageLabel": "Language",
+    "switchLanguageAria": "Switch language",
+    "auth": {
+      "signIn": "Sign in",
+      "signOut": "Sign out",
+      "creditsUnit": "credits",
+      "creditsShort": "cr",
+      "balanceLabel": "Balance:",
+      "plans": "Plans",
+      "pageTitle": "Sign In | DolphinRadar",
+      "pageDescription": "Sign in with Google to manage credits, saved public profile watchlists, and plan upgrades on DolphinRadar.",
+      "heading": "Sign in to DolphinRadar",
+      "lead": "Sign in with Google to unlock 20 welcome credits, sync your analytics workspace, and upgrade to Starter, Pro Growth, or Agency plans. Free tools remain accessible without logging in.",
+      "errorTemplate": "Sign-in did not complete ({error}). Please try again.",
+      "continueWithGoogle": "Continue with Google",
+      "legalPrefix": "By signing in, you agree to our",
+      "legalAnd": "and",
+      "termsLink": "Terms of Use",
+      "privacyLink": "Privacy Policy"
+    },
+    "pricingControls": {
+      "annualToggle": "Annual Billing (Save up to 33%)",
+      "monthlyToggle": "Monthly Billing",
+      "monthlyUnit": "/ month",
+      "saveAnnualTemplate": "Save with annual billing ({price}/mo)",
+      "ctaStarter": "Get Started with Starter",
+      "ctaPro": "Upgrade to Pro Growth",
+      "ctaAgency": "Subscribe to Agency",
+      "checkoutLoading": "Starting secure checkout...",
+      "checkoutError": "Unable to start checkout session",
+      "checkoutFailed": "Checkout failed"
+    },
+    "paySuccess": {
+      "pageTitle": "Order Status | DolphinRadar",
+      "pageDescription": "Server-verified order confirmation and credit balance on DolphinRadar.",
+      "confirmingHeading": "Confirming Your Order...",
+      "orderRefPrefix": "Order reference:",
+      "lookupHeading": "Order Lookup",
+      "lookupFallback": "Please sign in with the Google account used at checkout to view your order status.",
+      "signInToView": "Sign in to View Order",
+      "backToPricing": "Back to Pricing",
+      "badgeConfirmed": "Payment Confirmed",
+      "badgeProcessing": "Payment Processing",
+      "activatedTemplate": "{product} Activated",
+      "waitingHeading": "Waiting for Payment Confirmation",
+      "paidDesc": "Your payment has been verified and your DolphinRadar account credits have been updated automatically.",
+      "pendingDesc": "Your payment is being finalized by our payment processor. This page refreshes automatically.",
+      "orderRefLabel": "Order Reference:",
+      "planLabel": "Plan:",
+      "amountLabel": "Amount:",
+      "creditsIncludedLabel": "Credits Included:",
+      "currentBalanceLabel": "Current Balance:",
+      "openToolkitCta": "Open Instagram Toolkit",
+      "returnHomeCta": "Return Home"
+    },
+    "sampleLabels": {
+      "trendRising": "rising",
+      "trendSteady": "steady",
+      "trendNew": "new",
+      "typeLike": "Like",
+      "typeComment": "Comment",
+      "typeReel": "Reel Interaction",
+      "days": {
+        "Mon": "Mon",
+        "Tue": "Tue",
+        "Wed": "Wed",
+        "Thu": "Thu",
+        "Fri": "Fri",
+        "Sat": "Sat",
+        "Sun": "Sun"
+      }
+    }
+  },
+  "pageVisualAlts": {
+    "/": "DolphinRadar public Instagram activity intelligence dashboard overview showing weekly radar pulse and engagement metrics without login",
+    "/sample-report": "Interactive DolphinRadar weekly Instagram sample activity report displaying a 7-day activity heatmap matrix and interest cluster breakdown",
+    "/tools": "Overview of all 10 free DolphinRadar browser-based Instagram analytics and anonymous viewing utilities",
+    "/pricing": "DolphinRadar transparent Starter, Pro Analytics, and Agency pricing tiers comparison visual",
+    "/faq": "DolphinRadar Help Center overview illustrating key answers on zero-login tracking, privacy boundaries, and opt-out requests",
+    "/about": "DolphinRadar independent public-data research architecture and transparent analytics methodology pillars",
+    "/contact": "DolphinRadar direct email support desk and public profile opt-out queue overview",
+    "/privacy": "DolphinRadar privacy-first zero-password security shield aligned with GDPR and CCPA data handling principles",
+    "/terms": "DolphinRadar Terms of Service summary highlighting independent platform status and responsible public research boundaries",
+    "/refund-policy": "DolphinRadar transparent 4-step refund request, verification, confirmation, and return-to-method timeline",
+    "/cookie-policy": "DolphinRadar minimal cookie preferences showing essential session controls, aggregate analytics, and zero third-party ad pixels",
+    "/tools/anonymous-instagram-story-viewer": "DolphinRadar Anonymous Instagram Story Viewer showing incognito HD story frame preview without login",
+    "/tools/instagram-recent-follower-tracker": "DolphinRadar Instagram Recent Follower Tracker illustrating 7-day chronological public follower growth velocity",
+    "/tools/instagram-unfollowers-tracker": "DolphinRadar Instagram Unfollowers Tracker showing snapshot retention versus churn delta trend lines",
+    "/tools/instagram-engagement-calculator": "DolphinRadar Instagram Engagement Rate Calculator benchmark dial showing average likes and comments per post",
+    "/tools/instagram-hashtag-generator": "DolphinRadar Free Instagram Hashtag Generator illustrating balanced Core, Niche, and Discovery hashtag clusters",
+    "/tools/instagram-shadowban-checker": "DolphinRadar Instagram Shadowban Checker diagnostic radar scanning hashtag discovery, search indexing, and reach signals",
+    "/tools/instagram-likes-viewer": "DolphinRadar Instagram Likes Viewer showcasing top-liked public carousel, reel, and photo post resonance cards",
+    "/tools/instagram-following-viewer": "DolphinRadar Instagram Following Viewer network graph mapping public following circles across creator niches",
+    "/tools/instagram-comment-viewer": "DolphinRadar Instagram Comment Viewer showing structured public comment threads and audience sentiment mix",
+    "/tools/instagram-profile-viewer": "DolphinRadar Anonymous Instagram Profile Viewer previewing a public creator bio, follower stats, and photo grid without login"
+  }
 }

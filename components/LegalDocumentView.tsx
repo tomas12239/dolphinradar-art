@@ -2,7 +2,8 @@ import React from "react";
 import Link from "next/link";
 import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
-import { getMessages } from "@/i18n";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n";
 
 export interface PolicySection {
   title: string;
@@ -11,6 +12,7 @@ export interface PolicySection {
 }
 
 export interface LegalDocumentProps {
+  locale?: Locale;
   path: string;
   badge: string;
   heading: string;
@@ -20,9 +22,14 @@ export interface LegalDocumentProps {
   sections: PolicySection[];
   ctaLabel?: string;
   ctaHref?: string;
+  legalMeta: Pick<Messages["legal"], "summaryLabel" | "relatedPoliciesLabel" | "contactActionText">;
+  footerLinks: Messages["footer"]["links"];
+  breadcrumbHome: string;
+  visualAlt?: string;
 }
 
 export function LegalDocumentView({
+  locale = DEFAULT_LOCALE,
   path,
   badge,
   heading,
@@ -32,26 +39,38 @@ export function LegalDocumentView({
   sections,
   ctaLabel,
   ctaHref,
+  legalMeta,
+  footerLinks,
+  breadcrumbHome,
+  visualAlt,
 }: LegalDocumentProps) {
-  const { legal, footer, tools } = getMessages("en");
-
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: tools.breadcrumbHome, item: absoluteUrl("/") },
-      { "@type": "ListItem", position: 2, name: heading, item: absoluteUrl(path) },
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: breadcrumbHome,
+        item: absoluteUrl(localizePath("/", locale)),
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: heading,
+        item: absoluteUrl(localizePath(path, locale)),
+      },
     ],
   };
 
   const relatedLinks = [
-    { href: "/about", label: footer.links.about },
-    { href: "/privacy", label: footer.links.privacy },
-    { href: "/terms", label: footer.links.terms },
-    { href: "/refund-policy", label: footer.links.refund },
-    { href: "/cookie-policy", label: footer.links.cookie },
-    { href: "/contact", label: footer.links.contact },
-  ].filter((item) => item.href !== path);
+    { base: "/about", label: footerLinks.about },
+    { base: "/privacy", label: footerLinks.privacy },
+    { base: "/terms", label: footerLinks.terms },
+    { base: "/refund-policy", label: footerLinks.refund },
+    { base: "/cookie-policy", label: footerLinks.cookie },
+    { base: "/contact", label: footerLinks.contact },
+  ].filter((item) => item.base !== path);
 
   return (
     <div className="prose-wrap">
@@ -61,7 +80,7 @@ export function LegalDocumentView({
       />
 
       <div style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 14 }}>
-        <Link href="/">{tools.breadcrumbHome}</Link> /{" "}
+        <Link href={localizePath("/", locale)}>{breadcrumbHome}</Link> /{" "}
         <span style={{ color: "var(--primary)", fontWeight: 600 }}>{heading}</span>
       </div>
 
@@ -74,12 +93,21 @@ export function LegalDocumentView({
       )}
       <p style={{ fontSize: 17, lineHeight: 1.75, color: "var(--text-secondary)" }}>{intro}</p>
 
-      <PageVisualBanner path={path} compact />
+      <PageVisualBanner path={path} alt={visualAlt} compact />
 
       {summaryPoints && summaryPoints.length > 0 && (
         <div className="callout-case" style={{ margin: "24px 0 32px" }}>
-          <div style={{ fontSize: 13, fontWeight: 800, color: "var(--primary)", textTransform: "uppercase", letterSpacing: "0.05em", marginBottom: 10 }}>
-            {legal.summaryLabel}
+          <div
+            style={{
+              fontSize: 13,
+              fontWeight: 800,
+              color: "var(--primary)",
+              textTransform: "uppercase",
+              letterSpacing: "0.05em",
+              marginBottom: 10,
+            }}
+          >
+            {legalMeta.summaryLabel}
           </div>
           <ul className="bullet-list" style={{ marginTop: 0 }}>
             {summaryPoints.map((pt) => (
@@ -101,7 +129,7 @@ export function LegalDocumentView({
             </p>
           ))}
           {sec.bullets && sec.bullets.length > 0 && (
-            <ul style={{ paddingLeft: 20, margin: "8px 0 14px", display: "grid", gap: 8 }}>
+            <ul style={{ paddingInlineStart: 20, margin: "8px 0 14px", display: "grid", gap: 8 }}>
               {sec.bullets.map((b) => (
                 <li key={b} style={{ lineHeight: 1.7 }}>
                   {b}
@@ -117,17 +145,17 @@ export function LegalDocumentView({
         style={{ marginTop: 36, display: "flex", flexDirection: "column", gap: 14 }}
       >
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-          <strong style={{ fontSize: 15 }}>{legal.relatedPoliciesLabel}</strong>
+          <strong style={{ fontSize: 15 }}>{legalMeta.relatedPoliciesLabel}</strong>
           <a
             href={`mailto:${SITE_CONFIG.contactEmail}`}
             className="btn btn-secondary btn-sm"
           >
-            <span>{legal.contactActionText}</span>
+            <span>{legalMeta.contactActionText}</span>
           </a>
         </div>
         <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
           {relatedLinks.map((item) => (
-            <Link key={item.href} href={item.href} className="chip-btn">
+            <Link key={item.base} href={localizePath(item.base, locale)} className="chip-btn">
               <span>{item.label}</span>
             </Link>
           ))}
@@ -136,7 +164,7 @@ export function LegalDocumentView({
 
       {ctaLabel && ctaHref && (
         <div style={{ marginTop: 28 }}>
-          <Link href={ctaHref} className="btn btn-primary">
+          <Link href={localizePath(ctaHref, locale)} className="btn btn-primary">
             <span>{ctaLabel}</span>
           </Link>
         </div>

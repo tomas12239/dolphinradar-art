@@ -2,6 +2,8 @@
 
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n";
 
 interface OrderResponse {
   order?: {
@@ -21,7 +23,17 @@ interface OrderResponse {
   error?: string;
 }
 
-export function PaySuccessClient({ orderNo }: { orderNo: string }) {
+export function PaySuccessClient({
+  orderNo,
+  locale = DEFAULT_LOCALE,
+  t,
+  creditsUnit,
+}: {
+  orderNo: string;
+  locale?: Locale;
+  t: Messages["ui"]["paySuccess"];
+  creditsUnit: string;
+}) {
   const [data, setData] = useState<OrderResponse | null>(null);
   const [loading, setLoading] = useState(true);
 
@@ -53,11 +65,19 @@ export function PaySuccessClient({ orderNo }: { orderNo: string }) {
     };
   }, [orderNo]);
 
+  const paySuccessRoute = localizePath(`/pay-success/${orderNo}`, locale);
+  const signInRoute = `${localizePath("/auth/signin", locale)}?callbackUrl=${encodeURIComponent(paySuccessRoute)}`;
+  const pricingRoute = localizePath("/pricing", locale);
+  const toolsRoute = localizePath("/tools", locale);
+  const homeRoute = localizePath("/", locale);
+
   if (loading) {
     return (
       <div className="card" style={{ padding: 32, textAlign: "center" }}>
-        <h1 style={{ marginTop: 0 }}>Confirming Your Order...</h1>
-        <p style={{ color: "var(--text-secondary)" }}>Order reference: {orderNo}</p>
+        <h1 style={{ marginTop: 0 }}>{t.confirmingHeading}</h1>
+        <p style={{ color: "var(--text-secondary)" }}>
+          {t.orderRefPrefix} <span dir="ltr">{orderNo}</span>
+        </p>
       </div>
     );
   }
@@ -65,19 +85,16 @@ export function PaySuccessClient({ orderNo }: { orderNo: string }) {
   if (!data?.order) {
     return (
       <div className="card" style={{ padding: 32, textAlign: "center", display: "grid", gap: 16 }}>
-        <h1 style={{ margin: 0 }}>Order Lookup</h1>
+        <h1 style={{ margin: 0 }}>{t.lookupHeading}</h1>
         <p style={{ margin: 0, color: "var(--text-secondary)" }}>
-          {data?.error || "Please sign in with the Google account used at checkout to view your order status."}
+          {data?.error || t.lookupFallback}
         </p>
         <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
-          <Link
-            href={`/auth/signin?callbackUrl=${encodeURIComponent(`/pay-success/${orderNo}`)}`}
-            className="btn btn-primary"
-          >
-            <span>Sign in to View Order</span>
+          <Link href={signInRoute} className="btn btn-primary">
+            <span>{t.signInToView}</span>
           </Link>
-          <Link href="/pricing" className="btn btn-secondary">
-            <span>Back to Pricing</span>
+          <Link href={pricingRoute} className="btn btn-secondary">
+            <span>{t.backToPricing}</span>
           </Link>
         </div>
       </div>
@@ -90,15 +107,15 @@ export function PaySuccessClient({ orderNo }: { orderNo: string }) {
   return (
     <div className="card" style={{ padding: 32, display: "grid", gap: 16 }}>
       <span className="badge" style={{ marginBottom: 0, width: "fit-content" }}>
-        <span>{paid ? "Payment Confirmed" : "Payment Processing"}</span>
+        <span>{paid ? t.badgeConfirmed : t.badgeProcessing}</span>
       </span>
       <h1 style={{ margin: 0, fontSize: "clamp(24px, 3vw, 32px)" }}>
-        {paid ? `${data.order.product_name} Activated` : "Waiting for Payment Confirmation"}
+        {paid
+          ? t.activatedTemplate.replace("{product}", data.order.product_name)
+          : t.waitingHeading}
       </h1>
       <p style={{ margin: 0, color: "var(--text-secondary)", lineHeight: 1.65 }}>
-        {paid
-          ? "Your payment has been verified and your DolphinRadar account credits have been updated automatically."
-          : "Your payment is being finalized by our payment processor. This page refreshes automatically."}
+        {paid ? t.paidDesc : t.pendingDesc}
       </p>
 
       <div
@@ -112,21 +129,35 @@ export function PaySuccessClient({ orderNo }: { orderNo: string }) {
           fontSize: 14,
         }}
       >
-        <div><strong>Order Reference:</strong> {data.order.order_no}</div>
-        <div><strong>Plan:</strong> {data.order.product_name}</div>
-        <div><strong>Amount:</strong> ${amount} {data.order.currency}</div>
-        <div><strong>Credits Included:</strong> +{data.order.credits}</div>
+        <div>
+          <strong>{t.orderRefLabel}</strong> <span dir="ltr">{data.order.order_no}</span>
+        </div>
+        <div>
+          <strong>{t.planLabel}</strong> {data.order.product_name}
+        </div>
+        <div>
+          <strong>{t.amountLabel}</strong>{" "}
+          <span dir="ltr">
+            ${amount} {data.order.currency}
+          </span>
+        </div>
+        <div>
+          <strong>{t.creditsIncludedLabel}</strong> <span dir="ltr">+{data.order.credits}</span>
+        </div>
         {data.user && (
-          <div><strong>Current Balance:</strong> {data.user.credits_balance} credits ({data.user.email})</div>
+          <div>
+            <strong>{t.currentBalanceLabel}</strong> {data.user.credits_balance} {creditsUnit} (
+            <span dir="ltr">{data.user.email}</span>)
+          </div>
         )}
       </div>
 
       <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-        <Link href="/tools" className="btn btn-primary">
-          <span>Open Instagram Toolkit</span>
+        <Link href={toolsRoute} className="btn btn-primary">
+          <span>{t.openToolkitCta}</span>
         </Link>
-        <Link href="/" className="btn btn-secondary">
-          <span>Return Home</span>
+        <Link href={homeRoute} className="btn btn-secondary">
+          <span>{t.returnHomeCta}</span>
         </Link>
       </div>
     </div>

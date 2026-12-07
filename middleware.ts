@@ -9,8 +9,17 @@ export function middleware(request: NextRequest) {
   if (host === "dolphinradar.art") {
     const target = new URL(
       request.nextUrl.pathname + request.nextUrl.search,
-      "https://www.dolphinradar.art"
+      "https://www.dolphinradar.art",
     );
+    return NextResponse.redirect(target, 301);
+  }
+
+  // English permanently lives at root "/" (as-needed): redirect /en or /en/* to /* (never "/" -> "/en")
+  const pathname = request.nextUrl.pathname;
+  if (pathname === "/en" || pathname.startsWith("/en/")) {
+    const stripped = pathname.slice(3) || "/";
+    const target = request.nextUrl.clone();
+    target.pathname = stripped;
     return NextResponse.redirect(target, 301);
   }
 

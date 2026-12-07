@@ -4,6 +4,7 @@ import { randomBytes } from "node:crypto";
 import { createAnywayCheckoutSession, isAnywayCheckoutReady } from "@/lib/anyway";
 import { getCurrentUser, resolveAppOrigin } from "@/lib/auth-session";
 import { getPaymentProduct } from "@/lib/payment-catalog";
+import { DEFAULT_LOCALE, isLocale, localizePath } from "@/i18n/config";
 import {
   sbInsert,
   sbSelect,
@@ -39,7 +40,9 @@ export async function POST(req: Request) {
     const body = (await req.json().catch(() => ({}))) as {
       product_id?: string;
       checkout_attempt_id?: string;
+      locale?: string;
     };
+    const locale = isLocale(body.locale) ? body.locale : DEFAULT_LOCALE;
     const productId = typeof body.product_id === "string" ? body.product_id.trim() : "";
     const product = getPaymentProduct(productId);
     if (!product) {
@@ -103,8 +106,8 @@ export async function POST(req: Request) {
     });
 
     const baseUrl = resolveAppOrigin(req);
-    const successUrl = `${baseUrl}/pay-success/${encodeURIComponent(orderNo)}`;
-    const cancelUrl = `${baseUrl}/pricing`;
+    const successUrl = `${baseUrl}${localizePath(`/pay-success/${encodeURIComponent(orderNo)}`, locale)}`;
+    const cancelUrl = `${baseUrl}${localizePath("/pricing", locale)}`;
 
     const { product: anywayProduct, sessionId, checkoutUrl } =
       await createAnywayCheckoutSession({

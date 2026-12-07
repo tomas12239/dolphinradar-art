@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
 
 interface SessionUser {
   uuid: string;
@@ -13,8 +14,34 @@ interface SessionUser {
   plan_id: string;
 }
 
-export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
-  const pathname = usePathname() || "/";
+export interface AuthLabels {
+  signIn: string;
+  signOut: string;
+  creditsUnit: string;
+  creditsShort: string;
+  balanceLabel: string;
+  plans: string;
+}
+
+const DEFAULT_AUTH_LABELS: AuthLabels = {
+  signIn: "Sign in",
+  signOut: "Sign out",
+  creditsUnit: "credits",
+  creditsShort: "cr",
+  balanceLabel: "Balance:",
+  plans: "Plans",
+};
+
+export function AuthHeaderControls({
+  mobile = false,
+  locale = DEFAULT_LOCALE,
+  labels = DEFAULT_AUTH_LABELS,
+}: {
+  mobile?: boolean;
+  locale?: Locale;
+  labels?: AuthLabels;
+}) {
+  const pathname = usePathname() || localizePath("/", locale);
   const [user, setUser] = useState<SessionUser | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -44,6 +71,7 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
   }
 
   const signInHref = `/api/auth/signin/google?callbackUrl=${encodeURIComponent(pathname)}`;
+  const pricingHref = localizePath("/pricing", locale);
 
   if (!loaded || !user) {
     return (
@@ -62,7 +90,7 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
           <path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.2C.4 8.2 0 10 0 12s.4 3.8 1.2 5.4l4-3.1z" />
           <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C18 1.2 15.2 0 12 0 7.3 0 3.2 2.7 1.2 6.6l4 3.1c1-2.9 3.6-4.9 6.8-4.9z" />
         </svg>
-        <span>Sign in</span>
+        <span>{labels.signIn}</span>
       </a>
     );
   }
@@ -85,14 +113,16 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
         </div>
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8 }}>
           <span className="badge" style={{ marginBottom: 0 }}>
-            <span>{user.credits_balance} credits</span>
+            <span>
+              {user.credits_balance} {labels.creditsUnit}
+            </span>
           </span>
           <button
             type="button"
             onClick={handleSignOut}
             className="btn btn-outline btn-sm"
           >
-            <span>Sign out</span>
+            <span>{labels.signOut}</span>
           </button>
         </div>
       </div>
@@ -109,7 +139,9 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
           display: "inline-flex",
           alignItems: "center",
           gap: 8,
-          padding: "5px 12px 5px 6px",
+          paddingBlock: 5,
+          paddingInlineStart: 6,
+          paddingInlineEnd: 12,
           borderRadius: 999,
           border: "1px solid var(--border-strong)",
           background: "#ffffff",
@@ -136,14 +168,16 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
         >
           <span>{(user.name || user.email || "U").slice(0, 1).toUpperCase()}</span>
         </span>
-        <span>{user.credits_balance} cr</span>
+        <span>
+          {user.credits_balance} {labels.creditsShort}
+        </span>
       </button>
 
       {menuOpen && (
         <div
           style={{
             position: "absolute",
-            right: 0,
+            insetInlineEnd: 0,
             top: "calc(100% + 8px)",
             minWidth: 230,
             padding: 14,
@@ -164,16 +198,19 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
             {user.email}
           </div>
           <div style={{ fontSize: 12.5, color: "var(--text-secondary)" }}>
-            Balance: <strong>{user.credits_balance} credits</strong>
+            {labels.balanceLabel}{" "}
+            <strong>
+              {user.credits_balance} {labels.creditsUnit}
+            </strong>
           </div>
           <div style={{ display: "flex", gap: 8, marginTop: 4 }}>
             <Link
-              href="/pricing"
+              href={pricingHref}
               onClick={() => setMenuOpen(false)}
               className="btn btn-primary btn-sm"
               style={{ flex: 1 }}
             >
-              <span>Plans</span>
+              <span>{labels.plans}</span>
             </Link>
             <button
               type="button"
@@ -181,7 +218,7 @@ export function AuthHeaderControls({ mobile = false }: { mobile?: boolean }) {
               className="btn btn-outline btn-sm"
               style={{ flex: 1 }}
             >
-              <span>Sign out</span>
+              <span>{labels.signOut}</span>
             </button>
           </div>
         </div>

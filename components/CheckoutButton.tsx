@@ -1,10 +1,15 @@
 "use client";
 
 import React, { useState } from "react";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
 
 interface CheckoutButtonProps {
   productId: string;
   label: string;
+  locale?: Locale;
+  loadingLabel?: string;
+  errorFallback?: string;
+  failedFallback?: string;
   className?: string;
   style?: React.CSSProperties;
 }
@@ -12,6 +17,10 @@ interface CheckoutButtonProps {
 export function CheckoutButton({
   productId,
   label,
+  locale = DEFAULT_LOCALE,
+  loadingLabel = "Starting secure checkout...",
+  errorFallback = "Unable to start checkout session",
+  failedFallback = "Checkout failed",
   className,
   style,
 }: CheckoutButtonProps) {
@@ -34,6 +43,7 @@ export function CheckoutButton({
         body: JSON.stringify({
           product_id: productId,
           checkout_attempt_id: attemptId,
+          locale,
         }),
       });
 
@@ -41,7 +51,7 @@ export function CheckoutButton({
         const back =
           typeof window !== "undefined"
             ? `${window.location.pathname}${window.location.search}`
-            : "/pricing";
+            : localizePath("/pricing", locale);
         window.location.href = `/api/auth/signin/google?callbackUrl=${encodeURIComponent(back)}`;
         return;
       }
@@ -53,12 +63,12 @@ export function CheckoutButton({
       };
 
       if (!res.ok || !payload.data?.checkout_url) {
-        throw new Error(payload.message || "Unable to start checkout session");
+        throw new Error(payload.message || errorFallback);
       }
 
       window.location.href = payload.data.checkout_url;
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Checkout failed");
+      setError(err instanceof Error ? err.message : failedFallback);
       setLoading(false);
     }
   }
@@ -72,7 +82,7 @@ export function CheckoutButton({
         className={className}
         style={{ ...style, cursor: loading ? "wait" : "pointer" }}
       >
-        <span>{loading ? "Starting secure checkout..." : label}</span>
+        <span>{loading ? loadingLabel : label}</span>
       </button>
       {error && (
         <div

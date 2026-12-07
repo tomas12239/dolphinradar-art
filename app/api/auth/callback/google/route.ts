@@ -14,6 +14,7 @@ import {
   upsertGoogleUser,
   verifyOAuthState,
 } from "@/lib/auth-session";
+import { localizePath, stripLocaleFromPath } from "@/i18n/config";
 
 export async function GET(req: Request) {
   const origin = resolveAppOrigin(req);
@@ -103,6 +104,10 @@ export async function GET(req: Request) {
       "[Auth][Callback] Google OAuth failed:",
       err instanceof Error ? err.message : err,
     );
-    return NextResponse.redirect(`${origin}/auth/signin?error=oauth_failed`, 302);
+    const { locale } = stripLocaleFromPath(verifiedState.callbackUrl);
+    return NextResponse.redirect(
+      `${origin}${localizePath("/auth/signin", locale)}?error=oauth_failed`,
+      302,
+    );
   }
 }

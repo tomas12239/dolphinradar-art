@@ -1,0 +1,3347 @@
+{
+  "meta": {
+    "brandName": "DolphinRadar",
+    "siteTitle": "DolphinRadar — Şifresiz Instagram Aktivite Takibi ve Profil Analizi",
+    "titleTemplate": "%s | DolphinRadar",
+    "shortDescription": "DolphinRadar ile şifresiz Instagram aktivite takibi, profil analizi, takipçi eğilimleri, etkileşim içgörüleri ve CSV örnek raporları inceleyin. Instagram girişi gerekmez."
+  },
+  "header": {
+    "bannerPrefix": "Şifresiz ve Instagram girişi olmadan herkese açık profil analizini keşfedin —",
+    "bannerCta": "Etkileşimli örnek raporu aç →",
+    "homeAria": "DolphinRadar Ana Sayfa",
+    "navAria": "Ana Gezinme",
+    "openMenuAria": "Menüyü aç",
+    "closeMenuAria": "Menüyü kapat",
+    "nav": {
+      "features": "Özellikler",
+      "sampleReport": "Örnek Rapor",
+      "toolkit": "Ücretsiz Araçlar",
+      "pricing": "Fiyatlandırma",
+      "helpCenter": "Yardım Merkezi"
+    },
+    "freeToolsCta": "Ücretsiz Araçlar",
+    "viewSampleCta": "Örneği İncele",
+    "mobileSampleCta": "Örnek Raporu Aç"
+  },
+  "footer": {
+    "tagline": "Hepsi bir arada Instagram aktivite takibi ve herkese açık profil analizi araç seti. Yalnızca herkese açık profiller için tasarlanmıştır — Instagram şifresi gerekmez, gizli hesaplara veya direkt mesajlara (DM) kesinlikle erişmez.",
+    "supportLabel": "Destek:",
+    "columns": {
+      "product": "Ürün",
+      "toolkit": "Instagram Araç Seti",
+      "companyLegal": "Kurumsal ve Yasal"
+    },
+    "links": {
+      "sampleReport": "Örnek Analiz Raporu",
+      "pricing": "Fiyatlandırma ve Planlar",
+      "toolkit": "Instagram Araç Seti",
+      "faq": "Yardım Merkezi ve SSS",
+      "about": "DolphinRadar Hakkında",
+      "contact": "İletişim ve Veri Kaldırma",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Koşulları",
+      "refund": "İade Politikası",
+      "cookie": "Çerez Politikası"
+    },
+    "copyright": "© 2026 DolphinRadar. Tüm hakları saklıdır.",
+    "disclaimer": "Bağımsız analiz platformudur. Instagram veya Meta ile bağlantılı değildir ve bu şirketler tarafından onaylanmamıştır."
+  },
+  "home": {
+    "eyebrow": "DolphinRadar · Tarayıcı Tabanlı Şifresiz Instagram Profil Analizi",
+    "h1Line1": "DolphinRadar Instagram Aktivite Takibi",
+    "h1Line2": "ve Herkese Açık Profil Analizi",
+    "leadBrand": "DolphinRadar",
+    "leadBody": "herkese açık Instagram takipçi eğilimlerini, son takip edilenleri görme kayıtlarını, etkileşim analizlerini ve CSV aktivite raporlarını tek bir çevrimiçi panelde toplar — şifresiz ve Instagram girişi gerekmeden.",
+    "trustBadges": [
+      "Şifresiz ve Girişsiz",
+      "Tarayıcı Tabanlı",
+      "Yalnızca Açık Veriler",
+      "Ücretsiz Araçlar ve Demo"
+    ],
+    "previewSection": {
+      "kicker": "Etkileşimli Örnek Rapor",
+      "heading": "DolphinRadar Instagram Aktivite Raporu İçinde Neler Var?",
+      "subtitle": "DolphinRadar'ın son takip edilenler, takipten çıkanlar, herkese açık beğeniler, yorumlar, Yapay Zeka İlgi Alanı Bulutu ve CSV dışa aktarımlarını dönemsel kayıtlarla nasıl düzenlediğini açıkça etiketlenmiş örnek verilerle inceleyin."
+    },
+    "whatIsSection": {
+      "kicker": "Ürün Tanımı",
+      "heading": "DolphinRadar Instagram Aktivite Takibi Nedir?",
+      "paragraphs": [
+        "Instagram aktivite takibi, gözlemlenebilir herkese açık Instagram verilerini yapılandırılmış raporlara dönüştüren çevrimiçi bir profil analizi aracıdır. İçerik üreticilerinin, pazarlamacıların ve araştırmacıların gönderileri tek tek incelemeden takipçi eğilimlerini, görünür etkileşimleri ve profil hareketlerini anlamasına yardımcı olur.",
+        "DolphinRadar; şifresiz Instagram takipçi analizi, etkileşim oranı içgörüleri, aktivite zaman çizelgeleri ve indirilebilir Instagram aktivite raporu CSV çıktılarını tek bir tarayıcı çalışma alanında bir araya getirir — Instagram şifrenizi veya oturum çerezlerinizi asla istemez.",
+        "Markalar ve ajanslar için influencer analizi, kampanya planlaması ve Instagram rakip analizi süreçlerinde herkese açık aktivite verilerinin nasıl düzenlendiğini görmek için yukarıdaki etkileşimli örnek raporu keşfedin."
+      ]
+    },
+    "featuresSection": {
+      "kicker": "Neleri Analiz Edebilirsiniz?",
+      "heading": "DolphinRadar ile Instagram Aktivite ve Kitle İçgörülerini Keşfedin",
+      "subtitle": "Ekipler ve bireysel kullanıcılar için gözlemlenebilir açık profil verileri, dönemsel kayıtlar ve düzenli analiz raporları etrafında tasarlandı."
+    },
+    "howToSection": {
+      "kicker": "Nasıl Çalışır?",
+      "heading": "DolphinRadar ile Herkese Açık Instagram Aktivitesi Nasıl Analiz Edilir?",
+      "subtitle": "Masaüstü veya mobil tarayıcınızdan herhangi bir herkese açık kullanıcı adıyla düzenli bir aktivite zaman çizelgesi ve CSV raporu oluşturun.",
+      "steps": [
+        {
+          "badge": "Adım 01",
+          "title": "Herkese Açık Kullanıcı Adını Girin",
+          "description": "Herhangi bir herkese açık Instagram kullanıcı adını yazın veya profil bağlantısını DolphinRadar'a yapıştırın. Instagram girişi, Chrome eklentisi veya APK kurulumu gerekmez."
+        },
+        {
+          "badge": "Adım 02",
+          "title": "Yapılandırılmış İçgörüleri İnceleyin",
+          "description": "Takipçi büyüme eğilimlerini, görünür beğeni ve yorumları, son takip edilenler geçmişini ve yapay zeka destekli konu kümelerini sade tek bir analiz panelinde görün."
+        },
+        {
+          "badge": "Adım 03",
+          "title": "CSV İndirin ve Raporları Paylaşın",
+          "description": "Tablo analizi, influencer kısa listeleri, Instagram rakip analizi veya müşteri sunumları için düzenli Instagram analiz raporlarını CSV olarak dışa aktarın."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "kicker": "Neden DolphinRadar?",
+      "heading": "Neden DolphinRadar Çevrimiçi Instagram Aktivite Takibi Aracını Seçmelisiniz?",
+      "subtitle": "Hesap güvenliği, okunaklı paneller ve şeffaf açık veri sınırları üzerine kurulu tarayıcı tabanlı Instagram profil analizi."
+    },
+    "whoSection": {
+      "kicker": "Kimler İçin?",
+      "heading": "DolphinRadar Instagram Profil Analizinden Kimler Yararlanabilir?",
+      "subtitle": "Manuel takip zahmetine girmeden düzenli herkese açık Instagram metriklerine ihtiyaç duyan pazarlamacılar, markalar, içerik üreticileri, ajanslar ve araştırmacılar için geliştirildi.",
+      "audiences": [
+        {
+          "title": "Influencer Pazarlama Ekipleri",
+          "description": "Kampanya anlaşmasından önce içerik üreticilerinin performansını, görünür kitle eğilimlerini ve marka uyumunu değerlendirmek için influencer analizi ve etkileşim oranı incelemesi yapın."
+        },
+        {
+          "title": "Sosyal Medya Yöneticileri",
+          "description": "İçerik takvimlerini ve performans stratejilerini yönlendirmek için Instagram etkileşim raporlarını, paylaşım sıklığını ve açık profil metriklerini inceleyin."
+        },
+        {
+          "title": "Markalar ve İşletmeler",
+          "description": "Herkese açık iş birliklerini, yeni takip edilen hesapları ve kitle değişimlerini izleyerek Instagram rakip analizi ve marka takibi süreçlerini güçlendirin."
+        },
+        {
+          "title": "Pazarlama Ajansları",
+          "description": "Ajanslara özel Instagram analizi ile birden fazla hesabı yönetin, influencer kısa listeleri oluşturun ve müşterilere hazır temiz CSV performans raporları dışa aktarın."
+        },
+        {
+          "title": "İçerik Üreticileri",
+          "description": "Formatları kıyaslamak ve içerik stratejinizi geliştirmek için nişinizdeki Instagram takipçi büyüme analizini ve etkileşim desenlerini takip edin."
+        },
+        {
+          "title": "Sosyal Medya Araştırmacıları",
+          "description": "Sorumlu sosyal medya etkileşim araştırmaları için düzenli açık profil verileri, dönemsel kayıtlar ve indirilebilir CSV raporlarıyla çalışın."
+        }
+      ]
+    },
+    "dataCoverageSection": {
+      "kicker": "Şeffaflık ve Veri Sınırları",
+      "heading": "DolphinRadar Veri Kapsamı, Doğruluk ve Sınırlamalar",
+      "subtitle": "Herkese açık Instagram analiz araçlarının neleri görebileceği ve neleri göremeyeceği konusunda net sınırlar.",
+      "cards": [
+        {
+          "badge": "Yalnızca Açık Veriler",
+          "title": "Gözlemlenebilir Açık Sinyaller",
+          "body": "DolphinRadar kesinlikle herkese açık Instagram bilgileri üzerine kuruludur. Veri erişilebilirliği, her dönemsel kayıt anında Instagram'ın herkese açık olarak gösterdiği bilgilere bağlıdır."
+        },
+        {
+          "badge": "Dönemsel Kayıtlar",
+          "title": "Zamanlama ve Kapsam",
+          "body": "Aktivite raporları, belirli raporlama aralıklarındaki gözlemlenebilir değişiklikleri karşılaştırır. Rapor her etkileşimi yakalamayabilir ve tespit edilen değişiklik zamanı her zaman işlemin gerçekleştiği tam dakikayla örtüşmez."
+        },
+        {
+          "badge": "Örnek Raporlar",
+          "title": "Örnek Profiller ve Takip Edilen Hesaplar",
+          "body": "Etkileşimli örnek raporlar açıkça etiketlenmiş örnek profiller kullanır; böylece kendi açık hesaplarınızı takip etmeye başlamadan önce panel yapısını ve CSV dışa aktarım formatını inceleyebilirsiniz."
+        },
+        {
+          "badge": "Gizli Erişim Yok",
+          "title": "Katı Gizlilik Sınırları",
+          "body": "DolphinRadar hiçbir zaman gizli Instagram hesaplarına, direkt mesajlara (DM), Yakın Arkadaşlar hikayelerine veya gizli hesap aktivitelerine erişmez."
+        }
+      ]
+    },
+    "toolkitSection": {
+      "kicker": "Ücretsiz Instagram Araç Seti",
+      "heading": "10 Ücretsiz Online Instagram Aracı ve Görüntüleyici",
+      "subtitle": "Instagram etkileşim oranı hesaplama, Instagram hesabı olmadan profil görme, son takip edilenleri görme, takipten çıkanları görme, beğeni ve yorum analizi, hashtag oluşturucu ve shadowban testi araçlarını ücretsiz kullanın.",
+      "openPrefix": "Aç:"
+    },
+    "pricingSection": {
+      "kicker": "Fiyatlandırma ve Planlar",
+      "heading": "Bireysel Kullanıcılar ve Ajanslar İçin DolphinRadar Planları",
+      "subtitle": "Ücretsiz tarayıcı araçlarımız ve etkileşimli örnek raporlarımızla başlayın ya da düzenli açık hesap takibi için Starter, Pro Growth veya Agency planını seçin.",
+      "viewAllCta": "Tüm Planları ve İade Politikasını Karşılaştır →"
+    },
+    "faqSection": {
+      "kicker": "Sıkça Sorulan Sorular",
+      "heading": "DolphinRadar Hakkında Sıkça Sorulan Sorular (20 Yanıt)",
+      "subtitle": "Doğruluk, ücretsiz erişim, şifresiz kullanım güvenliği, CSV dışa aktarımı, ajans senaryoları ve gizlilik sınırları hakkında net yanıtlar."
+    },
+    "ctaSection": {
+      "heading": "Etkileşimli DolphinRadar Aktivite Raporunu Şimdi İnceleyin",
+      "body": "Örnek analiz panelimizi inceleyin, CSV dışa aktarımını test edin veya ücretsiz Instagram etkileşim oranı hesaplama aracımızı hemen deneyin — şifresiz ve giriş gerektirmeden.",
+      "primaryCta": "Örnek Raporu İncele",
+      "secondaryCta": "Ücretsiz Instagram Araçlarını Dene"
+    }
+  },
+  "searchWidget": {
+    "formAria": "Instagram profilini analiz et",
+    "inputAria": "Instagram kullanıcı adı veya profil bağlantısı",
+    "placeholder": "Instagram kullanıcı adı veya profil URL'si girin (örn. @wanderlust.maya)",
+    "submitIdle": "Şimdi Analiz Et",
+    "submitLoading": "Analiz ediliyor...",
+    "quickDemoLabel": "Anında demoyu deneyin:",
+    "samplePrompt": "Önce tüm grafikleri ve CSV dışa aktarımını görmek ister misiniz?",
+    "sampleLink": "Tam Örnek Raporu Aç →",
+    "demoBadge": "Etkileşimli Demo Rapor",
+    "liveBadge": "Canlı Açık Veri Kaydı",
+    "openFullReport": "Tam Raporu Aç →",
+    "kpiFollowers": "Takipçi",
+    "kpiEngagement": "Etkileşim",
+    "kpiNewFollows": "7g Yeni Takip",
+    "kpiUnfollows": "7g Takipten Çıkan",
+    "aiHighlightTitle": "Yapay Zeka Davranış Özeti",
+    "noticeBadge": "Açık Profil Sorgusu",
+    "noticeHeadingPrefix": "Özel canlı sorgulama: @",
+    "noticeHeadingSuffix": "için aktif bir takip slotu gerekiyor",
+    "noticeFallbackHandle": "profil",
+    "exploreDemoBtn": "Örnek Raporu Aç →",
+    "networkError": "Analiz aracına şu anda ulaşılamıyor. Lütfen tekrar deneyin veya örnek bir raporu açın."
+  },
+  "sampleReport": {
+    "pageTitle": "Etkileşimli Instagram Analizi Örnek Raporu",
+    "pageDescription": "Son takip edilenler, takipten çıkanlar, etkileşim ritmi, Yapay Zeka İlgi Alanı Bulutu ve çalışan CSV dışa aktarımı içeren tam DolphinRadar örnek raporunu inceleyin.",
+    "kicker": "Etkileşimli Demo Panel",
+    "heading": "Instagram Aktivite Analizi Örnek Raporu",
+    "subtitle": "Aşağıdaki her profil, DolphinRadar'ın herkese açık takip hareketlerini, beğenileri, yapay zeka konu modellemesini ve CSV dışa aktarımlarını nasıl düzenlediğini gösteren örnek bir veri setidir.",
+    "bottomCta": "Ücretsiz Instagram Araç Setini Keşfet →",
+    "demoProfileLabel": "Demo Profil:",
+    "exportCsvIdle": "CSV Raporunu İndir",
+    "exportCsvDone": "CSV İndirildi ✓",
+    "peakWindowLabel": "En Aktif Zaman Aralığı",
+    "kpiFollowers": "Takipçi",
+    "kpiFollowing": "Takip Edilen",
+    "kpiEngagement": "Etkileşim Oranı",
+    "kpiDelta": "Haftalık Takip Farkı",
+    "tabsAria": "Rapor sekmeleri",
+    "tabs": {
+      "overview": "Genel Bakış ve Yapay Zeka",
+      "follows": "Son Takipler ve Takipten Çıkanlar",
+      "engagements": "Beğeniler ve Yorumlar",
+      "interests": "Yapay Zeka İlgi Alanı Bulutu"
+    },
+    "overview": {
+      "aiBadge": "Yapay Zeka Özeti",
+      "aiTitle": "Öne Çıkan Davranışsal Bulgular",
+      "cadenceBadge": "7 Günlük Ritim",
+      "cadenceTitle": "Gözlemlenen Açık Etkileşimler",
+      "chartAria": "Haftalık etkileşim sütun grafiği"
+    },
+    "follows": {
+      "filterAll": "Tüm Aktivite",
+      "filterFollowed": "Yeni Takipler",
+      "filterUnfollowed": "Takipten Çıkanlar",
+      "colAccount": "Hesap",
+      "colCategory": "Kategori",
+      "colEvent": "İşlem",
+      "colFollowers": "Takipçi",
+      "colDetected": "Tespit Zamanı",
+      "statusFollowed": "Takip Etti",
+      "statusUnfollowed": "Takipten Çıktı"
+    },
+    "engagements": {
+      "targetPrefix": "Hedef:"
+    },
+    "interests": {
+      "badge": "Yapay Zeka Konu Modellemesi",
+      "title": "Ağırlıklı İlgi Alanı Bulutu",
+      "subtitle": "Konular, bu örnek rapordaki herkese açık hesap kategorilerinden, son takiplerden ve görünür gönderi etkileşimlerinden kümelenmiştir."
+    },
+    "csvHeaders": [
+      "Kullanıcı Adı",
+      "Görünen Ad",
+      "Kategori",
+      "İşlem",
+      "Tespit Zamanı",
+      "Takipçi",
+      "Karşılıklı Sinyal"
+    ],
+    "csvYes": "Evet",
+    "csvNo": "Hayır"
+  },
+  "tools": {
+    "indexTitle": "Ücretsiz Online Instagram Araçları — Takip ve Analiz Seti",
+    "indexDescription": "DolphinRadar'ın 10 ücretsiz online Instagram aracını keşfedin: Instagram hikaye gizli izleme, takipçi ve takipten çıkanları görme, etkileşim oranı hesaplama, hashtag oluşturucu ve shadowban testi.",
+    "indexKicker": "Instagram Araç Seti",
+    "indexHeading": "Hepsi Bir Arada Ücretsiz Online Instagram Araçları",
+    "indexSubtitle": "İçerik üreticileri, marka pazarlamacıları ve araştırmacılar için geliştirilmiş hızlı, tarayıcı tabanlı ve şifresiz Instagram araçları.",
+    "launchCta": "Aracı Başlat →",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbToolkit": "Araç Seti",
+    "highlightsBadge": "Öne Çıkanlar",
+    "highlightsHeading": "Bu Araç Neleri Kontrol Etmenize Yardımcı Olur?",
+    "howToBadge": "Nasıl Çalışır?",
+    "howToHeading": "Hızlı 3 Adımlı Rehber",
+    "faqKicker": "Araç SSS",
+    "faqHeadingPrefix": "Sıkça Sorulan Sorular:",
+    "notFoundTitle": "Araç Bulunamadı",
+    "calculator": {
+      "followersLabel": "Instagram Takipçi Sayısı",
+      "likesLabel": "Gönderi Başına Ortalama Beğeni",
+      "commentsLabel": "Gönderi Başına Ortalama Yorum",
+      "rateLabel": "Etkileşim Oranı",
+      "tierLabel": "Kıyaslama Seviyesi",
+      "reachLabel": "Tahmini Gönderi Erişimi",
+      "tierExcellent": "Mükemmel (En İyi %10)",
+      "tierStrong": "Güçlü",
+      "tierAverage": "Ortalama",
+      "tierBelow": "Ortalamanın Altında"
+    },
+    "hashtags": {
+      "placeholder": "Konunuzu, anahtar kelimenizi veya nişinizi girin",
+      "inputAria": "Hashtag konusu",
+      "copyIdle": "Tüm Etiketleri Kopyala",
+      "copyDone": "15 Etiket Kopyalandı ✓",
+      "presetsLabel": "Hazır Örnekler:"
+    },
+    "shadowban": {
+      "handleLabel": "Herkese Açık Instagram Kullanıcı Adı (İsteğe Bağlı)",
+      "handlePlaceholder": "@kullaniciadiniz",
+      "tagsLabel": "Denetlenecek Son Gönderi Hashtagleri",
+      "runBtn": "Erişim ve Hashtag Denetimini Başlat",
+      "resultTitle": "Denetim Sonucu",
+      "resultForPrefix": "—",
+      "flaggedPrefix": "Tespit edilen",
+      "flaggedMiddle": "spam riski taşıyan hashtag:",
+      "cleanMsg": "Örneğinizde spam desenli hashtag tespit edilmedi.",
+      "summaryTemplate": "{count} adet hashtag tespit edildi. Gönderi başına önerilen aralık 5–12 ilgili niş etikettir. Keşfet görünürlüğünü korumak için tekrarlayan etkileşim grubu etiketlerinden kaçının."
+    },
+    "sectionLabels": {
+      "steps": "Adım Adım Rehber",
+      "why": "Temel Avantajlar",
+      "compare": "Yan Yana Karşılaştırma",
+      "compareLeft": "Temel Kavram",
+      "compareRight": "Önemli Fark",
+      "case": "Uygulamalı Örnek",
+      "notice": "Veri Sınırları ve Güven"
+    }
+  },
+  "pricing": {
+    "pageTitle": "Fiyatlandırma ve Planlar",
+    "pageDescription": "Herkese açık Instagram profil analizi, Yapay Zeka İlgi Alanı Bulutu ve CSV dışa aktarımı için DolphinRadar Starter, Pro Growth ve Agency planlarını karşılaştırın.",
+    "kicker": "Şeffaf Planlar",
+    "heading": "İçerik Üreticileri, Pazarlamacılar ve Ajanslar İçin Sade Fiyatlandırma",
+    "subtitle": "Ücretsiz Instagram araçlarımızı ve etkileşimli örnek raporlarımızı hemen deneyin ya da çoklu açık hesap takibi için Starter, Pro Growth veya Agency planını seçin.",
+    "annualSuffix": "/ ay (yıllık faturalandırma)",
+    "monthlyPrefix": "veya aylık faturalandırmada",
+    "monthlySuffix": "/ay",
+    "customHeading": "Özel Raporlama veya Fatura Desteğine mi İhtiyacınız Var?",
+    "customPrefix": "Destek ekibimize ulaşmak için",
+    "customMiddle": "adresine yazabilir ya da ayrıntılar için şunu inceleyebilirsiniz:",
+    "refundLinkText": "İade Politikası"
+  },
+  "faq": {
+    "pageTitle": "Yardım Merkezi ve Sıkça Sorulan Sorular",
+    "pageDescription": "DolphinRadar herkese açık Instagram profil analizi, gizlilik sınırları, CSV dışa aktarımı ve destek süreçleri hakkında sıkça sorulan soruların yanıtları.",
+    "kicker": "Yardım Merkezi",
+    "heading": "Sıkça Sorulan Sorular",
+    "subtitle": "DolphinRadar'ın herkese açık Instagram analizlerini, gizlilik ilkelerini ve destek süreçlerini nasıl yürüttüğüne dair bilmeniz gereken her şey.",
+    "contactCta": "Başka Sorunuz mu Var? Destekle İletişime Geçin"
+  },
+  "legal": {
+    "effectiveDate": "Yürürlük Tarihi: 2 Aralık 2026 · Son Güncelleme: 2 Aralık 2026",
+    "summaryLabel": "Kısaca",
+    "relatedPoliciesLabel": "İlgili Politikalar ve Sayfalar",
+    "contactActionText": "support@dolphinradar.art adresine e-posta gönderin",
+    "about": {
+      "pageTitle": "Hakkımızda",
+      "pageDescription": "DolphinRadar'ın şifresiz, tarayıcı tabanlı herkese açık Instagram profil analizi, etkileşimli örnek raporlar ve 10 ücretsiz aracı nasıl geliştirdiğini öğrenin.",
+      "badge": "DolphinRadar Hakkında",
+      "heading": "DolphinRadar Hakkında",
+      "intro": "DolphinRadar; Instagram şifresini paylaşmadan veya riskli uygulamalar kurmadan daha net herkese açık profil içgörüleri edinmek isteyen pazarlamacılar, içerik üreticileri, ajanslar ve araştırmacılar için geliştirilmiş bağımsız, tarayıcı tabanlı bir Instagram aktivite analizi platformudur.",
+      "summaryPoints": [
+        "https://www.dolphinradar.art adresinde barındırılan bağımsız web platformu — Instagram veya Meta ile bağlantılı değildir ve bu şirketler tarafından onaylanmamıştır.",
+        "Kesinlikle herkese açık Instagram profilleri ve şeffaf dönemsel kayıtlar üzerine tasarlanmıştır.",
+        "Instagram şifresi, oturum çerezi, tarayıcı eklentisi veya mobil APK kesinlikle gerektirmez.",
+        "Doğrudan insan desteği ve herkese açık profil gizlilik talepleri support@dolphinradar.art üzerinden 1–2 iş günü içinde yanıtlanır."
+      ],
+      "sections": [
+        {
+          "title": "1. DolphinRadar'ı Neden Geliştirdik?",
+          "paragraphs": [
+            "Herkese açık Instagram hesaplarını manuel olarak değerlendirmek yavaş, hataya açık ve belgelenmesi zor bir süreçtir. Standart Instagram uygulamasında takip edilenler listeleri dinamik olarak yeniden sıralanır, çoklu gönderi etkileşim ortalamaları manuel tablolar gerektirir ve rakip kampanyalarını incelemek kişisel ya da kurumsal hesaptan yanlışlıkla etkileşim bırakma riski taşır.",
+            "DolphinRadar; gözlemlenebilir herkese açık profil metriklerini, dönemsel kayıt karşılaştırmalarını, etkileşim oranı hesaplama aracını ve yapılandırılmış CSV raporlamasını tek bir sakin tarayıcı çalışma alanında bir araya getirir."
+          ]
+        },
+        {
+          "title": "2. DolphinRadar Bugün Neler Sunuyor?",
+          "paragraphs": [
+            "DolphinRadar, yapılandırılmış aktivite panellerini yalnızca herkese açık Instagram hesapları için geliştirilmiş 10 odaklı tarayıcı aracıyla birleştirir."
+          ],
+          "bullets": [
+            "Etkileşimli Aktivite Örnek Raporu: Takipçi değişimlerini, son takip edilenler ve takipten çıkanları, görünür beğeni ve yorumları, Yapay Zeka İlgi Alanı Bulutunu ve çalışan CSV indirmelerini içeren çok sekmeli demo panelleri inceleyin.",
+            "10 Ücretsiz Tarayıcı Tabanlı Instagram Aracı: Instagram Etkileşim Oranı Hesaplama, Hashtag Oluşturucu, Shadowban Testi ve Erişim Denetimi, Instagram Hikaye Gizli İzleme, Takipçi Analizi ve Takipten Çıkanları Görme, Son Takip Edilenleri Görme, Beğeni Analizi, Yorum Analizi ve Instagram Hesabı Olmadan Profil Görme araçları.",
+            "Şeffaf Metodoloji Rehberleri: Her araç sayfası abartılı vaatler yerine açık formüller, çözümlü sayısal örnekler ve net veri doğruluğu sınırları yayımlar."
+          ]
+        },
+        {
+          "title": "3. DolphinRadar'ı Kimler Kullanıyor?",
+          "bullets": [
+            "Sponsorluk görüşmelerinden önce içerik üreticilerinin etkileşim oranlarını, yorum kalitesini ve niş uyumunu doğrulayan influencer pazarlama ekipleri.",
+            "Herkese açık rakip kampanyalarını, hikaye formatlarını ve yorumlarda tekrar eden müşteri sorularını takip eden markalar ve küçük işletmeler.",
+            "Birden fazla açık hesap için tutarlı, elektronik tablolara hazır CSV özetleri hazırlayan pazarlama ajansları.",
+            "Hesap güvenliğini riske atmadan takipçi büyüme oranlarını, kitle elde tutma performansını ve konu trendlerini inceleyen içerik üreticileri ve araştırmacılar."
+          ]
+        },
+        {
+          "title": "4. Katı Açık Veri ve Gizlilik Standartları",
+          "paragraphs": [
+            "Hesap güvenliği ve platform sınırları, mimarimizin vazgeçilmez parçalarıdır."
+          ],
+          "bullets": [
+            "Instagram Kimlik Bilgisi Yok: Instagram kullanıcı adınızı, şifrenizi, iki faktörlü doğrulama kodlarınızı veya oturum çerezlerinizi asla istemeyiz.",
+            "Yalnızca Herkese Açık Kapsam: DolphinRadar gizli Instagram hesaplarını, Yakın Arkadaşlar hikayelerini, gizlenmiş beğeni sayılarını veya direkt mesajları (DM) görüntüleyemez.",
+            "Dürüst Etiketleme: Örnek raporlar açıkça örnek demo veri seti olarak işaretlenir ve dönemsel karşılaştırmalarda tespit tarihi ile kesin işlem zamanı her zaman birbirinden ayrılır."
+          ]
+        },
+        {
+          "title": "5. Bağımsızlık ve İletişim",
+          "paragraphs": [
+            "DolphinRadar bağımsız bir analiz ürünüdür ve Instagram veya Meta Platforms, Inc. ile bağlantılı değildir, bu şirketler tarafından desteklenmemekte veya onaylanmamaktadır.",
+            "Ürün soruları, ajans talepleri, teknik geri bildirimler veya herkese açık profil veri kaldırma talepleri için support@dolphinradar.art adresine e-posta gönderebilirsiniz. 1–2 iş günü içinde yanıt veriyoruz."
+          ]
+        }
+      ],
+      "cta": "Etkileşimli Örnek Raporu Keşfet →"
+    },
+    "contact": {
+      "pageTitle": "İletişim ve Destek",
+      "pageDescription": "Teknik destek, faturalandırma soruları veya herkese açık profil veri kaldırma talepleri için support@dolphinradar.art üzerinden DolphinRadar destek ekibine ulaşın.",
+      "badge": "Destek ve Gizlilik Masası",
+      "heading": "DolphinRadar ile İletişime Geçin",
+      "intro": "Bir analiz raporuyla ilgili yardıma mı ihtiyacınız var, 10 Instagram aracımızdan biri hakkında geri bildiriminiz mi bulunuyor ya da fatura veya gizlilik talebi mi iletmek istiyorsunuz? Destek ekibimize doğrudan e-posta gönderin.",
+      "cardTitle": "Doğrudan Destek E-postası",
+      "cardNote": "Ortalama yanıt süresi: 1–2 iş günü içinde. Size hızlıca yardımcı olabilmemiz için lütfen ilgili sayfa URL'sini, herkese açık kullanıcı adını veya sipariş referansını ekleyin.",
+      "optOutTitle": "Gizlilik ve Herkese Açık Profil Kaldırma Talepleri",
+      "optOutPrefix": "Herkese açık bir Instagram profilinin sahibiyseniz ve veri işleme veya kaldırma talebi oluşturmak istiyorsanız,",
+      "optOutSuffix": "adresine 'Gizlilik Talebi' konu başlığı ve herkese açık kullanıcı adınızla e-posta gönderebilirsiniz."
+    },
+    "privacy": {
+      "pageTitle": "Gizlilik Politikası",
+      "pageDescription": "Neleri kesinlikle toplamadığımızı, teknik sunucu kayıtlarını, tarayıcı depolamasını, açık veri kapsamını ve GDPR/CCPA haklarınızı açıklayan DolphinRadar Gizlilik Politikasını okuyun.",
+      "badge": "Yasal · Gizlilik",
+      "heading": "Gizlilik Politikası",
+      "intro": "DolphinRadar (\"biz\", \"bizim\" veya \"tarafımız\"), https://www.dolphinradar.art adresini işletmektedir. Bu Gizlilik Politikası, web sitemizi ziyaret ettiğinizde veya araçlarımızı kullandığınızda hangi verilerin işlendiğini, neleri kesinlikle toplamadığımızı ve gizlilik haklarınızı nasıl kullanabileceğinizi açıkça belirtir.",
+      "summaryPoints": [
+        "Instagram şifrenizi, oturum çerezlerinizi veya özel mesajlarınızı asla istemez, toplamaz veya saklamayız.",
+        "Gizli Instagram hesaplarına, Yakın Arkadaşlar hikayelerine veya kısıtlı kitle verilerine erişmeyiz.",
+        "Kişisel bilgilerinizi veri aracılarına veya üçüncü taraf reklamverenlere asla satmayız.",
+        "Erişim, düzeltme, silme veya herkese açık profil kaldırma taleplerinizi istediğiniz zaman support@dolphinradar.art üzerinden iletebilirsiniz."
+      ],
+      "sections": [
+        {
+          "title": "1. Kesinlikle Toplamadığımız Bilgiler",
+          "paragraphs": [
+            "DolphinRadar, kişisel sosyal medya hesaplarınızı riske atmadan herkese açık Instagram analizlerini ve ücretsiz araçları keşfedebilmeniz için tasarlanmıştır."
+          ],
+          "bullets": [
+            "Instagram giriş bilgileri, şifreler, kimlik doğrulama belirteçleri veya tarayıcı oturum çerezleri alınmaz.",
+            "Gizli Instagram hesaplarına, gizli takipçi listelerine, Yakın Arkadaşlar hikayelerine veya direkt mesajlara (DM) erişim sağlanmaz.",
+            "Mobil APK'lar veya müdahaleci tarayıcı eklentileri aracılığıyla arka planda cihaz takibi yapılmaz."
+          ]
+        },
+        {
+          "title": "2. Teknik ve Operasyonel Veriler",
+          "paragraphs": [
+            "https://www.dolphinradar.art adresini ziyaret ettiğinizde, sayfaları güvenilir biçimde sunmak, DDoS saldırılarını önlemek ve otomatik kötüye kullanımı engellemek amacıyla uç barındırma sağlayıcımız (Cloudflare) tarafından standart web altyapı kayıtları otomatik olarak işlenebilir."
+          ],
+          "bullets": [
+            "IP adresi, yaklaşık bölge, HTTP durum kodu, istenen yol ve zaman damgası gibi ağ üst verileri.",
+            "Yalnızca uyumluluk ve güvenlik için kullanılan tarayıcı türü, ekran boyutu ve kullanıcı aracısı (user-agent) dizesi.",
+            "Anlık sonucunuzu oluşturmak üzere işlenen kullanıcı girişleri (hesaplayıcı sayıları, hashtag anahtar kelimeleri veya sorgu kutusuna yazılan herkese açık kullanıcı adları gibi)."
+          ]
+        },
+        {
+          "title": "3. Gönüllü Olarak Paylaştığınız Bilgiler",
+          "paragraphs": [
+            "Destek sorusu, iş birliği talebi, iade isteği veya gizlilik bildirimi için support@dolphinradar.art adresine e-posta gönderdiğinizde, yalnızca talebinize yanıt vermek ve sorununuzu çözmek amacıyla e-posta adresinizi ve mesaj içeriğinizi toplarız.",
+            "Ücretli bir plana abone olduğunuzda fatura ayrıntıları (ödeme kartı numaraları gibi) yalnızca PCI uyumlu ödeme işlemcileri tarafından işlenir ve sunucularımızda hiçbir zaman saklanmaz."
+          ]
+        },
+        {
+          "title": "4. Herkese Açık Profil Bilgileri ve Örnek Veri Setleri",
+          "paragraphs": [
+            "DolphinRadar, açıkça etiketlenmiş örnek veri setlerinin yanı sıra kesinlikle herkese açık Instagram profil bilgileri üzerinde çalışır.",
+            "Herkese açık profil gözlemlerini özel kişisel dosyalarla veya kamuya açık olmayan platform verileriyle birleştirmeyiz."
+          ]
+        },
+        {
+          "title": "5. Çerezler ve Yerel Tarayıcı Depolaması",
+          "paragraphs": [
+            "Güvenilir sayfa sunumu, kötüye kullanıma karşı koruma ve etkin arayüz seçimlerini (seçtiğiniz örnek profil sekmesi gibi) koruma amacıyla yalnızca temel düzeyde tarayıcı depolaması kullanırız. Tüm ayrıntılar ve tarayıcı kapatma adımları için Çerez Politikamızı inceleyebilirsiniz."
+          ]
+        },
+        {
+          "title": "6. Bilgileri Nasıl Kullanıyoruz?",
+          "bullets": [
+            "Masaüstü ve mobil tarayıcılarda hızlı, güvenli ve kesintisiz sayfa sunumu sağlamak.",
+            "Müşteri destek taleplerine, teknik hata bildirimlerine, faturalandırma sorularına ve gizlilik kaldırma isteklerine yanıt vermek.",
+            "Kullanım Koşullarımızı uygulamak ve kötü niyetli kazıma veya hizmet reddi (DDoS) trafiğini tespit etmek.",
+            "Kişisel iletişim bilgilerini asla satmaz ve e-posta adreslerini üçüncü taraflara kiralamayız."
+          ]
+        },
+        {
+          "title": "7. Veri Saklama Süresi ve Güvenlik",
+          "paragraphs": [
+            "Altyapı güvenlik kayıtları yalnızca güvenilirlik ve kötüye kullanımı önleme amacıyla gereken kısa operasyonel süreler boyunca saklanır. Destek e-posta yazışmaları yalnızca talebinizi çözmek veya yasal/muhasebe yükümlülüklerini yerine getirmek için makul ölçüde gerekli olduğu sürece tutulur.",
+            "DolphinRadar'a giden tüm trafik aktarım sırasında HTTPS/TLS ile şifrelenir; destek gelen kutuları ve dağıtım ortamlarında sıkı erişim kontrolleri uygulanır."
+          ]
+        },
+        {
+          "title": "8. Gizlilik Haklarınız (GDPR, UK GDPR ve CCPA)",
+          "paragraphs": [
+            "Avrupa Ekonomik Alanı, Birleşik Krallık ve Kaliforniya dahil olmak üzere bulunduğunuz yargı alanına bağlı olarak aşağıdaki haklara sahip olabilirsiniz:"
+          ],
+          "bullets": [
+            "Sizinle ilgili kişisel veri tutup tutmadığımızı teyit etme ve bir kopyasını talep etme.",
+            "Hatalı bilgilerin düzeltilmesini veya destek yazışmalarının silinmesini talep etme.",
+            "Herkese açık bir Instagram kullanıcı adının sahibiyseniz profil veri kaldırma veya kapsam dışı bırakma talebi iletme.",
+            "Yerel yasalar kapsamında geçerli olduğu ölçüde belirli veri işleme faaliyetlerine itiraz etme veya bunları kısıtlama."
+          ]
+        },
+        {
+          "title": "9. Çocukların Gizliliği",
+          "paragraphs": [
+            "DolphinRadar, 13 yaş ve üzeri (veya yerel veri koruma yasalarının gerektirdiği durumlarda 16 yaş ve üzeri) genel kitlelere yöneliktir. Çocuklardan bilerek kişisel bilgi toplamayız. Bir çocuğun e-posta yoluyla kişisel veri paylaştığını düşünüyorsanız silinmesi için derhal bizimle iletişime geçin."
+          ]
+        },
+        {
+          "title": "10. Politika Güncellemeleri ve İletişim",
+          "paragraphs": [
+            "Platformumuz geliştikçe bu Gizlilik Politikasını dönemsel olarak güncelleyebiliriz. Önemli değişiklikler bu sayfanın üst kısmındaki Yürürlük Tarihi güncellenerek yansıtılır.",
+            "Herhangi bir gizlilik hakkınızı kullanmak veya soru sormak için konu satırına 'Gizlilik Talebi' yazarak support@dolphinradar.art adresine e-posta gönderin. 1–2 iş günü içinde yanıt veriyoruz."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "pageTitle": "Kullanım Koşulları",
+      "pageDescription": "Tarayıcı tabanlı Instagram analiz raporları, 10 ücretsiz araç, yasaklı kullanımlar, faturalandırma şartları ve sorumluluk reddi beyanlarını kapsayan DolphinRadar Kullanım Koşullarını okuyun.",
+      "badge": "Yasal · Koşullar",
+      "heading": "Kullanım Koşulları",
+      "intro": "DolphinRadar'a (https://www.dolphinradar.art) hoş geldiniz. Web sitemize, etkileşimli örnek raporlarımıza veya ücretsiz Instagram araçlarımıza (topluca \"Hizmet\") erişerek ya da bunları kullanarak bu Kullanım Koşullarına bağlı kalmayı kabul etmiş olursunuz.",
+      "summaryPoints": [
+        "DolphinRadar'ı yalnızca herkese açık araştırma, içerik planlama ve analiz için hukuka uygun biçimde kullanın — taciz, ısrarlı takip veya gizlilik ihlali kesinlikle yasaktır.",
+        "DolphinRadar bağımsız bir hizmettir; Instagram veya Meta Platforms, Inc. ile bağlantılı değildir.",
+        "Etkileşimli örnek raporlar panel düzenini göstermek için örnek demo verileri kullanır; canlı erişim veya satış sonucu garanti edilmez.",
+        "Ücretli planlar ve yinelenen abonelikler, seçtiğiniz plana ve faturalandırma dönemine göre şeffaf biçimde faturalandırılır."
+      ],
+      "sections": [
+        {
+          "title": "1. Uygunluk ve Kabul",
+          "paragraphs": [
+            "Hizmeti kullanabilmek için en az 13 yaşında (veya ülkenizdeki yasal asgari yaşta) olmanız gerekir. DolphinRadar'a bir işletme, marka veya ajans adına erişiyorsanız, ilgili kuruluşu bu Koşullar kapsamında bağlama yetkisine sahip olduğunuzu beyan edersiniz."
+          ]
+        },
+        {
+          "title": "2. Hizmet Kapsamı",
+          "paragraphs": [
+            "DolphinRadar; tarayıcı tabanlı Instagram araçları (Etkileşim Oranı Hesaplama, Hashtag Oluşturucu ve Erişim Denetimi dahil), etkileşimli örnek aktivite raporları ve herkese açık profil analiz planları sunar.",
+            "Plan limitleri, raporlama sıklığı ve fiyatlandırma bilgileri herhangi bir satın alma işleminden önce Fiyatlandırma sayfamızda açıkça gösterilir."
+          ]
+        },
+        {
+          "title": "3. Kabul Edilebilir Kullanım ve Yasaklı Davranışlar",
+          "paragraphs": [
+            "DolphinRadar'ı sorumlu bir şekilde ve yürürlükteki tüm yasalara uygun olarak kullanmayı kabul edersiniz. Aşağıdaki eylemlerde bulunamazsınız:"
+          ],
+          "bullets": [
+            "Hizmeti herhangi bir kişiyi taciz etmek, ısrarlı takip etmek, korkutmak, kişisel bilgilerini ifşa etmek veya gizlilik ya da yasal haklarını ihlal etmek amacıyla kullanmak.",
+            "Gizlilik ayarlarını aşmaya çalışmak, gizli Instagram hesaplarına erişmek, özel DM'leri toplamak veya otomatik hesap işlemleri (toplu takip etme ya da takipten çıkarma gibi) gerçekleştirmek.",
+            "DolphinRadar altyapısına yönelik otomatik botlar, DDoS saldırıları, tersine mühendislik betikleri veya izinsiz veri kazıma işlemleri yürütmek.",
+            "Örnek demo raporları veya üçüncü taraf tahminlerini resmi Instagram İstatistikleri (Insights) ya da doğrulanmış hukuki kanıt gibi göstermek."
+          ]
+        },
+        {
+          "title": "4. Bağımsızlık ve Bağlantısızlık Beyanı",
+          "paragraphs": [
+            "DolphinRadar bağımsız bir web uygulamasıdır. Instagram veya Meta Platforms, Inc. ile bağlantılı değiliz; bu kuruluşlar tarafından yetkilendirilmiş, yönetilen, desteklenen veya onaylanan bir hizmet sunmuyoruz. Tüm üçüncü taraf ürün adları ve ticari markalar ilgili sahiplerine aittir ve yalnızca tanımlayıcı amaçla kullanılır."
+          ]
+        },
+        {
+          "title": "5. Veri Doğruluğu ve Analitik Sınırlamalar",
+          "paragraphs": [
+            "Herkese açık sosyal medya metrikleri, üçüncü taraf platform görünürlüğüne, gözlem aralıklarına ve hesap ayarlarına bağlıdır. Bu nedenle DolphinRadar, herhangi bir herkese açık kaydın tüm etkileşimleri yakaladığını, kesin olay saatlerini yansıttığını ya da sahte takipçileri veya platform içi yaptırım kararlarını tespit ettiğini garanti etmez.",
+            "Hesaplayıcılar, hashtag önerileri ve erişim kontrol listeleri yalnızca bilgilendirme ve planlama amaçlı sunulmaktadır."
+          ]
+        },
+        {
+          "title": "6. Fiyatlandırma, Faturalandırma ve İadeler",
+          "paragraphs": [
+            "Temel tarayıcı araçlarımız ve etkileşimli örnek raporlarımız ücretsizdir. Ücretli Starter, Pro Growth ve Agency planları seçilen faturalandırma dönemine göre şeffaf şekilde faturalandırılır. İptal ve iade işlemleri İade Politikamıza tabidir."
+          ]
+        },
+        {
+          "title": "7. Fikri Mülkiyet",
+          "paragraphs": [
+            "https://www.dolphinradar.art adresinde yayımlanan tüm özgün site kodları, arayüz tasarımları, SVG grafikler, dokümantasyon ve editoryal metinler DolphinRadar'a aittir ve önceden yazılı izin alınmaksızın toplu olarak kopyalanamaz veya rakip bir hizmet olarak yeniden satılamaz. Örnek CSV raporlarını kendi kurum içi değerlendirmeniz için dışa aktarabilirsiniz."
+          ]
+        },
+        {
+          "title": "8. Hizmet Kullanılabilirliği ve Değişiklikler",
+          "paragraphs": [
+            "Performansı, güvenliği veya platform uyumluluğunu korumak amacıyla herhangi bir aracı, veri setini veya özelliği dilediğimiz zaman ekleyebilir, değiştirebilir, askıya alabilir ya da sonlandırabiliriz."
+          ]
+        },
+        {
+          "title": "9. Garanti Reddi",
+          "paragraphs": [
+            "HİZMET, TİCARİ ELVERİŞLİLİK, BELİRLİ BİR AMACA UYGUNLUK VEYA İHLAL ETMEME GARANTİLERİ DAHİL OLMAK ÜZERE AÇIK YA DA ZIMNİ HİÇBİR GARANTİ VERİLMEKSİZİN \"OLDUĞU GİBİ\" VE \"MEVCUT OLDUĞU ŞEKİLDE\" SUNULMAKTADIR. KESİNTİSİZ ERİŞİM VEYA BELİRLİ TAKİPÇİ, ERİŞİM YA DA GELİR SONUÇLARI GARANTİ EDİLMEZ."
+          ]
+        },
+        {
+          "title": "10. Sorumluluğun Sınırlandırılması",
+          "paragraphs": [
+            "YASALARIN İZİN VERDİĞİ AZAMİ ÖLÇÜDE DOLPHINRADAR, HİZMETİ KULLANMANIZDAN VEYA KULLANAMAMANIZDAN KAYNAKLANAN DOLAYLI, ARIZİ, ÖZEL, SONUÇSAL YA DA CEZAİ ZARARLARDAN VEYA HERHANGİ BİR VERİ, KÂR YA DA İTİBAR KAYBINDAN SORUMLU TUTULAMAZ."
+          ]
+        },
+        {
+          "title": "11. Koşullarda Değişiklik ve İletişim",
+          "paragraphs": [
+            "Bu Koşulları güncel sürümü bu sayfada yayımlayarak dönemsel olarak revize edebiliriz. Güncellemeler yürürlüğe girdikten sonra Hizmeti kullanmaya devam etmeniz, revize edilen Koşulları kabul ettiğiniz anlamına gelir.",
+            "Bu Koşullarla ilgili sorularınızı support@dolphinradar.art adresine iletebilirsiniz."
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "pageTitle": "İade Politikası",
+      "pageDescription": "DolphinRadar için şeffaf 14 günlük iade politikası, abonelik iptal kuralları, faturalandırma hatası koruması ve adım adım destek süreci.",
+      "badge": "Yasal · Faturalandırma ve İadeler",
+      "heading": "İade Politikası",
+      "intro": "Dijital yazılım faturalandırmasını adil, şeffaf ve anlaşılır tutuyoruz. Bu İade Politikası, ilk satın alımlardaki 14 günlük iade süremizi, abonelik iptal kurallarımızı ve faturalandırma desteği talebinin nasıl oluşturulacağını açıklar.",
+      "summaryPoints": [
+        "Hizmet belgelenmiş açık veri kapsamıyla örtüşmezse ilk satın alımlar için 14 günlük iade hakkı.",
+        "Mükerrer tahsilatlar, faturalandırma hataları veya doğrulanmış teknik teslimat arızalarında eksiksiz ve hızlı iade.",
+        "Yinelenen planları bir sonraki yenileme tarihinizden önce istediğiniz zaman iptal edebilirsiniz — gizli iptal ücreti yoktur.",
+        "support@dolphinradar.art üzerinden 1–2 iş günü içinde incelenen doğrudan insan faturalandırma desteği."
+      ],
+      "sections": [
+        {
+          "title": "1. İlk Satın Alımlar İçin 14 Günlük İade Süresi",
+          "paragraphs": [
+            "İlk kez satın alım yapan müşteriler, hizmetin belgelenmiş açık veri kapsamıyla uyuşmaması veya tanımlanan raporlama özelliklerini sunmaması halinde ilk ödeme tarihinden itibaren 14 takvim günü içinde tam iade talep edebilir.",
+            "Talepler, gerçek müşterileri fatura sorunlarına karşı korurken toplu dışa aktarım kötüye kullanımını önlemek amacıyla hesap etkinliği ve teslimat kayıtlarına göre adil biçimde değerlendirilir."
+          ]
+        },
+        {
+          "title": "2. Fatura Hataları, Mükerrer Tahsilatlar ve Teknik Arızalar",
+          "paragraphs": [
+            "Plan seviyesinden bağımsız olarak aşağıdaki durumlardan herhangi biri gerçekleşirse eksiksiz ve hızlı iade almaya hak kazanırsınız:"
+          ],
+          "bullets": [
+            "Ödeme ağ geçidi veya ağ yeniden deneme hatası nedeniyle aynı sipariş için iki kez ücretlendirildiyseniz.",
+            "Yenileme tarihinizden önce zamanında iptal talebi göndermenize rağmen tahsilat yapıldıysa.",
+            "Doğrulanmış bir platform kesintisi veya teknik arıza, fatura döneminiz boyunca ücretli özelliklere erişmenizi engellediyse."
+          ]
+        },
+        {
+          "title": "3. Abonelik İptalleri ve Yenilemeler",
+          "paragraphs": [
+            "Yinelenen abonelikleri bir sonraki planlı yenileme tarihinizden önce istediğiniz zaman iptal edebilirsiniz. İptal işlemi tamamlandığında otomatik yenileme derhal durur ve mevcut ödenmiş fatura döneminizin sonuna kadar erişiminiz devam eder.",
+            "Yürürlükteki tüketici koruma yasaları aksini gerektirmedikçe, başlamış bir yenileme dönemindeki kullanılmayan günler için genellikle kısmi iade yapılmaz."
+          ]
+        },
+        {
+          "title": "4. İade Talebi Nasıl Oluşturulur?",
+          "bullets": [
+            "Adım 1: Konu satırına 'İade Talebi' yazarak support@dolphinradar.art adresine e-posta gönderin.",
+            "Adım 2: Ödeme sırasında kullandığınız e-posta adresini, işlem tarihini, sipariş veya fatura numarasını ve kısa bir açıklamayı ekleyin.",
+            "Adım 3: Destek ekibimiz talebinizi inceler ve 1–2 iş günü içinde yanıt verir.",
+            "Adım 4: Onaylanan iadeler orijinal ödeme yönteminize aktarılır ve bankanıza veya kart sağlayıcınıza bağlı olarak genellikle 5–10 iş günü içinde hesabınıza yansır."
+          ]
+        },
+        {
+          "title": "5. Ters İbraz (Chargeback) Öncesi Doğrudan Çözüm",
+          "paragraphs": [
+            "Beklenmedik veya tanımadığınız bir tahsilat görürseniz, banka ya da kart itirazı başlatmadan önce lütfen support@dolphinradar.art adresine e-posta gönderin. Doğrudan e-posta talepleri resmi ters ibraz incelemelerinden çok daha hızlı sonuçlandırılır."
+          ]
+        },
+        {
+          "title": "6. Yasal Tüketici Hakları",
+          "paragraphs": [
+            "Bu İade Politikasındaki hiçbir hüküm, ikamet ettiğiniz ülke veya eyaletteki tüketici koruma yasaları kapsamındaki zorunlu yasal haklarınızı sınırlandırmaz."
+          ]
+        }
+      ]
+    },
+    "cookie": {
+      "pageTitle": "Çerez Politikası",
+      "pageDescription": "DolphinRadar'ın hızlı ve güvenilir herkese açık Instagram analizleri ile ücretsiz online araçları sunmak için temel tarayıcı depolamasını ve çerezleri nasıl kullandığını öğrenin.",
+      "badge": "Yasal · Çerezler",
+      "heading": "Çerez Politikası",
+      "intro": "Bu Çerez Politikası, DolphinRadar'ın (https://www.dolphinradar.art) web sitemizi ziyaret ettiğinizde çerezleri ve benzer tarayıcı depolama teknolojilerini nasıl kullandığını açıklar.",
+      "summaryPoints": [
+        "Yalnızca minimum temel depolama — güvenlik, uç sunucu performansı ve akıcı araç etkileşimlerine odaklı.",
+        "Instagram oturum çerezlerinizi veya siteler arası sosyal giriş belirteçlerinizi asla toplamayız.",
+        "Çerezleri istediğiniz zaman doğrudan Chrome, Safari, Firefox veya Edge ayarlarından temizleyebilir ya da engelleyebilirsiniz."
+      ],
+      "sections": [
+        {
+          "title": "1. Çerezler ve Tarayıcı Depolaması Nedir?",
+          "paragraphs": [
+            "Çerezler, bir web sitesini ziyaret ettiğinizde tarayıcınız tarafından saklanan küçük metin dosyalarıdır. Modern web uygulamaları, dış sunuculara veri göndermeden geçici arayüz durumlarını hatırlamak için hafif yerel tarayıcı depolamasından (sessionStorage veya localStorage gibi) da yararlanabilir."
+          ]
+        },
+        {
+          "title": "2. DolphinRadar'ın Kullandığı Depolama Türleri",
+          "bullets": [
+            "Kesinlikle Gerekli ve Güvenlik Çerezleri: Otomatik kötüye kullanımı önlemek, meşru tarayıcı trafiğini doğrulamak ve sayfaları hızlı ile güvenilir tutmak için uç altyapı sağlayıcımız (Cloudflare) tarafından kullanılır.",
+            "Arayüz Durumu ve Tercihler: Etkileşimli Örnek Raporda sekmeler arasında geçiş yaparken, hesaplayıcı girdilerini düzenlerken veya takip tablolarını filtrelerken kullanılan hafif istemci taraflı durum verileri."
+          ]
+        },
+        {
+          "title": "3. Neleri Kullanmıyoruz?",
+          "bullets": [
+            "Instagram.com oturum çerezlerinize asla erişmez, bunları okumaz veya talep etmeyiz.",
+            "Ücretsiz araçlarımıza müdahaleci üçüncü taraf reklam yeniden hedefleme ağları yerleştirmeyiz."
+          ]
+        },
+        {
+          "title": "4. Çerezleri Yönetme veya Devre Dışı Bırakma",
+          "paragraphs": [
+            "Çoğu tarayıcı, Ayarlar → Gizlilik ve Güvenlik bölümünden çerezleri görüntülemenize, silmenize veya engellemenize olanak tanır. Kesinlikle gerekli güvenlik çerezlerini engellemek uç koruma kontrollerini etkileyebilir ancak tüm bilgilendirme sayfaları ve hesaplayıcılar okunabilir kalır."
+          ]
+        },
+        {
+          "title": "5. Güncellemeler ve İletişim",
+          "paragraphs": [
+            "Tarayıcı depolama uygulamalarımızı doğru yansıttığından emin olmak için bu Çerez Politikasını dönemsel olarak gözden geçiririz. Sorularınız için support@dolphinradar.art adresine e-posta gönderebilirsiniz."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "badge": "404 Bulunamadı",
+    "heading": "Sayfa Bulunamadı",
+    "body": "Aradığınız sayfa mevcut değil veya taşınmış olabilir. Ana sayfaya dönebilir ya da etkileşimli örnek raporumuzu açabilirsiniz.",
+    "homeCta": "Ana Sayfaya Dön",
+    "sampleCta": "Örnek Raporu Aç"
+  },
+  "api": {
+    "invalidUsername": "Lütfen geçerli ve herkese açık bir Instagram kullanıcı adı veya profil bağlantısı girin.",
+    "upstreamTimeout": "Üst veri sağlayıcısı zaman aşımına uğradı. Bunun yerine etkileşimli bir örnek raporu inceleyebilirsiniz.",
+    "providerNotConfigured": "Canlı herkese açık profil sorgulamaları aktif takip slotları üzerinden sunulur. Şu anda @wanderlust.maya, @studio.kairo veya @techcraft.lab hesaplarını hemen deneyebilir ya da özel takip talebi için support@dolphinradar.art adresine e-posta gönderebilirsiniz."
+  },
+  "useCases": [
+    {
+      "eyebrow": "Takipçi ve Kitle Eğilimleri",
+      "title": "Instagram Takipçi Büyüme Analizi",
+      "description": "İçerik üreticisi ve marka araştırmalarını desteklemek için herkese açık takipçi sayılarının, son takip edilenlerin ve kitle değişimlerinin dönemsel kayıtlarda nasıl geliştiğini görün.",
+      "bullets": [
+        "Takipçi ve takip edilen farklarının geçmişe dönük karşılaştırması",
+        "Yeni takip edilen herkese açık profiller için kategori etiketleri",
+        "Şifresiz Instagram takipçi analizi iş akışları için tasarlandı"
+      ]
+    },
+    {
+      "eyebrow": "Görünür Etkileşimler",
+      "title": "Herkese Açık Instagram Etkileşim Analizi",
+      "description": "Görünür beğenilerin, yorumların ve gönderi etkileşimlerinin içerik performansı analizi için nasıl yapılandırılmış raporlara dönüştüğünü keşfedin.",
+      "bullets": [
+        "Düzenli beğeni ve yorum analizi zaman çizelgesi",
+        "Etkileşim oranı ve paylaşım ritmi kıyaslamaları",
+        "Gerçek topluluk sohbetlerini pasif beğenilerden ayırın"
+      ]
+    },
+    {
+      "eyebrow": "Yapılandırılmış Paneller",
+      "title": "Instagram Aktivite Raporları",
+      "description": "Aktivite zaman çizelgeleri, etkileşim metrikleri ve herkese açık profil özetleri içeren etkileşimli çevrimiçi Instagram analiz panelini inceleyin.",
+      "bullets": [
+        "Tüm herkese açık sinyaller tek bir sade görünümde",
+        "Çevrimiçi Instagram aktivite takibi paneli olarak çalışır",
+        "Karışık listelerde manuel kaydırmaya son verir"
+      ]
+    },
+    {
+      "eyebrow": "Konu İstihbaratı",
+      "title": "Yapay Zeka Destekli İçerik İçgörüleri",
+      "description": "Yapay zeka özetlerinin gözlemlenebilir içerik konularını, etkileşim desenlerini ve içerik üreticisi ilgi alanlarını nasıl pratik pazarlama içgörülerine çevirdiğini keşfedin.",
+      "bullets": [
+        "Niş ve trendlere göre ağırlıklandırılmış Yapay Zeka İlgi Alanı Bulutu",
+        "Her profil için anlaşılır davranışsal çıkarımlar",
+        "Markalar ve ajanslar için influencer analizi süreçlerini destekler"
+      ]
+    },
+    {
+      "eyebrow": "Tablolara Hazır",
+      "title": "Instagram Analiz Raporlarını CSV Olarak Dışa Aktarma",
+      "description": "Elektronik tablo analizi, Instagram kampanya değerlendirmesi, pazarlama raporları ve müşteri sunumları için düzenli Instagram aktivite raporu CSV dosyaları indirin.",
+      "bullets": [
+        "Rapor panelinden tek tıkla CSV dışa aktarımı",
+        "Kullanıcı adları, kategoriler ve tarihler için temiz sütunlar",
+        "Excel, Google E-Tablolar ve ajans sunumlarına hazır"
+      ]
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Şifresiz ve Instagram Girişi Gerektirmez",
+      "description": "Instagram aktivite takibi aracımızı şifresiz kullanın — Instagram parolanızı veya oturum çerezlerinizi asla paylaşmayın.",
+      "icon": "shield"
+    },
+    {
+      "title": "Kolay İncelenen Aktivite Raporları",
+      "description": "Instagram aktivite ve etkileşim metriklerini sade, okunaklı bir düzende sunan etkileşimli analiz panelini inceleyin.",
+      "icon": "eye"
+    },
+    {
+      "title": "Pazarlama ve Influencer Analizi İçin Tasarlandı",
+      "description": "Markalar ve ajanslar için influencer analizi, Instagram rakip analizi, kitle eğilimleri ve kampanya planlaması odağında geliştirildi.",
+      "icon": "spark"
+    },
+    {
+      "title": "Tarayıcı Tabanlı Ücretsiz Instagram Araçları",
+      "description": "APK veya Chrome eklentisi kurmadan masaüstü ve mobil tarayıcılardan çevrimiçi Instagram araç setimize doğrudan erişin.",
+      "icon": "globe"
+    },
+    {
+      "title": "Şeffaf Açık Veri Sınırları",
+      "description": "Yalnızca herkese açık profiller için geliştirilmiştir. Gizli hesaplara, direkt mesajlara (DM) veya kısıtlı içeriklere erişmez.",
+      "icon": "check"
+    },
+    {
+      "title": "Yapılandırılmış CSV Örnek Raporları",
+      "description": "Elektronik tablolar, araştırma iş akışları ve müşteri sunumları için hazır Instagram analiz raporlarını CSV olarak dışa aktarın.",
+      "icon": "file"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Instagram aktivite takibi aracı nedir?",
+      "a": "Instagram aktivite takibi aracı; takipçi eğilimleri, son takip edilenler, görünür beğeniler ve yorum desenleri gibi herkese açık profil verilerini düzenli aktivite raporlarına dönüştüren web tabanlı bir analiz aracıdır."
+    },
+    {
+      "q": "Instagram aktivite takibi nasıl çalışır?",
+      "a": "Kişisel Instagram hesabınıza bağlanmak yerine, herkese açık profil kayıtlarını zaman içindeki dönemsel anlık görüntülerle karşılaştırır ve tespit edilen değişiklikleri çevrimiçi panelde sunar."
+    },
+    {
+      "q": "DolphinRadar Instagram aktivite takibi ücretsiz mi?",
+      "a": "Etkileşimli DolphinRadar örnek raporunu inceleyebilir, CSV dışa aktarımını test edebilir ve Instagram etkileşim oranı hesaplama, hashtag oluşturucu ve shadowban testi dahil ücretsiz online Instagram araçlarımızı kayıt olmadan kullanabilirsiniz."
+    },
+    {
+      "q": "Kullanmak için Instagram hesabına veya şifreye ihtiyacım var mı?",
+      "a": "Hayır. DolphinRadar'ın Instagram hesabı olmadan profil görme arayüzünü veya ücretsiz araçlarını kullanmak için Instagram hesabı, şifre ya da giriş çerezi gerekmez."
+    },
+    {
+      "q": "Uygulama indirmeden çevrimiçi olarak kullanabilir miyim?",
+      "a": "Evet. DolphinRadar %100 tarayıcı tabanlıdır; APK indirmeden veya Chrome eklentisi kurmadan tüm masaüstü ve mobil tarayıcılarda çalışır."
+    },
+    {
+      "q": "Hangi herkese açık Instagram verilerini analiz edebilirim?",
+      "a": "Açık veri erişilebilirliğine bağlı olarak takipçi ve takip edilen sayıları, gözlemlenebilir takip değişiklikleri, görünür gönderi beğenileri ve yorumları, etkileşim oranları ile herkese açık hikayeler analiz edilebilir."
+    },
+    {
+      "q": "Şifresiz Instagram takipçi analizi ve büyüme takibi yapabilir miyim?",
+      "a": "Evet. Yapılandırılmış takipçi büyüme analizi, raporlama dönemleri arasındaki takipçi sayılarını ve net takip/takipten çıkış farklarını karşılaştırarak kitle değişimlerini görmenizi sağlar."
+    },
+    {
+      "q": "Instagram aktivite raporu neleri içerir?",
+      "a": "Instagram aktivite raporu; takipçi metriklerini, son takip edilenler ve takipten çıkanlar kayıtlarını, görünür etkileşim öğelerini, yapay zeka ile gruplanmış ilgi alanı etiketlerini ve indirilebilir CSV verilerini bir araya getiren düzenli bir özettir."
+    },
+    {
+      "q": "Instagram aktivite takibi araçları ne kadar doğrudur?",
+      "a": "Doğruluk, her kayıt anında Instagram'ın herkese açık olarak sunduğu verilere bağlıdır. Açık veri takip araçları güçlü yönlendirici içgörüler sunar ancak her tekil etkileşimi veya işlemin tam dakikasını garanti etmez."
+    },
+    {
+      "q": "Instagram analiz verileri ne sıklıkla güncellenir?",
+      "a": "DolphinRadar, gizli gerçek zamanlı akışlar yerine dönemsel açık profil kayıtlarını haftalık ve kampanya bazlı yapılandırılmış raporlama pencerelerinde derler."
+    },
+    {
+      "q": "Instagram analiz raporlarını CSV olarak dışa aktarabilir miyim?",
+      "a": "Evet. Excel veya Google E-Tablolar için tam sütun yapısını görmek üzere etkileşimli Örnek Rapor içinde çalışan CSV dışa aktarımını hemen test edebilirsiniz."
+    },
+    {
+      "q": "Instagram etkileşim oranı nasıl hesaplanır ve kaç olmalı?",
+      "a": "Ücretsiz Instagram etkileşim oranı hesaplama aracımızı standart formülle kullanabilirsiniz: (Ortalama Beğeni + Ortalama Yorum) ÷ Takipçi Sayısı × 100. İdeal oran hesap büyüklüğüne ve nişe göre değiştiği için benzer ölçekteki profilleri aynı formülle kıyaslamak en doğrusudur."
+    },
+    {
+      "q": "Markalar ve ajanslar için influencer analizinde kullanılabilir mi?",
+      "a": "Evet. Influencer pazarlama ekipleri iş birliği öncesi kitle uyumunu doğrulamak ve rakip marka ortaklıklarını fark etmek için etkileşim oranlarını, yorum kalitesini ve konu kümelerini inceler."
+    },
+    {
+      "q": "Bu araç Instagram rakip analizi ve içerik performansı için uygun mu?",
+      "a": "Evet. Markalar, rakiplerin paylaşım ritmini, yeni takip ettiği içerik üreticilerini veya ajansları ve değişen içerik temalarını izlemek için herkese açık Instagram aktivite raporlarını kullanır."
+    },
+    {
+      "q": "Pazarlama ajansları birden fazla hesabı analiz edebilir mi?",
+      "a": "Evet. Pro Growth planı 15'e kadar, Agency planı ise 50'ye kadar herkese açık hesabı çoklu kampanya izleme listeleri ve müşteriye hazır CSV dışa aktarımlarıyla destekler."
+    },
+    {
+      "q": "Instagram başkasının son takip edilenleri görme ile takipçi listesi arasındaki fark nedir?",
+      "a": "Takipçiler bir profilin gönderilerini takip eden hesaplardır; takip edilenler ise o profilin kendi takip ettiği hesapların listesidir. Dönemsel karşılaştırmalar, bu listelerdeki değişimleri şifresiz olarak incelemenize yardımcı olur."
+    },
+    {
+      "q": "Bu araç gizli Instagram hesaplarına erişebilir mi?",
+      "a": "Hayır. DolphinRadar gizlilik ayarlarına kesinlikle saygı duyar; gizli Instagram hesaplarını, gizli takipçi listelerini veya kısıtlı içerikleri görüntüleyemez."
+    },
+    {
+      "q": "Instagram analizi gizli aktiviteleri ortaya çıkarabilir mi?",
+      "a": "Hayır. Herkese açık Instagram analiz araçları direkt mesajları (DM), Yakın Arkadaşlar hikayelerini, kaydedilen koleksiyonları veya herkese açık olmayan hiçbir aktiviteyi okuyamaz."
+    },
+    {
+      "q": "Örnek rapor canlı verilere mi dayanıyor?",
+      "a": "Hayır. Etkileşimli örnek rapor, panel düzenini, sekmeleri ve CSV dışa aktarım formatını güvenle inceleyebilmeniz için açıkça etiketlenmiş örnek demo profilleri kullanır."
+    },
+    {
+      "q": "Herkese açık profil verilerimin kaldırılmasını nasıl talep edebilirim?",
+      "a": "Konu satırına 'Gizlilik Talebi' ve herkese açık kullanıcı adınızı yazarak support@dolphinradar.art adresine e-posta gönderin. Ekibimiz 1–2 iş günü içinde yanıt verir."
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "Açık profil içgörülerini test eden bireysel kullanıcılar için",
+      "monthlyPrice": "$14.99",
+      "annualPrice": "$9.99",
+      "badge": "",
+      "features": [
+        "3 adede kadar herkese açık Instagram hesabı takibi",
+        "Haftalık son takip edilenler ve takipten çıkanlar özetleri",
+        "Yapay Zeka İlgi Alanı Bulutu ve konu sınıflandırması",
+        "10 Instagram Araç Seti aracının tamamına erişim",
+        "CSV veri dışa aktarımı"
+      ],
+      "cta": "Önce Örneği İncele"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Growth",
+      "tagline": "Pazarlamacılar, içerik üreticileri ve araştırmacılar için en popüler plan",
+      "monthlyPrice": "$29.99",
+      "annualPrice": "$19.99",
+      "badge": "En Popüler",
+      "features": [
+        "15 adede kadar herkese açık Instagram hesabı takibi",
+        "Öncelikli yenileme sıklığı ve etkileşim kayıtları",
+        "Derin yapay zeka davranış içgörüleri ve kitle kesişimi",
+        "Sınırsız CSV dışa aktarımı ve paylaşılabilir özetler",
+        "Öncelikli e-posta desteği (support@dolphinradar.art)"
+      ],
+      "cta": "Önce Örneği İncele"
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "tagline": "Influencer analizini ölçekli yürüten marka ve ajans ekipleri için",
+      "monthlyPrice": "$79.99",
+      "annualPrice": "$54.99",
+      "badge": "En Avantajlı",
+      "features": [
+        "50 adede kadar herkese açık Instagram hesabı takibi",
+        "Çoklu kampanya izleme listeleri ve yan yana denetimler",
+        "Müşteriye hazır CSV dışa aktarımları ve özel raporlama ritmi",
+        "Özel kurulum desteği ve öncelikli SLA",
+        "Tüm Instagram Araç Seti araçlarına tam erişim"
+      ],
+      "cta": "Satış Ekibiyle İletişime Geç"
+    }
+  ],
+  "toolkitItems": [
+    {
+      "slug": "anonymous-instagram-story-viewer",
+      "name": "Instagram Hikaye Gizli İzleme",
+      "shortTitle": "Hikaye Gizli İzleme",
+      "badge": "Gizlilik Aracı",
+      "heroTitle": "Instagram Hikaye Gizli İzleme – Şifresiz ve Anonim Story İzleme Sitesi",
+      "description": "DolphinRadar'ın çevrimiçi Instagram hikaye gizli izleme aracıyla herkese açık Instagram hikayelerini, Öne Çıkanları ve içerik üreticisi paylaşımlarını keşfedin. Kişisel Instagram hesabınızı bağlamadan veya ek uygulama kurmadan açık hikayeleri tarayıcıda kolayca inceleyin.",
+      "metaTitle": "Instagram Hikaye Gizli İzleme – Şifresiz Story İzle | DolphinRadar",
+      "metaDescription": "DolphinRadar anonim Instagram story izleme sitesi ile herkese açık hikayeleri ve Öne Çıkanları şifresiz ve ücretsiz izleyin. Giriş veya uygulama gerekmez.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Şifresiz ve Girişsiz",
+        "Ücretsiz Online",
+        "Tarayıcıdan Erişim",
+        "Yalnızca Açık Profiller"
+      ],
+      "highlights": [
+        "Instagram girişi, şifre veya oturum çerezi gerekmez",
+        "Masaüstü ve mobilde tarayıcı tabanlı hikaye ve Öne Çıkanlar izleyici",
+        "Yalnızca herkese açık Instagram profilleri için tasarlanmıştır"
+      ],
+      "howToSteps": [
+        "Herkese açık bir Instagram hesabının kullanıcı adını yazın veya profil bağlantısını arama kutusuna yapıştırın.",
+        "Herkese açık hikaye izleyiciyi açın veya arayüzü incelemek için örnek bir profil seçin.",
+        "Görüntülenen hikaye ve Öne Çıkan içeriklerini inceleyin, ilgili açık profil verilerine göz atın."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Hikaye Gizli İzleme Aracı Nedir?",
+          "paragraphs": [
+            "Instagram hikaye gizli izleme aracı, kullanıcıların kendi kişisel Instagram hesaplarına giriş yapmasına gerek kalmadan herkese açık Instagram hikayelerini görüntülemek için geliştirilmiş tarayıcı tabanlı bir araçtır.",
+            "Standart Instagram uygulamasındaki akıştan farklı olarak çevrimiçi bir anonim Instagram story izleme sitesi, herkese açık fotoğraf ve video hikayelerini dikkat dağıtmadan incelemek için özel bir arayüz sunar.",
+            "DolphinRadar; Instagram gizli hikaye ve öne çıkanları izleme, herkese açık profil analizi ve ücretsiz Instagram araçlarını tek bir çevrimiçi araç setinde birleştirir."
+          ]
+        },
+        {
+          "heading": "Şifresiz ve Giriş Yapmadan Instagram Hikayeleri Nasıl İzlenir?",
+          "paragraphs": [
+            "Çevrimiçi hikaye izleyicimizi üç kolay adımda keşfedin. Aracı kullanmak için Instagram şifresi veya uygulama kurulumu gerekmez."
+          ],
+          "items": [
+            {
+              "title": "Instagram Kullanıcı Adını Girin",
+              "body": "Herkese açık bir Instagram hesabının kullanıcı adını yazın veya profil URL'sini arama kutusuna yapıştırın."
+            },
+            {
+              "title": "Hikaye İzleyiciyi Açın",
+              "body": "Herkese açık hikaye görüntüleyiciyi başlatın ya da izleme arayüzünü görmek için örnek profillerden birini seçin."
+            },
+            {
+              "title": "Mevcut Hikayeleri İnceleyin",
+              "body": "Görüntülenen hikaye ve Öne Çıkan içeriklerine göz atın, aynı ekrandan ilgili herkese açık profil bilgilerini inceleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Öne Çıkanları (Highlights) Çevrimiçi İzleyin",
+          "paragraphs": [
+            "Instagram hikayeleri geçici paylaşımlardır; Öne Çıkanlar (Highlights) ise içerik üreticilerinin profillerine kalıcı olarak sabitlediği seçilmiş hikayelerdir.",
+            "Instagram gizli hikaye ve öne çıkanları izleme deneyimi, aktif hikayelerle birlikte herkese açık Öne Çıkan koleksiyonlarını düzenli biçimde sunmak için tasarlanmıştır.",
+            "Markaların ürünlerini nasıl tanıttığını, içerik üreticilerinin gezi rehberlerini nasıl grupladığını ve işletmelerin duyurularını Öne Çıkanlar üzerinden nasıl arşivlediğini keşfedin."
+          ]
+        },
+        {
+          "heading": "Anonim Instagram Story İzleme Sitesiyle Neleri İnceleyebilirsiniz?",
+          "items": [
+            {
+              "title": "Aktif Herkese Açık Fotoğraf Hikayeleri",
+              "body": "Yanlışlıkla dokunma, otomatik geçiş karmaşası veya uygulama yönlendirmesi olmadan tam kare herkese açık görsel hikayeleri temiz tarayıcı düzeninde inceleyin."
+            },
+            {
+              "title": "Kısa Video Hikayeleri",
+              "body": "İçerik üreticilerinin ve markaların herkese açık profillerde 15–60 saniyelik dikey hikaye kliplerini, ürün tanıtımlarını ve kamera arkası paylaşımlarını nasıl kurguladığını görün."
+            },
+            {
+              "title": "Kayıtlı Instagram Öne Çıkanlar",
+              "body": "24 saatlik hikaye süresi dolduktan çok sonra bile fiyatlandırma, SSS, ürün lansmanı veya rehber gibi temalara göre kaydedilmiş kalıcı Öne Çıkan serilerini inceleyin."
+            },
+            {
+              "title": "Profil ve Aktivite Bağlamı",
+              "body": "Her hikayenin arkasındaki hesabı daha iyi anlamak için hikaye incelemesini biyografi, takipçi sayısı ve etkileşim özetleriyle bir arada değerlendirin."
+            }
+          ]
+        },
+        {
+          "heading": "Neden DolphinRadar Çevrimiçi Hikaye İzleyiciyi Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Araştırmanızı Kişisel Akışınızdan Ayrı Tutun",
+              "body": "Kişisel Instagram algoritmanızı etkilemeden veya şirket hesabınızdan yanlışlıkla dokunmadan rakip lansmanlarını ve hikaye formatlarını inceleyin."
+            },
+            {
+              "title": "Giriş Çerezi veya Riskli APK Yok",
+              "body": "Instagram şifresi, tarayıcı eklentisi veya üçüncü taraf mobil uygulama kurmadan doğrudan Chrome, Safari ya da mobil tarayıcıdan erişin."
+            },
+            {
+              "title": "Hem Hikayeler Hem Öne Çıkanlar İçin Tasarlandı",
+              "body": "Geçici 24 saatlik duyuruları ve kalıcı Öne Çıkan koleksiyonlarını masaüstü ya da mobil tarayıcıda dikkat dağıtmayan tek bir çalışma alanında görüntüleyin."
+            },
+            {
+              "title": "Dürüst Açık Veri Sınırları",
+              "body": "Kesinlikle herkese açık hesaplarla sınırlıdır; gizli profilleri, Yakın Arkadaşlar hikayelerini veya silinmiş medyaları açtığını asla iddia etmez."
+            }
+          ]
+        },
+        {
+          "heading": "Markalar, İçerik Üreticileri ve Pazarlamacılar İçin Hikaye İzleyici",
+          "items": [
+            {
+              "title": "Marka Hikaye Araştırması",
+              "body": "Herkese açık markaların ürün lansmanlarını, kampanyalarını ve duyurularını hikayeler üzerinden nasıl aktardığını inceleyin."
+            },
+            {
+              "title": "Rakip Hikaye Analizi",
+              "body": "Sektörünüzdeki işletmelerin herkese açık hikaye anlatım formatlarını değerlendirin ve kendi stratejinize uygun içerik fikirleri bulun."
+            },
+            {
+              "title": "İçerik Üreticisi İncelemesi",
+              "body": "Influencerların görsel akışı, ürün demolarını ve herkese açık Öne Çıkan koleksiyonlarını nasıl düzenlediğini anlayın."
+            },
+            {
+              "title": "Yaratıcı İçerik İlhamı",
+              "body": "Kendi görsel anlatımınızı güçlendirebilecek herkese açık hikaye kurgularını keşfedin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Hikayeleri ve Öne Çıkanlar Arasındaki Fark",
+          "paragraphs": [
+            "Instagram hikayeleri daha erken silinmediği veya Öne Çıkanlar bölümüne kaydedilmediği sürece genellikle 24 saat içinde sona erer.",
+            "Öne Çıkanlar ise orijinal 24 saatlik sürenin ardından da herkese açık bir profilde görünür kalmaya devam edebilir.",
+            "Herkese açık bir hikaye izleyici, silinmiş içerikleri kurtaramaz veya süresi dolmuş hikayelere erişimi garanti edemez."
+          ]
+        },
+        {
+          "heading": "DolphinRadar Ücretsiz Instagram Hikaye İzleme Aracı mı?",
+          "paragraphs": [
+            "DolphinRadar, Instagram hikaye gizli izleme arayüzüne tarayıcı üzerinden ücretsiz erişim sunar.",
+            "Bir Instagram hesabı bağlamadan örnek arayüzü inceleyebilirsiniz. İçerik erişilebilirliği hesabın gizlilik ayarlarına ve aktif plan sınırlarına bağlıdır."
+          ]
+        },
+        {
+          "heading": "Açık Hikaye Erişilebilirliği ve Gizlilik Sınırları",
+          "paragraphs": [
+            "Bu araç yalnızca herkese açık Instagram içerikleri için tasarlanmıştır.",
+            "Gizli hesapları, Yakın Arkadaşlar hikayelerini, kısıtlı Öne Çıkanları veya silinmiş medyaları açamaz.",
+            "Kişisel Instagram girişiniz olmadan bir görüntüleyici kullanmak, platform düzeyindeki tüm görüntüleme kayıtlarının kesinlikle oluşmadığını tek başına kanıtlamaz.",
+            "Örnek içerikler izleme arayüzünü tanıtmak amacıyla sunulur ve doğrulanmış canlı Instagram sonuçları değildir."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram hikaye gizli izleme aracı nedir?",
+          "a": "Kişisel bir Instagram hesabına giriş yapmaya gerek kalmadan mevcut herkese açık hikayeleri görüntülemek üzere tasarlanmış çevrimiçi bir arayüzdür."
+        },
+        {
+          "q": "Instagram hesabı olmadan herkese açık hikayeleri izleyebilir miyim?",
+          "a": "Uyumlu açık veri görüntüleyicileri, mevcut herkese açık içerikleri çevrimiçi incelemeyi destekler. DolphinRadar, giriş yapmadan herkese açık hikayeleri ve örnek profilleri keşfetmenizi sağlar."
+        },
+        {
+          "q": "DolphinRadar Instagram story izleme sitesi ücretsiz mi?",
+          "a": "Çevrimiçi hikaye izleyicimizi ve örnek profilleri ücretsiz olarak deneyebilirsiniz."
+        },
+        {
+          "q": "Kayıt olmadan Instagram hikayelerini izleyebilir miyim?",
+          "a": "Evet. DolphinRadar'ı bir Instagram hesabı bağlamadan doğrudan tarayıcınızda kullanabilirsiniz."
+        },
+        {
+          "q": "Gizli Instagram hesaplarının hikayelerini izleyebilir miyim?",
+          "a": "Hayır. Gizli hesaplara ait içerikler desteklenen kapsam dışındadır."
+        },
+        {
+          "q": "Yakın Arkadaşlar hikayelerini gizlice izleyebilir miyim?",
+          "a": "Hayır. Yakın Arkadaşlar hikayeleri kısıtlı içeriklerdir ve görüntülenemez."
+        },
+        {
+          "q": "Instagram Öne Çıkanları çevrimiçi izleyebilir miyim?",
+          "a": "Görüntüleyici, herkese açık olarak erişilebilen Öne Çıkanlar koleksiyonlarını destekleyecek şekilde tasarlanmıştır."
+        },
+        {
+          "q": "Süresi dolmuş Instagram hikayelerini izleyebilir miyim?",
+          "a": "İçerik herkese açık bir Öne Çıkan olarak kaydedilmediği sürece genellikle hayır."
+        },
+        {
+          "q": "Çevrimiçi hikaye izleyici için uygulama indirmem gerekir mi?",
+          "a": "Hayır. Araç doğrudan tarayıcınızda çalışır, uygulama veya APK gerektirmez."
+        },
+        {
+          "q": "Giriş yapmadan izlemek tam anonimliği garanti eder mi?",
+          "a": "Hayır. Kişisel hesabınızı bağlamamak ile platform düzeyinde hiçbir kayıt bırakmamak birbirinden farklı teknik konulardır."
+        },
+        {
+          "q": "Bir Instagram hikayesi neden görünmüyor olabilir?",
+          "a": "24 saatlik süresi dolmuş, hesap sahibi tarafından silinmiş veya gizlilik ayarlarıyla kısıtlanmış olabilir."
+        },
+        {
+          "q": "Instagram hikaye gizli izleme aracını telefonda kullanabilir miyim?",
+          "a": "Evet. Web sitemiz mobil tarayıcılarda sorunsuz çalışır."
+        },
+        {
+          "q": "Bu aracı marka ve rakip araştırması için kullanabilir miyim?",
+          "a": "Herkese açık hikaye içerikleri, pazarlama ve içerik stratejisi araştırmalarını desteklemek için kullanılabilir."
+        },
+        {
+          "q": "Bu araç özel Instagram mesajlarını (DM) gösterir mi?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Örnek hikayeler canlı Instagram verisi mi?",
+          "a": "Hayır. Yerleşik örnek profiller, izleme düzenini göstermek için açıkça etiketlenmiş demo verileri kullanır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Diğer Herkese Açık Instagram Araçlarını Keşfedin",
+        "body": "Açık hesap özetleri için Instagram Profil Görüntüleyiciyi, etkileşim ölçümleri için Etkileşim Oranı Hesaplayıcıyı ve kapsamlı raporlar için Instagram Aktivite Takibi panelini inceleyin.",
+        "ctaText": "Ücretsiz Instagram Hikaye İzleyiciyi Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-recent-follower-tracker",
+      "name": "Instagram Takipçi Analizi ve Takibi",
+      "shortTitle": "Takipçi Analizi",
+      "badge": "Takip Aktivitesi",
+      "heroTitle": "Instagram Takipçi Analizi ve Takibi – Son Takipçileri Görme ve Büyüme",
+      "description": "Çevrimiçi Instagram takipçi analizi ve son takipçileri görme aracıyla kitle değişimlerini net biçimde anlayın. Kişisel Instagram hesabınızı bağlamadan takipçi sayılarını, yeni tespit edilen takipçileri, geçmiş karşılaştırmalarını ve büyüme raporlarını inceleyin.",
+      "metaTitle": "Instagram Takipçi Analizi ve Takibi – Şifresiz | DolphinRadar",
+      "metaDescription": "DolphinRadar çevrimiçi takipçi analizi aracıyla son takipçileri görme, takipçi büyüme hızı ve kitle değişim raporlarını şifresiz ve ücretsiz inceleyin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Online Takipçi Analizi",
+        "Şifresiz Kullanım",
+        "Açık Veri Raporları"
+      ],
+      "highlights": [
+        "Takipçi sayılarını ve yeni tespit edilen takipçileri zaman içinde karşılaştırın",
+        "Instagram girişi, şifre veya üçüncü taraf mobil uygulama gerektirmez",
+        "CSV dışa aktarımlı tarayıcı tabanlı kitle büyüme raporları"
+      ],
+      "howToSteps": [
+        "Mevcut takipçi sayısını ve desteklenen kitle bilgilerini kaydeden ilk başlangıç kaydını oluşturun.",
+        "Daha sonraki gözlemleri zaman içinde başlangıç referansıyla karşılaştırın.",
+        "Yeni kazanımları, kayıpları ve net kitle büyümesini düzenli raporlama dönemlerinde inceleyin."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Takipçi Büyümesi Nasıl Takip Edilir?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Instagram Kullanıcı Adını Girin",
+              "body": "Herhangi bir herkese açık Instagram kullanıcı adını yazın veya profil bağlantısını yapıştırın — Instagram girişi ya da uygulama indirme gerekmez."
+            },
+            {
+              "title": "Adım 2: Başlangıç Gözlemini Oluşturun",
+              "body": "Sonraki değişikliklerin gerçek bir referans noktasına göre ölçülebilmesi için başlangıç takipçi sayısını ve mevcut kitle kaydını alın."
+            },
+            {
+              "title": "Adım 3: Dönemler Arası Büyümeyi Karşılaştırın",
+              "body": "Haftalar veya kampanyalar boyunca net takipçi artışlarını, büyüme yüzdelerini ve yeni tespit edilen takipçileri tek bir zaman çizelgesinde takip edin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipçi Analizi Aracı Neleri Gösterebilir?",
+          "items": [
+            {
+              "title": "Yeni Tespit Edilen Açık Takipçiler",
+              "body": "Karşılaştırılabilir dönem kayıtları arasında yeni eklenen hesapları öne çıkararak yeni içerik üreticisi bağlantılarını, marka hayranlarını veya ani kitle artışlarını fark edin."
+            },
+            {
+              "title": "Dönemsel Takipçi Farkları",
+              "body": "Bir hesabın ivme kazandığını, durağanlaştığını veya güç kaybettiğini görmek için haftalık ya da kampanya bazlı takipçi toplamlarını karşılaştırın."
+            },
+            {
+              "title": "Kazanım ve Kayıp Dengesi",
+              "body": "Liste geçmişi mevcut olduğunda net büyümeyi kaydedilen düşüşlerle birlikte görün; böylece sabit görünen bir toplamın arkasındaki yüksek kitle sirkülasyonunu kaçırmayın."
+            },
+            {
+              "title": "Kronolojik Büyüme Zaman Çizelgesi",
+              "body": "Dağınık manuel kontrolleri müşteri sunumları, sponsorluk incelemeleri veya kampanya değerlendirmeleri için CSV olarak dışa aktarabileceğiniz temiz bir geçmiş kaydına dönüştürün."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipçi Büyüme Takibi Nasıl Çalışır?",
+          "items": [
+            {
+              "title": "Adım 1: Başlangıç Anlık Görüntüsü Alın",
+              "body": "Değişimi ölçmeden önce net bir referans noktası oluşturmak için açık hesabın başlangıç takipçi sayısını ve mevcut liste verilerini kaydedin."
+            },
+            {
+              "title": "Adım 2: Sonraki Kayıtları Karşılaştırın",
+              "body": "Uygulama içi liste sırasına göre tahmin yürütmek yerine, yeni eklenen takipçileri ve net kitle değişimlerini nesnel olarak görmek için sonraki gözlemleri başlangıçla eşleştirin."
+            },
+            {
+              "title": "Adım 3: Zaman Çizelgesini İnceleyin ve CSV İndirin",
+              "body": "Raporlama dönemlerindeki büyüme hızını inceleyin ve etkileşim ile kampanya tarihleriyle eşleştirmek üzere yapılandırılmış tabloları dışa aktarın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipçi Büyüme Oranı Hesaplama Örneği",
+          "paragraphs": [
+            "Bir içerik üreticisinin kampanya başında 15.000, kampanya sonunda ise 15.600 takipçisi olduğunu düşünelim. Net takipçi büyümesi 600 takipçidir.",
+            "Takipçi büyüme oranı şu formülle hesaplanır: (15.600 − 15.000) ÷ 15.000 × 100 = %4.",
+            "Hesap gözlemlenen dönemde %4 net büyüme kaydetmiştir. Net büyüme tek başına kaç tekil takip etme ve takipten çıkma işlemi gerçekleştiğini göstermez."
+          ]
+        },
+        {
+          "heading": "Instagram Takipçiler ve Takip Edilenler Arasındaki Fark",
+          "paragraphs": [
+            "Takipçiler bir profili takip eden hesaplardır. Takip edilenler ise o profilin kendi takip ettiği hesapları ifade eder.",
+            "Instagram Takipçi Analizi gelen kitle ilişkilerine odaklanır; Instagram Son Takip Edilenleri Görme aracı ise hesabın dışa dönük takip bağlantılarını incelemek için tasarlanmıştır.",
+            "Bu ayrımı bilmek, ihtiyacınız olan doğru analiz aracını seçmenizi sağlar."
+          ]
+        },
+        {
+          "heading": "Pazarlama ve İçerik Üreticisi Büyümesi İçin Takipçi Analizi",
+          "items": [
+            {
+              "title": "Influencer Kitle Değerlendirmesi",
+              "body": "Olası iş birliklerini araştırırken kitle gelişimini herkese açık etkileşim metrikleriyle birlikte değerlendirin."
+            },
+            {
+              "title": "İçerik Üreticisi Büyüme Takibi",
+              "body": "Farklı içerik yayın dönemleri boyunca takipçi büyüme hızını kıyaslayın."
+            },
+            {
+              "title": "Kampanya Performans İzleme",
+              "body": "Ürün lansmanları, çekilişler ve reklam kampanyaları dönemindeki kitle hareketlerini inceleyin."
+            },
+            {
+              "title": "Sosyal Medya Raporlaması",
+              "body": "Kurum içi toplantılar veya müşteri sunumları için kitle sayılarını ve büyüme oranlarını düzenli biçimde derleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Neden Şifresiz Instagram Takipçi Analizi Aracımızı Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Sabit Takipçi Sayısının Ötesine Geçin",
+              "body": "Profildeki tek bir sayı ivme hakkında bilgi vermez. Dönemsel karşılaştırmalar kitlenin aktif olarak büyüyüp büyümediğini veya durakladığını gösterir."
+            },
+            {
+              "title": "Kampanya Etkisini Net Biçimde Görün",
+              "body": "Gerçekten hangi çalışmanın sonuç getirdiğini görmek için takipçi büyüme yüzdelerini ürün lansmanları, Reels serileri veya iş birlikleriyle eşleştirin."
+            },
+            {
+              "title": "Sıfır Hesap Kilitlenme Riski",
+              "body": "Liste çekmek için Instagram şifrenizi isteyen mobil uygulamaların aksine DolphinRadar tarayıcınızda çalışır ve hesap bilgilerinize asla dokunmaz."
+            },
+            {
+              "title": "Ajans ve Ekip Sunumlarına Hazır",
+              "body": "Her hafta ekran görüntüsü almak yerine büyüme eğilimlerini etkileşim metrikleri ve indirilebilir CSV özetleriyle birleştirin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipçi Takibi Ne Kadar Doğrudur?",
+          "paragraphs": [
+            "Doğruluk; veri bütünlüğüne, hesabın açık erişilebilirliğine ve gözlem sıklığına bağlıdır.",
+            "Yeni tespit edilen bir takipçi, mutlaka değişikliğin kaydedildiği tam saniyede takip etmiş olmayabilir.",
+            "Eksik takipçi listeleri, silinen hesaplar ve gizlilik ayarlarındaki değişiklikler geçmiş karşılaştırmalarını etkileyebilir.",
+            "Örnek raporlar, panel düzenini ve CSV dışa aktarım yapısını göstermek için açıkça etiketlenmiş demo profilleri kullanır."
+          ]
+        },
+        {
+          "heading": "Ücretsiz Instagram Takipçi Analizi",
+          "paragraphs": [
+            "Bir Instagram hesabı bağlamadan etkileşimli takipçi raporunu ücretsiz olarak inceleyin.",
+            "Yenileme aralıkları, desteklenen hesap limitleri ve abonelik seçenekleri Fiyatlandırma sayfamızda yer almaktadır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram takipçi analizi ve takibi aracı nedir?",
+          "a": "Mevcut takipçi sayılarını, kitle değişikliklerini ve geçmiş büyüme verilerini düzenli raporlar halinde sunmak için geliştirilmiş bir araçtır."
+        },
+        {
+          "q": "Instagram son takipçileri görme mümkün mü?",
+          "a": "Karşılaştırılabilir takipçi listesi gözlemleri mevcut olduğunda dönemler arasında yeni tespit edilen takipçiler belirlenebilir."
+        },
+        {
+          "q": "Şifresiz ve giriş yapmadan Instagram takipçi takibi yapabilir miyim?",
+          "a": "Evet. DolphinRadar Instagram giriş bilgileri istemeden doğrudan tarayıcınızda çalışır."
+        },
+        {
+          "q": "Instagram takipçi listesi kronolojik sırada mı görünür?",
+          "a": "Mevcut takipçi listesinin sırası güvenilir bir zaman çizelgesi olarak yorumlanmamalıdır."
+        },
+        {
+          "q": "Yeni bir takibin tam saatini görebilir miyim?",
+          "a": "Kesin olarak değil. Gözlem zamanı ile gerçek işlemin gerçekleştiği zaman farklı olabilir."
+        },
+        {
+          "q": "Instagram takipçi büyüme oranı nedir?",
+          "a": "İki gözlem noktası arasındaki takipçi sayısının yüzdesel değişimidir."
+        },
+        {
+          "q": "Takipçi büyümesi negatif çıkabilir mi?",
+          "a": "Evet. Negatif büyüme, kaydedilen toplam kitle boyutunda düşüş yaşandığını gösterir."
+        },
+        {
+          "q": "Influencer araştırması için takipçi analizini kullanabilir miyim?",
+          "a": "Evet. Büyüme metrikleri, etkileşim oranı ve içerik kalitesiyle birlikte değerlendirildiğinde önemli bir bağlam sunar."
+        },
+        {
+          "q": "Takipçi büyümesi sahte takipçileri kesin olarak tespit eder mi?",
+          "a": "Hayır. Yalnızca büyüme desenleri kitle özgünlüğünü tek başına kanıtlayamaz."
+        },
+        {
+          "q": "Gizli hesapların takipçi listelerini analiz edebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Takip başlamadan önceki takipçi geçmişini kurtarabilir miyim?",
+          "a": "Yalnızca önceden kaydedilmiş uygun geçmiş gözlemler mevcutsa mümkündür."
+        },
+        {
+          "q": "Takipçi takip aracı için uygulama indirmem gerekir mi?",
+          "a": "Hayır. Araç %100 tarayıcı tabanlıdır."
+        },
+        {
+          "q": "Kampanyalar arasındaki takipçi sayılarını karşılaştırabilir miyim?",
+          "a": "Tutarlı gözlem verileri mevcut olduğunda evet."
+        },
+        {
+          "q": "Instagram takipçi analizini CSV olarak dışa aktarabilir miyim?",
+          "a": "Örnek panel, düzenli CSV raporlama formatını doğrudan test etmenize olanak tanır."
+        },
+        {
+          "q": "Örnek takipçi raporları canlı veri mi?",
+          "a": "Hayır. Yerleşik örnek raporlar, paneli ve CSV yapısını inceleyebilmeniz için açıkça etiketlenmiş demo profilleri kullanır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Instagram Kitlenizi Daha Yakından Tanıyın",
+        "body": "Kitle performansını daha kapsamlı görmek için Instagram Takipçi Analizini Takipten Çıkanları Görme ve Etkileşim Oranı Hesaplama araçlarıyla birlikte kullanın.",
+        "ctaText": "Instagram Takipçi Analizini Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-unfollowers-tracker",
+      "name": "Instagram Takipten Çıkanları Görme",
+      "shortTitle": "Takipten Çıkanlar",
+      "badge": "Kitle Denetimi",
+      "heroTitle": "Instagram Takipten Çıkanları Görme – Şifresiz Takipçi Kaybı Analizi",
+      "description": "DolphinRadar'ın şifresiz Instagram takipten çıkanları görme aracıyla takipçi kayıplarını, kitle değişimlerini ve elde tutma eğilimlerini inceleyin. Instagram şifrenizi paylaşmadan dönemsel takipçi karşılaştırmalarının kitle hareketlerini nasıl ortaya koyduğunu keşfedin.",
+      "metaTitle": "Instagram Takipten Çıkanları Görme – Şifresiz | DolphinRadar",
+      "metaDescription": "DolphinRadar ile şifresiz takipten çıkanlar takibi, takipçi kaybı raporları ve kitle elde tutma analizlerini tarayıcıda ücretsiz inceleyin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Şifresiz Kullanım",
+        "Çevrimiçi Raporlar",
+        "Ücretsiz Online Erişim"
+      ],
+      "highlights": [
+        "Instagram şifrenizi paylaşmadan geçmiş takipçi kayıtlarını karşılaştırın",
+        "Takipten çıkanları, yeni takipçileri, net değişimi ve kitle kaybını izleyin",
+        "Mobil uygulama veya otomatik takipten çıkarma riski olmadan tarayıcı tabanlı raporlar"
+      ],
+      "howToSteps": [
+        "İlk başlangıç takipçi anlık görüntüsünü oluşturun.",
+        "Gözlemler arasındaki farkları görmek için sonraki karşılaştırılabilir kayıtları kıyaslayın.",
+        "Takipçi kaybını yeni kazanım ve etkileşim metrikleriyle birlikte değerlendirin."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Takipten Çıkanlar Şifresiz Nasıl Görülür?",
+          "items": [
+            {
+              "title": "Adım 1: Başlangıç Takipçi Kaydınızı Alın",
+              "body": "Tek bir güncel liste geçmişte kimin ayrıldığını gösteremez; önce herkese açık profilin takipçi verileri için bir başlangıç gözlemi kaydedin."
+            },
+            {
+              "title": "Adım 2: Takip Eden Karşılaştırmayı Çalıştırın",
+              "body": "Listede artık görünmeyen hesapları tespit etmek için daha yeni ve karşılaştırılabilir bir kaydı başlangıç gözleminizle kıyaslayın."
+            },
+            {
+              "title": "Adım 3: Kayıpları Yeni Kazanımlarla Birlikte İnceleyin",
+              "body": "Gerçek kitle elde tutma performansını anlamak için kaydedilen düşüşleri yeni kazanılan takipçiler ve net büyümeyle yan yana inceleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipçi Kaybını Zaman İçinde İzleyin",
+          "items": [
+            {
+              "title": "Kaydedilen Takipçi Kayıpları",
+              "body": "Önceki kayıtta bulunup sonraki karşılaştırılabilir listede artık yer almayan hesapları belirleyerek düzenli bir takipçi kaybı kaydı elde edin."
+            },
+            {
+              "title": "Kazanım ve Kayıp Karşılaştırması",
+              "body": "Büyümenizin ne kadarının kayıplarla dengelendiğini görmek için aynı dönemdeki yeni takipçilerle takipten çıkanları yan yana kıyaslayın."
+            },
+            {
+              "title": "Net Elde Tutma Eğilimi",
+              "body": "Konu değişikliği, paylaşım sıklığı güncellemesi veya sponsorlu reklam sonrasında kitlenizin istikrarını koruyup korumadığını ölçün."
+            },
+            {
+              "title": "Dönem Bazlı Geçmiş",
+              "body": "Tahmin yürütmek veya dağınık manuel kontroller yapmak yerine elde tutma değişimlerini haftalık ya da aylık olarak düzenleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takipten Çıkanları Takip Aracı Nasıl Çalışır?",
+          "items": [
+            {
+              "title": "Adım 1: Başlangıç Listesini Sabitleyin",
+              "body": "Karşılaştırılabilir bir ilk takipçi kaydı alın; çünkü tek başına güncel bir liste geçmişte kimin takipten çıktığını asla ortaya çıkaramaz."
+            },
+            {
+              "title": "Adım 2: Sonraki Kayıtlarla Farkı Çıkarın",
+              "body": "Eksilen hesapları işaretlemek için yeni gözlemleri başlangıçla karşılaştırın; hesap dondurma veya kullanıcı adı değişimlerinin de listeden düşmeye yol açabileceğini unutmayın."
+            },
+            {
+              "title": "Adım 3: Kaybı Bağlam İçinde Yorumlayın",
+              "body": "Olağan kitle sirkülasyonunu içerik uyumsuzluğundan ayırmak için kaydedilen kayıp sayılarını paylaşım ritmi ve etkileşim oranlarıyla birlikte okuyun."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Kitle Kaybı (Churn) Nasıl Analiz Edilir?",
+          "paragraphs": [
+            "Kitle kaybı (churn), seçilen bir raporlama döneminde hesabı takip etmeyi bırakan kitle oranını ifade eder.",
+            "Örneğin 10.000 takipçiyle başlayan bir hesap gözlem döneminde 200 takipçi kaybederse, başlangıç kitlesi payda alınarak örnek kayıp oranı %2 olarak hesaplanır.",
+            "Aynı hesap aynı dönemde 300 yeni takipçi kazanırsa net büyüme +100 takipçidir. Kaybı kazanımla birlikte değerlendirmek kitle gelişimine dair çok daha eksiksiz bir tablo sunar."
+          ]
+        },
+        {
+          "heading": "Takipten Çıkanlar ve Geri Takip Etmeyenler Arasındaki Fark",
+          "paragraphs": [
+            "Takipten çıkanlar, profili daha önce takip edip sonraki karşılaştırılabilir takipçi listesinde artık bulunmayan hesaplardır.",
+            "Geri takip etmeyen hesaplar ise profili hiçbir zaman takip etmemiş olabilir.",
+            "Bu iki kavram farklı metriklerdir ve farklı veri karşılaştırmaları gerektirir."
+          ]
+        },
+        {
+          "heading": "İçerik Üreticileri ve Markalar İçin Kitle Elde Tutma Analizi",
+          "paragraphs": [
+            "Takipçi kaybı, belirli bir hesabın neden takipten çıktığını tek başına kanıtlamaz."
+          ],
+          "items": [
+            {
+              "title": "İçerik Performansı İncelemesi",
+              "body": "Kitle değişimlerinin yeni içerik formatları veya paylaşım düzenleriyle örtüşüp örtüşmediğini inceleyin."
+            },
+            {
+              "title": "Kampanya Değerlendirmesi",
+              "body": "Pazarlama ve çekiliş kampanyaları süresince takipçi kazanım ve kayıplarını gözden geçirin."
+            },
+            {
+              "title": "İçerik Üreticisi Hesap Yönetimi",
+              "body": "Uzun vadeli kitle elde tutma eğilimlerini daha net kavrayın."
+            },
+            {
+              "title": "Pazarlama Ajansı Raporlaması",
+              "body": "Yetkili müşteri raporları için mevcut kitle gözlemlerini düzenli biçimde sunun."
+            }
+          ]
+        },
+        {
+          "heading": "Neden Şifresiz Takipten Çıkanları Görme Aracı Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Hesabınızı Güvenlik Engellerinden Koruyun",
+              "body": "Toplu takipten çıkarma özelliği sunan mobil uygulamalar sıkça Instagram güvenlik doğrulamalarına veya geçici kısıtlamalara yol açar. DolphinRadar şifrenizi veya çerezlerinizi asla istemez."
+            },
+            {
+              "title": "Gerçek Takipten Çıkanları Ayırın",
+              "body": "Yanıltıcı 'geri takip etmeyenler' listeleri yerine gerçek dönemsel kayıt farklarına dayanan elde tutma metriklerine odaklanın."
+            },
+            {
+              "title": "Yalnızca Analiz — Sıfır Riskli Otomasyon",
+              "body": "Platform kurallarını ihlal eden otomatik takipten çıkarma işlemleri içermez; yalnızca analiz ve raporlama amacıyla geliştirilmiştir."
+            },
+            {
+              "title": "Kaybı Etkileşim Bağlamıyla Birleştirin",
+              "body": "Haftalık olağan dalgalanmalara gereksiz tepki vermemek için takipçi kaybını etkileşim oranları ve büyüme eğilimleriyle birlikte izleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Ücretsiz Takipten Çıkanlar Raporuna Erişim",
+          "paragraphs": [
+            "Etkileşimli örnek raporu ücretsiz olarak inceleyebilirsiniz; rapor takipçi eklemelerini, çıkışlarını ve kitle değişimi sunumunu gösterir.",
+            "Sürekli takipten çıkan tespiti, raporlama dönemleri boyunca toplanan karşılaştırılabilir geçmiş takipçi kayıtlarına bağlıdır."
+          ]
+        },
+        {
+          "heading": "Takipten Çıkanlar Takibinde Doğruluk ve Veri Sınırları",
+          "paragraphs": [
+            "Bir Instagram takipten çıkanları görme aracı, tek bir güncel kayıttan geriye dönük tüm kitle değişimlerini yeniden oluşturamaz.",
+            "Karşılaştırmaların ne kadar faydalı olacağını gözlem sıklığı ve veri bütünlüğü belirler.",
+            "Araç gizli hesapları açmaz veya otomatik takipten çıkarma işlemi yapmaz. Örnek raporlar canlı takip verisi değil, tanıtım amaçlı örnek veri setleridir."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram takipten çıkanları görme aracı nedir?",
+          "a": "Geçmiş takipçi gözlemlerini karşılaştırarak olası takipçi kayıplarını belirlemek için tasarlanmış bir analiz aracıdır."
+        },
+        {
+          "q": "Takip başlamadan önce beni takipten çıkanları görebilir miyim?",
+          "a": "Yalnızca daha önceden alınmış uygun takipçi verisi mevcutsa mümkündür."
+        },
+        {
+          "q": "Instagram takipten çıkanları görme aracı ücretsiz mi?",
+          "a": "Evet. Etkileşimli örnek raporumuzu ve ücretsiz araç setimizi çevrimiçi olarak ücretsiz kullanabilirsiniz."
+        },
+        {
+          "q": "Instagram şifresi vermeden takipten çıkanları kontrol edebilir miyim?",
+          "a": "Evet, araç hiçbir Instagram giriş bilgisi veya şifresi gerektirmez."
+        },
+        {
+          "q": "Birinin takipten çıktığı tam saati görebilir miyim?",
+          "a": "Dönemsel karşılaştırmalar genellikle kesin işlem saatini değil, değişikliğin tespit edildiği gözlem zamanını gösterir."
+        },
+        {
+          "q": "Takipten çıkanlar ile geri takip etmeyenler aynı şey mi?",
+          "a": "Hayır. Takipten çıkanlar daha önce hesabı takip eden kullanıcılardır."
+        },
+        {
+          "q": "Instagram tekil takipten çıkışlar için bildirim gönderir mi?",
+          "a": "Instagram genel olarak tekil takipten çıkma bildirimleri göndermez."
+        },
+        {
+          "q": "Araç gizli hesapların takipçi listelerine erişebilir mi?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Bu araç hesapları otomatik olarak takipten çıkarır mı?",
+          "a": "Hayır. Yalnızca analiz ve raporlama amacıyla tasarlanmıştır."
+        },
+        {
+          "q": "Silinen veya dondurulan hesaplar takipçi kaybı olarak görünebilir mi?",
+          "a": "Evet. Listede artık görünmeyen kayıtların birden fazla nedeni olabilir."
+        },
+        {
+          "q": "Instagram kitle kaybı (churn) nedir?",
+          "a": "Seçilen bir raporlama döneminde yaşanan takipçi kaybını ifade eder."
+        },
+        {
+          "q": "Takipçi kaybetmek her zaman kötü bir işaret midir?",
+          "a": "Hayır. Kitle değişimleri içerik ve kampanya bağlamıyla birlikte değerlendirilmelidir."
+        },
+        {
+          "q": "Takipçi kayıplarını etkileşim oranıyla karşılaştırabilir miyim?",
+          "a": "Evet. Bu iki metrik birbirini tamamlayan değerli içgörüler sunar."
+        },
+        {
+          "q": "Takipten çıkanlar raporu birinin neden takipten çıktığını açıklar mı?",
+          "a": "Hayır. Listedeki bir değişiklik kişisel nedenleri göstermez."
+        },
+        {
+          "q": "Örnek takipten çıkanlar raporu canlı veri mi?",
+          "a": "Hayır. Yerleşik örnek raporlar, raporlama düzenini göstermek için açıkça etiketlenmiş demo profilleri kullanır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Takipçi Kaybını ve Kitle Büyümesini Birlikte Değerlendirin",
+        "body": "Büyüme eğilimleri için Instagram Takipçi Analizini ve içerik etkileşimleri için Etkileşim Oranı Hesaplayıcıyı inceleyin.",
+        "ctaText": "Takipten Çıkanlar Analizini Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-engagement-calculator",
+      "name": "Instagram Etkileşim Oranı Hesaplama",
+      "shortTitle": "Etkileşim Hesaplayıcı",
+      "badge": "Ücretsiz Hesaplayıcı",
+      "heroTitle": "Ücretsiz Instagram Etkileşim Oranı Hesaplama Aracı",
+      "description": "Takipçi sayısı, ortalama beğeni ve ortalama yorum verileriyle Instagram etkileşim oranını anında hesaplayın. Ücretsiz Instagram etkileşim oranı hesaplayıcımız; içerik üreticilerinin, markaların ve pazarlama ekiplerinin içerik performansını kıyaslamasına ve influencer etkileşimini ölçmesine yardımcı olur.",
+      "metaTitle": "Ücretsiz Instagram Etkileşim Oranı Hesaplama | DolphinRadar",
+      "metaDescription": "Takipçi sayısı, ortalama beğeni ve yorumlarla Instagram etkileşim oranı hesaplama. Net formül ve çözümlü örneklerle ücretsiz online ER hesaplayıcı.",
+      "mode": "calculator",
+      "trustBadges": [
+        "Ücretsiz Hesaplayıcı",
+        "Şifresiz Kullanım",
+        "Anında Sonuç",
+        "Şeffaf Formül"
+      ],
+      "highlights": [
+        "Instagram hesabı bağlamadan anında etkileşim oranı hesaplayın",
+        "Anlık yüzde çıktısı veren şeffaf takipçi bazlı formül",
+        "Tutarlı girdilerle içerik üreticilerini ve rakipleri yan yana kıyaslayın"
+      ],
+      "howToSteps": [
+        "Instagram Takipçi Sayısı, Gönderi Başına Ortalama Beğeni ve Ortalama Yorum değerlerini girin.",
+        "Anında hesaplanan takipçi bazlı etkileşim yüzdesini ve kıyaslama seviyesini inceleyin.",
+        "Benzer büyüklükteki hesapları aynı temsili gönderi örneğiyle karşılaştırın."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Etkileşim Oranı Nasıl Hesaplanır?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Takipçi Sayısını Girin",
+              "body": "Benzer büyüklükteki içerik üreticilerini adil kıyaslamak için hesabın güncel toplam takipçi sayısını payda olarak girin."
+            },
+            {
+              "title": "Adım 2: Ortalama Beğeni ve Yorum Ekleyin",
+              "body": "Son gönderi veya Reels'lerden oluşan temsili bir örneğin ortalama görünür beğeni ve yorum sayılarını yazın; gerekirse uç viral örnekleri ayırın."
+            },
+            {
+              "title": "Adım 3: Anında Kıyaslama Yapın",
+              "body": "Takipçi bazlı etkileşim yüzdesini anında görün ve birden fazla influencerı birebir aynı formülle yan yana karşılaştırın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Etkileşim Oranı Formülü",
+          "paragraphs": [
+            "Etkileşim Oranı (%) = (Ortalama Beğeni + Ortalama Yorum) ÷ Takipçi Sayısı × 100",
+            "Bu takipçi bazlı etkileşim oranı, toplam kitle boyutuna göre ortalama görünür etkileşimleri ölçer.",
+            "Özel erişim (reach) veya gösterim verilerine ulaşılamadığında herkese açık içerik üreticisi metriklerini kıyaslamak için en pratik standart formüldür."
+          ]
+        },
+        {
+          "heading": "Instagram Etkileşim Oranı Hesaplama Örneği",
+          "paragraphs": [
+            "Bir Instagram içerik üreticisinin 20.000 takipçisi, gönderi başına ortalama 780 beğenisi ve ortalama 60 yorumu olduğunu düşünelim.",
+            "Toplam ortalama etkileşim 840'tır. Etkileşim Oranı = 840 ÷ 20.000 × 100.",
+            "Ortaya çıkan etkileşim oranı %4,2'dir."
+          ]
+        },
+        {
+          "heading": "İyi Bir Instagram Etkileşim Oranı Kaç Olmalı?",
+          "paragraphs": [
+            "İyi bir Instagram etkileşim oranı; kitle büyüklüğüne, sektöre, içerik formatına, ölçüm dönemine ve hesaplama yöntemine göre değişir.",
+            "%4'lük bir etkileşim oranı bazı nişlerde oldukça güçlü kabul edilebilir ancak evrensel tek bir kıstas olarak görülmemelidir. Benzer takipçi ölçeğine ve içerik türüne sahip hesapları aynı formülle kıyaslamak en sağlıklı yaklaşımdır.",
+            "Güvenilir sektör kıyaslamaları için örneklem büyüklüğü, tarih ve hesaplama yöntemi açıkça belirtilen araştırmaları referans alın."
+          ]
+        },
+        {
+          "heading": "Instagram Etkileşim Metrikleri Neyi İfade Eder?",
+          "items": [
+            {
+              "title": "Takipçi Sayısı (Payda)",
+              "body": "15 bin takipçili bir hesap ile 150 bin takipçili bir hesabın adil bir yüzde ölçeğinde kıyaslanmasını sağlayan toplam kitle büyüklüğüdür."
+            },
+            {
+              "title": "Ortalama Görünür Beğeni",
+              "body": "Tutarlı bir son gönderi grubundaki ortalama beğeni sayısı — görsel çekiciliği ve akışta durdurma gücünü yansıtır."
+            },
+            {
+              "title": "Ortalama Herkese Açık Yorum",
+              "body": "Aynı gönderilerdeki ortalama yorum sayısı — çoğu zaman yalnızca beğeniden daha güçlü bir topluluk güveni ve satın alma niyeti sinyalidir."
+            },
+            {
+              "title": "Birleşik Etkileşim Oranı (%)",
+              "body": "Ortalama beğeni ve yorum toplamının takipçi sayısına bölünüp 100 ile çarpılmasıdır; markalara sponsorluk listeleri için hızlı ve tekrarlanabilir bir ölçüt sunar."
+            }
+          ]
+        },
+        {
+          "heading": "Takipçi Bazlı, Erişim Bazlı ve İzlenme Bazlı Etkileşim Oranı",
+          "paragraphs": [
+            "Takipçi bazlı etkileşim oranı etkileşimleri toplam takipçiye, erişim bazlı oran ulaşılan hesap sayısına, izlenme bazlı oran ise içerik görüntülenmelerine böler.",
+            "Bu formüller performansın farklı boyutlarını ölçer; paydası farklı olan sonuçlar doğrudan birbiriyle kıyaslanmamalıdır.",
+            "DolphinRadar'ın ücretsiz hesaplayıcısı şeffaf takipçi bazlı formülü kullanır."
+          ]
+        },
+        {
+          "heading": "Pazarlama Ekipleri İçin Influencer Etkileşim Hesaplayıcı",
+          "items": [
+            {
+              "title": "İş Birliği Öncesi Hızlı Eleme",
+              "body": "Bir içerik üreticisinin son gönderilerinin takipçi sayısıyla orantılı beğeni ve sohbet üretip üretmediğini saniyeler içinde kontrol edin."
+            },
+            {
+              "title": "Adil Sponsorluk Bütçesi Kontrolü",
+              "body": "Kampanya bütçenizin gerçekten aktif kitlelere gitmesi için teklif görüşmelerinden önce kısa listedeki içerik üreticilerinin etkileşim yüzdelerini kıyaslayın."
+            },
+            {
+              "title": "Rakip İçerik Kıyaslaması",
+              "body": "Rakip markaların Reels ve karusel gönderilerindeki performansını herkese açık veriler üzerinde aynı formülle ölçün."
+            },
+            {
+              "title": "Müşteriye Hazır Kampanya Raporları",
+              "body": "Karmaşık tablo formülleriyle uğraşmadan şeffaf ve doğrulanabilir etkileşim oranlarını ajans sunumlarınıza doğrudan ekleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Neden Ücretsiz Instagram Etkileşim Oranı Hesaplayıcımızı Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Tutarlı ve Karşılaştırılabilir Formül",
+              "body": "İçerik üreticileri arasında erişim bazlı ve takipçi bazlı verileri birbirine karıştırmayın — her ölçüm tek bir şeffaf formülle yapılır."
+            },
+            {
+              "title": "Anında Sonuç, Sıfır Kayıt Engeli",
+              "body": "Ödeme duvarı, e-posta zorunluluğu veya Instagram hesabı bağlantısı olmadan siz yazdıkça canlı hesaplama alın."
+            },
+            {
+              "title": "Gönderi, Karusel ve Reels Uyumlu",
+              "body": "Kitlenizde hangi formatın en yüksek yüzdesel geri dönüşü sağladığını görmek için ortalama Reels veya karusel etkileşimlerini girin."
+            },
+            {
+              "title": "Dürüst Kıyaslama Sınırları",
+              "body": "Metrik sınırlarını açıkça belirtir — takipçi bazlı oranın özel Insights verilerinin yerini aldığını veya takipçi özgünlüğünü tek başına kanıtladığını iddia etmez."
+            }
+          ]
+        },
+        {
+          "heading": "Etkileşim Hesaplama Doğruluğu Nasıl Artırılır?",
+          "items": [
+            {
+              "title": "Tutarlı Bir Gönderi Örneği Kullanın",
+              "body": "Karşılaştırdığınız her hesap için sabitlenmemiş son 10–12 gönderi gibi aynı sayıda paylaşımın ortalamasını alın."
+            },
+            {
+              "title": "Gizli Beğeni Sayılarını Hariç Tutun",
+              "body": "Beğeni sayısının gizlendiği gönderileri asla sıfır olarak girmeyin — ortalamayı bozmamak için bu gönderileri kapsam dışı bırakın veya ayrı not edin."
+            },
+            {
+              "title": "Uç Viral Paylaşımları Ayırın",
+              "body": "Tek bir viral Reels ortalama etkileşimi ikiye katlayabilir; anlaşma öncesi ortalama kadar medyan performansı da kontrol edin."
+            },
+            {
+              "title": "Aynı Formatları Birbiriyle Kıyaslayın",
+              "body": "Reels'leri Reels'lerle, statik karuselleri karusellerle karşılaştırın ve takipçi bazlı ile erişim bazlı oranları ayrı tutun."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram etkileşim oranı hesaplama aracı nedir?",
+          "a": "Seçilen bir kitle metriğine göre gönderi etkileşimlerinin yüzdesini hesaplayan çevrimiçi bir araçtır."
+        },
+        {
+          "q": "Instagram etkileşim oranı nasıl hesaplanır?",
+          "a": "Ortalama beğeni ve yorum sayısını toplayın, takipçi sayısına bölün ve 100 ile çarpın."
+        },
+        {
+          "q": "Bu Instagram etkileşim oranı hesaplayıcısı ücretsiz mi?",
+          "a": "Evet, hesaplayıcı tamamen ücretsiz bir çevrimiçi araç olarak sunulmaktadır."
+        },
+        {
+          "q": "Instagram ER hesaplayıcı ne anlama gelir?",
+          "a": "ER, İngilizce 'Engagement Rate' (Etkileşim Oranı) ifadesinin kısaltmasıdır. ER hesaplayıcı bu performans yüzdesini ölçer."
+        },
+        {
+          "q": "Kullanmak için Instagram'a giriş yapmam gerekir mi?",
+          "a": "Hayır. Hesaplayıcı manuel girilen sayılarla anında çalışır."
+        },
+        {
+          "q": "%5 etkileşim oranı iyi midir?",
+          "a": "Birçok durumda oldukça güçlü olabilir ancak anlamlı değerlendirme için hesap büyüklüğü ve sektör bağlamı dikkate alınmalıdır."
+        },
+        {
+          "q": "Instagram Reels için etkileşim oranı hesaplayabilir miyim?",
+          "a": "Evet. Ortalama Reels beğeni ve yorumlarını takipçi bazlı formüle girerek hesaplayabilirsiniz."
+        },
+        {
+          "q": "Bu hesaplama kaydetme ve paylaşımları içerir mi?",
+          "a": "Hayır. Bu hesaplayıcı herkese açık beğeni ve yorum sayılarını kullanır."
+        },
+        {
+          "q": "Etkileşim oranı sahte takipçileri tespit edebilir mi?",
+          "a": "Hayır. Etkileşim oranı tek başına kitle özgünlüğünü kesin olarak doğrulayamaz."
+        },
+        {
+          "q": "Etkileşim oranı %100'ü aşabilir mi?",
+          "a": "Evet. İçerik takipçi olmayan geniş kitlelere ulaştığında ortalama etkileşim sayısı takipçi sayısını geçebilir."
+        },
+        {
+          "q": "Etkileşim oranı ile erişim (reach) aynı şey midir?",
+          "a": "Hayır. Erişim, içeriği gören tekil hesap sayısını ölçer."
+        },
+        {
+          "q": "Rakip analizi için bu etkileşim hesaplayıcıyı kullanabilir miyim?",
+          "a": "Karşılaştırılabilir herkese açık metrikler mevcut olduğunda evet."
+        },
+        {
+          "q": "Ortalama alırken kaç Instagram gönderisi dahil edilmelidir?",
+          "a": "Tutarlı ve hesabı temsil eden bir son gönderi grubu (örneğin son 10–12 gönderi) kullanın."
+        },
+        {
+          "q": "Takipçi sayısı sıfır ise ne olur?",
+          "a": "Takipçi bazlı etkileşim oranı matematiksel olarak tanımsız olur."
+        },
+        {
+          "q": "Instagram etkileşim oranından satış tahmini yapabilir miyim?",
+          "a": "Hayır. Etkileşim, ticari dönüşümü etkileyen faktörlerden yalnızca biridir."
+        }
+      ],
+      "finalCta": {
+        "heading": "Bir Sonraki Instagram Kampanyanızdan Önce Etkileşimi Ölçün",
+        "body": "İçerik üreticilerini kıyaslamak, içerik performansını değerlendirmek ve daha tutarlı pazarlama raporları hazırlamak için DolphinRadar'ın ücretsiz Instagram Etkileşim Oranı Hesaplayıcısını kullanın.",
+        "ctaText": "Instagram Etkileşim Oranını Şimdi Hesapla",
+        "href": "#calc-followers"
+      }
+    },
+    {
+      "slug": "instagram-hashtag-generator",
+      "name": "Ücretsiz Instagram Hashtag Oluşturucu",
+      "shortTitle": "Hashtag Oluşturucu",
+      "badge": "Büyüme Aracı",
+      "heroTitle": "Gönderi ve Reels İçin Ücretsiz Instagram Hashtag Oluşturucu",
+      "description": "Bir sonraki gönderiniz, Reels videonuz veya marka kampanyanız için ilgili Instagram hashtag fikirlerini keşfedin. Konu tabanlı öneriler almak, niş etiketler bulmak ve daha etkili açıklamalar hazırlamak için ücretsiz Reels ve gönderi etiket üreticimizi kullanın.",
+      "metaTitle": "Ücretsiz Instagram Hashtag Oluşturucu – Reels Etiketleri | DolphinRadar",
+      "metaDescription": "Anahtar kelime, niş veya konuya göre ilgili Instagram hashtagleri oluşturun. Reels, gönderiler, içerik üreticileri ve küçük işletmeler için ücretsiz etiket üretici.",
+      "mode": "hashtags",
+      "trustBadges": [
+        "Ücretsiz Online Araç",
+        "Konu Tabanlı Öneriler",
+        "Tek Tıkla Kopyala"
+      ],
+      "highlights": [
+        "Anahtar kelime, niş veya içerik formatına göre konu tabanlı etiketler üretin",
+        "Reels, fotoğraf gönderileri, karuseller ve kampanyalar için tek tıkla kopyalayın",
+        "Instagram girişi veya kayıt gerektirmeyen %100 tarayıcı tabanlı deneyim"
+      ],
+      "howToSteps": [
+        "İçeriğinizi bir anahtar kelime, ürün kategorisi veya konu başlığıyla tanımlayın.",
+        "Hashtag önerilerini inceleyin ve hedef kitlenize uyan etiketleri seçin.",
+        "Seçiminizi özelleştirin ve etiketleri Instagram açıklamanıza tek tıkla kopyalayın."
+      ],
+      "richSections": [
+        {
+          "heading": "Anahtar Kelimeye Göre Instagram Hashtag Oluşturun",
+          "paragraphs": [
+            "İçeriğinizi doğru tanımlayan bir anahtar kelimeyle başlayın. DolphinRadar Instagram Hashtag Oluşturucu, ilgili etiket önerilerini anlamlı konu gruplarına ayırmak üzere tasarlanmıştır.",
+            "Instagram açıklamanız için son seçimi yapmadan önce geniş kategori etiketlerini, daha odaklı niş etiketleri ve ilgili topluluk terimlerini birlikte inceleyin."
+          ]
+        },
+        {
+          "heading": "Reels ve Gönderiler İçin Instagram Etiket Üretici",
+          "items": [
+            {
+              "title": "Reels Hashtag Oluşturucu",
+              "body": "Kısa dikey videolar, eğitici Reels serileri, yaratıcı ipuçları ve ürün tanıtımları için konu odaklı etiket fikirleri keşfedin."
+            },
+            {
+              "title": "Instagram Fotoğraf Gönderileri",
+              "body": "Fotoğrafçılık, yaşam tarzı, moda veya ürün çekimlerinizi net biçimde tanımlayan etiketler bulun."
+            },
+            {
+              "title": "Karusel İçerikler",
+              "body": "Kaydırmalı rehberler, koleksiyonlar ve adım adım eğitici paylaşımlar için konu tabanlı öneriler elde edin."
+            },
+            {
+              "title": "Marka Kampanyaları",
+              "body": "Tanıtım gönderileri ve lansman duyuruları için markanıza uyumlu etiket dağarcığı oluşturun."
+            }
+          ]
+        },
+        {
+          "heading": "Küçük İşletmeler İçin Instagram Hashtag Örnekleri",
+          "paragraphs": [
+            "Küçük işletmeler ürünleri, hizmetleri, sektörleri ve yerel toplulukları tanımlamak için konuya özel etiketler kullanabilir. Aşağıdakiler doğrulanmış trend verisi değil, örnek etiket fikirleridir."
+          ],
+          "items": [
+            {
+              "title": "Kahve Dükkanları",
+              "body": "#niteliklikahve #kahvekavurma #demlemekahve #yerelkahveci"
+            },
+            {
+              "title": "Fitness Stüdyoları",
+              "body": "#kuvvetantrenmani #fitnessstudyosu #kisiselantrenor #mobiliteegzersizi"
+            },
+            {
+              "title": "Moda Markaları",
+              "body": "#minimalmoda #gunlukstil #modatasarimi #kombinonerileri"
+            },
+            {
+              "title": "Güzellik ve Bakım İşletmeleri",
+              "body": "#ciltbakimrutini #guzellikonerileri #makyajfikirleri #ciltbakimi"
+            }
+          ]
+        },
+        {
+          "heading": "Ücretsiz Instagram Hashtag Oluşturucu Nasıl Kullanılır?",
+          "items": [
+            {
+              "title": "Adım 1: Temel Konunuzu Girin",
+              "body": "Genel tek kelimelik bir kategori yerine içeriğinizi anlatan somut bir ürün, niş veya tema (örneğin nitelikli kahve ya da minimal moda) yazın."
+            },
+            {
+              "title": "Adım 2: Gruplanmış Etiket Fikirlerini İnceleyin",
+              "body": "Hedef kitlenizin gerçekten aradığı ifadeleri seçmek için üretilen geniş, niş ve topluluk etiketlerini gözden geçirin."
+            },
+            {
+              "title": "Adım 3: 5–12 İlgili Etikete İndirgeyin",
+              "body": "Açıklamanızın görsel içerikle ve Instagram'ın konu sınıflandırmasıyla tam uyumlu kalması için alakasız etiketleri çıkarın."
+            },
+            {
+              "title": "Adım 4: Temizce Kopyalayıp Yapıştırın",
+              "body": "Seçtiğiniz etiket setini doğrudan Reels, karusel veya fotoğraf açıklamanıza aktarmak için tek tıkla kopyala düğmesini kullanın."
+            }
+          ]
+        },
+        {
+          "heading": "Doğru Instagram Hashtagleri Nasıl Bulunur?",
+          "items": [
+            {
+              "title": "Adım 1: Gönderinin Tam Konusunu Tanımlayın",
+              "body": "Fotoğrafınızda veya Reels videonuzda gerçekten ne göründüğünü yazın — özgün ve somut konular muğlak genel kelimelerden daha iyi çalışır."
+            },
+            {
+              "title": "Adım 2: Niş ve Topluluk Etiketlerini Dengeleyin",
+              "body": "2–3 geniş kategori etiketini 5–8 odaklı niş, sektör veya konum tabanlı topluluk etiketiyle eşleştirin."
+            },
+            {
+              "title": "Adım 3: Alakasız Popüler Etiketleri Eleyin",
+              "body": "Instagram'ın gönderinizi doğru kitleye sınıflandırması için konu dışı viral etiketleri yapıştırmadan önce çıkarın."
+            }
+          ]
+        },
+        {
+          "heading": "Geniş, Niş ve Topluluk Hashtagleri Arasındaki Fark",
+          "paragraphs": [
+            "Geniş hashtagler seyahat, spor veya moda gibi üst kategorileri tanımlar. Niş etiketler ise nitelikli kahve, minimal giyim veya mimari fotoğrafçılık gibi daha özgün ilgi alanlarına odaklanır.",
+            "Topluluk hashtagleri ortak merakları veya mesleki grupları bir araya getirir. İçeriğinizin konusuna ve amacına göre dengeli bir kombinasyon seçin."
+          ]
+        },
+        {
+          "heading": "Instagram Hashtag Oluşturucuyu Kimler Kullanabilir?",
+          "items": [
+            {
+              "title": "İçerik Üreticileri ve Reels Yayıncıları",
+              "body": "Eğitim videoları, vloglar ve kısa Reels paylaşımları için konuya tam uyan taze etiket setleri üreterek günlük yayın sürecini hızlandırın."
+            },
+            {
+              "title": "Küçük İşletme Sahipleri",
+              "body": "Kafeler, stüdyolar, butikler ve yerel markalar için temiz ürün, hizmet ve semt topluluğu etiket grupları oluşturun."
+            },
+            {
+              "title": "Sosyal Medya Yöneticileri",
+              "body": "Her gönderiye aynı bayat etiket bloğunu yapıştırmadan aylık içerik takvimleri boyunca tutarlı kampanya dili koruyun."
+            },
+            {
+              "title": "Pazarlama Ajansları",
+              "body": "Ürün lansmanları ve çoklu müşteri yayın planları için doğrudan tarayıcıda niş odaklı etiket kümeleri hazırlayın."
+            }
+          ]
+        },
+        {
+          "heading": "Neden DolphinRadar Ücretsiz Hashtag Oluşturucuyu Seçmelisiniz?",
+          "items": [
+            {
+              "title": "Tekrarlayan Kopyala-Yapıştır Alışkanlığını Bitirin",
+              "body": "Her paylaşımda aynı 30 genel etiketi kullanmak açıklama netliğini zedeler. Her gönderi için saniyeler içinde konuya özel taze kombinasyonlar üretin."
+            },
+            {
+              "title": "Dengeli Geniş + Niş Etiket Yapısı",
+              "body": "İçeriğinizin gerçekten ilgili okuyuculara ulaşması için keşfedilebilir kategori terimlerini hedefli niş ve topluluk etiketleriyle birleştirir."
+            },
+            {
+              "title": "Spam Etkileşim Grubu Etiketleri Yok",
+              "body": "Gerçek müşteriler yerine bot çeken takip-karşılığı-takip tarzı düşük kaliteli etiketlerden uzak durur."
+            },
+            {
+              "title": "Hızlı Tarayıcı Akışı, Şifresiz",
+              "body": "Instagram hesabı bağlamadan masaüstü veya mobilde temiz etiket setleri oluşturup tek tıkla kopyalayın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Hashtagleri Daha Fazla Erişim Garanti Eder mi?",
+          "paragraphs": [
+            "Hayır. Hashtagler tek başına izlenme, etkileşim, takipçi veya satış garantisi vermez. İçerik ilgililiği, özgünlük, kitle merakı, açıklama kalitesi ve platform önerileri performansı birlikte belirler.",
+            "Instagram'ın güncel paylaşım sınırlarına uyun ve odaklı, ilgili etiketlere öncelik verin. Sunulan öneriler doğrulanmış canlı arama hacmi verisi değil, konu tabanlı fikirlerdir."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram hashtag oluşturucu nedir?",
+          "a": "Girilen konu veya anahtar kelimeye göre ilgili Instagram etiket fikirleri öneren bir araçtır."
+        },
+        {
+          "q": "DolphinRadar Hashtag Oluşturucu ücretsiz mi?",
+          "a": "Evet, hashtag oluşturucu tamamen ücretsiz bir çevrimiçi araç olarak sunulmaktadır."
+        },
+        {
+          "q": "Kayıt olmadan Instagram hashtag oluşturucuyu kullanabilir miyim?",
+          "a": "Evet, aracı kullanmak için Instagram hesabı bağlamanız veya üye olmanız gerekmez."
+        },
+        {
+          "q": "Reels videoları için Instagram hashtagleri oluşturabilir miyim?",
+          "a": "Evet. Reels videonuzu tanımlayan bir anahtar kelime veya konu girmeniz yeterlidir."
+        },
+        {
+          "q": "Küçük işletmeler için etiket üretebilir miyim?",
+          "a": "Evet. İlgili bir ürün, sektör veya hizmet anahtar kelimesi girerek öneri alabilirsiniz."
+        },
+        {
+          "q": "Önerilen tüm hashtagler canlı trend mi?",
+          "a": "Hayır. Konu tabanlı öneriler ile doğrulanmış anlık trend verileri farklıdır."
+        },
+        {
+          "q": "Hashtag kullanmak daha fazla takipçi garanti eder mi?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Oluşturulan Instagram hashtaglerini tek tıkla kopyalayabilir miyim?",
+          "a": "Evet. Arayüzde tüm önerileri hızla panoya alabileceğiniz kopyala düğmesi bulunur."
+        },
+        {
+          "q": "Niş hashtagler geniş hashtaglerden daha mı iyidir?",
+          "a": "Hiçbiri evrensel olarak üstün değildir; asıl belirleyici olan gönderi içeriğiyle uyumdur."
+        },
+        {
+          "q": "Her gönderide aynı hashtagleri mi kullanmalıyım?",
+          "a": "Hayır, her paylaşımın kendi konusuna göre etiket seçmeniz daha sağlıklıdır."
+        },
+        {
+          "q": "Ürün lansmanı için hashtag üretebilir miyim?",
+          "a": "Evet. Ürün kategorinizi veya kampanya temanızı girerek ilgili etiketler oluşturabilirsiniz."
+        },
+        {
+          "q": "Bu araç gönderileri Instagram'da otomatik paylaşır mı?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Konum tabanlı hashtag kullanabilir miyim?",
+          "a": "İçeriği veya işletmenizi doğru şekilde tanımladığı sürece evet."
+        },
+        {
+          "q": "Hashtag önerileri Instagram SEO'sunun yerini tutar mı?",
+          "a": "Hayır. Anahtar kelime içeren doğal açıklamalar, hesap konumlandırması ve içerik kalitesi de en az etiketler kadar önemlidir."
+        },
+        {
+          "q": "Hashtag oluşturucu için mobil uygulama indirmem gerekir mi?",
+          "a": "Hayır. Araç tamamen tarayıcı tabanlıdır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Daha İlgili ve Keşfedilebilir Instagram İçerikleri Üretin",
+        "body": "Bir sonraki paylaşımınız için hashtag fikirleri oluşturun ve içerik performansını ölçmek için Instagram Etkileşim Oranı Hesaplayıcımızı kullanın.",
+        "ctaText": "Ücretsiz Instagram Hashtagleri Oluştur",
+        "href": "#top"
+      }
+    },
+    {
+      "slug": "instagram-shadowban-checker",
+      "name": "Instagram Shadowban Testi",
+      "shortTitle": "Shadowban Testi",
+      "badge": "Görünürlük Tanısı",
+      "heroTitle": "Instagram Shadowban Testi – Erişim Düşüşü ve Görünürlük Analizi",
+      "description": "Ani bir Instagram erişim düşüşü, azalan Reels izlenmeleri veya kısıtlı içerik görünürlüğü mü yaşıyorsunuz? Olası riskleri ve pratik çözüm adımlarını incelemek için ücretsiz çevrimiçi Instagram shadowban testi ve erişim denetimi aracımızı kullanın.",
+      "metaTitle": "Ücretsiz Instagram Shadowban Testi ve Erişim Analizi | DolphinRadar",
+      "metaDescription": "Instagram erişim düşüşü mü yaşıyorsunuz? DolphinRadar ücretsiz Instagram shadowban testi ile hashtag risklerini, içerik sinyallerini ve görünürlüğü şifresiz denetleyin.",
+      "mode": "shadowban",
+      "trustBadges": [
+        "Ücretsiz Online Denetim",
+        "Şifresiz Kullanım",
+        "Erişim Sorun Giderme"
+      ],
+      "highlights": [
+        "Hashtag ilgililiğini ve tekrarlayan spam etiket desenlerini denetleyin",
+        "Resmi Instagram Hesap Durumu adımlarıyla eşleştirilmiş pratik kontrol listesi",
+        "Instagram şifresi gerektirmeyen tarayıcı tabanlı erişim düşüşü analizi"
+      ],
+      "howToSteps": [
+        "İlgili herkese açık kullanıcı adını ve son gönderinizdeki hashtagleri denetim alanına girin.",
+        "Olası risk sinyallerini ve uygulanabilir iyileştirme adımlarını görmek için denetimi çalıştırın.",
+        "Hesaba özel resmi bulguları Instagram Ayarlar → Hesap Durumu ve İstatistikler bölümünden doğrulayın."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Shadowban Testi Nasıl Yapılır?",
+          "items": [
+            {
+              "title": "Adım 1: Resmi Instagram Hesap Durumunu Açın",
+              "body": "Doğrulanmış içerik kaldırmalarını veya öneri kısıtlamalarını görmek için ilk olarak Instagram Ayarlar → Hesap Durumu ekranını kontrol edin."
+            },
+            {
+              "title": "Adım 2: Herkese Açık Hashtag ve Sinyal Denetimi Yapın",
+              "body": "Spam riski taşıyan etiketleri veya tekrarlayan etiket alışkanlıklarını yakalamak için son hashtaglerinizi DolphinRadar üzerinde test edin."
+            },
+            {
+              "title": "Adım 3: Birden Fazla Son Gönderiyi Karşılaştırın",
+              "body": "Olağan dalgalanmaları gerçek dağıtım düşüşlerinden ayırmak için benzer 5–10 gönderi veya Reels'teki takipçi olmayan erişim oranını inceleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Shadowban Nedir?",
+          "paragraphs": [
+            "Shadowban, bir hesabın görünürlüğünün azalmasını veya içerik dağıtımının kısıtlanmasını tanımlamak için kullanılan gayriresmi bir terimdir.",
+            "Instagram içerik performansı; öneri uygunluğu, platform kuralları yaptırımları, kitle ilgisi ve doğal etkileşim dalgalanmaları nedeniyle değişebilir.",
+            "Erişim düşüşü yaşanması, tek başına bir hesabın shadowban yediğini kesin olarak kanıtlamaz."
+          ]
+        },
+        {
+          "heading": "Instagram Görünürlük Düşüşünün Başlıca Belirtileri",
+          "paragraphs": [
+            "Olası görünürlük sorunları arasında benzer gönderilerde takipçi olmayan erişiminin azalması, yakın içerikteki Reels izlenmelerinin düşmesi, Keşfet trafiğinin gerilemesi, birden fazla yayın döneminde etkileşim kaybı ve Hesap Durumu ekranındaki öneri uygunluğu uyarıları yer alır.",
+            "Bu belirtiler daha ayrıntılı inceleme gerektirir ve kesin yaptırım kanıtı olarak görülmemelidir."
+          ]
+        },
+        {
+          "heading": "Instagram Erişimim Neden Aniden Düştü?",
+          "items": [
+            {
+              "title": "Öneri Uygunluğu Uyarıları",
+              "body": "Sınırda kalan tek bir Reels, filigranlı yeniden paylaşım veya uyarı almış bir açıklama hesabınızı geçici olarak Keşfet önerilerinden çıkarabilir."
+            },
+            {
+              "title": "Spam veya Tekrarlayan Hashtagler",
+              "body": "Alakasız trend etiketleri ya da etkileşim grubu etiketleri (#follow4follow gibi) yapıştırmak konu dizinini bozar ve dağıtımı baskılayabilir."
+            },
+            {
+              "title": "Değişen İzleyici Tutma Oranı",
+              "body": "Son paylaşımlarda izlenme süresi, kaydetme veya paylaşım oranları önceki formatlara göre düştüyse Instagram dağıtımı doğal olarak daraltır."
+            },
+            {
+              "title": "Normal Format ve Mevsimsel Dalgalanmalar",
+              "body": "Reels'ten durağan gönderilere geçmek ya da kitlenin daha az aktif olduğu dönemlerde paylaşım yapmak ceza olmaksızın geçici düşüşler yaratabilir."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Hesap Durumu Nasıl Kontrol Edilir?",
+          "items": [
+            {
+              "title": "Adım 1: Hesap Ayarlarına Gidin",
+              "body": "Resmi Instagram uygulamasını açın, profil menüsüne dokunun ve Yardım / Destek altındaki Hesap Durumu bölümüne inin."
+            },
+            {
+              "title": "Adım 2: Öneri Uygunluğunu İnceleyin",
+              "body": "Kaldırılan İçerikler, Önerilemeyenler ve Kullanamayacağınız Özellikler başlıkları altındaki yeşil onay işaretlerini veya uyarıları kontrol edin."
+            },
+            {
+              "title": "Adım 3: Resmi İnceleme Adımlarını İzleyin",
+              "body": "Gerekirse işaretlenen gönderileri düzenleyin veya kaldırın, uygun kararlar için yeniden inceleme talep edin ve benzer sorunları önlemek için DolphinRadar kontrol listesini uygulayın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Erişim Denetimimiz Neleri İncelemenize Yardımcı Olur?",
+          "items": [
+            {
+              "title": "Riskli ve Spam Desenli Hashtagler",
+              "body": "Son gönderi etiketlerinizi bilinen etkileşim grubu kalıpları, aşırı etiket yığma (15–20'den fazla etiket) ve keşfi zorlaştıran tekrar blokları açısından tarayın."
+            },
+            {
+              "title": "Resmi Hesap Durumu Kontrol Listesi",
+              "body": "Gerçek öneri kısıtlamalarının ve içerik kaldırmalarının resmi olarak bildirildiği Instagram ayar ekranlarını adım adım doğrulayın."
+            },
+            {
+              "title": "Açıklama ve Konu Netliği Sinyalleri",
+              "body": "Instagram sıralama sisteminin gönderinizi doğru kitleyle test edebilmesi için açıklamalarınızın ve etiketlerinizin görsel nişinizle örtüşüp örtüşmediğini kontrol edin."
+            },
+            {
+              "title": "Çoklu Gönderi Performans Bağlamı",
+              "body": "Tek bir düşük performanslı gönderiye bakıp paniklemek yerine benzer 5–10 gönderi veya Reels boyunca erişimi karşılaştırın."
+            }
+          ]
+        },
+        {
+          "heading": "DolphinRadar Instagram Shadowban Testi Nasıl Kullanılır?",
+          "items": [
+            {
+              "title": "Adım 1: Kullanıcı Adını ve Son Hashtagleri Girin",
+              "body": "Herkese açık kullanıcı adınızı ve düşük erişim alan son gönderi veya Reels'teki tam etiket bloğunu denetim kutusuna yapıştırın."
+            },
+            {
+              "title": "Adım 2: Risk ve Etiket Hijyeni Taramasını Başlatın",
+              "body": "İşaretlenen spam kalıplarını, aşırı etiket sayısını ve sık görülen dağıtım darboğazlarını anında kontrol edin."
+            },
+            {
+              "title": "Adım 3: Hesap Durumuyla Çapraz Doğrulama Yapın",
+              "body": "Instagram Ayarlar → Hesap Durumu içinden resmi öneri uygunluğunuzu doğrulayın ve erişim toparlama kontrol listesini uygulayın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Erişim Toparlama: Pratik Sonraki Adımlar",
+          "paragraphs": [
+            "Resmi hesap bildirimlerini gözden geçirin, güncel Instagram içerik ve öneri yönergelerini inceleyin, alakasız veya yanıltıcı hashtagleri kaldırın, özgün ve ilgili içeriklere öncelik verin, birden fazla yayın döneminde benzer gönderileri kıyaslayın ve uygun yaptırım kararları için Instagram'ın itiraz seçeneğini kullanın.",
+            "Hiçbir üçüncü taraf test aracı erişimin veya dağıtımın kesin olarak geri döneceğini garanti edemez."
+          ]
+        },
+        {
+          "heading": "Instagram Erişim ve Shadowban Testinden Kimler Yararlanabilir?",
+          "items": [
+            {
+              "title": "İçerik Üreticileri",
+              "body": "İçerik görünürlüğündeki ani değişimleri araştırmak için düzenli hesap denetimi yapın."
+            },
+            {
+              "title": "Reels Üreticileri",
+              "body": "Video izlenmeleri gerilediğinde Reels performansı sorun giderme adımlarını hızla gözden geçirin."
+            },
+            {
+              "title": "Sosyal Medya Yöneticileri",
+              "body": "Marka hesaplarındaki hashtag hijyenini ve paylaşım alışkanlıklarını kontrol edin."
+            },
+            {
+              "title": "Pazarlama Ekipleri",
+              "body": "Kampanya stratejisini değiştirmeden önce olası içerik performansı engellerini belirleyin."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram shadowban testi aracı nedir?",
+          "a": "Kullanıcıların olası görünürlük, hashtag ve erişim düşüşü sorunlarını araştırmasına yardımcı olan destekleyici bir denetim aracıdır."
+        },
+        {
+          "q": "Bu araç Instagram'ın beni shadowbanladığını kesin olarak doğrulayabilir mi?",
+          "a": "Hayır. Üçüncü taraf herkese açık veriler, platformun dahili yaptırım kararlarını kesin olarak kanıtlayamaz."
+        },
+        {
+          "q": "Instagram shadowban testi ücretsiz mi?",
+          "a": "Evet. Çevrimiçi erişim ve hashtag denetim aracımız tamamen ücretsizdir."
+        },
+        {
+          "q": "Resmi Instagram kısıtlamalarını nereden kontrol edebilirim?",
+          "a": "Instagram uygulamasındaki Ayarlar → Hesap Durumu ekranından kontrol edebilirsiniz."
+        },
+        {
+          "q": "Instagram Reels videolarım neden daha az izleniyor?",
+          "a": "Olası nedenler arasında izlenme süresi, kitle ilgisi, öneri uygunluğu ve olağan algoritmik dalgalanmalar yer alır."
+        },
+        {
+          "q": "Düşük etkileşim hesabımın kısıtlandığı anlamına mı gelir?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Tüm erişim sorunlarının kaynağı hashtagler midir?",
+          "a": "Hayır. Erişim, içerik kalitesinden izleyici tutma oranına kadar birçok faktöre bağlıdır."
+        },
+        {
+          "q": "Shadowban testi aracını kullanmak erişimimi geri getirir mi?",
+          "a": "Hayır. Araç sorunlu alışkanlıkları tespit etmenize yardımcı olur ancak erişimi doğrudan değiştirmez."
+        },
+        {
+          "q": "Instagram shadowban ne kadar sürer?",
+          "a": "Tüm görünürlük sorunları için geçerli tek bir standart süre yoktur."
+        },
+        {
+          "q": "Test için Instagram şifremi girmem gerekir mi?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Başka bir hesabın gizli yaptırım durumunu görebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Bu araç kısıtlı tüm hashtagleri eksiksiz tespit eder mi?",
+          "a": "Platform kısıtlamalarının eksiksiz veya anlık bir listesini garanti edemez."
+        },
+        {
+          "q": "Öneri uygunluğu ile etkileşim oranı aynı şey midir?",
+          "a": "Hayır. Öneri uygunluğu içeriğin Keşfet dağıtımına uygunluğunu, etkileşim oranı ise izleyici tepkisini ölçer."
+        },
+        {
+          "q": "Bu araç Instagram Hesap Durumu ekranının yerini alır mı?",
+          "a": "Hayır. Resmi Hesap Durumu kontrolünü tamamlayan ek sorun giderme rehberliği sunar."
+        },
+        {
+          "q": "Erişim toparlanma sonuçları garanti ediliyor mu?",
+          "a": "Hayır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Instagram İçerik Performansınızı Daha Net Anlayın",
+        "body": "Doğru konu etiketleri için Instagram Hashtag Oluşturucuyu ve görünür etkileşimleri ölçmek için Etkileşim Oranı Hesaplayıcıyı birlikte kullanın.",
+        "ctaText": "Instagram Erişim Denetimini Başlat",
+        "href": "#sb-handle"
+      }
+    },
+    {
+      "slug": "instagram-likes-viewer",
+      "name": "Instagram Beğeni Analizi",
+      "shortTitle": "Beğeni Analizi",
+      "badge": "Etkileşim İzleyici",
+      "heroTitle": "Instagram Beğeni Analizi – Herkese Açık Gönderi Beğenileri ve Etkileşim",
+      "description": "Çevrimiçi Instagram beğeni analizi aracımızla görünür gönderi beğenilerini ve içerik etkileşimlerini inceleyin. Herkese açık beğeni sayılarının, ortalama etkileşimlerin ve gönderi performansının nasıl düzenli analiz raporlarına dönüştüğünü keşfedin.",
+      "metaTitle": "Instagram Beğeni Analizi – Herkese Açık Gönderi Beğenileri | DolphinRadar",
+      "metaDescription": "Tarayıcı tabanlı Instagram beğeni analizi aracıyla herkese açık gönderi beğenilerini, ortalama etkileşimleri ve performans raporlarını şifresiz inceleyin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Açık Beğeniler",
+        "Tarayıcıdan Erişim",
+        "Şifresiz Kullanım",
+        "Ücretsiz Online"
+      ],
+      "highlights": [
+        "Herkese açık beğeni sayılarını ve gönderi başına ortalama beğeniyi düzenleyin",
+        "Instagram girişi yapmadan farklı içerik formatlarının etkileşimini kıyaslayın",
+        "Gizlenmiş beğeni sayıları ve özel beğeni geçmişleri konusunda net veri sınırları"
+      ],
+      "howToSteps": [
+        "Tutarlı bir herkese açık gönderi grubu veya örnek demo profili seçin.",
+        "Gizlenmiş metrikleri sıfır saymadan yalnızca görünür beğeni sayılarını kaydedin.",
+        "Ortalama beğenileri yorumlar ve etkileşim oranı metrikleriyle birlikte değerlendirin."
+      ],
+      "richSections": [
+        {
+          "heading": "Herkese Açık Instagram Beğenileri Nasıl İncelenir?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Profil Kullanıcı Adını Girin",
+              "body": "DolphinRadar görüntüleyicisine herkese açık bir Instagram kullanıcı adı veya profil bağlantısı yazın — kişisel Instagram girişi istenmez."
+            },
+            {
+              "title": "Adım 2: Beğeni ve Etkileşim Görünümünü Açın",
+              "body": "Son herkese açık gönderilerdeki gönderi bazlı görünür beğeni sayılarını ve ortalama beğenileri tek bir temiz tarayıcı tablosunda inceleyin."
+            },
+            {
+              "title": "Adım 3: Beğenileri Yorumlar ve ER ile Birleştirin",
+              "body": "Gerçek kitle tepkisini ölçmek için beğenileri herkese açık yorum sayıları ve etkileşim oranıyla birlikte değerlendirin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Beğeni Analiziyle Neleri Keşfedebilirsiniz?",
+          "items": [
+            {
+              "title": "Gönderi Bazlı Görünür Beğeni Sayıları",
+              "body": "Tek tek gönderilere tıklamadan bir hesabın son herkese açık paylaşımlarındaki görünür beğeni toplamlarını tek ekranda inceleyin."
+            },
+            {
+              "title": "Ortalama Beğeni Kıyaslaması",
+              "body": "Tek bir viral paylaşımın genel görünümü çarpıtmaması için tutarlı bir gönderi grubunun güvenilir ortalamasını çıkarın."
+            },
+            {
+              "title": "Yorum Bağlamıyla Birlikte Beğeni İncelemesi",
+              "body": "Kitlenin yalnızca pasif şekilde çift tıklayıp geçmediğini, gerçekten sohbete katılıp katılmadığını anlamak için beğenileri yorum hareketleriyle eşleştirin."
+            },
+            {
+              "title": "Format ve Konu Performansı",
+              "body": "İçerik ve rakip araştırması için hangi herkese açık temaların, karusellerin veya Reels videolarının istikrarlı biçimde daha güçlü tepki aldığını belirleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Birinin Tüm Instagram Beğeni Geçmişini Görmek Mümkün mü?",
+          "paragraphs": [
+            "Bir kullanıcının eksiksiz kişisel beğeni geçmişi herkese açık Instagram profilleri üzerinden genel olarak erişilebilir değildir. Tekil gönderilerdeki görünür etkileşimler, bir hesabın aktivitesinin yalnızca bir bölümünü yansıtır.",
+            "Bir Instagram beğeni analizi aracı, birinin beğendiği her gönderiye erişimi garanti edemez veya gizli etkileşim kayıtlarını açığa çıkaramaz."
+          ]
+        },
+        {
+          "heading": "Instagram Gönderi Beğenileri Nasıl Analiz Edilir?",
+          "items": [
+            {
+              "title": "Adım 1: Temsili Bir Gönderi Örneği Seçin",
+              "body": "Bir hesabı tek bir viral gönderiyle değerlendirmek yerine son 5 ila 12 herkese açık paylaşım gibi tutarlı bir seri seçin."
+            },
+            {
+              "title": "Adım 2: Gizlenmiş Beğeni Sayılarını Hariç Tutun",
+              "body": "Ortalamanızın doğru ve tarafsız kalması için yalnızca görünür beğeni sayılarını kaydedin ve gizli sayaçları asla sıfır olarak eklemeyin."
+            },
+            {
+              "title": "Adım 3: Yorumlar ve Etkileşim Oranıyla Kıyaslayın",
+              "body": "Toplam görünür beğeniyi geçerli gönderi sayısına bölün, ardından bu ortalamayı yorumlar ve takipçi bazlı etkileşim oranıyla birlikte yorumlayın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Beğeni Analizi Hesaplama Örneği",
+          "paragraphs": [
+            "Seçilen beş gönderinin sırasıyla 120, 180, 150, 210 ve 240 görünür beğeni aldığını varsayalım. Toplam görünür beğeni 900'dür.",
+            "Gönderi başına ortalama beğeni 900 ÷ 5 = 180 olarak bulunur. Bu değer, tek bir gönderiye bakmaya kıyasla çok daha sağlıklı bir başlangıç noktası sunar."
+          ]
+        },
+        {
+          "heading": "Pazarlama ve Influencer Araştırmaları İçin Beğeni Analizi",
+          "items": [
+            {
+              "title": "İçerik Üreticisi Etkileşim İncelemesi",
+              "body": "İçerik performansı araştırmasının önemli bir parçası olarak ortalama açık etkileşimleri gözden geçirin."
+            },
+            {
+              "title": "Marka İçerik Araştırması",
+              "body": "Hangi herkese açık gönderi konularının görünür izleyici tepkisi topladığını keşfedin."
+            },
+            {
+              "title": "Influencer Kampanya Değerlendirmesi",
+              "body": "Olası iş birliklerini değerlendirirken tutarlı etkileşim metriklerini yan yana kıyaslayın."
+            },
+            {
+              "title": "İçerik Stratejisi Geliştirme",
+              "body": "Farklı gönderi formatları arasındaki görünür performans farklarını ortaya çıkarın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Beğeni Sayısı ve Etkileşim Oranı Arasındaki Fark",
+          "paragraphs": [
+            "Beğeni sayısı yalnızca bir gönderi etkileşim türünü ölçerken, etkileşim oranı ortalama etkileşimleri takipçi sayısı veya erişim gibi bir kitle metriğiyle karşılaştırır.",
+            "Daha fazla beğeni alan bir gönderinin etkileşim oranı mutlaka daha yüksek olmayabilir. Takipçi bazlı etkileşim yüzdelerini görmek için Instagram Etkileşim Oranı Hesaplayıcımızı kullanabilirsiniz."
+          ]
+        },
+        {
+          "heading": "Neden Şifresiz Instagram Beğeni Analizi Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Yanlışlıkla Çift Tıklama Riskine Son",
+              "body": "Rakip veya içerik üreticisi gönderilerini ayrı bir tarayıcı alanında incelemek, kendi hesabınızdan eski bir gönderiyi yanlışlıkla beğenme riskini ortadan kaldırır."
+            },
+            {
+              "title": "Daha Hızlı Çoklu Gönderi Kıyaslaması",
+              "body": "Sayıları deftere tek tek yazmak yerine düzenli beğeni ortalamalarını ve etkileşim özetlerini yan yana görün."
+            },
+            {
+              "title": "Şifre veya Tarayıcı Eklentisi Yok",
+              "body": "Instagram giriş bilgilerinizi riske atmadan DolphinRadar'ı doğrudan Chrome veya mobil Safari'de kullanın."
+            },
+            {
+              "title": "Dürüst Açık Kapsam Raporlaması",
+              "body": "Görünür gönderi beğenilerini özel beğeni geçmişlerinden net biçimde ayırarak pazarlamacılara gerçekçi ve uyumlu veriler sunar."
+            }
+          ]
+        },
+        {
+          "heading": "Açık Beğeni Verilerinin Erişilebilirliği ve Sınırlamaları",
+          "paragraphs": [
+            "Gizlilik ayarları, içerik kaldırmaları veya veri erişim sınırları nedeniyle beğeni sayıları gizlenmiş ya da görünmüyor olabilir. Görünür bir sayacın olmaması gönderinin sıfır beğeni aldığı anlamına gelmez.",
+            "Araç kısıtlı gönderileri açmaz veya eksiksiz özel etkileşim geçmişi sunmaz. Örnek raporlar, tam raporlama düzenini göstermek için açıkça etiketlenmiş demo profilleri kullanır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram beğeni analizi aracı nedir?",
+          "a": "Mevcut herkese açık beğeni ve gönderi etkileşimi verilerini düzenli bir arayüzde sunmak için tasarlanmış bir araçtır."
+        },
+        {
+          "q": "Birinin Instagram'da beğendiği her gönderiyi görebilir miyim?",
+          "a": "Hayır. Eksiksiz kişisel beğeni geçmişi herkese açık profillerden güvenilir şekilde elde edilemez."
+        },
+        {
+          "q": "Instagram beğeni analizi aracı ücretsiz mi?",
+          "a": "Evet. Etkileşimli beğeni görüntüleyici ve örnek rapor çevrimiçi olarak ücretsiz incelenebilir."
+        },
+        {
+          "q": "Giriş yapmadan Instagram beğenilerini görebilir miyim?",
+          "a": "Evet, arayüz hiçbir Instagram giriş bilgisi veya şifresi gerektirmez."
+        },
+        {
+          "q": "Gizlenmiş Instagram beğeni sayılarını ortaya çıkarabilir miyim?",
+          "a": "Hayır. Hesap sahibi tarafından gizlenen metrikler güvenilir şekilde geri getirilemez."
+        },
+        {
+          "q": "Gizli hesaplardaki gönderilerin beğenilerini görebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Ortalama Instagram beğenisi nasıl hesaplanır?",
+          "a": "Toplam görünür beğeni sayısını, hesaba dahil edilen geçerli gönderi sayısına bölerek hesaplayabilirsiniz."
+        },
+        {
+          "q": "Beğeni sayısı ile etkileşim aynı şey midir?",
+          "a": "Hayır. Beğeniler toplam etkileşimin yalnızca bir bileşenidir."
+        },
+        {
+          "q": "Instagram gönderi etkileşimlerini en doğru nasıl kıyaslarım?",
+          "a": "Tutarlı gönderi örneklemleri ve karşılaştırılabilir etkileşim metrikleri kullanarak kıyaslayın."
+        },
+        {
+          "q": "Beğeni sayıları sahte takipçileri kesin olarak tespit eder mi?",
+          "a": "Hayır. Beğeniler tek başına kitle özgünlüğünü doğrulayamaz."
+        },
+        {
+          "q": "Instagram etkileşim görüntüleyici ne işe yarar?",
+          "a": "Gönderilerdeki görünür beğeni ve yorum gibi etkileşim metriklerini derli toplu biçimde gösterir."
+        },
+        {
+          "q": "Beğeni görüntüleyici gönderiye bakan kişileri gösterir mi?",
+          "a": "Hayır. Gönderi görüntülenmeleri ve beğeniler tamamen farklı verilerdir."
+        },
+        {
+          "q": "Influencer araştırması için bu aracı kullanabilir miyim?",
+          "a": "Herkese açık etkileşim metrikleri, içerik üreticisi değerlendirmesi için faydalı bir ön analiz sağlar."
+        },
+        {
+          "q": "Bir raporda beğeniler neden eksik görünebilir?",
+          "a": "Görünürlük ayarları ve dönemsel veri toplama sınırları erişilebilirliği etkileyebilir."
+        },
+        {
+          "q": "Örnek raporda gösterilen beğeniler canlı veri mi?",
+          "a": "Hayır. Örnek metrikler raporlama arayüzünü tanıtmak amacıyla sunulur."
+        }
+      ],
+      "finalCta": {
+        "heading": "Beğenilerin Ötesinde Instagram Etkileşimini Keşfedin",
+        "body": "Daha kapsamlı herkese açık etkileşim verileri için Instagram Yorum Analizi ve Etkileşim Oranı Hesaplama araçlarımızı birlikte kullanın.",
+        "ctaText": "Instagram Beğeni Analizini Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-following-viewer",
+      "name": "Instagram Son Takip Edilenleri Görme",
+      "shortTitle": "Son Takip Edilenler",
+      "badge": "Takip Listesi",
+      "heroTitle": "Instagram Son Takip Edilenleri Görme – Şifresiz Takip Listesi İnceleme",
+      "description": "Düzenli çevrimiçi takip edilenler listesi inceleme aracıyla herkese açık Instagram takip bağlantılarını keşfedin. Kişisel Instagram hesabınızı bağlamadan takip edilen hesapları, sayıları ve dönemsel liste karşılaştırmalarını şifresiz inceleyin.",
+      "metaTitle": "Instagram Son Takip Edilenleri Görme – Şifresiz | DolphinRadar",
+      "metaDescription": "DolphinRadar çevrimiçi araçla Instagram başkasının son takip edilenleri görme, herkese açık takip listesi inceleme ve takip değişikliklerini şifresiz keşfedin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Açık Takip Listesi",
+        "Tarayıcı Tabanlı",
+        "Şifresiz Kullanım"
+      ],
+      "highlights": [
+        "Tarayıcınızda düzenli herkese açık takip edilenler listeleri ve sayıları",
+        "Instagram giriş bilgisi paylaşmadan geçmiş takip kayıtlarını karşılaştırın",
+        "Dışa dönük takip edilenler ile gelen takipçiler arasında net ayrım"
+      ],
+      "howToSteps": [
+        "Herkese açık bir profil kullanıcı adı girin veya etkileşimli bir örnek hesap seçin.",
+        "Mevcut takip edilenler kayıtlarını ve dışa dönük hesap bağlantılarını inceleyin.",
+        "Takip listesindeki yeni eklemeleri görmek için karşılaştırılabilir geçmiş gözlemleri kıyaslayın."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Son Takip Edilenler Çevrimiçi Nasıl Görülür?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Instagram Kullanıcı Adını Yapıştırın",
+              "body": "Kendi Instagram hesabınıza giriş yapmadan herhangi bir herkese açık profil kullanıcı adını veya bağlantısını takip listesi görüntüleyiciye girin."
+            },
+            {
+              "title": "Adım 2: Yapılandırılmış Takip Edilenler Tablosunu İnceleyin",
+              "body": "Mevcut dışa dönük hesap bağlantılarını, kategorileri ve toplam takip edilen sayısını masaüstü veya mobilde temiz bir tabloda görüntüleyin."
+            },
+            {
+              "title": "Adım 3: Kayıtları Karşılaştırın ve CSV İndirin",
+              "body": "Zaman içinde yeni eklenen takipleri izlemek için dönemsel kayıtları kullanın ve araştırmalarınız için temiz CSV tabloları dışa aktarın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Takip Edilenler Listesi Kronolojik Sırada mı?",
+          "paragraphs": [
+            "Instagram takip edilenler listesinin hesapları kesin kronolojik sırada gösterdiği varsayılmamalıdır. Sıralama arayüze, mevcut verilere ve platform davranışına göre değişiklik gösterebilir.",
+            "Güvenilir bir geçmiş analizi, güncel listedeki konuma göre tahminde bulunmak yerine farklı tarihlerde alınan karşılaştırılabilir kayıtları kıyaslamayı gerektirir."
+          ]
+        },
+        {
+          "heading": "Instagram Takip Edilenler Listeleri Nasıl Karşılaştırılır?",
+          "items": [
+            {
+              "title": "Adım 1: Başlangıç Kaydını Oluşturun",
+              "body": "Instagram uygulamasındaki karışık sıralamaya güvenmek yerine herkese açık profilin mevcut takip edilenler listesi için bir başlangıç gözlemi alın."
+            },
+            {
+              "title": "Adım 2: Sonraki Kayıtlarla Kıyaslayın",
+              "body": "Yeni eklenen takipleri veya çıkarılan hesapları nesnel olarak görmek için sonraki gözlemleri başlangıç kaydınızla eşleştirin."
+            },
+            {
+              "title": "Adım 3: Dışa Aktarın ve Bağlamla Değerlendirin",
+              "body": "Düzenli CSV tablolarını indirin ve tespit tarihinin kesin takip saatiyle aynı olmadığını akılda tutarak yeni bağlantıları araştırma sinyali olarak okuyun."
+            }
+          ]
+        },
+        {
+          "heading": "Takip Edilenler Görüntüleyici Hangi Bilgileri Sunabilir?",
+          "items": [
+            {
+              "title": "Herkese Açık Takip Edilenler Listesi",
+              "body": "Bir profilin takip ettiği herkese açık içerik üreticilerini, markaları ve topluluk hesaplarını dar bir telefon penceresi yerine aranabilir temiz bir tabloda inceleyin."
+            },
+            {
+              "title": "Takip Edilen Sayısı ve Oran Bağlamı",
+              "body": "Bir hesabın seçici biçimde mi yoksa toplu olarak mı takip yaptığını görmek için takip edilen toplamını takipçi sayısıyla birlikte inceleyin."
+            },
+            {
+              "title": "Belirli Tarihli Takip Kayıtları",
+              "body": "Gelecekteki eklemeleri veya çıkarmaları nesnel biçimde kıyaslayabilmek için belirli tarihlerde yapılandırılmış gözlemler oluşturun."
+            },
+            {
+              "title": "Kategori ve Sektör Bağlantı Sinyalleri",
+              "body": "İçerik üreticisi keşfini ve rakip araştırmasını hızlandırmak için takip edilen hesapları nişlere (ajanslar, fotoğrafçılar, iş ortağı markalar) göre gruplayın."
+            }
+          ]
+        },
+        {
+          "heading": "Son Takip Edilenleri Görme ve Takipçi Analizi Farkı",
+          "paragraphs": [
+            "Instagram Son Takip Edilenleri Görme aracı bir hesabın dışa dönük takiplerine odaklanırken, Instagram Takipçi Analizi hesaba gelen kitle ilişkilerini inceler.",
+            "Instagram Takipten Çıkanları Görme aracı ise olası kitle kayıplarını belirlemek için geçmiş takipçi kayıtlarını karşılaştırır. Her araç farklı bir sosyal medya analizi ihtiyacını karşılar."
+          ]
+        },
+        {
+          "heading": "Markalar ve Pazarlama Ekipleri İçin Takip Listesi Araştırması",
+          "paragraphs": [
+            "Bir hesabı takip etmek tek başına kişisel ilişki, sponsorluk veya ticari anlaşma kanıtı değildir. Bu tür bağlantıları mutlaka bağımsız ve güvenilir kaynaklarla doğrulayın."
+          ],
+          "items": [
+            {
+              "title": "İçerik Üreticisi Keşfi",
+              "body": "İlgili influencerları ve işletme hesaplarını keşfetmek için herkese açık sektör bağlantılarını inceleyin."
+            },
+            {
+              "title": "Marka İş Birliği Araştırması",
+              "body": "Herkese açık hesap bağlantılarını ön pazarlama araştırması için ek bir veri kaynağı olarak kullanın."
+            },
+            {
+              "title": "Sektör Ağı Analizi",
+              "body": "Kuruluşlar ve mesleki topluluklar arasındaki herkese açık gözlemlenebilir bağlantıları anlayın."
+            }
+          ]
+        },
+        {
+          "heading": "Neden Şifresiz Instagram Takip Listesi İnceleme Aracı Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Karışık Uygulama İçi Sıralama Varsayımlarından Kurtulun",
+              "body": "Instagram uygulama içinde takip edilenler listesini dinamik olarak yeniden sıralar. Kayıt tabanlı inceleme tahmin yerine yapılandırılmış karşılaştırmaya dayanır."
+            },
+            {
+              "title": "Rakip Araştırmasını Ayrı Tutun",
+              "body": "Markanızın Instagram hesabını bağlamadan veya oturum izi bırakmadan herkese açık takip raporlarını doğrudan tarayıcınızda inceleyin."
+            },
+            {
+              "title": "Daha Rahat Masaüstü ve CSV İş Akışı",
+              "body": "Telefonda sonsuz kaydırma yapmak yerine dışa dönük marka ve içerik üreticisi bağlantılarını tam ekranda tarayıp CSV listesi olarak indirin."
+            },
+            {
+              "title": "Takipçilerle Yerleşik Net Ayrım",
+              "body": "Ekibinizin iki metriği karıştırmaması için dışa dönük takip edilen bağlantılarını gelen takipçi büyümesinden açıkça ayırır."
+            }
+          ]
+        },
+        {
+          "heading": "Ücretsiz Takip Edilenler Raporuna Erişim",
+          "paragraphs": [
+            "Etkileşimli takip edilenler raporunu ücretsiz inceleyebilirsiniz. Liste kapsamı, herkese açık profil görünürlüğüne ve kayıt geçmişine bağlıdır."
+          ]
+        },
+        {
+          "heading": "Takip Listesi Verilerinde Doğruluk ve Sınırlamalar",
+          "paragraphs": [
+            "Herkese açık takip edilenler listeleri eksik veya erişilemez olabilir. Hesap silinmesi, dondurulması, gizlilik değişiklikleri ve kullanıcı adı değişimleri geçmiş karşılaştırmalarını etkileyebilir.",
+            "Tek başına güncel bir takip edilenler listesi geçmişteki kesin takip saatlerini yeniden oluşturamaz. DolphinRadar örnek paneli tanıtım amaçlı örnek gözlemler kullanır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram son takip edilenleri görme aracı nedir?",
+          "a": "Mevcut herkese açık takip edilenler listesi verilerini düzenli biçimde görüntülemek için tasarlanmış çevrimiçi bir arayüzdür."
+        },
+        {
+          "q": "Instagram başkasının son takip edilenleri görme şifresiz mümkün mü?",
+          "a": "Kişisel Instagram hesabınızı bağlamadan DolphinRadar üzerinden herkese açık takip analizlerini ve örnek raporları inceleyebilirsiniz."
+        },
+        {
+          "q": "Instagram takip edilenler listeleri kronolojik sırada mı?",
+          "a": "Güvenilir biçimde hayır."
+        },
+        {
+          "q": "Son takip edilenlerdeki değişiklikleri nasıl kontrol edebilirim?",
+          "a": "Yeterli takip listesi verisi mevcut olduğunda farklı zamanlarda alınan karşılaştırılabilir kayıtları kıyaslayarak inceleyebilirsiniz."
+        },
+        {
+          "q": "Birinin bir hesabı tam saat kaçta takip ettiğini görebilir miyim?",
+          "a": "Tek başına güncel bir listeden kesin takip saati anlaşılamaz."
+        },
+        {
+          "q": "Takip edilenler anlık görüntüsü (snapshot) nedir?",
+          "a": "Belirli bir tarihte herkese açık olarak görülebilen takip edilenler listesinin kaydedilmiş bir gözlemidir."
+        },
+        {
+          "q": "Gizli hesapların takip edilenler listesini görebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Takip edilenler ile takipçiler aynı şey midir?",
+          "a": "Hayır. Takip edilenler, profilin kendi takip ettiği dışa dönük hesap bağlantılarıdır."
+        },
+        {
+          "q": "Bir hesabı takip etmek ticari iş birliğini kanıtlar mı?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Takip edilenler listesi içerik üreticisi keşfine yardımcı olur mu?",
+          "a": "Herkese açık marka ve içerik üreticisi bağlantıları, ön araştırma için faydalı bağlam sunabilir."
+        },
+        {
+          "q": "Takip edilen sayısı zamanla değişebilir mi?",
+          "a": "Evet. Hesap bağlantıları ve ilgili hesapların aktiflik durumu değişebilir."
+        },
+        {
+          "q": "Geçmiş takip edilenler listelerini karşılaştırabilir miyim?",
+          "a": "Yalnızca önceden alınmış karşılaştırılabilir geçmiş gözlemler mevcutsa evet."
+        },
+        {
+          "q": "Takip listesi görüntüleyici için uygulama indirmem gerekir mi?",
+          "a": "Hayır. Araç %100 tarayıcı tabanlıdır."
+        },
+        {
+          "q": "Instagram takip listesi inceleme aracı ücretsiz mi?",
+          "a": "Örnek paneli ve temel tarayıcı araçlarını ücretsiz olarak inceleyebilirsiniz."
+        },
+        {
+          "q": "Örnek takip edilenler raporu canlı veri mi?",
+          "a": "Hayır, tanıtım amaçlı örnek veridir."
+        }
+      ],
+      "finalCta": {
+        "heading": "Diğer Instagram Kitle Araçlarını Keşfedin",
+        "body": "Kitle büyümesi için Instagram Takipçi Analizini, açık hesap özetleri için Profil Görüntüleyiciyi ve etkileşim ölçümleri için Etkileşim Oranı Hesaplayıcıyı inceleyin.",
+        "ctaText": "Instagram Takip Raporlarını Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-comment-viewer",
+      "name": "Instagram Yorum Analizi",
+      "shortTitle": "Yorum Analizi",
+      "badge": "Yorum Kaydı",
+      "heroTitle": "Instagram Yorum Analizi ve Herkese Açık Yorum Görüntüleyici",
+      "description": "Beğeni ve takipçi sayılarının ötesinde Instagram sohbetlerini anlayın. Çevrimiçi Instagram yorum analizi aracımız; herkese açık yorumların, kitle geri bildirimlerinin ve topluluk etkileşimlerinin yapılandırılmış raporlara nasıl dönüştüğünü gösterir.",
+      "metaTitle": "Instagram Yorum Analizi – Herkese Açık Yorum Görüntüleyici | DolphinRadar",
+      "metaDescription": "DolphinRadar çevrimiçi yorum görüntüleyici ile herkese açık Instagram yorumlarını, kitle sorularını ve topluluk etkileşimlerini şifresiz inceleyin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Açık Yorum Verisi",
+        "Tarayıcı Tabanlı",
+        "Şifresiz Kullanım"
+      ],
+      "highlights": [
+        "Herkese açık Instagram yorumlarını, tekrar eden soruları ve kitle geri bildirimlerini düzenleyin",
+        "Gerçek topluluk sohbetlerini pasif beğenilerden veya genel spam yorumlardan ayırın",
+        "Instagram girişi gerektirmeyen ve katı açık veri sınırlarına uyan tarayıcı arayüzü"
+      ],
+      "howToSteps": [
+        "Herkese açık bir işletme veya içerik üreticisi profili seçin ve temsili bir gönderi grubu belirleyin.",
+        "Tekrar eden ürün sorularını, müşteri çekincelerini ve kitle tepkilerini gruplayın.",
+        "Özellikle mizah, ironi veya çok dilli yanıtlar için ton ve bağlamı manuel olarak doğrulayın."
+      ],
+      "richSections": [
+        {
+          "heading": "Herkese Açık Instagram Yorumları Nasıl Görüntülenir?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Bir Profil Girin veya Demo Seçin",
+              "body": "Doğrudan tarayıcınızda herkese açık bir Instagram kullanıcı adı yazın veya etkileşimli bir örnek hesaba tıklayın — şifre gerekmez."
+            },
+            {
+              "title": "Adım 2: Herkese Açık Yorum Akışını Açın",
+              "body": "Mobil kaydırma karmaşası olmadan görünür yorumları, tartışma konularını ve ilgili gönderileri tek bir düzenli panelde inceleyin."
+            },
+            {
+              "title": "Adım 3: Yorumları Etkileşim Metrikleriyle Birleştirin",
+              "body": "Gerçek topluluk geri bildirimini pasif dokunuşlardan ayırmak için sohbet derinliğini beğeni ve takipçi sayılarıyla birlikte değerlendirin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Yorumları Neden Önemlidir?",
+          "items": [
+            {
+              "title": "Filtresiz Müşteri Sorularını Ortaya Çıkarır",
+              "body": "Pasif beğenilerden farklı olarak herkese açık yorumlar fiyat, beden, içerik ve kargo gibi ürün sayfalarını doğrudan geliştirecek gerçek soruları gösterir."
+            },
+            {
+              "title": "Gerçek Topluluk Derinliğini Gösterir",
+              "body": "Anlamlı karşılıklı yanıtlar, bir içerik üreticisinin kitlesinin önerilere gerçekten güvenip güvenmediğini yoksa yalnızca kaydırıp geçtiğini ortaya koyar."
+            },
+            {
+              "title": "Yeni İçerik Fikirlerini Sunar",
+              "body": "Yorum dizilerinde tekrar eden sorular pazarlama ekibinize sonraki Reels, karusel ve SSS içerikleri için hazır konu başlıkları verir."
+            },
+            {
+              "title": "Tek Başına Yorum Sayısı Yeterli Değildir",
+              "body": "Ham yorum sayıları botlar veya çekilişlerle şişirilmiş olabilir; gerçek konuşma temalarını okumak analizinizi dürüst ve sağlıklı tutar."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Yorum Analizi Aracı Neleri İncelemenize Yardımcı Olur?",
+          "items": [
+            {
+              "title": "Düzenli Herkese Açık Yorumlar",
+              "body": "Telefonda sürekli 'Daha fazla yorum yükle' düğmesine basmak yerine görünür yorumları ilgili gönderileriyle birlikte temiz tarayıcı düzeninde okuyun."
+            },
+            {
+              "title": "Yorum Hacmi ve Oranları",
+              "body": "Gerçek sohbet başlatan paylaşımları yakalamak için gönderiler arasındaki yorum hacmini beğeni sayılarıyla karşılaştırın."
+            },
+            {
+              "title": "Tekrar Eden Kitle Geri Bildirimleri",
+              "body": "Yoğun yorum akışları içinde gizli kalan ürün sorularını, fiyat taleplerini, beden sorgularını ve özellik önerilerini ortaya çıkarın."
+            },
+            {
+              "title": "Topluluk ve İçerik Üreticisi Desenleri",
+              "body": "Lansmanlar ve kampanyalar boyunca öne çıkan konuları, aktif topluluk temalarını ve içerik üreticisinin takipçilere yanıt stilini inceleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Gönderi Yorumları Nasıl Analiz Edilir?",
+          "items": [
+            {
+              "title": "Adım 1: Temsili Bir Örneklem Seçin",
+              "body": "Tek bir viral yorum dizisine dayanmak yerine ilgili bir açık marka veya içerik üreticisi profilinden birden fazla gönderinin yorumlarını inceleyin."
+            },
+            {
+              "title": "Adım 2: Tekrar Eden Temaları Gruplayın",
+              "body": "Ürün, destek ve içerik ekiplerinin net çıkarım yapabilmesi için tekrarlayan ürün sorularını, itirazları ve övgüleri kümeleyin."
+            },
+            {
+              "title": "Adım 3: Ton ve Bağlamı Manuel Doğrulayın",
+              "body": "Özellikle mizah, kinaye, argo veya çok dilli yanıtları yorumlarken kritik sohbet dizilerini insan gözüyle değerlendirin."
+            }
+          ]
+        },
+        {
+          "heading": "Markalar İçin Instagram Yorum Analizi Örneği",
+          "paragraphs": [
+            "Bir markanın yeni bir cilt bakım ürününü Instagram gönderisiyle tanıttığını düşünelim. Herkese açık yorumlarda içerik listesi, stok durumu, fiyat ve cilt tipi uygunluğu hakkında sorular yer alabilir.",
+            "Bu tekrar eden soruları gruplamak kampanya açısından değerli geri bildirim sağlar. Marka bu gözlemleri ürün açıklamalarını, müşteri iletişimini ve sonraki içeriklerini geliştirmek için kullanabilir.",
+            "Bu senaryo canlı bir müşteri raporu değil, açıklayıcı bir örnektir."
+          ]
+        },
+        {
+          "heading": "Sosyal Dinleme İçin Instagram Yorum Analizi",
+          "items": [
+            {
+              "title": "Müşteri Geri Bildirimi ve SSS Keşfi",
+              "body": "Açıklamalarınızda ve açılış sayfalarınızda doğrudan yanıtlayabilmek için herkese açık tartışmalarda paylaşılan yaygın ürün sorularını ve pürüzleri yakalayın."
+            },
+            {
+              "title": "Influencer Kalite Değerlendirmesi",
+              "body": "Bir içerik üreticisinin kitlesinin samimi sorular mı sorduğunu yoksa yalnızca genel emoji spamı mı bıraktığını görmek için ham sayıların ötesine bakın."
+            },
+            {
+              "title": "Lansman ve Marka Takibi",
+              "body": "Yeni ürün duyurularına, fiyat güncellemelerine ve dönemsel kampanyalara gelen herkese açık tepkileri tek bir düzenli alanda inceleyin."
+            },
+            {
+              "title": "Editoryal ve İçerik Planlaması",
+              "body": "Yorum dizilerindeki tekrar eden kitle sorularını yüksek etkileşimli Reels, karusel ve eğitici rehber içeriklerine dönüştürün."
+            }
+          ]
+        },
+        {
+          "heading": "Yorum Kalitesi ve Yorum Sayısı Arasındaki Fark",
+          "paragraphs": [
+            "Yüksek yorum sayısı her zaman kaliteli bir kitle etkileşimi anlamına gelmez. Bazı yorumlar tekrarlayıcı, tanıtım amaçlı, konu dışı veya otomatik oluşturulmuş olabilir.",
+            "Anlamlı bir yorum analizi, etkileşim sayılarıyla birlikte ilgililiği, bağlamı ve tekrar eden temaları da dikkate alır. Otomatik yorumlamaları bireyler hakkında kesin doğrulanmış gerçekler olarak görmeyin."
+          ]
+        },
+        {
+          "heading": "Neden Şifresiz Herkese Açık Yorum Görüntüleyici Kullanmalısınız?",
+          "items": [
+            {
+              "title": "Uzun Yorum Dizilerini Mobil Zahmeti Olmadan Okuyun",
+              "body": "Instagram uygulamasında kaydırma yerinizi kaybetmeden herkese açık tartışmaları masaüstü veya mobil web üzerinde rahatça inceleyin."
+            },
+            {
+              "title": "Marka Araştırmasını Tamamen Ayrı Tutun",
+              "body": "Kişisel veya kurumsal Instagram hesabınıza giriş yapmadan rakip lansmanlarını ve içerik üreticisi yorum bölümlerini denetleyin."
+            },
+            {
+              "title": "Yorumları Beğeni ve Etkileşim Oranıyla Birleştirin",
+              "body": "Tek bir DolphinRadar analiz çalışma alanında yorum derinliğini beğeni sayıları ve etkileşim oranlarıyla yan yana değerlendirin."
+            },
+            {
+              "title": "Net Açık Veri Uyumluluğu",
+              "body": "Kesinlikle herkese açık sohbetler için tasarlanmıştır — direkt mesajlara (DM), gizli gönderilere veya silinmiş yorumlara eriştiğini asla iddia etmez."
+            }
+          ]
+        },
+        {
+          "heading": "Açık Yorum Verisi Kapsamı ve Sınırlamaları",
+          "paragraphs": [
+            "Görüntüleyici gizli gönderilere, direkt mesajlara (DM), silinmiş yorumlara veya kısıtlı sohbetlere erişmez. Herkese açık her tekil yorumun veri toplama sonucunda yer alması garanti edilmez.",
+            "Araç, belirli bir hesabın tüm platformda yaptığı yorumların eksiksiz geçmişini garanti edemez. Örnek raporlar panel düzenini göstermek için açıkça etiketlenmiş örnek profiller kullanır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram yorum analizi aracı nedir?",
+          "a": "Mevcut herkese açık Instagram yorumlarını düzenli biçimde incelemek ve analiz etmek için tasarlanmış bir arayüzdür."
+        },
+        {
+          "q": "Giriş yapmadan Instagram yorumlarını görebilir miyim?",
+          "a": "Evet, DolphinRadar kişisel Instagram girişi gerektirmez."
+        },
+        {
+          "q": "Birinin Instagram'da yaptığı tüm yorumları görebilir miyim?",
+          "a": "Hayır. Bir hesabın platform genelindeki eksiksiz yorum geçmişinin herkese açık olduğu varsayılamaz."
+        },
+        {
+          "q": "Silinmiş Instagram yorumlarını geri getirebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Gizli hesaplardaki gönderilerin yorumlarını görebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Instagram yorum görüntüleyici ücretsiz mi?",
+          "a": "Evet. Etkileşimli yorum görüntüleyici ve örnek rapor çevrimiçi olarak ücretsiz incelenebilir."
+        },
+        {
+          "q": "Yorum analizi müşteri araştırmalarını destekler mi?",
+          "a": "Evet. Herkese açık müşteri geri bildirimleri ürün ve iletişim için değerli iş içgörüleri sunabilir."
+        },
+        {
+          "q": "Sosyal dinleme (social listening) için yorum görüntüleyici kullanabilir miyim?",
+          "a": "Mevcut herkese açık tartışmalar uygun kapsamlı sosyal dinleme çalışmalarını destekleyebilir."
+        },
+        {
+          "q": "Yorumlar sahte etkileşimi kesin olarak kanıtlar mı?",
+          "a": "Yorumlar faydalı ipuçları sunabilir ancak tek başına özgünlüğü kesin olarak kanıtlayamaz."
+        },
+        {
+          "q": "Otomatik analiz ironi ve kinayeyi doğru anlar mı?",
+          "a": "Her zaman tutarlı değildir. Bağlam için insan yorumu her zaman önemlidir."
+        },
+        {
+          "q": "Çok dilli yorumları analiz edebilir miyim?",
+          "a": "Bu durum dil desteğine ve mevcut açık verilere bağlıdır."
+        },
+        {
+          "q": "Herkese açık tüm yorumlar rapora dahil edilir mi?",
+          "a": "Her zaman değil. Veri erişilebilirliği ve toplama sınırları kapsamı etkileyebilir."
+        },
+        {
+          "q": "Yorum sayısı ile duygu analizi (sentiment) aynı şey midir?",
+          "a": "Hayır. Sayılar hacmi ölçerken, duygu analizi konuşmanın tonunu yorumlamaya çalışır."
+        },
+        {
+          "q": "Instagram direkt mesajlarına (DM) erişebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Örnek yorum raporları canlı veri mi?",
+          "a": "Hayır. Örnek sonuçlar tanıtım amaçlıdır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Herkese Açık Instagram Etkileşimini Bütüncül Olarak Görün",
+        "body": "Daha zengin içerik performansı bağlamı için yorum araştırmasını Instagram Beğeni Analizi ve Etkileşim Oranı Hesaplama araçlarımızla birleştirin.",
+        "ctaText": "Instagram Yorum Analizini Keşfet",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-profile-viewer",
+      "name": "Instagram Hesabı Olmadan Profil Görme",
+      "shortTitle": "Profil Görüntüleyici",
+      "badge": "Anonim Görüntüleme",
+      "heroTitle": "Instagram Hesabı Olmadan Profil Görme – Anonim Profil Görüntüleyici",
+      "description": "Kişisel Instagram hesabınızı bağlamadan herkese açık Instagram profil bilgilerini keşfedin. DolphinRadar'ın anonim Instagram profil görüntüleyici aracı; hesap ayrıntılarının, takipçi istatistiklerinin, açık içeriklerin ve etkileşim içgörülerinin tek bir pratik profil özetinde nasıl bir araya geldiğini gösterir.",
+      "metaTitle": "Instagram Hesabı Olmadan Profil Görme – Anonim Analiz | DolphinRadar",
+      "metaDescription": "DolphinRadar anonim Instagram profil görüntüleyici ile şifresiz ve Instagram hesabı olmadan profil görme, takipçi istatistikleri ve etkileşim analizini ücretsiz deneyin.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Açık Profiller",
+        "Ücretsiz Online",
+        "Tarayıcı Tabanlı",
+        "Şifresiz ve Girişsiz"
+      ],
+      "highlights": [
+        "Herkese açık profil biyografisini, takipçi/takip edilen istatistiklerini ve etkileşim özetini temizce görün",
+        "Giriş duvarı yok, uygulama kurulumu yok, tam masaüstü ve mobil tarayıcı desteği",
+        "Son Takip Edilenler, Etkileşim Hesaplayıcı ve Aktivite Raporlarıyla doğrudan bağlantılı"
+      ],
+      "howToSteps": [
+        "Arama çubuğuna herkese açık bir Instagram kullanıcı adı veya profil URL'si girin.",
+        "Profil özetini açın ya da tüm metrik panellerini incelemek için örnek bir içerik üreticisi seçin.",
+        "Görüntülenen profil istatistiklerini inceleyin ve ilgili DolphinRadar analiz araçlarına tek tıkla geçin."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Hesabı Olmadan Herkese Açık Profiller Nasıl Görülür?",
+          "items": [
+            {
+              "title": "Adım 1: Instagram Kullanıcı Adı veya URL Girin",
+              "body": "Mobil uygulama yönlendirmelerini ve web giriş duvarlarını aşarak herkese açık herhangi bir Instagram kullanıcı adını arama kutusuna yapıştırın."
+            },
+            {
+              "title": "Adım 2: Herkese Açık Profil Özetini Açın",
+              "body": "Biyografi metnini, takipçi ve takip edilen toplamlarını ve görünür etkileşim öne çıkanlarını tek bir temiz tarayıcı ekranında inceleyin."
+            },
+            {
+              "title": "Adım 3: Daha Derin Aktivite Raporlarını Keşfedin",
+              "body": "Profil özetinden doğrudan Instagram Hikaye Gizli İzleme, Son Takip Edilenleri Görme veya tam etkileşimli Örnek Rapora geçin."
+            }
+          ]
+        },
+        {
+          "heading": "Anonim Instagram Profil Görüntüleyici Nedir?",
+          "paragraphs": [
+            "Anonim Instagram profil görüntüleyici, herkese açık Instagram profil bilgilerini düzenli biçimde sunmak için geliştirilmiş çevrimiçi bir araçtır. Açık profil incelemesi; kullanıcı adlarını, biyografileri, takipçi sayılarını, takip edilen sayılarını ve diğer mevcut hesap ayrıntılarını içerebilir.",
+            "Özel hesap analiz hizmetlerinden farklı olarak herkese açık bir görüntüleyici yalnızca meşru biçimde erişilebilen kamuya açık bilgilerle sınırlıdır."
+          ]
+        },
+        {
+          "heading": "Instagram Profil İstatistikleri Nasıl İncelenir?",
+          "paragraphs": [
+            "Instagram Profil Analizi deneyimi altı temel hesap düzeyindeki metriği bir arada sunar."
+          ],
+          "items": [
+            {
+              "title": "Herkese Açık Hesap Bilgileri",
+              "body": "Giriş uyarıları olmadan tek bir temiz masaüstü veya mobil üst bilgide kullanıcı adlarını, görünen isimleri, kategori etiketlerini ve tam biyografi metnini inceleyin."
+            },
+            {
+              "title": "Takipçi Sayısı",
+              "body": "İçerik üreticisinin erişimini ve ölçeğini değerlendirmek için başlangıç referansı olarak kaydedilen herkese açık kitle toplamını inceleyin."
+            },
+            {
+              "title": "Takip Edilen Sayısı",
+              "body": "Hesabın seçici bir kürasyon mu yaptığını yoksa geniş çapta mı takip ettiğini görmek için takip edilen hesap sayısını kontrol edin."
+            },
+            {
+              "title": "Herkese Açık İçerik Göstergeleri",
+              "body": "Son herkese açık yüklemeler boyunca görünür gönderi sayılarını, paylaşım ritmini ve aktif içerik temalarını gözden geçirin."
+            },
+            {
+              "title": "Hesaplanan Etkileşim Metrikleri",
+              "body": "Görünür beğeni ve yorumların takipçi toplamıyla birleşerek karşılaştırılabilir profil düzeyi etkileşim oranlarına nasıl dönüştüğünü görün."
+            },
+            {
+              "title": "Yapılandırılmış Hesap Özeti",
+              "body": "Bir profili saniyeler içinde değerlendirebilmek için biyografi bağlamını, aktivite farklarını ve yapay zeka konu özetlerini tek ekranda toplayın."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Profil Görüntüleyici ve Profil Analiz Aracı Farkı",
+          "paragraphs": [
+            "Instagram profil görüntüleyici öncelikle mevcut herkese açık hesap bilgilerini sunarken, Instagram profil analizi aracı kitle araştırmasını ve içerik incelemesini desteklemek için bu istatistikleri yorumlar.",
+            "Bir profil analiz aracı yeterli veri bulunduğunda etkileşim oranlarını hesaplayabilir, açık metrikleri karşılaştırabilir ve ilgili içerik temalarını özetleyebilir. DolphinRadar, profil görüntüleme ile analizin birlikte nasıl çalıştığını gösterir."
+          ]
+        },
+        {
+          "heading": "Çevrimiçi Instagram Profil Görüntüleyici Nasıl Kullanılır?",
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Bir Kullanıcı Adı Arayın",
+              "body": "DolphinRadar arama çubuğuna herkese açık bir Instagram kullanıcı adı yazın veya tam profil bağlantısını yapıştırın."
+            },
+            {
+              "title": "Adım 2: Profil Özetini Keşfedin",
+              "body": "Takipçi metriklerini, biyografi bağlamını ve etkileşim özetlerini inceleyin — ya da tüm panel sekmelerini görmek için örnek bir içerik üreticisine tıklayın."
+            },
+            {
+              "title": "Adım 3: Hesap İstatistiklerini Gözden Geçirin",
+              "body": "Takipçi sayılarını, takip edilen toplamlarını, biyografi konumlandırmasını ve görünür etkileşim öne çıkanlarını tek ekranda kontrol edin."
+            },
+            {
+              "title": "Adım 4: İlgili Araçlara Geçin",
+              "body": "Daha derin inceleme için Etkileşim Oranı Hesaplayıcıya, Son Takip Edilenleri Görme aracına veya tam Örnek Rapora devam edin."
+            }
+          ]
+        },
+        {
+          "heading": "Influencer Pazarlaması İçin Instagram Profil Analizi",
+          "paragraphs": [
+            "Herkese açık profil analizi; özel kitle demografisini, gerçekleşen satış performansını veya içerik üreticisi özgünlüğünü tek başına kanıtlamaz."
+          ],
+          "items": [
+            {
+              "title": "Influencer Araştırması",
+              "body": "Marka iş birliklerini planlamadan önce herkese açık içerik üreticisi profillerini, içerik konumlandırmasını ve mevcut etkileşim metriklerini inceleyin."
+            },
+            {
+              "title": "İçerik Üreticisi Keşfi",
+              "body": "Biyografileri, niş kategorilerini ve görünür içerik temalarını hızla tarayarak markanıza uygun açık profilleri daha çabuk bulun."
+            },
+            {
+              "title": "Marka Profili İncelemesi",
+              "body": "İşletmelerin ürünlerini, hizmetlerini ve marka kimliğini açık biyografiler ve Öne Çıkanlar üzerinden nasıl sunduğunu anlayın."
+            },
+            {
+              "title": "Rakip Analizi",
+              "body": "Rakip markaların herkese açık hesap konumlandırmalarını, içerik formatlarını ve görünür etkileşim metriklerini karşılaştırın."
+            }
+          ]
+        },
+        {
+          "heading": "Neden Anonim Instagram Profil Görüntüleyicimizi Seçmelisiniz?",
+          "items": [
+            {
+              "title": "Giriş Duvarları Olmadan İnceleyin",
+              "body": "Instagram'ın sık çıkan web giriş pencerelerini atlayın ve şifrenizi ya da çerezlerinizi paylaşmadan herkese açık profil özetlerini temizce görüntüleyin."
+            },
+            {
+              "title": "Tüm Temel Metrikler Tek Özet Ekranında",
+              "body": "Sekmeler arasında gidip gelmek yerine biyografi bağlamını, takipçi/takip edilen oranlarını ve etkileşim öne çıkanlarını yan yana görün."
+            },
+            {
+              "title": "9 Tamamlayıcı Araçla Bağlantılı",
+              "body": "Profil özetinden Hikaye Gizli İzleme, Son Takip Edilenler, Yorum Analizi veya Etkileşim Hesaplayıcıya kesintisiz geçin."
+            },
+            {
+              "title": "Şeffaf Açık Veri Sınırları",
+              "body": "Yalnızca herkese açık hesaplarla sınırlıdır — profil ziyaretçilerini, özel İstatistikleri (Insights) veya gizli hesapları gösterdiğini asla iddia etmez."
+            }
+          ]
+        },
+        {
+          "heading": "Herkese Açık Instagram Profil Verileri Neleri Gösterebilir?",
+          "paragraphs": [
+            "Herkese açık hesap bilgileri, bir içerik üreticisinin veya işletmenin çevrimiçi ortamda kendini nasıl konumlandırdığını anlamanıza yardımcı olur. Görünür takipçi sayıları, içerik açıklamaları ve açık etkileşimler değerli araştırma bağlamı sunar.",
+            "Bununla birlikte özel Instagram İstatistikleri (Insights), direkt mesajlar (DM), profil ziyaretçileri, gizli kitle verileri ve kısıtlı içerikler herkese açık bir profil sorgusuyla güvenilir biçimde elde edilemez."
+          ]
+        },
+        {
+          "heading": "Ücretsiz Instagram Profil Görüntüleyici",
+          "paragraphs": [
+            "Instagram hesabınızı bağlamadan etkileşimli DolphinRadar profil arayüzünü keşfedin. Yerleşik örnek profiller tüm panel sekmelerini ve CSV dışa aktarımını incelemenize olanak tanır.",
+            "Sorgu erişilebilirliği hesabın gizlilik ayarlarına ve aktif plan limitlerine bağlıdır."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram hesabı olmadan profil görme aracı nedir?",
+          "a": "Mevcut herkese açık Instagram hesap bilgilerini giriş yapmadan görüntülemek için tasarlanmış çevrimiçi bir araçtır."
+        },
+        {
+          "q": "Instagram'a giriş yapmadan bir profili görüntüleyebilir miyim?",
+          "a": "Evet. Bir Instagram hesabı bağlamadan DolphinRadar'ı tarayıcınızda keşfedebilirsiniz."
+        },
+        {
+          "q": "Anonim Instagram profil görüntüleyici çevrimiçi mi çalışır?",
+          "a": "Evet. Araç %100 tarayıcı tabanlıdır, uygulama kurulumu gerektirmez."
+        },
+        {
+          "q": "Gizli Instagram profillerini görebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Instagram profilime kimlerin baktığını görebilir miyim?",
+          "a": "Hayır. Herkese açık profil bilgileri bir profil ziyaretçileri listesi gösteremez."
+        },
+        {
+          "q": "Instagram profil analizi aracı ne işe yarar?",
+          "a": "Mevcut herkese açık profil ve etkileşim metriklerini düzenleyip yorumlamanıza yardımcı olur."
+        },
+        {
+          "q": "Üye olmadan Instagram profil analizini kullanabilir miyim?",
+          "a": "Evet, bir Instagram hesabı bağlamadan aracı ve örnek raporları inceleyebilirsiniz."
+        },
+        {
+          "q": "Instagram takipçi istatistiklerini kontrol edebilir miyim?",
+          "a": "Herkese açık olarak erişilebilen takipçi sayıları uygun durumlarda rapora dahil edilir."
+        },
+        {
+          "q": "Özel Instagram İstatistiklerine (Insights) erişebilir miyim?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Herkese açık profilleri telefonumdan inceleyebilir miyim?",
+          "a": "Evet. Web sitemiz mobil tarayıcılarla tam uyumludur."
+        },
+        {
+          "q": "Profil analizi influencer araştırmalarına yardımcı olur mu?",
+          "a": "Herkese açık profil bilgileri, içerik üreticisi değerlendirmesi için faydalı bir ön bağlam sunar."
+        },
+        {
+          "q": "Bir profil görüntüleyici gizli hesap aktivitelerini ortaya çıkarabilir mi?",
+          "a": "Hayır."
+        },
+        {
+          "q": "Profil analizi kesin kitle demografisini garanti eder mi?",
+          "a": "Hayır. Özel kitle demografisi için hesap sahibinin yetkilendirdiği resmi veriler gerekir."
+        },
+        {
+          "q": "Instagram profil görüntüleyici ücretsiz mi?",
+          "a": "Evet. Etkileşimli profil görüntüleyici ve örnek rapor çevrimiçi olarak ücretsiz incelenebilir."
+        },
+        {
+          "q": "Örnek profil istatistikleri canlı veri mi?",
+          "a": "Hayır. Yerleşik örnek profiller, rapor düzenini inceleyebilmeniz için açıkça etiketlenmiş demo verileri kullanır."
+        }
+      ],
+      "finalCta": {
+        "heading": "Diğer Instagram Profil Analizi Araçlarını Keşfedin",
+        "body": "Herkese açık hikayeler için Instagram Hikaye Gizli İzleme, hesap bağlantıları için Son Takip Edilenleri Görme ve etkileşim metrikleri için Etkileşim Oranı Hesaplayıcıyı inceleyin.",
+        "ctaText": "Instagram Profil Görüntüleyiciyi Keşfet",
+        "href": "/sample-report"
+      }
+    }
+  ],
+  "ui": {
+    "languageLabel": "Dil",
+    "switchLanguageAria": "Dili değiştir",
+    "auth": {
+      "signIn": "Giriş Yap",
+      "signOut": "Çıkış Yap",
+      "creditsUnit": "kredi",
+      "creditsShort": "kr",
+      "balanceLabel": "Bakiye:",
+      "plans": "Planlar",
+      "pageTitle": "Giriş Yap | DolphinRadar",
+      "pageDescription": "DolphinRadar'da kredilerinizi, kayıtlı açık profil izleme listelerinizi ve plan yükseltmelerinizi yönetmek için Google ile giriş yapın.",
+      "heading": "DolphinRadar'a Giriş Yap",
+      "lead": "20 hoş geldin kredisini açmak, analiz çalışma alanınızı eşitlemek ve Starter, Pro Growth veya Agency planlarına geçmek için Google ile giriş yapın. Ücretsiz araçlara giriş yapmadan erişmeye devam edebilirsiniz.",
+      "errorTemplate": "Giriş işlemi tamamlanamadı ({error}). Lütfen tekrar deneyin.",
+      "continueWithGoogle": "Google ile Devam Et",
+      "legalPrefix": "Giriş yaparak şunları kabul etmiş olursunuz:",
+      "legalAnd": "ve",
+      "termsLink": "Kullanım Koşulları",
+      "privacyLink": "Gizlilik Politikası"
+    },
+    "pricingControls": {
+      "annualToggle": "Yıllık Faturalandırma (%33'e kadar tasarruf)",
+      "monthlyToggle": "Aylık Faturalandırma",
+      "monthlyUnit": "/ ay",
+      "saveAnnualTemplate": "Yıllık faturalandırma ile tasarruf edin ({price}/ay)",
+      "ctaStarter": "Starter ile Başla",
+      "ctaPro": "Pro Growth'a Yükselt",
+      "ctaAgency": "Agency Planına Abone Ol",
+      "checkoutLoading": "Güvenli ödeme başlatılıyor...",
+      "checkoutError": "Ödeme oturumu başlatılamadı",
+      "checkoutFailed": "Ödeme işlemi başarısız oldu"
+    },
+    "paySuccess": {
+      "pageTitle": "Sipariş Durumu | DolphinRadar",
+      "pageDescription": "DolphinRadar'da sunucu onaylı sipariş doğrulaması ve kredi bakiyesi.",
+      "confirmingHeading": "Siparişiniz Onaylanıyor...",
+      "orderRefPrefix": "Sipariş referansı:",
+      "lookupHeading": "Sipariş Sorgulama",
+      "lookupFallback": "Sipariş durumunuzu görüntülemek için lütfen ödeme sırasında kullandığınız Google hesabıyla giriş yapın.",
+      "signInToView": "Siparişi Görmek İçin Giriş Yap",
+      "backToPricing": "Fiyatlandırmaya Dön",
+      "badgeConfirmed": "Ödeme Onaylandı",
+      "badgeProcessing": "Ödeme İşleniyor",
+      "activatedTemplate": "{product} Etkinleştirildi",
+      "waitingHeading": "Ödeme Onayı Bekleniyor",
+      "paidDesc": "Ödemeniz doğrulandı ve DolphinRadar hesap kredileriniz otomatik olarak güncellendi.",
+      "pendingDesc": "Ödemeniz ödeme sağlayıcımız tarafından tamamlanıyor. Bu sayfa otomatik olarak yenilenir.",
+      "orderRefLabel": "Sipariş Referansı:",
+      "planLabel": "Plan:",
+      "amountLabel": "Tutar:",
+      "creditsIncludedLabel": "Dahil Krediler:",
+      "currentBalanceLabel": "Güncel Bakiye:",
+      "openToolkitCta": "Instagram Araç Setini Aç",
+      "returnHomeCta": "Ana Sayfaya Dön"
+    },
+    "sampleLabels": {
+      "trendRising": "yükselişte",
+      "trendSteady": "dengeli",
+      "trendNew": "yeni",
+      "typeLike": "Beğeni",
+      "typeComment": "Yorum",
+      "typeReel": "Reels Etkileşimi",
+      "days": {
+        "Mon": "Pzt",
+        "Tue": "Sal",
+        "Wed": "Çar",
+        "Thu": "Per",
+        "Fri": "Cum",
+        "Sat": "Cmt",
+        "Sun": "Paz"
+      }
+    }
+  },
+  "pageVisualAlts": {
+    "/": "Şifresiz haftalık radar aktivitesi ve etkileşim metriklerini gösteren DolphinRadar herkese açık Instagram aktivite takibi paneli",
+    "/sample-report": "7 günlük etkileşim ısı haritası ve ilgi alanı küme dağılımını gösteren etkileşimli DolphinRadar haftalık Instagram aktivite raporu",
+    "/tools": "DolphinRadar'ın 10 ücretsiz tarayıcı tabanlı Instagram profil analizi ve anonim görüntüleme aracına genel bakış",
+    "/pricing": "DolphinRadar şeffaf Starter, Pro Growth ve Agency fiyatlandırma planları karşılaştırma görseli",
+    "/faq": "Şifresiz takip, gizlilik sınırları ve veri kaldırma taleplerine net yanıtlar sunan DolphinRadar Yardım Merkezi özeti",
+    "/about": "DolphinRadar bağımsız açık veri araştırma mimarisi ve şeffaf analiz metodolojisi sütunları",
+    "/contact": "DolphinRadar doğrudan e-posta destek masası ve herkese açık profil kaldırma talebi akışı",
+    "/privacy": "GDPR ve CCPA veri işleme ilkeleriyle uyumlu DolphinRadar gizlilik odaklı şifresiz güvenlik kalkanı",
+    "/terms": "Bağımsız platform statüsünü ve sorumlu açık veri araştırması sınırlarını öne çıkaran DolphinRadar Kullanım Koşulları özeti",
+    "/refund-policy": "DolphinRadar şeffaf 4 adımlı iade talebi, doğrulama, onay ve ödeme yöntemine iade zaman çizelgesi",
+    "/cookie-policy": "Temel oturum kontrolleri, toplu analiz ve sıfır üçüncü taraf reklam pikselini gösteren DolphinRadar minimal çerez tercihleri",
+    "/tools/anonymous-instagram-story-viewer": "Giriş yapmadan anonim HD hikaye önizlemesi sunan DolphinRadar Instagram hikaye gizli izleme aracı",
+    "/tools/instagram-recent-follower-tracker": "7 günlük kronolojik açık takipçi büyüme hızını gösteren DolphinRadar Instagram takipçi analizi aracı",
+    "/tools/instagram-unfollowers-tracker": "Dönemsel elde tutma ve takipçi kaybı fark çizgilerini gösteren DolphinRadar Instagram takipten çıkanları görme aracı",
+    "/tools/instagram-engagement-calculator": "Gönderi başına ortalama beğeni ve yorumlara göre kıyaslama göstergesi sunan DolphinRadar Instagram etkileşim oranı hesaplama aracı",
+    "/tools/instagram-hashtag-generator": "Dengeli temel, niş ve keşif etiket kümelerini gösteren DolphinRadar ücretsiz Instagram hashtag oluşturucu",
+    "/tools/instagram-shadowban-checker": "Hashtag keşfi, arama dizini ve erişim sinyallerini tarayan DolphinRadar Instagram shadowban testi radarı",
+    "/tools/instagram-likes-viewer": "En çok beğeni alan herkese açık karusel, Reels ve fotoğraf gönderi kartlarını gösteren DolphinRadar Instagram beğeni analizi aracı",
+    "/tools/instagram-following-viewer": "İçerik üreticisi nişleri boyunca herkese açık takip ağlarını haritalayan DolphinRadar Instagram son takip edilenleri görme aracı",
+    "/tools/instagram-comment-viewer": "Yapılandırılmış herkese açık yorum dizilerini ve kitle tepki dağılımını gösteren DolphinRadar Instagram yorum analizi aracı",
+    "/tools/instagram-profile-viewer": "Giriş yapmadan açık hesap biyografisi, takipçi istatistikleri ve gönderi akışını gösteren DolphinRadar Instagram hesabı olmadan profil görme aracı"
+  }
+}

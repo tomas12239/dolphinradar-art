@@ -1,10 +1,11 @@
 import type { MetadataRoute } from "next";
-import { absoluteUrl } from "@/lib/site-config";
-import { getMessages } from "@/i18n";
+import { absoluteUrl, buildLanguageAlternates } from "@/lib/site-config";
+import { LOCALES, loadMessages, localizePath } from "@/i18n";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const { toolkitItems } = getMessages("en");
-  const now = new Date();
+const LAST_MODIFIED = new Date("2026-12-07T00:00:00.000Z");
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const { toolkitItems } = await loadMessages("en");
   const staticPaths = [
     "/",
     "/sample-report",
@@ -19,18 +20,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/cookie-policy",
   ];
 
-  return [
-    ...staticPaths.map((p) => ({
-      url: absoluteUrl(p),
-      lastModified: now,
-      changeFrequency: p === "/" ? ("weekly" as const) : ("monthly" as const),
-      priority: p === "/" ? 1 : p === "/sample-report" || p === "/tools" ? 0.9 : 0.7,
+  const allBasePaths = [
+    ...staticPaths.map((path) => ({
+      path,
+      changeFrequency: path === "/" ? ("weekly" as const) : ("monthly" as const),
+      priority: path === "/" ? 1 : path === "/sample-report" || path === "/tools" ? 0.9 : 0.7,
     })),
     ...toolkitItems.map((tool) => ({
-      url: absoluteUrl(`/tools/${tool.slug}`),
-      lastModified: now,
+      path: `/tools/${tool.slug}`,
       changeFrequency: "weekly" as const,
       priority: 0.85,
     })),
   ];
+
+  const entries: MetadataRoute.Sitemap = [];
+  for (const item of allBasePaths) {
+    const languages = buildLanguageAlternates(item.path);
+    for (const locale of LOCALES) {
+      entries.push({
+        url: absoluteUrl(localizePath(item.path, locale)),
+        lastModified: LAST_MODIFIED,
+        changeFrequency: item.changeFrequency,
+        priority: locale === "en" ? item.priority : Number(Math.max(0.5, item.priority - 0.05).toFixed(2)),
+        alternates: { languages },
+      });
+    }
+  }
+
+  return entries;
 }

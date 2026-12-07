@@ -1,0 +1,3347 @@
+{
+  "meta": {
+    "brandName": "DolphinRadar",
+    "siteTitle": "DolphinRadar — Instagram Aktivität Tracker & Instagram Analyse Tool",
+    "titleTemplate": "%s | DolphinRadar",
+    "shortDescription": "Öffentliches Instagram Profil analysieren ohne Login: Entdecke mit DolphinRadar Follower-Trends, Engagement-Insights, kostenlose Instagram Tools online und Aktivitätsberichte als CSV-Export."
+  },
+  "header": {
+    "bannerPrefix": "Öffentliches Instagram Profil analysieren ohne Login —",
+    "bannerCta": "Interaktiven Beispielbericht öffnen →",
+    "homeAria": "DolphinRadar Startseite",
+    "navAria": "Hauptnavigation",
+    "openMenuAria": "Menü öffnen",
+    "closeMenuAria": "Menü schließen",
+    "nav": {
+      "features": "Funktionen",
+      "sampleReport": "Beispielbericht",
+      "toolkit": "Tools",
+      "pricing": "Preise",
+      "helpCenter": "Hilfe & FAQ"
+    },
+    "freeToolsCta": "Kostenlose Tools",
+    "viewSampleCta": "Beispiel ansehen",
+    "mobileSampleCta": "Beispielbericht öffnen"
+  },
+  "footer": {
+    "tagline": "All-in-one Instagram Analyse Tool und Toolkit für öffentliche Profilaktivitäten. Strikt auf öffentlich zugängliche Profile ausgelegt – ohne Instagram-Login, ohne Zugriff auf private Konten oder Direktnachrichten.",
+    "supportLabel": "Support:",
+    "columns": {
+      "product": "Produkt",
+      "toolkit": "Instagram Toolkit",
+      "companyLegal": "Unternehmen & Rechtliches"
+    },
+    "links": {
+      "sampleReport": "Analyse-Beispielbericht",
+      "pricing": "Preise & Tarife",
+      "toolkit": "Instagram Toolkit",
+      "faq": "Hilfe-Center & FAQ",
+      "about": "Über DolphinRadar",
+      "contact": "Kontakt & Opt-out",
+      "privacy": "Datenschutzerklärung",
+      "terms": "Nutzungsbedingungen",
+      "refund": "Rückerstattungsrichtlinie",
+      "cookie": "Cookie-Richtlinie"
+    },
+    "copyright": "© 2026 DolphinRadar. Alle Rechte vorbehalten.",
+    "disclaimer": "Unabhängige Analyseplattform. Nicht mit Instagram oder Meta verbunden oder von diesen unterstützt."
+  },
+  "home": {
+    "eyebrow": "DolphinRadar · Browserbasiertes Instagram Analyse Tool",
+    "h1Line1": "DolphinRadar Instagram Aktivität Tracker",
+    "h1Line2": "& Öffentliches Profil Analyse Tool",
+    "leadBrand": "DolphinRadar",
+    "leadBody": "bündelt als browserbasierter Instagram Aktivität Tracker öffentliche Follower-Trends, Interaktionsmuster und Instagram Aktivitätsberichte mit CSV Export in einem übersichtlichen Dashboard – ganz ohne Instagram-Login.",
+    "trustBadges": [
+      "Ohne Instagram-Login",
+      "100 % im Browser",
+      "Nur öffentliche Daten",
+      "Kostenlose Tools & Demo"
+    ],
+    "previewSection": {
+      "kicker": "Interaktiver Beispielbericht",
+      "heading": "Einblick in einen DolphinRadar Instagram Aktivitätsbericht",
+      "subtitle": "Sieh dir an, wie DolphinRadar regelmäßige Momentaufnahmen von neuen Follows, Unfollows, öffentlichen Likes, Kommentaren, KI-Interessenwolken und CSV-Exporten strukturiert – klar gekennzeichnet als Demodaten."
+    },
+    "whatIsSection": {
+      "kicker": "Produktdefinition",
+      "heading": "Was ist der DolphinRadar Instagram Aktivität Tracker?",
+      "paragraphs": [
+        "Ein Instagram Aktivität Tracker ist ein Online-Analyse-Tool, das öffentlich sichtbare Instagram-Daten in übersichtliche Berichte verwandelt. Creator, Marketer und Analysten erkennen damit Follower-Entwicklungen, sichtbares Engagement und öffentliche Profilaktivitäten, ohne jeden Beitrag manuell prüfen zu müssen.",
+        "DolphinRadar vereint Follower-Wachstumsanalyse, Engagement-Auswertungen, Aktivitätsverläufe und den Instagram Aktivitätsbericht CSV Export in einem browserbasierten Arbeitsbereich – ganz ohne Instagram-Passwort oder Session-Cookies.",
+        "Entdecke oben den interaktiven Beispielbericht und sieh, wie öffentliche Instagram-Daten für Influencer Recherche und Profil-Audit für Marken, Kampagnenplanung sowie Instagram Wettbewerbsanalyse für Agenturen aufbereitet werden."
+      ]
+    },
+    "featuresSection": {
+      "kicker": "Was du analysieren kannst",
+      "heading": "Instagram Aktivitäten & Zielgruppen-Insights mit DolphinRadar entdecken",
+      "subtitle": "Konzipiert rund um öffentlich sichtbare Profildaten, regelmäßige Snapshots und klar strukturierte Analyseberichte für Teams und Einzelpersonen."
+    },
+    "howToSection": {
+      "kicker": "So funktioniert’s",
+      "heading": "So kannst du ein öffentliches Instagram Profil analysieren ohne Login",
+      "subtitle": "Vom öffentlichen Instagram-Benutzernamen zum geordneten Aktivitätsverlauf und CSV-Export direkt im Desktop- oder Mobilbrowser.",
+      "steps": [
+        {
+          "badge": "Schritt 01",
+          "title": "Öffentlichen Benutzernamen eingeben",
+          "description": "Gib einen beliebigen öffentlichen Instagram-Benutzernamen ein oder füge die Profil-URL bei DolphinRadar ein. Kein Instagram-Login, keine Chrome-Erweiterung und keine APK-Installation erforderlich."
+        },
+        {
+          "badge": "Schritt 02",
+          "title": "Strukturierte Insights prüfen",
+          "description": "Untersuche Follower-Wachstum, sichtbare Likes und Kommentare, Aktivitätsverläufe sowie KI-gestützte Themencluster in einem aufgeräumten Analyse-Dashboard."
+        },
+        {
+          "badge": "Schritt 03",
+          "title": "CSV exportieren & Berichte teilen",
+          "description": "Lade Instagram Statistiken als CSV exportieren für Tabellenanalysen, Influencer-Shortlists, Wettbewerbsbeobachtung oder Kundenpräsentationen herunter."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "kicker": "Warum DolphinRadar",
+      "heading": "Warum das DolphinRadar Instagram Analyse Tool wählen?",
+      "subtitle": "Browserbasierte Instagram-Analysen mit Fokus auf Kontosicherheit, klare Dashboards und transparente Grenzen bei öffentlichen Daten."
+    },
+    "whoSection": {
+      "kicker": "Für wen gedacht?",
+      "heading": "Wer profitiert von DolphinRadar Instagram Analytics?",
+      "subtitle": "Entwickelt für Marketer, Marken, Creator, Agenturen und Analysten, die strukturierte öffentliche Instagram-Kennzahlen ohne manuelles Tracking brauchen.",
+      "audiences": [
+        {
+          "title": "Influencer-Marketing-Teams",
+          "description": "Führe Influencer Recherche und Profil-Audit für Marken durch, um Creator-Inhalte, sichtbare Zielgruppentrends und Markenpassung vor einer Kooperation fundiert zu prüfen."
+        },
+        {
+          "title": "Social-Media-Manager",
+          "description": "Nutze Engagement-Berichte, Posting-Frequenzen und öffentliche Profilkennzahlen als Basis für Redaktionspläne und laufende Performance-Analysen."
+        },
+        {
+          "title": "Marken & Unternehmen",
+          "description": "Unterstütze Wettbewerbsanalysen und Marken-Monitoring, indem du öffentlich sichtbare Kooperationen, neue Follows und Zielgruppenveränderungen im Blick behältst."
+        },
+        {
+          "title": "Marketing-Agenturen",
+          "description": "Setze auf Instagram Wettbewerbsanalyse für Agenturen, verwalte mehrere öffentliche Accounts, erstelle Creator-Shortlists und exportiere saubere CSV-Reports für Kunden."
+        },
+        {
+          "title": "Content Creator",
+          "description": "Beobachte Follower-Wachstum und Engagement-Muster in deiner Nische, vergleiche Content-Formate und entwickle deine Strategie datenbasiert weiter."
+        },
+        {
+          "title": "Social-Media-Analysten",
+          "description": "Arbeite mit strukturierten öffentlichen Profildaten, regelmäßigen Snapshots und herunterladbaren CSV-Berichten für seriöse Engagement-Studien."
+        }
+      ]
+    },
+    "dataCoverageSection": {
+      "kicker": "Transparenz & Grenzen",
+      "heading": "Datenabdeckung, Genauigkeit & Grenzen bei DolphinRadar",
+      "subtitle": "Klare Grenzen dafür, was Tools zur öffentlichen Instagram-Analyse sehen können – und was nicht.",
+      "cards": [
+        {
+          "badge": "Nur öffentliche Daten",
+          "title": "Sichtbare öffentliche Signale",
+          "body": "DolphinRadar ist strikt auf öffentlich zugängliche Instagram-Informationen ausgelegt. Die Verfügbarkeit hängt davon ab, was Instagram zum Zeitpunkt des jeweiligen Snapshots öffentlich anzeigt."
+        },
+        {
+          "badge": "Periodische Snapshots",
+          "title": "Zeitpunkt & Vollständigkeit",
+          "body": "Aktivitätsberichte vergleichen sichtbare Änderungen zwischen festen Erfassungsintervallen. Ein Bericht erfasst nicht zwingend jede Interaktion, und der Erkennungszeitpunkt entspricht nicht automatisch der exakten Minute einer Aktion."
+        },
+        {
+          "badge": "Beispielberichte",
+          "title": "Demodaten vs. verfolgte Profile",
+          "body": "Interaktive Beispielberichte nutzen klar gekennzeichnete Beispielprofile, damit du Dashboard-Aufbau und CSV-Exportformat prüfen kannst, bevor du eigene öffentliche Accounts trackst."
+        },
+        {
+          "badge": "Kein privater Zugriff",
+          "title": "Strikte Datenschutzgrenzen",
+          "body": "DolphinRadar greift niemals auf private Instagram-Konten, Direktnachrichten (DMs), „Enge Freunde“-Stories oder verborgene Kontoaktivitäten zu."
+        }
+      ]
+    },
+    "toolkitSection": {
+      "kicker": "Kostenloses Instagram Toolkit",
+      "heading": "10 kostenlose Instagram Tools online & Viewer von DolphinRadar",
+      "subtitle": "Nutze spezialisierte DolphinRadar-Werkzeuge für Engagement-Rate-Berechnung, anonymes Profil- und Story-Ansehen, Follower- & Unfollower-Checks, Likes, Kommentare, Hashtags und Reichweitendiagnose.",
+      "openPrefix": "Zum"
+    },
+    "pricingSection": {
+      "kicker": "Preise & Tarife",
+      "heading": "DolphinRadar Preise & Tarife für Einzelpersonen und Agenturen",
+      "subtitle": "Starte mit unseren kostenlosen Browser-Tools und interaktiven Beispielberichten oder wähle Starter, Pro Growth oder Agency für laufendes Tracking öffentlicher Accounts.",
+      "viewAllCta": "Alle Preise & Rückerstattungsrichtlinie vergleichen →"
+    },
+    "faqSection": {
+      "kicker": "Häufig gestellte Fragen",
+      "heading": "DolphinRadar Häufige Fragen & Antworten (20 FAQs)",
+      "subtitle": "Klare Antworten zu Genauigkeit, kostenlosem Zugang, Login-Sicherheit, CSV-Exporten, Agentur-Einsatz und Datenschutzgrenzen."
+    },
+    "ctaSection": {
+      "heading": "Öffne jetzt deinen interaktiven DolphinRadar Aktivitätsbericht",
+      "body": "Sieh dir unser Analyse-Dashboard in der Demo an, teste den CSV-Export oder starte unseren kostenlosen Instagram Engagement Rate Rechner – ganz ohne Instagram-Login.",
+      "primaryCta": "Beispielbericht öffnen",
+      "secondaryCta": "Kostenlose Instagram Tools testen"
+    }
+  },
+  "searchWidget": {
+    "formAria": "Instagram Profil analysieren",
+    "inputAria": "Instagram-Benutzername oder Profil-URL",
+    "placeholder": "Instagram-Benutzername oder Profil-URL eingeben (z. B. @wanderlust.maya)",
+    "submitIdle": "Jetzt analysieren",
+    "submitLoading": "Wird analysiert...",
+    "quickDemoLabel": "Sofort-Demo testen:",
+    "samplePrompt": "Möchtest du zuerst alle Diagramme & den CSV-Export prüfen?",
+    "sampleLink": "Vollständigen Beispielbericht öffnen →",
+    "demoBadge": "Interaktiver Demo-Bericht",
+    "liveBadge": "Öffentlicher Live-Snapshot",
+    "openFullReport": "Vollständigen Bericht öffnen →",
+    "kpiFollowers": "Follower",
+    "kpiEngagement": "Engagement",
+    "kpiNewFollows": "7T Neue Follows",
+    "kpiUnfollows": "7T Unfollows",
+    "aiHighlightTitle": "KI-Verhaltens-Highlight",
+    "noticeBadge": "Öffentliche Abfrage",
+    "noticeHeadingPrefix": "Die individuelle Live-Abfrage für @",
+    "noticeHeadingSuffix": "erfordert einen aktiven Tracking-Slot",
+    "noticeFallbackHandle": "profil",
+    "exploreDemoBtn": "Beispielbericht öffnen →",
+    "networkError": "Der Analyzer ist momentan nicht erreichbar. Bitte versuche es erneut oder öffne einen Beispielbericht."
+  },
+  "sampleReport": {
+    "pageTitle": "Interaktiver Instagram Analyse Beispielbericht",
+    "pageDescription": "Entdecke einen vollständigen DolphinRadar Beispielbericht mit neuen Follows, Unfollows, Engagement-Verlauf, KI-Interessenwolke und funktionierendem CSV-Export.",
+    "kicker": "Interaktives Demo-Dashboard",
+    "heading": "Instagram Aktivitätsbericht – Beispielreport",
+    "subtitle": "Jedes Profil unten basiert auf einem klar gekennzeichneten Demo-Datensatz und zeigt, wie DolphinRadar öffentliche Follow-Aktivitäten, Likes, KI-Themencluster und CSV-Exporte aufbereitet.",
+    "bottomCta": "Kostenloses Instagram Toolkit entdecken →",
+    "demoProfileLabel": "Demo-Profil:",
+    "exportCsvIdle": "CSV-Bericht exportieren",
+    "exportCsvDone": "CSV heruntergeladen ✓",
+    "peakWindowLabel": "Aktivste Tageszeit",
+    "kpiFollowers": "Follower",
+    "kpiFollowing": "Gefolgt",
+    "kpiEngagement": "Engagement Rate",
+    "kpiDelta": "Follow-Delta (7 Tage)",
+    "tabsAria": "Berichtsbereiche",
+    "tabs": {
+      "overview": "Übersicht & KI-Insights",
+      "follows": "Neue Follows & Unfollows",
+      "engagements": "Likes & Kommentare",
+      "interests": "KI-Interessenwolke"
+    },
+    "overview": {
+      "aiBadge": "KI-Zusammenfassung",
+      "aiTitle": "Wichtigste Verhaltens-Insights",
+      "cadenceBadge": "7-Tage-Rhythmus",
+      "cadenceTitle": "Beobachtete öffentliche Interaktionen",
+      "chartAria": "Balkendiagramm der wöchentlichen Interaktionen"
+    },
+    "follows": {
+      "filterAll": "Alle Aktivitäten",
+      "filterFollowed": "Neue Follows",
+      "filterUnfollowed": "Unfollows",
+      "colAccount": "Account",
+      "colCategory": "Kategorie",
+      "colEvent": "Ereignis",
+      "colFollowers": "Follower",
+      "colDetected": "Erkannt",
+      "statusFollowed": "Gefolgt",
+      "statusUnfollowed": "Entfolgt"
+    },
+    "engagements": {
+      "targetPrefix": "Zielbeitrag:"
+    },
+    "interests": {
+      "badge": "KI-Themenmodellierung",
+      "title": "Gewichtete Interessenwolke",
+      "subtitle": "Die Themen werden in diesem anschaulichen Beispielbericht aus öffentlichen Profilkategorien, neuen Follows und sichtbaren Beitragsinteraktionen geclustert."
+    },
+    "csvHeaders": [
+      "Handle",
+      "Anzeigename",
+      "Kategorie",
+      "Aktion",
+      "Erkannt am",
+      "Follower",
+      "Gegenseitiges Signal"
+    ],
+    "csvYes": "Ja",
+    "csvNo": "Nein"
+  },
+  "tools": {
+    "indexTitle": "Kostenlose Instagram Tools online — Tracker, Viewer & Rechner",
+    "indexDescription": "Entdecke 10 kostenlose Instagram Tools von DolphinRadar: Instagram Story anonym ansehen, Follower- & Unfollower-Tracker, Engagement Rate Rechner, Hashtag Generator und Shadowban Test.",
+    "indexKicker": "Instagram Toolkit",
+    "indexHeading": "Alle kostenlosen Instagram Tools an einem Ort",
+    "indexSubtitle": "Schnelle, browserbasierte Instagram-Werkzeuge für Creator, Marken-Marketer und Analysten. Kein Instagram-Login erforderlich.",
+    "launchCta": "Tool starten →",
+    "breadcrumbHome": "Startseite",
+    "breadcrumbToolkit": "Toolkit",
+    "highlightsBadge": "Wichtige Vorteile",
+    "highlightsHeading": "Was du mit diesem Tool prüfen kannst",
+    "howToBadge": "So funktioniert’s",
+    "howToHeading": "Schnellanleitung in 3 Schritten",
+    "faqKicker": "Tool-FAQ",
+    "faqHeadingPrefix": "Häufige Fragen zu",
+    "notFoundTitle": "Tool nicht gefunden",
+    "calculator": {
+      "followersLabel": "Instagram Follower",
+      "likesLabel": "Durchschnittliche Likes pro Beitrag",
+      "commentsLabel": "Durchschnittliche Kommentare pro Beitrag",
+      "rateLabel": "Engagement Rate",
+      "tierLabel": "Benchmark-Stufe",
+      "reachLabel": "Gesch. Beitragsreichweite",
+      "tierExcellent": "Exzellent (Top 10 %)",
+      "tierStrong": "Stark",
+      "tierAverage": "Durchschnittlich",
+      "tierBelow": "Unter Benchmark"
+    },
+    "hashtags": {
+      "placeholder": "Thema, Keyword oder Nische eingeben",
+      "inputAria": "Hashtag-Thema",
+      "copyIdle": "Alle Tags kopieren",
+      "copyDone": "15 Tags kopiert ✓",
+      "presetsLabel": "Vorlagen:"
+    },
+    "shadowban": {
+      "handleLabel": "Öffentlicher Instagram-Benutzername (optional)",
+      "handlePlaceholder": "@deinprofil",
+      "tagsLabel": "Hashtags aktueller Beiträge zur Prüfung",
+      "runBtn": "Reichweiten- & Hashtag-Check starten",
+      "resultTitle": "Prüfergebnis",
+      "resultForPrefix": "für",
+      "flaggedPrefix": "Auffällig:",
+      "flaggedMiddle": "Hashtag(s) mit Spam-Muster:",
+      "cleanMsg": "In deiner Auswahl wurden keine Hashtags mit typischem Spam-Muster erkannt.",
+      "summaryTemplate": "{count} Hashtag(s) erkannt. Empfohlen sind 5–12 thematisch passende Nischen-Tags pro Beitrag. Vermeide repetitive Engagement-Pod-Tags, um deine Explore-Ausspielung zu schützen."
+    },
+    "sectionLabels": {
+      "steps": "Schritt-für-Schritt-Anleitung",
+      "why": "Wichtige Vorteile",
+      "compare": "Direkter Vergleich",
+      "compareLeft": "Kernkonzept",
+      "compareRight": "Wichtige Abgrenzung",
+      "case": "Praxisbeispiel",
+      "notice": "Datengrenzen & Vertrauen"
+    }
+  },
+  "pricing": {
+    "pageTitle": "Preise & Tarife",
+    "pageDescription": "Vergleiche die DolphinRadar Tarife Starter, Pro Growth und Agency für öffentliche Instagram-Analysen, KI-Interessenwolken und CSV-Exporte.",
+    "kicker": "Transparente Tarife",
+    "heading": "Klare Preise für Creator, Marketer & Agenturen",
+    "subtitle": "Nutze unsere kostenlosen Instagram Tools online und interaktiven Beispielberichte oder wähle Starter, Pro Growth oder Agency für laufendes Multi-Account-Tracking.",
+    "annualSuffix": "/ Monat (jährliche Abrechnung)",
+    "monthlyPrefix": "oder",
+    "monthlySuffix": "/Monat bei monatlicher Abrechnung",
+    "customHeading": "Individuelles Reporting gewünscht oder Fragen zur Abrechnung?",
+    "customPrefix": "Schreib an",
+    "customMiddle": "oder lies unsere",
+    "refundLinkText": "Rückerstattungsrichtlinie"
+  },
+  "faq": {
+    "pageTitle": "Hilfe-Center & Häufig gestellte Fragen",
+    "pageDescription": "Antworten auf häufige Fragen zu DolphinRadar Instagram-Analysen, Datenschutzgrenzen, CSV-Exporten und Support.",
+    "kicker": "Hilfe-Center",
+    "heading": "Häufig gestellte Fragen",
+    "subtitle": "Alles, was du über öffentliche Instagram-Analysen, Datenschutz, Genauigkeit und Support bei DolphinRadar wissen musst.",
+    "contactCta": "Noch Fragen? Support kontaktieren"
+  },
+  "legal": {
+    "effectiveDate": "Gültig ab: 2. Dezember 2026 · Zuletzt aktualisiert: 2. Dezember 2026",
+    "summaryLabel": "Auf einen Blick",
+    "relatedPoliciesLabel": "Verwandte Richtlinien & Seiten",
+    "contactActionText": "E-Mail an support@dolphinradar.art",
+    "about": {
+      "pageTitle": "Über uns",
+      "pageDescription": "Erfahre, wie DolphinRadar transparente, browserbasierte Instagram-Analysen, interaktive Beispielberichte und 10 kostenlose Creator-Tools ohne Login entwickelt.",
+      "badge": "Über DolphinRadar",
+      "heading": "Über DolphinRadar",
+      "intro": "DolphinRadar ist eine unabhängige, browserbasierte Plattform für Instagram-Aktivitätsanalysen – entwickelt für Marketer, Creator, Agenturen und Analysten, die klare Einblicke in öffentliche Profile gewinnen möchten, ohne Instagram-Passwörter preiszugeben oder riskante Apps zu installieren.",
+      "summaryPoints": [
+        "Unabhängige Webplattform unter https://www.dolphinradar.art — nicht mit Instagram oder Meta verbunden oder von diesen unterstützt.",
+        "Strikt auf öffentlich zugängliche Instagram-Profile und transparente periodische Snapshots ausgerichtet.",
+        "Kein Instagram-Passwort, kein Session-Cookie, keine Browser-Erweiterung und keine mobile APK erforderlich.",
+        "Direkter persönlicher Support und Datenschutz- bzw. Opt-out-Anfragen für öffentliche Profile über support@dolphinradar.art innerhalb von 1–2 Werktagen."
+      ],
+      "sections": [
+        {
+          "title": "1. Warum wir DolphinRadar entwickelt haben",
+          "paragraphs": [
+            "Öffentliche Instagram-Accounts manuell auszuwerten ist zeitaufwendig, fehleranfällig und schwer dokumentierbar. In der regulären Instagram-App werden Following-Listen dynamisch umsortiert, Engagement-Durchschnitte über mehrere Beiträge erfordern manuelle Tabellen, und bei der Wettbewerbsrecherche besteht ständig das Risiko versehentlicher Klicks über ein privates oder geschäftliches Konto.",
+            "DolphinRadar führt beobachtbare öffentliche Profilkennzahlen, chronologische Snapshot-Vergleiche, Engagement-Rechner und strukturierte CSV-Berichte in einem ruhigen, browserbasierten Arbeitsbereich zusammen."
+          ]
+        },
+        {
+          "title": "2. Was DolphinRadar heute bietet",
+          "paragraphs": [
+            "DolphinRadar kombiniert strukturierte Aktivitäts-Dashboards mit 10 spezialisierten Browser-Tools, die strikt auf öffentlich zugängliche Instagram-Accounts zugeschnitten sind."
+          ],
+          "bullets": [
+            "Interaktiver Aktivitäts-Beispielbericht: Prüfe mehrteilige Demo-Dashboards mit Follower-Deltas, neuen Follows und Unfollows, sichtbaren Likes und Kommentaren, KI-Interessenwolken und funktionierendem CSV-Download.",
+            "10 kostenlose Instagram Tools online: Darunter der Instagram Engagement Rate Rechner, Hashtag Generator, Shadowban Test & Reichweiten-Audit, anonymer Story Viewer, Follower- & Unfollower-Tracker, Following Viewer, Likes Viewer, Kommentar-Viewer und Profil Viewer.",
+            "Klare methodische Leitfäden: Jede Tool-Seite veröffentlicht nachvollziehbare Formeln, durchgerechnete Zahlenbeispiele und klare Genauigkeitsgrenzen statt übertriebener Versprechen."
+          ]
+        },
+        {
+          "title": "3. Wer DolphinRadar nutzt",
+          "bullets": [
+            "Influencer-Marketing-Teams, die vor Kampagnen-Kooperationen Engagement Rates, Kommentartiefe und Nischenpassung von Creatorn prüfen.",
+            "Marken & kleine Unternehmen, die öffentliche Kampagnen von Wettbewerbern, Story-Formate und wiederkehrende Kundenfragen in öffentlichen Kommentaren beobachten.",
+            "Marketing-Agenturen, die einheitliche, tabellenfertige CSV-Auswertungen für mehrere öffentliche Accounts erstellen.",
+            "Content Creator & Analysten, die Follower-Wachstumsraten, Zielgruppenbindung und Thementrends untersuchen, ohne ihre Kontosicherheit zu gefährden."
+          ]
+        },
+        {
+          "title": "4. Strikte Standards für öffentliche Daten & Datenschutz",
+          "paragraphs": [
+            "Kontosicherheit und klare Plattformgrenzen sind unverhandelbare Bestandteile unserer Architektur."
+          ],
+          "bullets": [
+            "Keine Instagram-Zugangsdaten: Wir fragen niemals nach deinem Instagram-Benutzernamen, Passwort, Zwei-Faktor-Codes oder Session-Cookies.",
+            "Ausschließlich öffentlicher Bereich: DolphinRadar kann keine privaten Instagram-Konten, „Enge Freunde“-Stories, ausgeblendeten Like-Zahlen oder Direktnachrichten (DMs) entsperren.",
+            "Ehrliche Kennzeichnung: Beispielberichte sind klar als illustrative Demodaten ausgewiesen, und Snapshot-Vergleiche trennen stets das Erfassungsdatum vom exakten Ereigniszeitpunkt."
+          ]
+        },
+        {
+          "title": "5. Unabhängigkeit & Kontakt",
+          "paragraphs": [
+            "DolphinRadar ist ein unabhängiges Analyseprodukt und steht in keiner Verbindung zu Instagram oder Meta Platforms, Inc. und wird von diesen weder gesponsert noch unterstützt.",
+            "Für Produktfragen, Agenturanfragen, technisches Feedback oder Opt-out-Anfragen für öffentliche Profile schreibe an support@dolphinradar.art. Wir antworten innerhalb von 1–2 Werktagen."
+          ]
+        }
+      ],
+      "cta": "Interaktiven Beispielbericht öffnen →"
+    },
+    "contact": {
+      "pageTitle": "Kontakt & Support",
+      "pageDescription": "Kontaktiere das DolphinRadar Support-Team unter support@dolphinradar.art für technische Hilfe, Abrechnungsfragen oder Opt-out-Anfragen zu öffentlichen Profilen.",
+      "badge": "Support & Datenschutz-Kontakt",
+      "heading": "Kontakt zu DolphinRadar",
+      "intro": "Brauchst du Hilfe bei einem Analysebericht, hast Feedback zu einem unserer 10 Instagram-Tools oder möchtest eine Abrechnungs- oder Datenschutzanfrage stellen? Schreib unserem Support-Team direkt per E-Mail.",
+      "cardTitle": "Direkte Support-E-Mail",
+      "cardNote": "Übliche Antwortzeit: innerhalb von 1–2 Werktagen. Bitte gib die betreffende Seiten-URL, den öffentlichen Benutzernamen oder die Bestellreferenz an, damit wir dir schnell helfen können.",
+      "optOutTitle": "Datenschutz- & Opt-out-Anfragen für öffentliche Profile",
+      "optOutPrefix": "Wenn dir ein öffentliches Instagram-Profil gehört und du eine Anfrage zur Datenverarbeitung oder Entfernung stellen möchtest, sende bitte eine E-Mail an",
+      "optOutSuffix": "mit dem Betreff „Privacy Inquiry“ und deinem öffentlichen Benutzernamen."
+    },
+    "privacy": {
+      "pageTitle": "Datenschutzerklärung",
+      "pageDescription": "Lies die Datenschutzerklärung von DolphinRadar: Welche Daten wir nicht erfassen, technische Server-Logs, Browserspeicher, Umfang öffentlicher Daten sowie DSGVO-/CCPA-Rechte.",
+      "badge": "Rechtliches · Datenschutz",
+      "heading": "Datenschutzerklärung",
+      "intro": "DolphinRadar („wir“, „unser“ oder „uns“) betreibt https://www.dolphinradar.art. Diese Datenschutzerklärung erläutert transparent, welche Daten beim Besuch unserer Website oder bei der Nutzung unserer Tools verarbeitet werden, welche Daten wir grundsätzlich niemals erfassen und wie Sie Ihre Datenschutzrechte wahrnehmen können.",
+      "summaryPoints": [
+        "Wir fordern, erfassen oder speichern niemals Ihr Instagram-Passwort, Ihre Session-Cookies oder private Nachrichten.",
+        "Wir greifen weder auf private Instagram-Konten noch auf „Enge Freunde“-Stories oder geschützte Zielgruppendaten zu.",
+        "Wir verkaufen Ihre personenbezogenen Daten nicht an Datenbroker oder Werbenetzwerke Dritter.",
+        "Sie können jederzeit über support@dolphinradar.art Auskunft, Berichtigung, Löschung oder ein Opt-out für ein öffentliches Profil beantragen."
+      ],
+      "sections": [
+        {
+          "title": "1. Daten, die wir strikt nicht erfassen",
+          "paragraphs": [
+            "DolphinRadar ist so konzipiert, dass Sie öffentliche Instagram-Analysen und kostenlose Tools nutzen können, ohne Ihre persönlichen Social-Media-Konten preiszugeben."
+          ],
+          "bullets": [
+            "Keine Instagram-Zugangsdaten, Passwörter, Authentifizierungs-Tokens oder Browser-Session-Cookies.",
+            "Kein Zugriff auf private Instagram-Konten, private Follower-Listen, „Enge Freunde“-Stories oder Direktnachrichten (DMs).",
+            "Kein Hintergrund-Gerätetracking durch mobile APKs oder intrusive Browser-Erweiterungen."
+          ]
+        },
+        {
+          "title": "2. Technische und betriebliche Daten",
+          "paragraphs": [
+            "Wenn Sie https://www.dolphinradar.art besuchen, können standardmäßige Web-Infrastruktur-Logs automatisch durch unseren Edge-Hosting-Anbieter (Cloudflare) verarbeitet werden, um Seiten zuverlässig auszuliefern, DDoS-Angriffe abzuwehren und automatisierten Missbrauch zu verhindern."
+          ],
+          "bullets": [
+            "Netzwerk-Metadaten wie IP-Adresse, ungefähre Region, HTTP-Statuscode, angeforderter Pfad und Zeitstempel.",
+            "Browsertyp, Bildschirmgröße (Viewport) und User-Agent-String ausschließlich für Kompatibilität und Sicherheit.",
+            "Vom Nutzer eingegebene Tool-Eingaben (etwa Rechnerwerte, Hashtag-Keywords oder öffentliche Benutzernamen in Suchfeldern), die zur unmittelbaren Darstellung Ihres Ergebnisses verarbeitet werden."
+          ]
+        },
+        {
+          "title": "3. Daten, die Sie uns freiwillig bereitstellen",
+          "paragraphs": [
+            "Wenn Sie eine E-Mail an support@dolphinradar.art senden – etwa für Supportfragen, Kooperationsanfragen, Rückerstattungen oder Datenschutzhinweise –, verarbeiten wir Ihre E-Mail-Adresse und den Inhalt Ihrer Nachricht ausschließlich zur Bearbeitung und Beantwortung Ihres Anliegens.",
+            "Beim Abschluss eines kostenpflichtigen Tarifs werden Zahlungsdaten (z. B. Kreditkartennummern) ausschließlich von PCI-konformen Zahlungsdienstleistern verarbeitet und niemals auf unseren Servern gespeichert."
+          ]
+        },
+        {
+          "title": "4. Öffentliche Profilinformationen & illustrative Demodaten",
+          "paragraphs": [
+            "DolphinRadar arbeitet ausschließlich mit öffentlich zugänglichen Instagram-Profilinformationen sowie klar gekennzeichneten Beispiel-Datensätzen.",
+            "Wir verknüpfen Beobachtungen öffentlicher Profile nicht mit privaten Personenprofilen oder nicht-öffentlichen Plattformdaten."
+          ]
+        },
+        {
+          "title": "5. Cookies & lokaler Browserspeicher",
+          "paragraphs": [
+            "Wir verwenden nur ein Minimum an essenziellem Browserspeicher, um eine stabile Seitenauslieferung zu gewährleisten, Missbrauch zu verhindern und aktive UI-Auswahlen (z. B. den gewählten Tab im Beispielbericht) beizubehalten. Einzelheiten sowie Anleitungen zum Deaktivieren im Browser finden Sie in unserer Cookie-Richtlinie."
+          ]
+        },
+        {
+          "title": "6. Zwecke der Datenverarbeitung",
+          "bullets": [
+            "Zum sicheren Betrieb, zur Wartung und zur schnellen Auslieferung unserer Website in Desktop- und Mobilbrowsern.",
+            "Zur Beantwortung von Kundensupport-, Fehler-, Abrechnungs- und Datenschutz-Opt-out-Anfragen.",
+            "Zur Durchsetzung unserer Nutzungsbedingungen sowie zur Erkennung missbräuchlichen Scrapings oder von Denial-of-Service-Traffic.",
+            "Wir verkaufen niemals persönliche Kontaktdaten und vermieten keine E-Mail-Adressen an Dritte."
+          ]
+        },
+        {
+          "title": "7. Speicherdauer & Datensicherheit",
+          "paragraphs": [
+            "Sicherheitslogs der Infrastruktur werden nur für kurze betriebliche Zeiträume aufbewahrt, die für Zuverlässigkeit und Missbrauchsschutz erforderlich sind. Support-E-Mails werden nur so lange gespeichert, wie es zur Bearbeitung Ihres Anliegens oder aufgrund gesetzlicher bzw. steuerlicher Aufbewahrungspflichten notwendig ist.",
+            "Der gesamte Datenverkehr zu DolphinRadar wird während der Übertragung per HTTPS/TLS verschlüsselt, und für Support-Postfächer sowie Deployment-Umgebungen gelten strenge Zugriffskontrollen."
+          ]
+        },
+        {
+          "title": "8. Ihre Datenschutzrechte (DSGVO, UK GDPR & CCPA)",
+          "paragraphs": [
+            "Je nach Ihrer Rechtsordnung – einschließlich des Europäischen Wirtschaftsraums (EWR), des Vereinigten Königreichs und Kaliforniens – haben Sie unter anderem das Recht:"
+          ],
+          "bullets": [
+            "Auskunft darüber zu verlangen, ob wir personenbezogene Daten über Sie speichern, und eine Kopie dieser Daten zu erhalten.",
+            "Die Berichtigung unrichtiger Angaben oder die Löschung von Support-Korrespondenz zu verlangen.",
+            "Als Inhaber eines öffentlichen Instagram-Profils eine Opt-out- oder Entfernungsanfrage zu stellen.",
+            "Bestimmten Verarbeitungen zu widersprechen oder deren Einschränkung gemäß geltendem Recht zu verlangen."
+          ]
+        },
+        {
+          "title": "9. Datenschutz für Kinder",
+          "paragraphs": [
+            "DolphinRadar richtet sich an ein allgemeines Publikum ab 13 Jahren (bzw. ab 16 Jahren, sofern dies nach lokalem Datenschutzrecht erforderlich ist). Wir erfassen wissentlich keine personenbezogenen Daten von Kindern. Sollten Sie vermuten, dass ein Kind Daten per E-Mail übermittelt hat, kontaktieren Sie uns bitte umgehend zur Löschung."
+          ]
+        },
+        {
+          "title": "10. Änderungen & Kontakt",
+          "paragraphs": [
+            "Wir können diese Datenschutzerklärung regelmäßig aktualisieren, wenn sich unsere Plattform weiterentwickelt. Wesentliche Änderungen werden durch Aktualisierung des Gültigkeitsdatums am Seitenanfang kenntlich gemacht.",
+            "Zur Wahrnehmung Ihrer Datenschutzrechte oder bei Fragen senden Sie eine E-Mail an support@dolphinradar.art mit dem Betreff „Privacy Inquiry“. Wir antworten innerhalb von 1–2 Werktagen."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "pageTitle": "Nutzungsbedingungen",
+      "pageDescription": "Lies die Nutzungsbedingungen von DolphinRadar zu browserbasierten Instagram-Analyseberichten, 10 kostenlosen Tools, unzulässiger Nutzung, Abrechnung und Haftungsausschlüssen.",
+      "badge": "Rechtliches · Nutzungsbedingungen",
+      "heading": "Nutzungsbedingungen",
+      "intro": "Willkommen bei DolphinRadar (https://www.dolphinradar.art). Durch den Zugriff auf unsere Website, interaktive Beispielberichte oder kostenlose Instagram-Tools (zusammen der „Dienst“) erklären Sie sich mit diesen Nutzungsbedingungen einverstanden.",
+      "summaryPoints": [
+        "Nutzen Sie DolphinRadar ausschließlich rechtmäßig für öffentliche Recherchen, Content-Planung und Analysen – keinerlei Belästigung, Stalking oder Umgehung von Privatsphäre-Einstellungen.",
+        "DolphinRadar ist ein unabhängiger Dienst und steht in keiner Verbindung zu Instagram oder Meta Platforms, Inc.",
+        "Interaktive Beispielberichte zeigen Dashboard-Layouts mit illustrativen Demodaten; es werden keine bestimmten Reichweiten- oder Umsatzergebnisse garantiert.",
+        "Kostenpflichtige Tarife und wiederkehrende Abonnements werden transparent entsprechend dem gewählten Tarif und Abrechnungszeitraum abgerechnet."
+      ],
+      "sections": [
+        {
+          "title": "1. Nutzungsberechtigung & Zustimmung",
+          "paragraphs": [
+            "Sie müssen mindestens 13 Jahre alt sein (oder das in Ihrem Land geltende Mindestalter erreicht haben), um den Dienst zu nutzen. Wenn Sie im Namen eines Unternehmens, einer Marke oder einer Agentur auf DolphinRadar zugreifen, sichern Sie zu, dass Sie befugt sind, diese Organisation an diese Bedingungen zu binden."
+          ]
+        },
+        {
+          "title": "2. Leistungsumfang",
+          "paragraphs": [
+            "DolphinRadar stellt browserbasierte Instagram-Tools (einschließlich Engagement Rate Rechner, Hashtag Generator und Reichweiten-Audit), interaktive Beispiel-Aktivitätsberichte sowie Analyse-Tarife für öffentliche Profile bereit.",
+            "Tarifgrenzen, Aktualisierungsintervalle und Preise werden vor jedem Kauf transparent auf unserer Preisseite angezeigt."
+          ]
+        },
+        {
+          "title": "3. Zulässige Nutzung & verbotenes Verhalten",
+          "paragraphs": [
+            "Sie verpflichten sich, DolphinRadar verantwortungsbewusst und im Einklang mit allen geltenden Gesetzen zu nutzen. Es ist Ihnen untersagt:"
+          ],
+          "bullets": [
+            "Den Dienst zur Belästigung, zum Stalking, zur Einschüchterung, zum Doxing oder zur Verletzung der Privatsphäre oder Rechte Dritter einzusetzen.",
+            "Privatsphäre-Einstellungen zu umgehen, auf private Instagram-Konten oder Direktnachrichten zuzugreifen oder automatisierte Kontoaktionen (wie Massen-Follows oder -Unfollows) auszuführen.",
+            "Automatisierte Bots, DDoS-Angriffe, Reverse-Engineering-Skripte oder unbefugtes Scraping gegen die Infrastruktur von DolphinRadar einzusetzen.",
+            "Illustrative Beispielberichte oder Schätzungen Dritter als offizielle Instagram Insights oder rechtsverbindliche Beweise darzustellen."
+          ]
+        },
+        {
+          "title": "4. Unabhängigkeit & fehlende Zugehörigkeit",
+          "paragraphs": [
+            "DolphinRadar ist eine unabhängige Webanwendung. Wir sind weder mit Instagram noch mit Meta Platforms, Inc. verbunden, von diesen autorisiert, gewartet, gesponsert oder unterstützt. Alle Produktnamen und Marken Dritter gehören ihren jeweiligen Inhabern und werden ausschließlich zur beschreibenden Kennzeichnung verwendet."
+          ]
+        },
+        {
+          "title": "5. Datengenauigkeit & analytische Grenzen",
+          "paragraphs": [
+            "Öffentliche Social-Media-Kennzahlen hängen von der Sichtbarkeit auf Drittplattformen, den Erfassungsintervallen und Kontoeinstellungen ab. Daher übernimmt DolphinRadar keine Gewähr dafür, dass ein öffentlicher Snapshot jede Interaktion erfasst, exakte Ereigniszeitpunkte widerspiegelt oder Fake-Follower bzw. interne Plattformmaßnahmen eindeutig identifiziert.",
+            "Rechner, Hashtag-Vorschläge und Reichweiten-Checklisten dienen ausschließlich zu Informations-, Planungs- und Orientierungszwecken."
+          ]
+        },
+        {
+          "title": "6. Preise, Abrechnung & Rückerstattungen",
+          "paragraphs": [
+            "Unsere zentralen Browser-Tools und interaktiven Beispielberichte sind kostenlos nutzbar. Kostenpflichtige Starter-, Pro Growth- und Agency-Tarife werden transparent gemäß dem gewählten Abrechnungszyklus berechnet. Kündigungen und Erstattungen richten sich nach unserer Rückerstattungsrichtlinie."
+          ]
+        },
+        {
+          "title": "7. Geistiges Eigentum",
+          "paragraphs": [
+            "Sämtlicher eigener Website-Code, das Interface-Design, SVG-Grafiken, Dokumentationen und redaktionelle Texte auf https://www.dolphinradar.art sind Eigentum von DolphinRadar und dürfen ohne vorherige schriftliche Zustimmung nicht im großen Umfang kopiert oder als Konkurrenzdienst weiterverkauft werden. Beispiel-CSV-Berichte dürfen Sie selbstverständlich für interne Auswertungen exportieren."
+          ]
+        },
+        {
+          "title": "8. Verfügbarkeit & Änderungen des Dienstes",
+          "paragraphs": [
+            "Wir können Tools, Datensätze oder Funktionen jederzeit ergänzen, ändern, aussetzen oder einstellen, um Leistung, Sicherheit oder Plattform-Konformität aufrechtzuerhalten."
+          ]
+        },
+        {
+          "title": "9. Gewährleistungsausschluss",
+          "paragraphs": [
+            "DER DIENST WIRD „WIE BESEHEN“ UND „WIE VERFÜGBAR“ OHNE AUSDRÜCKLICHE ODER STILLSCHWEIGENDE GEWÄHRLEISTUNG BEREITGESTELLT, EINSCHLIESSLICH STILLSCHWEIGENDER ZUSICHERUNGEN DER MARKTGÄNGIGKEIT, EIGNUNG FÜR EINEN BESTIMMTEN ZWECK ODER NICHTVERLETZUNG VON RECHTEN DRITTER. WIR GARANTIEREN KEINEN UNUNTERBROCHENEN ZUGRIFF UND KEINE BESTIMMTEN FOLLOWER-, REICHWEITEN- ODER UMSATZERGEBNISSE."
+          ]
+        },
+        {
+          "title": "10. Haftungsbeschränkung",
+          "paragraphs": [
+            "SOWEIT GESETZLICH ZULÄSSIG, HAFTET DOLPHINRADAR NICHT FÜR INDIREKTE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER STRAFSCHÄDEN SOWIE FÜR DATEN-, GEWINN- ODER REPUTATIONSVERLUSTE, DIE AUS DER NUTZUNG ODER NICHTVERFÜGBARKEIT DES DIENSTES ENTSTEHEN."
+          ]
+        },
+        {
+          "title": "11. Änderungen dieser Bedingungen & Kontakt",
+          "paragraphs": [
+            "Wir können diese Nutzungsbedingungen gelegentlich durch Veröffentlichung einer aktualisierten Fassung auf dieser Seite anpassen. Die fortgesetzte Nutzung des Dienstes nach Inkrafttreten der Änderungen gilt als Zustimmung zu den aktualisierten Bedingungen.",
+            "Fragen zu diesen Nutzungsbedingungen können jederzeit an support@dolphinradar.art gerichtet werden."
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "pageTitle": "Rückerstattungsrichtlinie",
+      "pageDescription": "Klare 14-tägige Rückerstattungsrichtlinie, Kündigungsregeln, Schutz bei Abrechnungsfehlern und Schritt-für-Schritt-Supportprozess bei DolphinRadar.",
+      "badge": "Rechtliches · Abrechnung & Erstattung",
+      "heading": "Rückerstattungsrichtlinie",
+      "intro": "Wir halten die Abrechnung digitaler Software fair, transparent und unkompliziert. Diese Rückerstattungsrichtlinie erklärt unser 14-tägiges Erstattungsfenster für Erstkäufe, die Kündigungsregeln für Abonnements sowie den Weg zum Abrechnungssupport.",
+      "summaryPoints": [
+        "14-tägiges Rückerstattungsfenster für Erstkäufe, falls der Dienst nicht dem dokumentierten Umfang für öffentliche Daten entspricht.",
+        "Schnelle volle Rückerstattung bei Doppelbelastungen, Abrechnungsfehlern oder nachweisbaren technischen Lieferstörungen.",
+        "Wiederkehrende Tarife jederzeit vor dem nächsten Verlängerungsdatum kündbar – ohne versteckte Kündigungsgebühren.",
+        "Persönlicher Abrechnungssupport über support@dolphinradar.art mit Prüfung innerhalb von 1–2 Werktagen."
+      ],
+      "sections": [
+        {
+          "title": "1. 14-tägige Rückerstattung für Erstkäufe",
+          "paragraphs": [
+            "Erstkäufer können innerhalb von 14 Kalendertagen nach der ersten Zahlung eine vollständige Rückerstattung beantragen, wenn der Dienst nicht seinem dokumentierten Umfang für öffentliche Daten entspricht oder die beschriebenen Berichtsfunktionen nicht bereitstellt.",
+            "Anfragen werden fair anhand von Kontoaktivität und Lieferprotokollen geprüft, damit berechtigte Kunden bei Abrechnungsproblemen geschützt sind und Missbrauch durch Massenexporte verhindert wird."
+          ]
+        },
+        {
+          "title": "2. Abrechnungsfehler, Doppelbelastungen & technische Störungen",
+          "paragraphs": [
+            "Unabhängig vom gewählten Tarif haben Sie Anspruch auf eine unverzügliche volle Rückerstattung, wenn einer der folgenden Fälle eintritt:"
+          ],
+          "bullets": [
+            "Sie wurden aufgrund eines Zahlungs-Gateway- oder Netzwerkfehlers doppelt für dieselbe Bestellung belastet.",
+            "Sie wurden belastet, obwohl Sie vor dem Verlängerungsdatum fristgerecht gekündigt haben.",
+            "Ein nachweisbarer Plattformausfall oder technischer Fehler hat den Zugriff auf bezahlte Funktionen während Ihres Abrechnungszeitraums verhindert."
+          ]
+        },
+        {
+          "title": "3. Kündigung von Abonnements & Verlängerungen",
+          "paragraphs": [
+            "Sie können wiederkehrende Abonnements jederzeit vor dem nächsten geplanten Verlängerungsdatum kündigen. Nach der Kündigung wird die automatische Verlängerung sofort gestoppt und Sie behalten den Zugriff bis zum Ende des bereits bezahlten Zeitraums.",
+            "Anteilige Rückerstattungen für ungenutzte Tage innerhalb eines bereits begonnenen Verlängerungszyklus werden grundsätzlich nicht gewährt, sofern zwingendes Verbraucherschutzrecht nichts anderes vorschreibt."
+          ]
+        },
+        {
+          "title": "4. So beantragen Sie eine Rückerstattung",
+          "bullets": [
+            "Schritt 1: Senden Sie eine E-Mail an support@dolphinradar.art mit dem Betreff „Refund Request“.",
+            "Schritt 2: Geben Sie Ihre beim Checkout verwendete E-Mail-Adresse, das Transaktionsdatum, die Bestell- oder Rechnungsnummer sowie eine kurze Begründung an.",
+            "Schritt 3: Unser Support-Team prüft Ihre Anfrage und antwortet innerhalb von 1–2 Werktagen.",
+            "Schritt 4: Genehmigte Rückerstattungen werden auf Ihr ursprüngliches Zahlungsmittel zurückgebucht und erscheinen je nach Bank oder Kartenanbieter üblicherweise innerhalb von 5–10 Werktagen."
+          ]
+        },
+        {
+          "title": "5. Direkte Klärung vor Rückbuchungen (Chargebacks)",
+          "paragraphs": [
+            "Wenn Sie eine unerwartete oder unbekannte Abbuchung bemerken, schreiben Sie bitte zunächst an support@dolphinradar.art, bevor Sie bei Ihrer Bank oder Ihrem Kartenanbieter eine Rückbuchung einleiten. Direkte E-Mail-Anfragen lassen sich deutlich schneller klären als formelle Chargeback-Verfahren."
+          ]
+        },
+        {
+          "title": "6. Gesetzliche Verbraucherrechte",
+          "paragraphs": [
+            "Keine Bestimmung dieser Rückerstattungsrichtlinie schränkt zwingende gesetzliche Verbraucherschutzrechte ein, die Ihnen in Ihrem Wohnsitzland oder Bundesland zustehen."
+          ]
+        }
+      ]
+    },
+    "cookie": {
+      "pageTitle": "Cookie-Richtlinie",
+      "pageDescription": "Erfahre, wie DolphinRadar essenziellen Browserspeicher und Cookies für schnelle, zuverlässige öffentliche Instagram-Analysen und kostenlose Online-Tools einsetzt.",
+      "badge": "Rechtliches · Cookies",
+      "heading": "Cookie-Richtlinie",
+      "intro": "Diese Cookie-Richtlinie erläutert, wie DolphinRadar (https://www.dolphinradar.art) beim Besuch unserer Website Cookies und vergleichbare Browserspeicher-Technologien verwendet.",
+      "summaryPoints": [
+        "Nur minimaler essenzieller Speicher – fokussiert auf Sicherheit, Edge-Performance und reibungslose Tool-Interaktionen.",
+        "Wir greifen niemals auf Ihre Instagram-Session-Cookies oder plattformübergreifende Social-Login-Tokens zu.",
+        "Sie können Cookies jederzeit direkt in den Einstellungen von Chrome, Safari, Firefox oder Edge löschen oder blockieren."
+      ],
+      "sections": [
+        {
+          "title": "1. Was sind Cookies & Browserspeicher?",
+          "paragraphs": [
+            "Cookies sind kleine Textdateien, die Ihr Browser beim Besuch einer Website speichert. Moderne Webanwendungen nutzen zudem schlanken lokalen Browserspeicher (wie sessionStorage oder localStorage), um temporäre Oberflächenzustände zu merken, ohne Daten an externe Server zu senden."
+          ]
+        },
+        {
+          "title": "2. Arten von Speicher, die DolphinRadar verwendet",
+          "bullets": [
+            "Unbedingt erforderliche & Sicherheits-Cookies: Werden von unserem Edge-Infrastrukturanbieter (Cloudflare) genutzt, um automatisierten Missbrauch abzuwehren, regulären Browser-Traffic zu verifizieren und schnelle Ladezeiten sicherzustellen.",
+            "Oberflächenzustand & Einstellungen: Schlanker clientseitiger Zustand, während Sie im interaktiven Beispielbericht zwischen Tabs wechseln, Rechnerwerte anpassen oder Follow-Tabellen filtern."
+          ]
+        },
+        {
+          "title": "3. Was wir nicht verwenden",
+          "bullets": [
+            "Wir greifen niemals auf Ihre Instagram.com-Session-Cookies zu, lesen diese nicht aus und fordern sie nicht an.",
+            "Wir binden keine aufdringlichen Retargeting-Werbenetzwerke Dritter in unsere kostenlosen Tools ein."
+          ]
+        },
+        {
+          "title": "4. Cookies verwalten oder deaktivieren",
+          "paragraphs": [
+            "In den meisten Browsern können Sie Cookies über Einstellungen → Datenschutz & Sicherheit einsehen, löschen oder blockieren. Das Blockieren unbedingt erforderlicher Sicherheits-Cookies kann Edge-Schutzprüfungen beeinflussen; alle Informationsseiten und Rechner bleiben jedoch lesbar."
+          ]
+        },
+        {
+          "title": "5. Aktualisierungen & Kontakt",
+          "paragraphs": [
+            "Wir überprüfen diese Cookie-Richtlinie regelmäßig, damit sie unsere tatsächliche Browserspeicher-Praxis präzise abbildet. Bei Fragen senden Sie bitte eine E-Mail an support@dolphinradar.art."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "badge": "404 Nicht gefunden",
+    "heading": "Seite nicht gefunden",
+    "body": "Die angeforderte Seite existiert nicht oder wurde verschoben. Kehre zur Startseite zurück oder öffne unseren interaktiven Beispielbericht.",
+    "homeCta": "Zur Startseite",
+    "sampleCta": "Beispielbericht öffnen"
+  },
+  "api": {
+    "invalidUsername": "Bitte gib einen gültigen öffentlichen Instagram-Benutzernamen oder eine Profil-URL ein.",
+    "upstreamTimeout": "Zeitüberschreitung beim vorgelagerten Dienst für öffentliche Daten. Sieh dir stattdessen einen interaktiven Beispielbericht an.",
+    "providerNotConfigured": "Live-Abfragen öffentlicher Profile sind über aktive Tracking-Slots verfügbar. Teste jetzt @wanderlust.maya, @studio.kairo oder @techcraft.lab oder schreibe an support@dolphinradar.art für individuelles Tracking."
+  },
+  "useCases": [
+    {
+      "eyebrow": "Follower- & Zielgruppentrends",
+      "title": "Instagram Follower Wachstum analysieren",
+      "description": "Verfolge über periodische Snapshots, wie sich öffentliche Follower-Zahlen, neue Follows und Zielgruppenveränderungen entwickeln – ideal für Creator- und Marken-Research.",
+      "bullets": [
+        "Historischer Vergleich von Follower- und Following-Deltas",
+        "Kategorie-Tags für neu gefolgte öffentliche Profile",
+        "Optimiert für den Instagram Follower Tracker Workflow"
+      ]
+    },
+    {
+      "eyebrow": "Sichtbare Interaktionen",
+      "title": "Öffentliche Instagram Engagement-Analyse",
+      "description": "Entdecke, wie sich sichtbare Likes, Kommentare und Beitragsinteraktionen in klaren Engagement-Berichten für deine Content-Auswertung bündeln lassen.",
+      "bullets": [
+        "Strukturierter Verlauf für Likes- und Kommentar-Analysen",
+        "Benchmarks für Engagement Rate und Posting-Frequenz",
+        "Echte Gespräche klar von passiven Likes unterscheiden"
+      ]
+    },
+    {
+      "eyebrow": "Strukturierte Dashboards",
+      "title": "Instagram Aktivitätsberichte online",
+      "description": "Nutze ein interaktives Online-Dashboard mit Aktivitätsverläufen, Interaktionskennzahlen und kompakten Profilzusammenfassungen.",
+      "bullets": [
+        "Alle öffentlichen Signale gebündelt in einer klaren Ansicht",
+        "Funktioniert direkt im Browser als Instagram Aktivität Tracker",
+        "Schluss mit endlosem Scrollen durch gemischte Listen"
+      ]
+    },
+    {
+      "eyebrow": "Themen-Intelligenz",
+      "title": "KI-gestützte Content-Insights",
+      "description": "Erfahre, wie KI-Zusammenfassungen erkennbare Inhaltsthemen, Interaktionsmuster und Creator-Interessen in umsetzbare Marketing-Erkenntnisse übersetzen.",
+      "bullets": [
+        "Gewichtete KI-Interessenwolke nach Nische und Trend",
+        "Klar verständliche Verhaltens-Takeaways pro Profil",
+        "Unterstützt Zielgruppenanalysen und Influencer-Audits"
+      ]
+    },
+    {
+      "eyebrow": "Bereit für Tabellen",
+      "title": "Instagram Statistiken als CSV exportieren",
+      "description": "Lade strukturierte CSV-Berichte für Tabellenkalkulationen, Kampagnenanalysen, Marketing-Reports und Kundenpräsentationen herunter.",
+      "bullets": [
+        "Ein-Klick-CSV-Export direkt aus dem Berichts-Dashboard",
+        "Saubere Spalten für Handles, Kategorien und Zeitpunkte",
+        "Sofort einsatzbereit für Excel, Google Sheets und Agentur-Decks"
+      ]
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Kein Instagram-Login erforderlich",
+      "description": "Nutze unseren Instagram Aktivität Tracker komplett ohne Login – gib niemals dein Instagram-Passwort oder Session-Cookies weiter.",
+      "icon": "shield"
+    },
+    {
+      "title": "Übersichtliche Aktivitätsberichte",
+      "description": "Prüfe ein interaktives Analyse-Dashboard, das Instagram-Aktivitäten und Engagement-Kennzahlen klar und leicht verständlich aufbereitet.",
+      "icon": "eye"
+    },
+    {
+      "title": "Gemacht für Marketing & Creator-Research",
+      "description": "Speziell entwickelt für Influencer Recherche, Instagram Wettbewerbsanalyse, Zielgruppentrends und Kampagnenplanung.",
+      "icon": "spark"
+    },
+    {
+      "title": "Browserbasierte Instagram Tools",
+      "description": "Greife über Desktop- oder Mobilbrowser auf unser Online-Toolkit zu – ohne APK-Download und ohne Chrome-Erweiterung.",
+      "icon": "globe"
+    },
+    {
+      "title": "Transparente Datengrenzen",
+      "description": "Ausschließlich für öffentlich zugängliche Profile konzipiert. Kein Zugriff auf private Konten, Direktnachrichten oder geschützte Inhalte.",
+      "icon": "check"
+    },
+    {
+      "title": "Strukturierte CSV-Beispielberichte",
+      "description": "Exportiere strukturierte Instagram-Analyseberichte direkt für Tabellen, Research-Workflows und Kundenpräsentationen.",
+      "icon": "file"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was ist ein Instagram Aktivität Tracker?",
+      "a": "Ein Instagram Aktivität Tracker ist ein webbasiertes Instagram Analyse Tool, das öffentlich sichtbare Profildaten – etwa Follower-Trends, wem jemand auf Instagram zuletzt gefolgt ist, sichtbare Likes und Kommentarmuster – in strukturierte Aktivitätsberichte überführt."
+    },
+    {
+      "q": "Wie funktioniert ein Instagram Aktivität Tracker?",
+      "a": "Statt sich mit deinem persönlichen Instagram-Konto zu verbinden, vergleicht ein öffentlicher Tracker regelmäßig beobachtbare Profil-Snapshots über die Zeit und zeigt Veränderungen übersichtlich in einem Online-Dashboard."
+    },
+    {
+      "q": "Ist der Instagram Aktivität Tracker kostenlos?",
+      "a": "Du kannst den interaktiven DolphinRadar Beispielbericht testen, den CSV-Export ausprobieren und unsere kostenlosen Instagram Tools online – wie den Instagram Engagement Rate Rechner, den Hashtag Generator und den Shadowban Test – gratis und ohne Anmeldung nutzen."
+    },
+    {
+      "q": "Brauche ich ein Instagram-Konto für die Nutzung?",
+      "a": "Nein. Du benötigst weder ein Instagram-Konto noch ein Passwort oder Login-Cookie, um DolphinRadar oder die kostenlosen Instagram-Tools zu nutzen."
+    },
+    {
+      "q": "Kann ich das Analyse-Tool online ohne App-Download verwenden?",
+      "a": "Ja. DolphinRadar läuft zu 100 % im Browser auf Desktop und Smartphone – ganz ohne APK-Download oder Chrome-Erweiterung."
+    },
+    {
+      "q": "Welche öffentlichen Instagram-Daten kann ich analysieren?",
+      "a": "Je nach öffentlicher Sichtbarkeit erfassen Analyse-Tools Follower- und Gefolgt-Zahlen, erkennbare Follow-Änderungen, sichtbare Beitrags-Likes und Kommentare, Engagement Rates sowie öffentliche Stories."
+    },
+    {
+      "q": "Kann ich das Instagram Follower Wachstum analysieren?",
+      "a": "Ja. Die strukturierte Follower-Wachstumsanalyse vergleicht Follower-Stände sowie Netto-Follow- und Unfollow-Deltas über definierte Zeiträume, sodass Creator und Marketer Zielgruppenentwicklungen sauber nachverfolgen können."
+    },
+    {
+      "q": "Was enthält ein Instagram Aktivitätsbericht?",
+      "a": "Ein Instagram Aktivitätsbericht bündelt Follower-Kennzahlen, neue Follows und Unfollows, sichtbare Interaktionen, KI-gruppierte Interessen-Tags sowie herunterladbare CSV-Daten in einer kompakten Übersicht."
+    },
+    {
+      "q": "Wie genau sind Instagram Aktivität Tracker?",
+      "a": "Die Genauigkeit hängt davon ab, welche Informationen Instagram beim jeweiligen Snapshot öffentlich anzeigt. Öffentliche Tracker liefern wertvolle Richtungstrends, erfassen jedoch nicht zwingend jede einzelne Interaktion oder deren exakte Minute."
+    },
+    {
+      "q": "Wie oft werden die Instagram-Analysedaten aktualisiert?",
+      "a": "DolphinRadar fasst regelmäßige öffentliche Profil-Snapshots in strukturierten Wochen- und Kampagnenfenstern zusammen, statt auf private Echtzeit-Feeds zuzugreifen."
+    },
+    {
+      "q": "Kann ich Instagram Statistiken als CSV exportieren?",
+      "a": "Ja. Du kannst den funktionierenden Instagram Aktivitätsbericht CSV Export direkt in unserem interaktiven Beispielbericht testen und das genaue Spaltenformat für Excel oder Google Sheets prüfen."
+    },
+    {
+      "q": "Wie berechne ich die Instagram Engagement Rate (Formel & Benchmarks)?",
+      "a": "Nutze unseren kostenlosen Instagram Engagement Rate Rechner mit der Standardformel: (Durchschnittliche Likes + Durchschnittliche Kommentare) ÷ Follower × 100 – inklusive Einordnung für Nano-, Micro-, Mid-Tier- und Macro-Accounts."
+    },
+    {
+      "q": "Eignet sich DolphinRadar für Influencer Recherche und Profil-Audit für Marken?",
+      "a": "Ja. Influencer-Marketing-Teams prüfen Engagement Rates, Kommentarqualität und Themencluster, um Zielgruppenpassung zu bewerten und Wettbewerber-Kooperationen vor dem Outreach zu erkennen."
+    },
+    {
+      "q": "Ist das Tool für die Instagram Wettbewerbsanalyse für Agenturen geeignet?",
+      "a": "Ja. Marken und Agenturen nutzen öffentliche Aktivitätsberichte, um Posting-Frequenzen von Wettbewerbern, neu gefolgte Creator oder Partner sowie wechselnde Content-Schwerpunkte zu beobachten."
+    },
+    {
+      "q": "Können Marketing-Agenturen mehrere Instagram-Accounts gleichzeitig analysieren?",
+      "a": "Ja. Pro Growth unterstützt bis zu 15 öffentliche Accounts und Agency bis zu 50 öffentliche Accounts mit Multi-Kampagnen-Watchlists und kundenfertigen CSV-Exporten."
+    },
+    {
+      "q": "Was ist der Unterschied zwischen Follower und Following (Gefolgt)?",
+      "a": "Follower sind Accounts, die ein Profil abonniert haben. Following (Gefolgt) bezeichnet dagegen die Accounts, denen das jeweilige Profil selbst folgt."
+    },
+    {
+      "q": "Kann dieses Tool auf private Instagram-Konten zugreifen?",
+      "a": "Nein. DolphinRadar respektiert Privatsphäre-Einstellungen strikt und kann weder private Instagram-Profile noch private Follower-Listen oder eingeschränkte Inhalte einsehen."
+    },
+    {
+      "q": "Kann Instagram Analytics verborgene Aktivitäten sichtbar machen?",
+      "a": "Nein. Öffentliche Analyse-Tools können keine Direktnachrichten (DMs), „Enge Freunde“-Stories, gespeicherten Sammlungen oder sonstige nicht-öffentliche Aktivitäten auslesen."
+    },
+    {
+      "q": "Basiert der Beispielbericht auf Live-Daten?",
+      "a": "Nein. Der interaktive Beispielbericht verwendet klar gekennzeichnete Demo-Profile, damit du Dashboard-Layout, Tabs und CSV-Export sicher testen kannst."
+    },
+    {
+      "q": "Wie kann ich die Entfernung meiner öffentlichen Profildaten beantragen?",
+      "a": "Schreibe eine E-Mail an support@dolphinradar.art mit dem Betreff „Privacy Inquiry“ und deinem öffentlichen Benutzernamen. Unser Team antwortet innerhalb von 1–2 Werktagen."
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "Für Einzelpersonen zum Testen öffentlicher Profil-Insights",
+      "monthlyPrice": "$14.99",
+      "annualPrice": "$9.99",
+      "badge": "",
+      "features": [
+        "Bis zu 3 öffentliche Instagram-Accounts tracken",
+        "Wöchentliche Follow- & Unfollow-Aktivitätsberichte",
+        "KI-Interessenwolke & Themenkategorisierung",
+        "Voller Zugriff auf alle 10 Tools im Instagram Toolkit",
+        "CSV-Datenexport"
+      ],
+      "cta": "Zuerst Beispiel testen"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Growth",
+      "tagline": "Am beliebtesten für Marketer, Creator & Analysten",
+      "monthlyPrice": "$29.99",
+      "annualPrice": "$19.99",
+      "badge": "Am beliebtesten",
+      "features": [
+        "Bis zu 15 öffentliche Instagram-Accounts tracken",
+        "Priorisierte Aktualisierungsintervalle & Engagement-Logs",
+        "Tiefere KI-Verhaltensanalysen & Zielgruppen-Überschneidungen",
+        "Unbegrenzte CSV-Exporte & teilbare Zusammenfassungen",
+        "Priorisierter E-Mail-Support (support@dolphinradar.art)"
+      ],
+      "cta": "Zuerst Beispiel testen"
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "tagline": "Für Marken- & Agenturteams mit großem Influencer-Auditing",
+      "monthlyPrice": "$79.99",
+      "annualPrice": "$54.99",
+      "badge": "Bestes Preis-Leistungs-Verhältnis",
+      "features": [
+        "Bis zu 50 öffentliche Instagram-Accounts tracken",
+        "Multi-Kampagnen-Watchlists & direkte Profilvergleiche",
+        "Kundenfertige CSV-Exporte & individueller Report-Rhythmus",
+        "Persönliches Onboarding & priorisiertes SLA",
+        "Voller Zugriff auf alle Tools im Instagram Toolkit"
+      ],
+      "cta": "Vertrieb kontaktieren"
+    }
+  ],
+  "toolkitItems": [
+    {
+      "slug": "anonymous-instagram-story-viewer",
+      "name": "Instagram Story anonym ansehen – Story Viewer",
+      "shortTitle": "Story Viewer",
+      "badge": "Privatsphäre-Tool",
+      "heroTitle": "Instagram Story anonym ansehen – Instagram Story Viewer online ohne Login",
+      "description": "Sieh dir öffentliche Instagram Stories, Highlights und Creator-Inhalte bequem mit dem DolphinRadar Story Viewer an. Entdecke einen einfachen Weg, verfügbare öffentliche Inhalte anzusehen, ohne dein persönliches Instagram-Konto zu verbinden oder eine App zu installieren.",
+      "metaTitle": "Instagram Story anonym ansehen – Ohne Login | DolphinRadar",
+      "metaDescription": "Instagram Story anonym ansehen und Instagram Story Highlights anonym ansehen ohne Konto mit dem DolphinRadar Story Viewer online ohne Login. Kostenlos im Browser.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Ohne Instagram-Login",
+        "Kostenlos online",
+        "Direkt im Browser",
+        "Nur öffentliche Profile"
+      ],
+      "highlights": [
+        "Kein Instagram-Login, Passwort oder Session-Cookie erforderlich",
+        "Browserbasierter Story- und Highlight-Viewer für Desktop und Smartphone",
+        "Ausschließlich für öffentlich zugängliche Instagram-Profile entwickelt"
+      ],
+      "howToSteps": [
+        "Gib den Benutzernamen eines öffentlichen Instagram-Accounts ein oder füge die Profil-URL in das Suchfeld ein.",
+        "Öffne den öffentlichen Story Viewer oder wähle ein Beispielprofil, um die Ansicht direkt zu testen.",
+        "Sieh dir die angezeigten Story-Inhalte an und entdecke zugehörige öffentliche Profilinformationen."
+      ],
+      "richSections": [
+        {
+          "heading": "Was bedeutet Instagram Story anonym ansehen mit einem Story Viewer?",
+          "paragraphs": [
+            "Ein Instagram Story Viewer online ohne Login ist ein browserbasiertes Werkzeug, das verfügbare öffentliche Instagram Stories anzeigt, ohne dass du dein eigenes Instagram-Konto verknüpfen musst.",
+            "Anders als beim regulären Surfen in der Instagram-App bietet ein Online-Story-Viewer eine aufgeräumte Oberfläche zum Entdecken öffentlicher Foto- und Video-Stories.",
+            "DolphinRadar vereint anonymes Story-Ansehen, Profilanalysen und kostenlose Instagram Tools online in einem gemeinsamen Toolkit."
+          ]
+        },
+        {
+          "heading": "So kannst du Instagram Stories ohne Login ansehen",
+          "paragraphs": [
+            "Nutze den Online-Story-Viewer in drei einfachen Schritten – ganz ohne Instagram-Passwort oder App-Installation."
+          ],
+          "items": [
+            {
+              "title": "Instagram-Benutzernamen eingeben",
+              "body": "Gib den Benutzernamen eines öffentlichen Instagram-Accounts ein oder füge die Profil-URL in das Suchfeld ein."
+            },
+            {
+              "title": "Story Viewer öffnen",
+              "body": "Starte den öffentlichen Story Viewer oder wähle ein Beispielprofil, um die Oberfläche sofort zu prüfen."
+            },
+            {
+              "title": "Verfügbare Stories ansehen",
+              "body": "Prüfe angezeigte Story-Inhalte und erkunde ergänzende öffentliche Profilkennzahlen direkt im Browser."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Story Highlights anonym ansehen ohne Konto",
+          "paragraphs": [
+            "Instagram Stories sind kurzlebige Beiträge, während Highlights ausgewählte Stories sind, die Creator dauerhaft in ihrem Profil speichern.",
+            "Der Instagram Highlight Viewer strukturiert verfügbare öffentliche Highlight-Sammlungen übersichtlich neben aktiven Stories.",
+            "Sieh dir an, wie Marken Produkte präsentieren, Creator Reiseinhalte sortieren und Unternehmen wichtige Ankündigungen in Instagram Highlights bündeln."
+          ]
+        },
+        {
+          "heading": "Was kannst du mit unserem Instagram Story Viewer entdecken?",
+          "items": [
+            {
+              "title": "Aktive öffentliche Foto-Stories",
+              "body": "Betrachte öffentliche Bild-Stories im Vollformat in einer klaren Browser-Ansicht – ohne versehentliche Klicks, automatisches Weiterspringen oder App-Hinweise."
+            },
+            {
+              "title": "Kurzvideo-Stories im Hochformat",
+              "body": "Analysiere, wie Creator und Marken 15- bis 60-sekündige vertikale Story-Clips, Produktdemos und Behind-the-Scenes-Updates auf öffentlichen Profilen aufbauen."
+            },
+            {
+              "title": "Gespeicherte Instagram Highlights",
+              "body": "Stöbere in dauerhaften Highlight-Sammlungen nach Themen – etwa Preise, FAQs, Produktstarts oder Guides – auch lange nach Ablauf der 24-Stunden-Frist."
+            },
+            {
+              "title": "Profil- & Aktivitätskontext",
+              "body": "Kombiniere öffentliche Stories mit Bio-Details, Follower-Zahlen und Engagement-Snapshots, um den Account hinter jeder Story ganzheitlich einzuordnen."
+            }
+          ]
+        },
+        {
+          "heading": "Warum den DolphinRadar Online-Story-Viewer nutzen?",
+          "items": [
+            {
+              "title": "Recherche vom privaten Feed trennen",
+              "body": "Prüfe Wettbewerber-Launches oder Story-Formate von Creatorn, ohne deinen persönlichen Instagram-Algorithmus zu beeinflussen oder versehentlich über einen Firmenaccount zu tippen."
+            },
+            {
+              "title": "Keine Login-Cookies oder riskanten APKs",
+              "body": "Nutze das Tool direkt in Chrome, Safari oder im mobilen Browser – ohne Instagram-Passwort, ohne Browser-Erweiterung und ohne Drittanbieter-App."
+            },
+            {
+              "title": "Für Stories & Highlights gemacht",
+              "body": "Sieh dir temporäre 24-Stunden-Ankündigungen zusammen mit dauerhaften Highlight-Sammlungen in einer ablenkungsfreien Oberfläche an."
+            },
+            {
+              "title": "Ehrliche Grenzen bei öffentlichen Daten",
+              "body": "Strikt auf öffentlich zugängliche Konten beschränkt – verspricht niemals Zugriff auf private Profile, „Enge Freunde“-Stories oder gelöschte Medien."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Story Viewer für Marken, Creator und Marketer",
+          "items": [
+            {
+              "title": "Marken-Story-Recherche",
+              "body": "Untersuche, wie öffentliche Marken Produktstarts, Aktionen und Ankündigungen in Stories inszenieren."
+            },
+            {
+              "title": "Wettbewerber-Story-Analyse",
+              "body": "Analysiere öffentliche Storytelling-Formate von Mitbewerbern und entdecke relevante Content-Ideen für deine Branche."
+            },
+            {
+              "title": "Creator-Content-Research",
+              "body": "Verstehe, wie Creator visuelle Formate, Produktvorstellungen und öffentliche Highlights strukturieren."
+            },
+            {
+              "title": "Kreative Inspiration",
+              "body": "Finde erfolgreiche öffentliche Story-Muster als Impuls für deine eigene Content-Strategie."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Stories vs. Highlights im Überblick",
+          "paragraphs": [
+            "Instagram Stories laufen in der Regel nach 24 Stunden ab, sofern sie nicht früher gelöscht oder als Highlights gespeichert werden.",
+            "Highlights können auf einem öffentlichen Profil dauerhaft über das ursprüngliche 24-Stunden-Fenster hinaus sichtbar bleiben.",
+            "Ein öffentlicher Story Viewer kann weder gelöschte Inhalte wiederherstellen noch den Zugriff auf abgelaufene Stories garantieren."
+          ]
+        },
+        {
+          "heading": "Ist der DolphinRadar Instagram Story Viewer kostenlos?",
+          "paragraphs": [
+            "DolphinRadar bietet einen kostenlosen browserbasierten Zugang zur Instagram Story Viewer Oberfläche.",
+            "Du kannst die Beispieloberfläche ohne Verknüpfung eines Instagram-Kontos testen. Die Verfügbarkeit von Inhalten hängt von den Privatsphäre-Einstellungen des Profils und dem aktiven Tarif ab."
+          ]
+        },
+        {
+          "heading": "Verfügbarkeit öffentlicher Stories & Datenschutz",
+          "paragraphs": [
+            "Das Tool ist ausschließlich für öffentlich zugängliche Instagram-Inhalte gedacht.",
+            "Es kann keine privaten Konten, „Enge Freunde“-Stories, eingeschränkten Highlights oder gelöschten Medien entsperren.",
+            "Die Nutzung eines Viewers ohne persönlichen Instagram-Login bedeutet nicht automatisch, dass sämtliche plattformseitigen Zugriffsprotokolle ausgeschlossen sind.",
+            "Beispielinhalte demonstrieren die Benutzeroberfläche und stellen kein verifiziertes Live-Instagram-Ergebnis dar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein anonymer Instagram Story Viewer?",
+          "a": "Es ist eine Online-Oberfläche, mit der sich verfügbare öffentliche Instagram Stories ansehen lassen, ohne sich mit einem persönlichen Instagram-Konto anzumelden."
+        },
+        {
+          "q": "Kann ich öffentliche Instagram Stories ohne Konto ansehen?",
+          "a": "Ja. Öffentliche Story Viewer ermöglichen das Browsen verfügbarer öffentlicher Inhalte im Web. Mit DolphinRadar kannst du öffentliche Stories und Beispielprofile ohne Login testen."
+        },
+        {
+          "q": "Ist der DolphinRadar Instagram Story Viewer kostenlos?",
+          "a": "Du kannst den Online-Viewer und die integrierten Beispielprofile kostenlos ausprobieren."
+        },
+        {
+          "q": "Kann ich IG Stories ohne Anmeldung ansehen?",
+          "a": "Ja. Du kannst DolphinRadar direkt im Browser nutzen, ohne ein Instagram-Konto zu verbinden."
+        },
+        {
+          "q": "Kann ich private Instagram Stories ansehen?",
+          "a": "Nein. Private Inhalte liegen grundsätzlich außerhalb des unterstützten Bereichs."
+        },
+        {
+          "q": "Kann ich „Enge Freunde“-Stories anonym ansehen?",
+          "a": "Nein. „Enge Freunde“-Stories sind geschützte Inhalte und nicht öffentlich zugänglich."
+        },
+        {
+          "q": "Kann ich Instagram Story Highlights anonym ansehen ohne Konto?",
+          "a": "Der Viewer ist so aufgebaut, dass verfügbare öffentliche Highlights angezeigt werden können, sofern sie öffentlich zugänglich sind."
+        },
+        {
+          "q": "Kann ich abgelaufene Instagram Stories ansehen?",
+          "a": "In der Regel nicht, es sei denn, der Inhalt bleibt als öffentliches Highlight auf dem Profil gespeichert."
+        },
+        {
+          "q": "Brauche ich für den Online-Story-Viewer eine App?",
+          "a": "Nein. Das Tool läuft vollständig im Browser."
+        },
+        {
+          "q": "Garantiert das Ansehen ohne Login vollständige Anonymität?",
+          "a": "Nein. Kein persönliches Konto zu verknüpfen und keinerlei plattformseitige Protokollierung zu hinterlassen sind zwei unterschiedliche Aussagen."
+        },
+        {
+          "q": "Warum ist eine Instagram Story nicht verfügbar?",
+          "a": "Sie könnte abgelaufen, gelöscht oder auf privat bzw. eingeschränkt umgestellt worden sein."
+        },
+        {
+          "q": "Kann ich den Instagram Story Viewer auf dem Smartphone nutzen?",
+          "a": "Ja. Die Website ist vollständig für mobile Browser optimiert."
+        },
+        {
+          "q": "Eignet sich der Viewer für Marken- und Wettbewerbsrecherche?",
+          "a": "Öffentliche Story-Inhalte eignen sich sehr gut für seriöse Marketing- und Content-Recherchen."
+        },
+        {
+          "q": "Zeigt dieses Tool private Instagram-Direktnachrichten an?",
+          "a": "Nein."
+        },
+        {
+          "q": "Sind die angezeigten Beispiel-Stories Live-Ergebnisse?",
+          "a": "Nein. Integrierte Beispielprofile nutzen klar gekennzeichnete Demodaten, um die Darstellung zu demonstrieren."
+        }
+      ],
+      "finalCta": {
+        "heading": "Weitere kostenlose Instagram Tools entdecken",
+        "body": "Nutze auch den Instagram Profil Viewer für öffentliche Kontodaten, den Engagement Rate Rechner für Interaktionskennzahlen und den Instagram Aktivität Tracker für umfassende Berichte.",
+        "ctaText": "Kostenlosen Instagram Story Viewer testen",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-recent-follower-tracker",
+      "name": "Instagram Follower Tracker",
+      "shortTitle": "Follower Tracker",
+      "badge": "Follow-Aktivität",
+      "heroTitle": "Instagram Follower Tracker – Neue Follower & Wachstum analysieren",
+      "description": "Verstehe Zielgruppenveränderungen mit einem browserbasierten Instagram Follower Tracker. Analysiere Follower-Zahlen, neu erkannte Follower, historische Vergleiche und Wachstumsberichte, ohne dein persönliches Instagram-Konto zu verknüpfen.",
+      "metaTitle": "Instagram Follower Tracker – Wachstum analysieren | DolphinRadar",
+      "metaDescription": "Instagram Follower Wachstum analysieren, neue Follower entdecken und Follower-Veränderungen prüfen mit dem DolphinRadar Instagram Follower Tracker ohne Login.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Online Follower Checker",
+        "Ohne Instagram-Passwort",
+        "Berichte aus öffentlichen Daten"
+      ],
+      "highlights": [
+        "Follower-Zahlen und neu erkannte Follower über die Zeit vergleichen",
+        "Kein Instagram-Login, kein Passwort und keine Drittanbieter-App nötig",
+        "Browserbasierte Wachstumsberichte mit praktischem CSV-Export"
+      ],
+      "howToSteps": [
+        "Erstelle den ersten Snapshot mit dem verfügbaren Follower-Stand und den unterstützten Zielgruppendaten.",
+        "Vergleiche spätere Beobachtungen über die Zeit mit dieser Ausgangsbasis.",
+        "Prüfe erkannte Zugänge, Verluste und Netto-Wachstum in klaren Berichtszeiträumen."
+      ],
+      "richSections": [
+        {
+          "heading": "So kannst du das Instagram Follower Wachstum analysieren",
+          "items": [
+            {
+              "title": "Schritt 1: Öffentlichen Benutzernamen eingeben",
+              "body": "Starte mit einem beliebigen öffentlich zugänglichen Instagram-Handle oder füge die Profil-URL ein – ganz ohne Instagram-Login oder App-Download."
+            },
+            {
+              "title": "Schritt 2: Ausgangs-Snapshot erfassen",
+              "body": "Halte den aktuellen Follower-Stand und den verfügbaren Zielgruppen-Snapshot fest, damit spätere Veränderungen gegen eine echte Referenz gemessen werden."
+            },
+            {
+              "title": "Schritt 3: Wachstum über Zeiträume vergleichen",
+              "body": "Verfolge Netto-Zugänge, prozentuales Wachstum und neu erkannte Follower über Wochen oder Kampagnen hinweg in einer übersichtlichen Zeitachse."
+            }
+          ]
+        },
+        {
+          "heading": "Was zeigt dir ein Instagram Follower Tracker?",
+          "items": [
+            {
+              "title": "Neu erkannte öffentliche Follower",
+              "body": "Mache neu hinzugekommene Konten zwischen vergleichbaren Snapshots sichtbar, um neue Creator-Kontakte, Marken-Fans oder plötzliche Wachstumsschübe zu erkennen."
+            },
+            {
+              "title": "Follower-Deltas im Zeitvergleich",
+              "body": "Vergleiche exakte Follower-Stände über Wochen oder Kampagnenfenster hinweg und erkenne sofort, ob ein Account wächst, stagniert oder an Dynamik verliert."
+            },
+            {
+              "title": "Zugänge vs. Verluste im Gleichgewicht",
+              "body": "Sieh Netto-Wachstum neben erfassten Abgängen, sofern Listenhistorien vorliegen – so verbirgt eine scheinbar stabile Gesamtzahl keine hohe Fluktuation."
+            },
+            {
+              "title": "Chronologischer Wachstumsverlauf",
+              "body": "Verwandle manuelle Stichproben in ein sauberes historisches Protokoll, das du als CSV für Kunden-Decks, Sponsor-Prüfungen oder Kampagnen-Reviews exportieren kannst."
+            }
+          ]
+        },
+        {
+          "heading": "Wie funktioniert der Instagram Follower Tracker?",
+          "items": [
+            {
+              "title": "Schritt 1: Baseline-Snapshot sichern",
+              "body": "Erfasse den Ausgangs-Follower-Stand und die verfügbaren Listendaten des öffentlichen Accounts als verlässlichen Referenzpunkt."
+            },
+            {
+              "title": "Schritt 2: Nachfolgende Snapshots abgleichen",
+              "body": "Vergleiche spätere Erfassungen mit der Ausgangsbasis, sodass Neuzugänge und Netto-Veränderungen objektiv protokolliert werden statt aus der App-Sortierung zu raten."
+            },
+            {
+              "title": "Schritt 3: Zeitachse prüfen & CSV exportieren",
+              "body": "Bewerte das Wachstumstempo über Berichtszeiträume und lade strukturierte Tabellen herunter, um sie mit Engagement- und Kampagnendaten abzugleichen."
+            }
+          ]
+        },
+        {
+          "heading": "Rechenbeispiel für das Instagram Follower Wachstum",
+          "paragraphs": [
+            "Ein Creator startet eine Kampagne mit 15.000 Followern und erreicht am Ende 15.600 Follower. Das Netto-Follower-Wachstum beträgt 600 Follower.",
+            "Die Follower-Wachstumsrate lautet: (15.600 − 15.000) ÷ 15.000 × 100 = 4 %.",
+            "Der Account verzeichnete im beobachteten Zeitraum 4 % Netto-Wachstum. Das reine Netto-Wachstum allein zeigt jedoch nicht die genaue Zahl einzelner Follow- und Unfollow-Vorgänge."
+          ]
+        },
+        {
+          "heading": "Instagram Follower vs. Following (Gefolgt)",
+          "paragraphs": [
+            "Follower sind Konten, die einem Profil folgen. Following (Gefolgt) bezeichnet dagegen die Konten, denen das Profil selbst folgt.",
+            "Ein Instagram Follower Tracker konzentriert sich auf eingehende Zielgruppen-Beziehungen. Der Instagram Following Viewer ist für ausgehende Verbindungen gedacht.",
+            "Diese klare Unterscheidung hilft dir, für jede Analysefrage das passende Tool zu wählen."
+          ]
+        },
+        {
+          "heading": "Follower-Analysen für Marketing und Creator-Wachstum",
+          "items": [
+            {
+              "title": "Influencer-Zielgruppenanalyse",
+              "body": "Bewerte die Zielgruppenentwicklung zusammen mit öffentlichen Engagement-Kennzahlen, bevor du Creator-Kooperationen planst."
+            },
+            {
+              "title": "Creator-Wachstums-Monitoring",
+              "body": "Vergleiche Follower-Zuwächse gezielt über verschiedene Veröffentlichungsphasen und Content-Serien hinweg."
+            },
+            {
+              "title": "Kampagnen-Performance prüfen",
+              "body": "Beobachte Zielgruppenbewegungen rund um Produktstarts, Gewinnspiele, Aktionen und Marketing-Kampagnen."
+            },
+            {
+              "title": "Social-Media-Reporting",
+              "body": "Strukturiere Follower-Stände und Wachstumsraten sauber für interne Meetings oder Kundenpräsentationen."
+            }
+          ]
+        },
+        {
+          "heading": "Warum unseren Instagram Follower Tracker im Browser nutzen?",
+          "items": [
+            {
+              "title": "Mehr als statische Follower-Zahlen",
+              "body": "Eine einzelne Zahl im Profil verrät nichts über Dynamik. Snapshot-Vergleiche zeigen klar, ob eine Zielgruppe aktiv wächst oder stagniert."
+            },
+            {
+              "title": "Kampagneneffekte sichtbar machen",
+              "body": "Setze Wachstumsprozente direkt in Bezug zu Produkt-Drops, Reels-Serien oder Kooperationen, um zu sehen, was wirklich wirkt."
+            },
+            {
+              "title": "Kein Risiko einer Kontosperre",
+              "body": "Anders als Smartphone-Apps, die für das Auslesen von Listen dein Instagram-Login fordern, arbeitet DolphinRadar im Browser und berührt deine Zugangsdaten nie."
+            },
+            {
+              "title": "Bereit für Agentur- & Team-Reports",
+              "body": "Kombiniere Wachstumstrends mit Engagement-Werten und CSV-Exporten, statt jede Woche manuelle Screenshots anzufertigen."
+            }
+          ]
+        },
+        {
+          "heading": "Wie genau ist Instagram Follower Tracking?",
+          "paragraphs": [
+            "Die Genauigkeit hängt von Datenvollständigkeit, öffentlicher Zugänglichkeit des Kontos und dem Erfassungsintervall ab.",
+            "Ein neu erkannter Follower muss nicht zwingend exakt in der Minute der Erfassung gefolgt sein.",
+            "Unvollständige Follower-Listen, gelöschte Konten und geänderte Privatsphäre-Einstellungen können historische Vergleiche beeinflussen.",
+            "Beispielberichte nutzen klar gekennzeichnete Demoprofile, um Dashboard-Aufbau und CSV-Exportformat anschaulich zu zeigen."
+          ]
+        },
+        {
+          "heading": "Kostenloser Instagram Follower Tracker",
+          "paragraphs": [
+            "Teste den interaktiven Follower-Bericht ganz ohne Verknüpfung eines Instagram-Kontos.",
+            "Aktualisierungsintervalle, Account-Kontingente und Tarife findest du transparent auf unserer Preisseite."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Follower Tracker?",
+          "a": "Ein Tool, das verfügbare Follower-Zahlen, Zielgruppenveränderungen und historische Wachstumstrends strukturiert aufbereitet."
+        },
+        {
+          "q": "Kann ich neue Instagram-Follower prüfen?",
+          "a": "Neu erkannte Follower lassen sich identifizieren, sobald vergleichbare Follower-Listen-Snapshots vorliegen."
+        },
+        {
+          "q": "Kann ich Instagram-Follower ohne Login tracken?",
+          "a": "Ja. DolphinRadar läuft im Browser und erfordert keine Instagram-Zugangsdaten."
+        },
+        {
+          "q": "Ist die Instagram-Follower-Reihenfolge chronologisch?",
+          "a": "Die aktuelle Reihenfolge in einer Follower-Liste sollte nicht als zuverlässige chronologische Zeitachse interpretiert werden."
+        },
+        {
+          "q": "Sehe ich den exakten Zeitpunkt eines neuen Follows?",
+          "a": "Nicht zwingend. Erkennungszeitpunkt und tatsächlicher Zeitpunkt der Aktion können voneinander abweichen."
+        },
+        {
+          "q": "Was ist die Instagram Follower-Wachstumsrate?",
+          "a": "Sie beschreibt die prozentuale Veränderung der Follower-Zahl zwischen zwei Messzeitpunkten."
+        },
+        {
+          "q": "Kann das Follower-Wachstum auch negativ sein?",
+          "a": "Ja. Negatives Wachstum zeigt einen Rückgang der erfassten Zielgruppengröße im betrachteten Zeitraum."
+        },
+        {
+          "q": "Eignen sich Follower-Analysen für Influencer-Recherche?",
+          "a": "Ja. Wachstumskennzahlen liefern wertvollen Kontext ergänzend zu Engagement Rate und Content-Qualität."
+        },
+        {
+          "q": "Kann Follower-Wachstum allein Fake-Follower entlarven?",
+          "a": "Nein. Wachstumsmuster allein reichen nicht aus, um die Authentizität einer Zielgruppe eindeutig zu belegen."
+        },
+        {
+          "q": "Kann ich private Follower-Listen analysieren?",
+          "a": "Nein."
+        },
+        {
+          "q": "Lässt sich die Follower-Historie vor Beginn des Trackings wiederherstellen?",
+          "a": "Nur dann, wenn bereits passende frühere Beobachtungen vorliegen."
+        },
+        {
+          "q": "Benötigt der Follower Tracker eine App?",
+          "a": "Nein. Das Tool ist zu 100 % browserbasiert."
+        },
+        {
+          "q": "Kann ich Follower-Zahlen über mehrere Kampagnen vergleichen?",
+          "a": "Ja, sofern konsistente Beobachtungsdaten für die jeweiligen Zeiträume vorliegen."
+        },
+        {
+          "q": "Kann ich Instagram Follower-Analysen als CSV exportieren?",
+          "a": "Das Beispiel-Dashboard demonstriert das strukturierte CSV-Exportformat direkt zum Ausprobieren."
+        },
+        {
+          "q": "Sind die Beispiel-Follower-Berichte Live-Daten?",
+          "a": "Nein. Integrierte Beispielberichte verwenden klar gekennzeichnete Demo-Profile zur Vorschau von Dashboard und CSV-Layout."
+        }
+      ],
+      "finalCta": {
+        "heading": "Verstehe deine Instagram-Zielgruppe ganzheitlich",
+        "body": "Kombiniere den Instagram Follower Tracker mit dem Unfollower Tracker und dem Instagram Engagement Rate Rechner für ein vollständiges Bild deiner Performance.",
+        "ctaText": "Instagram Follower-Analysen entdecken",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-unfollowers-tracker",
+      "name": "Instagram Unfollower Tracker",
+      "shortTitle": "Unfollower Tracker",
+      "badge": "Zielgruppen-Audit",
+      "heroTitle": "Wer entfolgt mir auf Instagram – Instagram Unfollower Tracker kostenlos ohne Passwort",
+      "description": "Prüfe Follower-Verluste, Zielgruppenbewegungen und Retention-Trends mit dem DolphinRadar Instagram Unfollower Tracker. Sieh, wie historische Snapshot-Vergleiche zeigen, wer dir entfolgt ist – komplett kostenlos im Browser und ohne Instagram-Passwort.",
+      "metaTitle": "Wer entfolgt mir auf Instagram? Unfollower Tracker | DolphinRadar",
+      "metaDescription": "Sehen wer mir entfolgt ist Instagram kostenlos: Analysiere Follower-Verluste und Bindungstrends mit dem Instagram Unfollower Tracker kostenlos ohne Passwort.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Ohne Instagram-Passwort",
+        "Online-Berichte",
+        "Kostenloser Online-Zugang"
+      ],
+      "highlights": [
+        "Historische Follower-Snapshots vergleichen – ohne Instagram-Passwort",
+        "Verlorene Follower, Neuzugänge, Netto-Veränderung und Churn auswerten",
+        "Browserbasierte Reports ohne App und ohne riskantes Auto-Unfollow"
+      ],
+      "howToSteps": [
+        "Beginne mit einem ersten Baseline-Snapshot der verfügbaren Follower-Daten.",
+        "Vergleiche spätere vergleichbare Snapshots, um Unterschiede zwischen beiden Zeitpunkten zu erkennen.",
+        "Bewerte Follower-Verluste (Churn) immer zusammen mit Neuzugängen und Engagement-Werten."
+      ],
+      "richSections": [
+        {
+          "heading": "So findest du heraus: Wer entfolgt mir auf Instagram?",
+          "items": [
+            {
+              "title": "Schritt 1: Ausgangs-Snapshot der Follower erfassen",
+              "body": "Eine einzelne aktuelle Liste kann nicht zeigen, wer früher gegangen ist – starte daher mit einer Ausgangsbeobachtung des öffentlichen Profils."
+            },
+            {
+              "title": "Schritt 2: Folge-Vergleich durchführen",
+              "body": "Gleiche einen neueren vergleichbaren Snapshot mit der Ausgangsbasis ab, um Konten hervorzuheben, die nicht mehr in der Liste erscheinen."
+            },
+            {
+              "title": "Schritt 3: Verluste neben Neuzugängen prüfen",
+              "body": "Betrachte erfasste Abgänge zusammen mit neuen Followern und Netto-Wachstum, um deine tatsächliche Zielgruppenbindung realistisch einzuschätzen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Follower-Verlust über die Zeit verfolgen",
+          "items": [
+            {
+              "title": "Erfasste Follower-Abgänge",
+              "body": "Erkenne Konten, die in einem früheren Snapshot vorhanden waren, in einer späteren vergleichbaren Liste aber fehlen – sauber dokumentiert statt geraten."
+            },
+            {
+              "title": "Neugewinnung vs. Abwanderung im Vergleich",
+              "body": "Stelle neue Follower und erfasste Verluste im selben Zeitraum gegenüber, um zu erkennen, wie stark Abwanderung dein Wachstum bremst."
+            },
+            {
+              "title": "Netto-Retention-Trend",
+              "body": "Prüfe, ob deine Zielgruppe nach einem Themenwechsel, veränderter Posting-Frequenz oder bezahlter Reichweite stabil bleibt."
+            },
+            {
+              "title": "Zeitraum-für-Zeitraum-Historie",
+              "body": "Strukturiere Bindungstrends wöchentlich oder monatlich statt auf Bauchgefühl oder manuelle Stichproben zu vertrauen."
+            }
+          ]
+        },
+        {
+          "heading": "Wie funktioniert ein Instagram Unfollower Tracker?",
+          "items": [
+            {
+              "title": "Schritt 1: Ausgangsliste festhalten",
+              "body": "Speichere einen ersten vergleichbaren Follower-Snapshot – denn eine Momentaufnahme allein kann vergangene Unfollows nie rekonstruieren."
+            },
+            {
+              "title": "Schritt 2: Spätere Snapshots abgleichen",
+              "body": "Vergleiche spätere Erfassungen gegen die Baseline, um fehlende Einträge zu markieren – inklusive des Hinweises, dass auch Deaktivierungen oder Namensänderungen ursächlich sein können."
+            },
+            {
+              "title": "Schritt 3: Churn im Kontext bewerten",
+              "body": "Kombiniere Abgangszahlen mit Posting-Rhythmus und Engagement Rate, um normale Fluktuation von inhaltlichen Problemen zu unterscheiden."
+            }
+          ]
+        },
+        {
+          "heading": "So analysierst du Instagram Zielgruppen-Churn",
+          "paragraphs": [
+            "Zielgruppen-Churn beschreibt den Verlust von Followern innerhalb eines festgelegten Berichtszeitraums.",
+            "Startet ein Account beispielsweise mit 10.000 Followern und verliert im Beobachtungszeitraum 200 Follower, liegt die illustrative Churn-Rate bei 2 % (bezogen auf den Ausgangsbestand).",
+            "Gewinnt derselbe Account gleichzeitig 300 neue Follower, beträgt das Netto-Wachstum 100 Follower. Erst das Zusammenspiel aus Churn und Neugewinnung zeigt die echte Entwicklung."
+          ]
+        },
+        {
+          "heading": "Unfollowers vs. Accounts, die nicht zurückfolgen",
+          "paragraphs": [
+            "Unfollowers sind Accounts, die einem Profil früher gefolgt sind, in einer späteren vergleichbaren Follower-Liste jedoch nicht mehr auftauchen.",
+            "Accounts, die nicht zurückfolgen (Non-Followers), haben dem Profil unter Umständen niemals gefolgt.",
+            "Beides sind unterschiedliche Kennzahlen und erfordern getrennte Datenvergleiche."
+          ]
+        },
+        {
+          "heading": "Retention-Analyse für Creator und Marken",
+          "paragraphs": [
+            "Ein Follower-Verlust allein beweist nicht, aus welchem Grund ein einzelnes Konto entfolgt ist."
+          ],
+          "items": [
+            {
+              "title": "Content-Performance prüfen",
+              "body": "Untersuche, ob Zielgruppenveränderungen zeitlich mit neuen Formaten oder geänderten Veröffentlichungsmustern zusammenfallen."
+            },
+            {
+              "title": "Kampagnen auswerten",
+              "body": "Beobachte Follower-Zuwächse und anschließende Abgänge rund um Marketing-Kampagnen oder Gewinnspiele."
+            },
+            {
+              "title": "Langfristiges Creator-Management",
+              "body": "Verstehe nachhaltige Trends bei der Bindung deiner Stamm-Community."
+            },
+            {
+              "title": "Agentur-Reporting",
+              "body": "Bereite verfügbare Zielgruppenbeobachtungen übersichtlich für autorisierte Kundenberichte auf."
+            }
+          ]
+        },
+        {
+          "heading": "Warum ein Instagram Unfollower Tracker kostenlos ohne Passwort?",
+          "items": [
+            {
+              "title": "Schutz vor Login-Warnungen & Sperren",
+              "body": "Massen-Unfollow-Apps lösen häufig Sicherheitsprüfungen oder temporäre Instagram-Sperren aus. DolphinRadar fragt niemals nach deinem Passwort oder deinen Cookies."
+            },
+            {
+              "title": "Echte Unfollower von Non-Followern trennen",
+              "body": "Vermeide irreführende „Folgt-nicht-zurück“-Listen und arbeite mit sauberen Snapshot-zu-Snapshot-Retention-Werten."
+            },
+            {
+              "title": "Reine Analyse – null riskante Automatisierung",
+              "body": "Ausschließlich für Auswertung und Retention-Review konzipiert – ohne automatisiertes Entfolgen, das gegen Plattformregeln verstößt."
+            },
+            {
+              "title": "Churn gemeinsam mit Engagement betrachten",
+              "body": "Sieh Follower-Verluste im Kontext von Engagement Rate und Wachstum, damit du nicht auf normale wöchentliche Schwankungen überreagierst."
+            }
+          ]
+        },
+        {
+          "heading": "Kostenloser Zugang zum Unfollower-Beispielbericht",
+          "paragraphs": [
+            "Der interaktive Beispielbericht ist kostenlos zugänglich und veranschaulicht Follower-Zugänge, Abgänge und Zielgruppen-Reporting.",
+            "Laufende Unfollower-Erkennung basiert auf vergleichbaren historischen Follower-Snapshots über mehrere Berichtszeiträume."
+          ]
+        },
+        {
+          "heading": "Genauigkeit & Grenzen beim Unfollower-Tracking",
+          "paragraphs": [
+            "Ein Instagram Unfollower Tracker kann aus einem einzelnen aktuellen Snapshot keine vollständige Vergangenheit rekonstruieren.",
+            "Erfassungsintervall und Datenvollständigkeit bestimmen, wie aussagekräftig Vergleiche sind.",
+            "Das Tool entsperrt keine privaten Konten und führt kein automatisches Entfolgen aus. Beispielberichte sind illustrativ und keine Live-Tracking-Daten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Unfollower Tracker?",
+          "a": "Ein Analyse-Tool, das historische Follower-Snapshots vergleicht, um mögliche Follower-Verluste sichtbar zu machen."
+        },
+        {
+          "q": "Kann ich sehen, wer mir vor Beginn des Trackings entfolgt ist?",
+          "a": "Nur dann, wenn bereits geeignete frühere Follower-Daten vorliegen."
+        },
+        {
+          "q": "Kann ich sehen wer mir entfolgt ist Instagram kostenlos testen?",
+          "a": "Ja. Unser interaktiver Unfollower-Beispielbericht und die kostenlosen Toolkit-Werkzeuge lassen sich gratis online nutzen."
+        },
+        {
+          "q": "Kann ich Unfollower ohne Instagram-Passwort prüfen?",
+          "a": "Ja. Das Tool erfordert keinerlei Instagram-Zugangsdaten."
+        },
+        {
+          "q": "Sehe ich die genaue Uhrzeit eines Unfollows?",
+          "a": "Snapshot-Vergleiche zeigen grundsätzlich den Erfassungszeitpunkt, nicht die exakte Minute des Entfolgens."
+        },
+        {
+          "q": "Sind Unfollower und Non-Follower dasselbe?",
+          "a": "Nein. Unfollower haben dem Account zuvor gefolgt, während Non-Follower möglicherweise nie gefolgt sind."
+        },
+        {
+          "q": "Benachrichtigt Instagram Nutzer über einzelne Unfollows?",
+          "a": "Instagram verschickt grundsätzlich keine Benachrichtigungen über einzelne Entfolgungen."
+        },
+        {
+          "q": "Kann der Tracker auf private Follower-Listen zugreifen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann dieses Tool Accounts automatisch entfolgen?",
+          "a": "Nein. Es dient ausschließlich der Analyse und Berichterstattung."
+        },
+        {
+          "q": "Können gelöschte Konten als Follower-Verlust erscheinen?",
+          "a": "Ja. Fehlende Einträge können mehrere Ursachen haben, darunter auch Deaktivierungen oder Löschungen."
+        },
+        {
+          "q": "Was bedeutet Instagram Zielgruppen-Churn?",
+          "a": "Churn beschreibt den Verlust von Followern während eines definierten Berichtszeitraums."
+        },
+        {
+          "q": "Ist es immer ein schlechtes Zeichen, Follower zu verlieren?",
+          "a": "Nein. Leichte Fluktuation ist normal und sollte stets im Kontext von Reichweite und Engagement bewertet werden."
+        },
+        {
+          "q": "Kann ich Follower-Verluste mit der Engagement Rate vergleichen?",
+          "a": "Ja. Beide Kennzahlen ergänzen sich sehr gut bei der Bewertung der Zielgruppenqualität."
+        },
+        {
+          "q": "Erklärt ein Unfollower-Bericht, warum jemand entfolgt ist?",
+          "a": "Nein. Eine Veränderung in einer Liste lässt keine sicheren Rückschlüsse auf persönliche Motive zu."
+        },
+        {
+          "q": "Handelt es sich beim Unfollower-Beispielbericht um Live-Daten?",
+          "a": "Nein. Integrierte Beispielberichte verwenden klar gekennzeichnete Demo-Profile zur Darstellung des Report-Formats."
+        }
+      ],
+      "finalCta": {
+        "heading": "Follower-Verlust und Wachstum gemeinsam verstehen",
+        "body": "Nutze zusätzlich den Instagram Follower Tracker für Wachstumstrends und den Instagram Engagement Rate Rechner für Beitragsinteraktionen.",
+        "ctaText": "Instagram Unfollower-Analysen entdecken",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-engagement-calculator",
+      "name": "Instagram Engagement Rate Rechner",
+      "shortTitle": "Engagement Rechner",
+      "badge": "Kostenloser Rechner",
+      "heroTitle": "Kostenloser Instagram Engagement Rate Rechner",
+      "description": "Interaktionsrate Instagram berechnen in Sekunden – anhand von Follower-Zahl, durchschnittlichen Likes und Kommentaren. Unser kostenloser Instagram Engagement Rate Rechner unterstützt Creator, Marken und Marketing-Teams bei Content-Vergleichen und Influencer-Bewertungen.",
+      "metaTitle": "Instagram Engagement Rate Rechner kostenlos | DolphinRadar",
+      "metaDescription": "Instagram Engagement Rate berechnen (Formel & Benchmarks): Interaktionsrate Instagram berechnen mit Followern, Likes und Kommentaren – kostenlos & ohne Login.",
+      "mode": "calculator",
+      "trustBadges": [
+        "Kostenloser Online-Rechner",
+        "Ohne Login",
+        "Sofortige Ergebnisse",
+        "Transparente Formel"
+      ],
+      "highlights": [
+        "Berechnung sofort ohne Verknüpfung eines Instagram-Kontos",
+        "Transparente Follower-basierte Formel mit direkter Prozentanzeige",
+        "Creator und Wettbewerber mit einheitlichen Eingaben fair vergleichen"
+      ],
+      "howToSteps": [
+        "Gib Instagram Follower, durchschnittliche Likes pro Beitrag und durchschnittliche Kommentare pro Beitrag ein.",
+        "Prüfe sofort die Follower-basierte Engagement Rate samt Benchmark-Einordnung.",
+        "Vergleiche ähnliche Accounts auf Basis derselben repräsentativen Beitragsauswahl."
+      ],
+      "richSections": [
+        {
+          "heading": "So kannst du die Interaktionsrate auf Instagram berechnen",
+          "items": [
+            {
+              "title": "Schritt 1: Öffentliche Follower-Zahl eingeben",
+              "body": "Trage die aktuelle Follower-Zahl des Accounts als konsistente Basis ein, um Creator ähnlicher Größe fair zu vergleichen."
+            },
+            {
+              "title": "Schritt 2: Durchschnittliche Likes & Kommentare ergänzen",
+              "body": "Gib die durchschnittlichen sichtbaren Likes und Kommentare über eine repräsentative Auswahl aktueller Beiträge oder Reels ein – Ausreißer ggf. separat betrachten."
+            },
+            {
+              "title": "Schritt 3: Sofort benchmarken",
+              "body": "Lies die Follower-basierte Engagement Rate sofort ab und vergleiche mehrere Creator direkt nach exakt derselben Formel."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Engagement Rate Formel",
+          "paragraphs": [
+            "Engagement Rate (%) = (Durchschnittliche Likes + Durchschnittliche Kommentare) ÷ Follower × 100",
+            "Diese Follower-basierte Interaktionsrate setzt die durchschnittlichen sichtbaren Interaktionen ins Verhältnis zur gesamten Zielgruppengröße.",
+            "Die Formel eignet sich besonders gut für den Vergleich öffentlich sichtbarer Creator-Kennzahlen, wenn private Reichweiten- oder Impressionsdaten nicht zugänglich sind."
+          ]
+        },
+        {
+          "heading": "Rechenbeispiel: Instagram Engagement Rate berechnen",
+          "paragraphs": [
+            "Angenommen, ein Instagram-Creator hat 20.000 Follower, durchschnittlich 780 Likes pro Beitrag und 60 Kommentare pro Beitrag.",
+            "Die durchschnittlichen Gesamtinteraktionen betragen 840. Daraus ergibt sich: Engagement Rate = 840 ÷ 20.000 × 100.",
+            "Die berechnete Engagement Rate liegt bei 4,2 %."
+          ]
+        },
+        {
+          "heading": "Was ist eine gute Instagram Engagement Rate? (Benchmarks)",
+          "paragraphs": [
+            "Was als gute Instagram Engagement Rate gilt, hängt stark von Kontogröße, Branche, Content-Format, Messzeitraum und Berechnungsmethode ab.",
+            "Eine Rate von 4 % kann in einem Umfeld hervorragend sein, sollte aber nie als universeller Maßstab gelten. Vergleiche stets Accounts ähnlicher Größe und mit gleichen Formaten nach derselben Formel.",
+            "Für belastbare Benchmarks nutze Branchenstudien mit klar ausgewiesener Stichprobengröße, Zeitraum und Methodik."
+          ]
+        },
+        {
+          "heading": "Instagram Engagement-Kennzahlen einfach erklärt",
+          "items": [
+            {
+              "title": "Follower-Zahl (Nenner)",
+              "body": "Die gesamte Zielgruppengröße, die Interaktionen normiert, sodass ein 15K-Creator und ein 150K-Creator auf einer fairen Prozentskala verglichen werden können."
+            },
+            {
+              "title": "Durchschnittliche sichtbare Likes",
+              "body": "Der Mittelwert der Likes über eine einheitliche Auswahl aktueller Beiträge – ein Indikator für visuelle Anziehungskraft und Feed-Aufmerksamkeit."
+            },
+            {
+              "title": "Durchschnittliche öffentliche Kommentare",
+              "body": "Der Mittelwert der Kommentare derselben Beiträge – oft ein stärkeres Signal für echtes Community-Vertrauen und Kaufinteresse als Likes allein."
+            },
+            {
+              "title": "Kombinierte Engagement Rate (%)",
+              "body": "Durchschnittliche Likes plus Kommentare geteilt durch Follower mal 100 – liefert Marken eine schnelle, reproduzierbare Kennzahl für Kooperations-Shortlists."
+            }
+          ]
+        },
+        {
+          "heading": "Engagement Rate nach Followern vs. Reichweite vs. Aufrufen",
+          "paragraphs": [
+            "Die Follower-basierte Engagement Rate vergleicht Interaktionen mit den Gesamt-Followern. Die Reichweiten-basierte Rate bezieht sich auf erreichte Konten, die View-basierte Rate auf Inhaltsaufrufe.",
+            "Diese Formeln messen unterschiedliche Aspekte der Performance. Ihre Ergebnisse dürfen nicht direkt verglichen werden, ohne den jeweiligen Nenner zu berücksichtigen.",
+            "Der Rechner von DolphinRadar arbeitet mit der transparenten Follower-basierten Formel."
+          ]
+        },
+        {
+          "heading": "Influencer Engagement Rechner für Marketing-Teams",
+          "items": [
+            {
+              "title": "Influencer-Prüfung vor dem Outreach",
+              "body": "Erkenne aufgeblähte Follower-Zahlen in Sekunden, indem du prüfst, ob aktuelle Beiträge tatsächlich proportionale Likes und Gespräche auslösen."
+            },
+            {
+              "title": "Faire Kooperationspreise prüfen",
+              "body": "Vergleiche Engagement-Werte über deine Creator-Shortlist vor Honorarverhandlungen, damit dein Budget in aktive Zielgruppen fließt."
+            },
+            {
+              "title": "Wettbewerber-Content benchmarken",
+              "body": "Miss die Performance von Wettbewerbern bei Reels vs. Karussell-Beiträgen mit exakt derselben Follower-basierten Formel auf öffentlichen Posts."
+            },
+            {
+              "title": "Kundenfertiges Kampagnen-Reporting",
+              "body": "Übernimm transparente, reproduzierbare Engagement-Werte direkt in Agentur-Präsentationen statt mit fehleranfälligen Tabellenformeln zu kämpfen."
+            }
+          ]
+        },
+        {
+          "heading": "Warum unseren kostenlosen Instagram Engagement Rate Rechner nutzen?",
+          "items": [
+            {
+              "title": "Einheitliche, vergleichbare Formel",
+              "body": "Vermeide das Vermischen von Reichweiten- und Follower-Raten – jede Berechnung folgt einer einzigen klaren und wiederholbaren Methodik."
+            },
+            {
+              "title": "Sofortergebnis ohne Registrierung",
+              "body": "Live-Neuberechnung während der Eingabe – ohne Paywall, ohne E-Mail-Zwang und ohne Verknüpfung eines Instagram-Kontos."
+            },
+            {
+              "title": "Für Posts, Karussells & Reels geeignet",
+              "body": "Gib durchschnittliche Reel- oder Karussell-Interaktionen ein, um zu vergleichen, welches Format die stärkste prozentuale Resonanz erzielt."
+            },
+            {
+              "title": "Ehrliches Benchmarking statt Scheingenauigkeit",
+              "body": "Benennt die Grenzen klar – verspricht niemals, private Insights zu ersetzen oder die Echtheit von Followern zu beweisen."
+            }
+          ]
+        },
+        {
+          "heading": "So verbesserst du die Genauigkeit deiner Berechnung",
+          "items": [
+            {
+              "title": "Einheitliche Beitragsstichprobe wählen",
+              "body": "Bilde bei jedem verglichenen Account den Durchschnitt über dieselbe Anzahl aktueller, nicht angepinnter Beiträge (z. B. die letzten 10–12 Posts)."
+            },
+            {
+              "title": "Ausgeblendete Like-Zahlen ausschließen",
+              "body": "Gib niemals Null ein, wenn ein Creator Like-Zahlen verborgen hat – überspringe solche Beiträge oder vermerke sie separat, um den Schnitt nicht zu verzerren."
+            },
+            {
+              "title": "Virale Ausreißer separat betrachten",
+              "body": "Ein einzelnes virales Reel kann den Durchschnitt verdoppeln; prüfe vor einer Kooperation auch den typischen Median neben dem Mittelwert."
+            },
+            {
+              "title": "Immer im selben Format vergleichen",
+              "body": "Vergleiche Reels mit Reels und Karussells mit Karussells und halte Follower-basierte sowie Reichweiten-basierte Raten strikt getrennt."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Engagement Rate Rechner?",
+          "a": "Er berechnet den prozentualen Anteil der Interaktionen im Verhältnis zu einer gewählten Zielgruppen-Kennzahl."
+        },
+        {
+          "q": "Wie berechne ich die Instagram Engagement Rate?",
+          "a": "Addiere durchschnittliche Likes und Kommentare, teile das Ergebnis durch die Follower-Zahl und multipliziere mit 100."
+        },
+        {
+          "q": "Ist dieser Instagram Engagement Rechner kostenlos?",
+          "a": "Ja, der Rechner steht dauerhaft kostenlos online zur Verfügung."
+        },
+        {
+          "q": "Was bedeutet Instagram ER Rechner?",
+          "a": "ER steht für Engagement Rate (Interaktionsrate). Ein ER-Rechner ermittelt genau diese Performance-Kennzahl."
+        },
+        {
+          "q": "Muss ich mich bei Instagram einloggen?",
+          "a": "Nein. Der Rechner arbeitet direkt mit manuell eingegebenen Kennzahlen."
+        },
+        {
+          "q": "Ist eine Engagement Rate von 5 % gut?",
+          "a": "In vielen Kontexten ist das ein starker Wert; aussagekräftig wird er jedoch erst im Vergleich zu Kontogröße und Nische."
+        },
+        {
+          "q": "Kann ich die Engagement Rate für Instagram Reels berechnen?",
+          "a": "Ja. Du kannst durchschnittliche Reel-Likes und -Kommentare problemlos mit der Follower-basierten Formel auswerten."
+        },
+        {
+          "q": "Fließen Speicherungen und Shares in die Berechnung ein?",
+          "a": "Nein. Dieser Rechner nutzt öffentlich sichtbare Likes und Kommentare."
+        },
+        {
+          "q": "Kann die Engagement Rate Fake-Follower entlarven?",
+          "a": "Nein. Die Engagement Rate allein kann die Authentizität einer Zielgruppe nicht zweifelsfrei bestätigen."
+        },
+        {
+          "q": "Kann die Engagement Rate über 100 % liegen?",
+          "a": "Ja. Durchschnittliche Interaktionen können die Follower-Zahl übersteigen, insbesondere wenn Inhalte viele Nicht-Follower erreichen."
+        },
+        {
+          "q": "Ist die Engagement Rate dasselbe wie Reichweite?",
+          "a": "Nein. Reichweite misst die Anzahl der erreichten Konten, während Engagement Rate Interaktionen ins Verhältnis setzt."
+        },
+        {
+          "q": "Kann ich den Engagement Rechner für die Wettbewerbsanalyse nutzen?",
+          "a": "Ja, sofern vergleichbare öffentliche Kennzahlen vorliegen."
+        },
+        {
+          "q": "Wie viele Instagram-Beiträge sollte ich einbeziehen?",
+          "a": "Nutze eine einheitliche und repräsentative Gruppe aktueller Beiträge (häufig 10 bis 12 Posts)."
+        },
+        {
+          "q": "Was passiert, wenn die Follower-Zahl null ist?",
+          "a": "Bei null Followern ist die Follower-basierte Engagement Rate mathematisch nicht definiert."
+        },
+        {
+          "q": "Lassen sich aus der Engagement Rate direkt Verkäufe vorhersagen?",
+          "a": "Nein. Engagement ist nur ein Faktor unter vielen für wirtschaftlichen Kampagnenerfolg."
+        }
+      ],
+      "finalCta": {
+        "heading": "Berechne die Engagement Rate vor deiner nächsten Instagram-Kampagne",
+        "body": "Nutze den kostenlosen Instagram Engagement Rate Rechner von DolphinRadar, um Creator fair zu vergleichen, Content-Performance zu bewerten und konsistente Reports zu erstellen.",
+        "ctaText": "Instagram Engagement Rate jetzt berechnen",
+        "href": "#calc-followers"
+      }
+    },
+    {
+      "slug": "instagram-hashtag-generator",
+      "name": "Instagram Hashtag Generator",
+      "shortTitle": "Hashtag Generator",
+      "badge": "Wachstums-Tool",
+      "heroTitle": "Kostenloser Instagram Hashtag Generator – Hashtags für Reels und Beiträge",
+      "description": "Entdecke passende Instagram-Hashtag-Ideen für deinen nächsten Beitrag, dein Reel oder deine Marken-Kampagne. Nutze unseren kostenlosen Instagram Hashtag Generator für themenbasierte Vorschläge, Nischen-Tags und präzisere Captions.",
+      "metaTitle": "Instagram Hashtag Generator kostenlos für Reels | DolphinRadar",
+      "metaDescription": "Instagram Hashtag Generator kostenlos online: Finde passende Hashtags für Reels und Beiträge nach Keyword, Nische oder Thema – einfach kopieren ohne Login.",
+      "mode": "hashtags",
+      "trustBadges": [
+        "Kostenloses Online-Tool",
+        "Themenbasierte Vorschläge",
+        "Ein-Klick-Kopieren"
+      ],
+      "highlights": [
+        "Themenbasierte Hashtags nach Keyword, Nische oder Format generieren",
+        "Mit einem Klick kopierbar für Reels, Fotobeiträge, Karussells und Kampagnen",
+        "100 % im Browser – ohne Instagram-Login oder Registrierung"
+      ],
+      "howToSteps": [
+        "Beschreibe deinen Inhalt mit einem Keyword, einer Produktkategorie oder einem konkreten Thema.",
+        "Prüfe die Hashtag-Vorschläge und wähle Tags, die genau zu deiner Zielgruppe passen.",
+        "Passe die Auswahl an und kopiere die fertigen Hashtags direkt in deine Instagram-Caption."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Hashtags nach Keyword generieren",
+          "paragraphs": [
+            "Starte mit einem Keyword, das deinen Beitrag präzise beschreibt. Der DolphinRadar Instagram Hashtag Generator ordnet verwandte Tag-Vorschläge in sinnvolle Themencluster.",
+            "Kombiniere breitere Themenkategorien, fokussierte Nischen-Tags und passende Community-Begriffe, bevor du deine endgültige Auswahl in die Caption übernimmst."
+          ]
+        },
+        {
+          "heading": "Hashtags für Reels und Beiträge gezielt finden",
+          "items": [
+            {
+              "title": "Reels Hashtag Generator",
+              "body": "Entdecke Hashtag-Ideen für Kurzvideos, erklärende Reels, kreative Tutorials und Produktdemonstrationen."
+            },
+            {
+              "title": "Instagram Fotobeiträge",
+              "body": "Finde treffende Hashtags für Fotografie, Lifestyle, Mode, Architektur oder Produktaufnahmen."
+            },
+            {
+              "title": "Karussell-Beiträge",
+              "body": "Nutze themenbasierte Vorschläge für informative Slides, Checklisten, Sammlungen und Schritt-für-Schritt-Guides."
+            },
+            {
+              "title": "Marken-Kampagnen",
+              "body": "Entwickle konsistentes Hashtag-Vokabular für Produktstarts, Aktionen und saisonale Kampagnen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Hashtags für kleine Unternehmen",
+          "paragraphs": [
+            "Kleine Unternehmen können themenspezifische Hashtags einsetzen, um Produkte, Leistungen, Branchen und lokale Communities klar zu beschreiben. Dies sind illustrative Beispielideen und keine verifizierten Live-Trenddaten."
+          ],
+          "items": [
+            {
+              "title": "Cafés & Röstereien",
+              "body": "#specialtycoffee #kaffeerösterei #kaffeeliebe #lokalerkaffee"
+            },
+            {
+              "title": "Fitnessstudios & Trainer",
+              "body": "#krafttraining #fitnessstudio #personaltraining #beweglichkeit"
+            },
+            {
+              "title": "Modemarken & Boutiquen",
+              "body": "#minimalmode #alltagsstyle #modedesign #outfitinspiration"
+            },
+            {
+              "title": "Beauty- & Kosmetikmarken",
+              "body": "#hautpflege #beautytipps #makeupideen #beautycommunity"
+            }
+          ]
+        },
+        {
+          "heading": "So nutzt du unseren kostenlosen Instagram Hashtag Generator",
+          "items": [
+            {
+              "title": "Schritt 1: Kernthema eingeben",
+              "body": "Tippe ein konkretes Produkt, eine Nische oder ein Beitragsthema ein (z. B. Specialty Coffee oder Minimalistische Mode) statt nur ein sehr allgemeines Wort."
+            },
+            {
+              "title": "Schritt 2: Gruppierte Tag-Ideen prüfen",
+              "body": "Geh die generierte Mischung aus breiten, Nischen- und Community-Hashtags durch und wähle Begriffe, nach denen deine Zielgruppe wirklich sucht."
+            },
+            {
+              "title": "Schritt 3: Auf 5–12 relevante Tags fokussieren",
+              "body": "Streiche alles Themenfremde, damit deine Caption eng zum visuellen Inhalt und zu Instagrams Themenerkennung passt."
+            },
+            {
+              "title": "Schritt 4: Sauber kopieren & einfügen",
+              "body": "Nutze den Ein-Klick-Kopierbutton, um deine kuratierte Auswahl direkt in dein Reel, Karussell oder deinen Fotobeitrag einzufügen."
+            }
+          ]
+        },
+        {
+          "heading": "So findest du wirklich relevante Instagram Hashtags",
+          "items": [
+            {
+              "title": "Schritt 1: Genaue Aussage des Beitrags benennen",
+              "body": "Beschreibe, was tatsächlich im Foto oder Reel zu sehen ist – konkrete Begriffe funktionieren deutlich besser als vage Allgemeinplätze."
+            },
+            {
+              "title": "Schritt 2: Nischen- & Community-Begriffe mischen",
+              "body": "Verbinde 2–3 breitere Kategorie-Tags mit 5–8 präzisen Nischen-, Branchen- oder lokalen Community-Hashtags."
+            },
+            {
+              "title": "Schritt 3: Themenfremde Trend-Tags streichen",
+              "body": "Entferne unpassende virale Tags vor dem Veröffentlichen, damit Instagram deinen Beitrag der richtigen Zielgruppe zuordnet."
+            }
+          ]
+        },
+        {
+          "heading": "Breite Hashtags vs. Nischen-Tags vs. Community-Hashtags",
+          "paragraphs": [
+            "Breite Hashtags beschreiben große Oberthemen wie Reisen, Fitness oder Mode. Nischen-Tags grenzen das Thema genauer ein – etwa Specialty Coffee, Minimalistische Mode oder Architekturfotografie.",
+            "Community-Hashtags verbinden Menschen mit gemeinsamen Interessen oder Berufsfeldern. Wähle je nach Thema und Ziel des Beitrags eine stimmige Kombination."
+          ]
+        },
+        {
+          "heading": "Für wen eignet sich der Instagram Hashtag Generator?",
+          "items": [
+            {
+              "title": "Content Creator & Reel-Produzenten",
+              "body": "Beschleunige das tägliche Veröffentlichen mit frischen, thematisch passenden Hashtag-Sets für Tutorials, Vlogs und Kurz-Reels."
+            },
+            {
+              "title": "Inhaber kleiner Unternehmen",
+              "body": "Erstelle klare Produkt-, Service- und Lokal-Tag-Sets für Cafés, Studios, Boutiquen und regionale Marken."
+            },
+            {
+              "title": "Social-Media-Manager",
+              "body": "Halte das Kampagnenvokabular über Monatsredaktionspläne hinweg konsistent, ohne ständig denselben veralteten Tag-Block zu kopieren."
+            },
+            {
+              "title": "Marketing-Agenturen",
+              "body": "Entwickle nischenspezifische Hashtag-Gruppen für Produktlaunches und Kunden-Redaktionspläne direkt im Browser."
+            }
+          ]
+        },
+        {
+          "heading": "Warum den kostenlosen Hashtag Generator von DolphinRadar wählen?",
+          "items": [
+            {
+              "title": "Schluss mit monotonem Copy-Paste",
+              "body": "Ständig dieselben 30 Standard-Tags zu wiederholen schadet der thematischen Klarheit. Erstelle in Sekunden frische Kombinationen pro Beitrag."
+            },
+            {
+              "title": "Ausgewogener Mix aus Breite & Nische",
+              "body": "Kombiniert auffindbare Kategoriebegriffe mit präzisen Nischen- und Community-Tags für wirklich interessierte Leser."
+            },
+            {
+              "title": "Keine Spam- oder Engagement-Pod-Tags",
+              "body": "Meidet minderwertige Follow-for-Follow-Tags, die Bots statt echte Kunden oder engagierte Follower anziehen."
+            },
+            {
+              "title": "Schneller Browser-Workflow ohne Login",
+              "body": "Erstelle und kopiere saubere Tag-Sets auf Desktop oder Smartphone – ganz ohne Verknüpfung eines Instagram-Kontos."
+            }
+          ]
+        },
+        {
+          "heading": "Garantieren Instagram Hashtags automatisch mehr Reichweite?",
+          "paragraphs": [
+            "Nein. Hashtags garantieren weder Aufrufe noch Engagement, Follower oder Verkäufe. Relevanz, Originalität, Zielgruppeninteresse, Caption-Qualität und Plattform-Empfehlungen beeinflussen die Performance entscheidend.",
+            "Beachte die aktuellen Instagram-Veröffentlichungsgrenzen und setze auf eine fokussierte Auswahl relevanter Hashtags. Die Vorschläge sind Themenideen und keine verifizierten Live-Suchvolumen- oder Popularitätsdaten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Hashtag Generator?",
+          "a": "Ein Werkzeug, das auf Basis eines Themas oder Keywords passende Hashtag-Ideen vorschlägt."
+        },
+        {
+          "q": "Ist der Hashtag Generator von DolphinRadar kostenlos?",
+          "a": "Ja, der Hashtag Generator steht vollständig kostenlos online zur Verfügung."
+        },
+        {
+          "q": "Kann ich den Instagram Hashtag Generator ohne Anmeldung nutzen?",
+          "a": "Ja. Für die Nutzung ist weder eine Registrierung noch ein Instagram-Login erforderlich."
+        },
+        {
+          "q": "Kann ich Hashtags für Instagram Reels generieren?",
+          "a": "Ja. Gib einfach ein Keyword ein, das den Inhalt deines Reels beschreibt."
+        },
+        {
+          "q": "Eignet sich das Tool für kleine Unternehmen?",
+          "a": "Ja. Gib einfach deine Produktkategorie, Branche oder Dienstleistung als Thema ein."
+        },
+        {
+          "q": "Sind alle vorgeschlagenen Hashtags aktuell im Trend?",
+          "a": "Nein. Themenbasierte Vorschläge unterscheiden sich von verifizierten Live-Trends."
+        },
+        {
+          "q": "Garantieren Hashtags mehr Follower?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich die generierten Instagram Hashtags direkt kopieren?",
+          "a": "Ja, die Oberfläche bietet eine Ein-Klick-Kopierfunktion für deine Auswahl."
+        },
+        {
+          "q": "Sind Nischen-Hashtags besser als breite Hashtags?",
+          "a": "Keine Gruppe ist pauschal überlegen – entscheidend ist die inhaltliche Relevanz für den jeweiligen Beitrag."
+        },
+        {
+          "q": "Sollte ich bei jedem Beitrag dieselben Hashtags verwenden?",
+          "a": "Besser ist es, die Hashtags gezielt auf das Thema jedes einzelnen Beitrags abzustimmen."
+        },
+        {
+          "q": "Kann ich Hashtags für einen Produktlaunch erstellen?",
+          "a": "Ja. Gib einfach die Produktkategorie oder das Kampagnenthema ein."
+        },
+        {
+          "q": "Veröffentlicht dieses Tool automatisch Instagram-Beiträge?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich ortsbezogene Hashtags verwenden?",
+          "a": "Ja, insbesondere wenn sie deinen Standort, dein Event oder dein lokales Angebot treffend beschreiben."
+        },
+        {
+          "q": "Ersetzen Hashtag-Vorschläge Instagram SEO?",
+          "a": "Nein. Aussagekräftige Captions, klare Profilpositionierung und starke Inhalte bleiben ebenso wichtig."
+        },
+        {
+          "q": "Muss ich eine App für den Hashtag Generator herunterladen?",
+          "a": "Nein. Das Tool läuft direkt im Browser."
+        }
+      ],
+      "finalCta": {
+        "heading": "Erstelle relevantere Instagram-Inhalte",
+        "body": "Generiere passende Hashtag-Ideen für deinen nächsten Beitrag und miss die Resonanz anschließend mit dem Instagram Engagement Rate Rechner.",
+        "ctaText": "Kostenlose Instagram Hashtags generieren",
+        "href": "#top"
+      }
+    },
+    {
+      "slug": "instagram-shadowban-checker",
+      "name": "Instagram Shadowban Test",
+      "shortTitle": "Shadowban Test",
+      "badge": "Diagnose",
+      "heroTitle": "Instagram Shadowban Test – Instagram Reichweite prüfen & Sichtbarkeit analysieren",
+      "description": "Erlebst du einen plötzlichen Reichweitenverlust auf Instagram, weniger Reel-Aufrufe oder eine geringere Sichtbarkeit deiner Beiträge? Nutze unseren kostenlosen Online Instagram Shadowban Test, um deine Instagram Reichweite zu prüfen, mögliche Ursachen einzugrenzen und konkrete nächste Schritte abzuleiten.",
+      "metaTitle": "Instagram Shadowban Test kostenlos – Reichweite prüfen | DolphinRadar",
+      "metaDescription": "Weniger Reichweite auf Instagram? Prüfe mit dem kostenlosen DolphinRadar Instagram Shadowban Test Hashtag-Risiken, Inhaltssignale und Sichtbarkeitsprobleme ohne Login.",
+      "mode": "shadowban",
+      "trustBadges": [
+        "Kostenloser Online-Check",
+        "Ohne Instagram-Passwort",
+        "Reichweiten-Diagnose"
+      ],
+      "highlights": [
+        "Hashtag-Relevanz und wiederkehrende Spam-Muster gezielt prüfen",
+        "Praktische Checkliste kombiniert mit dem offiziellen Instagram-Kontostatus",
+        "Browserbasierter Reichweiten-Check ohne Instagram-Passwort"
+      ],
+      "howToSteps": [
+        "Gib den gewünschten öffentlichen Benutzernamen und die verwendeten Hashtags ein.",
+        "Starte den Check, um mögliche Risikosignale und konkrete Maßnahmen zur Fehlerbehebung anzuzeigen.",
+        "Gleiche kontospezifische Hinweise anschließend direkt über deinen offiziellen Instagram-Kontostatus und die Insights ab."
+      ],
+      "richSections": [
+        {
+          "heading": "So machst du einen Instagram Shadowban Test",
+          "items": [
+            {
+              "title": "Schritt 1: Offiziellen Instagram-Kontostatus öffnen",
+              "body": "Öffne zuerst in der Instagram-App Einstellungen → Kontostatus, um bestätigte Beitragsentfernungen oder Einschränkungen bei den Empfehlungen direkt zu sehen."
+            },
+            {
+              "title": "Schritt 2: Öffentlichen Hashtag- & Signal-Check ausführen",
+              "body": "Prüfe deine zuletzt genutzten Hashtags und Posting-Gewohnheiten in DolphinRadar, um Spam-Muster oder sich wiederholende Tag-Blöcke aufzuspüren."
+            },
+            {
+              "title": "Schritt 3: Mehrere aktuelle Beiträge vergleichen",
+              "body": "Betrachte die Nicht-Follower-Reichweite über 5–10 vergleichbare Beiträge oder Reels hinweg, um normale Schwankungen sauber von echten Reichweiteneinbrüchen zu trennen."
+            }
+          ]
+        },
+        {
+          "heading": "Was ist ein Instagram Shadowban?",
+          "paragraphs": [
+            "„Shadowban“ ist ein inoffizieller Begriff für spürbar geringere Sichtbarkeit oder eine eingeschränkte Ausspielung von Inhalten.",
+            "Die Performance von Instagram-Beiträgen kann sich durch die Empfehlungsberechtigung, Richtliniendurchsetzung, verändertes Zielgruppeninteresse sowie ganz normale Engagement-Schwankungen verändern.",
+            "Eine sinkende Reichweite beweist daher nicht automatisch, dass ein Konto von einem Shadowban betroffen ist."
+          ]
+        },
+        {
+          "heading": "Anzeichen für eine geringere Instagram-Sichtbarkeit",
+          "paragraphs": [
+            "Mögliche Warnsignale sind eine dauerhaft niedrigere Reichweite bei Nicht-Followern auf vergleichbaren Beiträgen, deutlich weniger Aufrufe bei ähnlichen Reels, rückläufiger Entdecken-Traffic, schwächeres Engagement über mehrere Posting-Zeiträume sowie Hinweise im Kontostatus zur Empfehlungsberechtigung.",
+            "Diese Signale sind Anlass für eine genauere Prüfung, stellen für sich allein jedoch keinen endgültigen Beweis für eine Einschränkung dar."
+          ]
+        },
+        {
+          "heading": "Warum ist meine Instagram Reichweite plötzlich eingebrochen?",
+          "items": [
+            {
+              "title": "Hinweise zur Empfehlungsberechtigung",
+              "body": "Schon ein einzelnes grenzwertiges Reel, ein Repost mit Wasserzeichen oder eine gemeldete Bildunterschrift kann dein Profil vorübergehend aus den Empfehlungen für Nicht-Follower herausnehmen."
+            },
+            {
+              "title": "Spam-lastige oder repetitive Hashtags",
+              "body": "Themenfremde Trend-Tags oder Engagement-Pod-Hashtags (wie #follow4follow) erschweren die thematische Zuordnung und können die Ausspielung bremsen."
+            },
+            {
+              "title": "Nachlassende Zuschauerbindung",
+              "body": "Wenn Wiedergabezeit, Speicherungen oder Shares bei neuen Beiträgen im Vergleich zu früheren Formaten sinken, begrenzt Instagram die Verbreitung über deine Stamm-Follower hinaus."
+            },
+            {
+              "title": "Normale Format- & Saison-Schwankungen",
+              "body": "Ein Wechsel von Reels zu statischen Beiträgen oder Veröffentlichungen zu ruhigeren Tageszeiten führen oft zu vorübergehenden Rückgängen, ohne dass eine Sperre vorliegt."
+            }
+          ]
+        },
+        {
+          "heading": "So prüfst du deinen offiziellen Instagram-Kontostatus",
+          "items": [
+            {
+              "title": "Schritt 1: Kontoeinstellungen öffnen",
+              "body": "Öffne die offizielle Instagram-App, tippe auf das Profilmenü und scrolle im Bereich „Weitere Infos und Support“ zu „Kontostatus“."
+            },
+            {
+              "title": "Schritt 2: Empfehlungsberechtigung prüfen",
+              "body": "Achte auf grüne Häkchen oder Warnmeldungen unter „Entfernte Inhalte“, „Was nicht empfohlen werden kann“ und „Funktionen, die du nicht nutzen kannst“."
+            },
+            {
+              "title": "Schritt 3: Offizielle Prüfschritte nutzen",
+              "body": "Bearbeite oder entferne bei Bedarf beanstandete Beiträge, fordere bei berechtigten Fällen eine Überprüfung an und nutze die DolphinRadar-Checkliste zur Vorbeugung."
+            }
+          ]
+        },
+        {
+          "heading": "Was du mit unserem Tool zum Instagram Reichweite prüfen analysierst",
+          "items": [
+            {
+              "title": "Riskante & Spam-typische Hashtags",
+              "body": "Prüfe deine letzten Beitrags-Hashtags auf bekannte Engagement-Pod-Begriffe, Überladung (>15–20 Tags) und starre Copy-Paste-Blöcke, die die Auffindbarkeit beeinträchtigen."
+            },
+            {
+              "title": "Checkliste für den offiziellen Kontostatus",
+              "body": "Gehe gezielt jene Einstellungsmenüs in Instagram durch, in denen echte Empfehlungseinschränkungen und Beitragsentfernungen offiziell gemeldet werden."
+            },
+            {
+              "title": "Signale für Themen- & Caption-Klarheit",
+              "body": "Kontrolliere, ob Bildunterschriften und Tags eindeutig zu deiner visuellen Nische passen, damit der Instagram-Algorithmus die passende Testzielgruppe findet."
+            },
+            {
+              "title": "Kontext über mehrere Beiträge",
+              "body": "Vergleiche die Reichweite von 5–10 vergleichbaren Beiträgen oder Reels statt wegen eines einzelnen schwächeren Uploads voreilige Schlüsse zu ziehen."
+            }
+          ]
+        },
+        {
+          "heading": "So nutzt du den DolphinRadar Instagram Shadowban Test",
+          "items": [
+            {
+              "title": "Schritt 1: Handle & aktuelle Hashtags eingeben",
+              "body": "Gib deinen öffentlichen Benutzernamen sowie genau den Hashtag-Block eines zuletzt schwächer laufenden Beitrags oder Reels in das Prüffeld ein."
+            },
+            {
+              "title": "Schritt 2: Risiko- & Hygiene-Scan starten",
+              "body": "Erhalte sofort eine Rückmeldung zu auffälligen Spam-Muster-Tags, zu vielen Hashtags und häufigen Engpässen bei der Ausspielung."
+            },
+            {
+              "title": "Schritt 3: Mit dem Kontostatus abgleichen",
+              "body": "Verifiziere die offizielle Empfehlungsberechtigung in Instagram unter Einstellungen → Kontostatus und setze die Empfehlungen zur Erholung Schritt für Schritt um."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Reichweite wieder aufbauen: Praktische nächste Schritte",
+          "paragraphs": [
+            "Prüfe offizielle Kontomeldungen, lies die aktuellen Instagram-Empfehlungsrichtlinien, entferne unpassende oder irreführende Hashtags, setze auf originäre und thematisch relevante Inhalte, vergleiche ähnliche Beiträge über mehrere Wochen und nutze bei berechtigten Entscheidungen die offizielle Prüfungsanfrage von Instagram.",
+            "Kein Drittanbieter-Tool kann eine Wiederherstellung von Ausspielung oder Reichweite garantieren."
+          ]
+        },
+        {
+          "heading": "Für wen lohnt sich ein Instagram Reichweiten-Check?",
+          "items": [
+            {
+              "title": "Content Creator",
+              "body": "Nutze einen strukturierten Profil-Check, um plötzliche Veränderungen bei der Sichtbarkeit deiner Inhalte systematisch zu untersuchen."
+            },
+            {
+              "title": "Reel-Creator",
+              "body": "Führe eine gezielte Fehlerdiagnose durch, wenn deine Kurzvideo-Aufrufe unerwartet zurückgehen."
+            },
+            {
+              "title": "Social-Media-Manager",
+              "body": "Überprüfe Hashtag-Strategien, Posting-Muster und Richtlinienkonformität über betreute Accounts hinweg."
+            },
+            {
+              "title": "Marketing-Teams",
+              "body": "Kläre mögliche Ursachen für Performance-Schwankungen, bevor Budgets oder Kampagnenstrategien umgestellt werden."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Shadowban Test?",
+          "a": "Es ist ein ergänzendes Diagnose-Tool, das dabei hilft, mögliche Sichtbarkeits-, Hashtag- und Reichweitenprobleme strukturiert zu untersuchen."
+        },
+        {
+          "q": "Kann dieses Tool sicher bestätigen, ob ich einen Shadowban habe?",
+          "a": "Nein. Öffentliche Daten von Drittanbietern können interne Durchsetzungsentscheidungen von Instagram nicht zuverlässig belegen."
+        },
+        {
+          "q": "Ist der Instagram Shadowban Test kostenlos?",
+          "a": "Ja. Das Online-Tool zum Instagram Reichweite prüfen steht kostenlos im Browser zur Verfügung."
+        },
+        {
+          "q": "Wo kann ich offizielle Instagram-Einschränkungen prüfen?",
+          "a": "Direkt in der Instagram-App unter Einstellungen → Kontostatus."
+        },
+        {
+          "q": "Warum bekommen meine Instagram Reels weniger Aufrufe?",
+          "a": "Mögliche Gründe sind Content-Performance, nachlassende Wiedergabezeit, Zielgruppeninteresse, Empfehlungsberechtigung oder normale Schwankungen."
+        },
+        {
+          "q": "Bedeutet geringes Engagement automatisch eine Kontoeinschränkung?",
+          "a": "Nein."
+        },
+        {
+          "q": "Sind Hashtags die Ursache für jedes Reichweitenproblem?",
+          "a": "Nein. Die Reichweite hängt von vielen verschiedenen Faktoren ab."
+        },
+        {
+          "q": "Kann ein Shadowban Checker meine Reichweite wiederherstellen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Wie lange dauert ein Instagram Shadowban?",
+          "a": "Es gibt keine allgemeingültige Dauer für Sichtbarkeitsprobleme."
+        },
+        {
+          "q": "Muss ich mein Instagram-Passwort eingeben?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich den internen Einschränkungsstatus eines fremden Kontos sehen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Erkennt der Test ausnahmslos alle eingeschränkten Hashtags?",
+          "a": "Nein. Ein vollständiges oder tagesaktuelles Verzeichnis aller internen Plattformbeschränkungen lässt sich extern nicht garantieren."
+        },
+        {
+          "q": "Ist die Empfehlungsberechtigung dasselbe wie die Engagement Rate?",
+          "a": "Nein. Die Empfehlungsberechtigung betrifft die mögliche Ausspielung, während die Engagement Rate tatsächliche Interaktionen misst."
+        },
+        {
+          "q": "Ersetzt dieses Tool den offiziellen Instagram-Kontostatus?",
+          "a": "Nein. Es bietet ergänzende Orientierung und Checklisten zur Fehleranalyse."
+        },
+        {
+          "q": "Ist eine Erholung der Reichweite garantiert?",
+          "a": "Nein."
+        }
+      ],
+      "finalCta": {
+        "heading": "Deine Instagram-Performance fundiert verstehen",
+        "body": "Nutze den Instagram Hashtag Generator für passende Themenvorschläge und den Instagram Engagement Rate Rechner, um sichtbare Interaktionen genau einzuordnen.",
+        "ctaText": "Instagram Shadowban Test starten",
+        "href": "#sb-handle"
+      }
+    },
+    {
+      "slug": "instagram-likes-viewer",
+      "name": "Instagram Likes Viewer",
+      "shortTitle": "Likes Viewer",
+      "badge": "Aktivitäts-Viewer",
+      "heroTitle": "Instagram Likes Viewer – Öffentliche Instagram Likes analysieren & Engagement prüfen",
+      "description": "Verstehe sichtbare Instagram Likes und Beitragsinteraktionen mit unserem Online Instagram Likes Viewer. Erfahre, wie sich öffentliche Like-Zahlen, Durchschnittswerte und Engagement-Kennzahlen übersichtlich in klaren Analyseberichten auswerten lassen.",
+      "metaTitle": "Instagram Likes Viewer – Öffentliche Likes analysieren | DolphinRadar",
+      "metaDescription": "Öffentliche Instagram Likes analysieren, durchschnittliche Beitragsinteraktionen vergleichen und Engagement-Berichte im Browser ansehen – ganz ohne Login.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Öffentliche Likes",
+        "Online-Zugang",
+        "Ohne Instagram-Passwort",
+        "Kostenlos online"
+      ],
+      "highlights": [
+        "Öffentlich sichtbare Like-Zahlen und Durchschnittswerte pro Beitrag strukturieren",
+        "Interaktionen über verschiedene Formate ohne Instagram-Login vergleichen",
+        "Klare Abgrenzung bei ausgeblendeten Like-Zahlen und privaten Verläufen"
+      ],
+      "howToSteps": [
+        "Wähle eine einheitliche Gruppe öffentlich sichtbarer Beiträge oder ein Beispielprofil.",
+        "Erfasse sichtbare Like-Zahlen, ohne ausgeblendete Kennzahlen fälschlich als Null zu werten.",
+        "Vergleiche durchschnittliche Likes zusammen mit Kommentaren und der Engagement Rate."
+      ],
+      "richSections": [
+        {
+          "heading": "So kannst du öffentliche Instagram Likes analysieren",
+          "items": [
+            {
+              "title": "Schritt 1: Öffentlichen Benutzernamen eingeben",
+              "body": "Gib ein öffentliches Instagram-Handle oder einen Profillink in den DolphinRadar Viewer ein – ein persönlicher Instagram-Login wird nicht verlangt."
+            },
+            {
+              "title": "Schritt 2: Likes- & Engagement-Ansicht öffnen",
+              "body": "Prüfe sichtbare Like-Zahlen einzelner Beiträge sowie den Durchschnitt der letzten öffentlichen Posts in einer sauberen Browser-Tabelle."
+            },
+            {
+              "title": "Schritt 3: Likes mit Kommentaren & ER kombinieren",
+              "body": "Bewerte Likes stets im Zusammenspiel mit öffentlichen Kommentaren und der Engagement Rate, um echtes Zielgruppeninteresse einzuschätzen."
+            }
+          ]
+        },
+        {
+          "heading": "Was du mit der Instagram Likes Analyse entdecken kannst",
+          "items": [
+            {
+              "title": "Öffentliche Like-Zahlen pro Beitrag",
+              "body": "Sieh dir sichtbare Like-Summen der letzten öffentlichen Beiträge eines Profils gesammelt an, ohne jede Kachel einzeln antippen zu müssen."
+            },
+            {
+              "title": "Benchmarking über Durchschnittswerte",
+              "body": "Berechne einen belastbaren Durchschnitt über eine feste Beitragsgruppe, damit ein einzelner viraler Ausreißer dein Bild nicht verzerrt."
+            },
+            {
+              "title": "Likes im Kontext von Kommentaren",
+              "body": "Betrachte sichtbare Likes gemeinsam mit Kommentaraktivitäten, um zu erkennen, ob eine Community nur flüchtig tippt oder aktiv diskutiert."
+            },
+            {
+              "title": "Format- & Themen-Performance",
+              "body": "Erkenne auf einen Blick, welche öffentlichen Themen, Karussells oder Reels konstant stärkere Reaktionen für deine Content- und Wettbewerbsrecherche auslösen."
+            }
+          ]
+        },
+        {
+          "heading": "Kann man den persönlichen Instagram-Likes-Verlauf einer Person sehen?",
+          "paragraphs": [
+            "Ein vollständiger persönlicher Likes-Verlauf ist über öffentliche Instagram-Profile grundsätzlich nicht zugänglich. Öffentlich sichtbare Interaktionen unter einzelnen Beiträgen zeigen immer nur einen Ausschnitt der Aktivität eines Accounts.",
+            "Ein Instagram Likes Viewer kann daher weder garantieren, jeden gelikten Beitrag einer Person zu zeigen, noch private Interaktionshistorien offenlegen."
+          ]
+        },
+        {
+          "heading": "So wertest du Likes auf Instagram-Beiträgen richtig aus",
+          "items": [
+            {
+              "title": "Schritt 1: Repräsentative Stichprobe wählen",
+              "body": "Wähle eine einheitliche Reihe aktueller öffentlicher Beiträge (z. B. die letzten 5 bis 12 Posts), statt ein Profil anhand eines einzigen viralen Hits zu beurteilen."
+            },
+            {
+              "title": "Schritt 2: Ausgeblendete Like-Zahlen ausschließen",
+              "body": "Notiere ausschließlich sichtbar angezeigte Like-Zahlen und zähle ausgeblendete Werte niemals als Null, damit dein Durchschnitt unverfälscht bleibt."
+            },
+            {
+              "title": "Schritt 3: Mit Kommentaren & Engagement Rate vergleichen",
+              "body": "Teile die Summe sichtbarer Likes durch die Anzahl gewerteter Beiträge und setze das Ergebnis ins Verhältnis zu Kommentaren und Follower-Engagement-Rate."
+            }
+          ]
+        },
+        {
+          "heading": "Rechenbeispiel zur Instagram Likes Analyse",
+          "paragraphs": [
+            "Angenommen, fünf ausgewählte Beiträge erhalten 120, 180, 150, 210 und 240 sichtbare Likes. Zusammen ergibt das 900 sichtbare Likes.",
+            "Die durchschnittlichen Likes pro Beitrag betragen 900 ÷ 5 = 180. Das liefert einen deutlich aussagekräftigeren Ausgangswert als die isolierte Betrachtung eines einzelnen Beitrags."
+          ]
+        },
+        {
+          "heading": "Instagram Likes Viewer für Marketing & Creator-Recherche",
+          "items": [
+            {
+              "title": "Creator-Engagement-Analyse",
+              "body": "Nutze durchschnittliche öffentliche Interaktionen als einen Baustein für fundierte Content- und Profilanalysen."
+            },
+            {
+              "title": "Content-Recherche für Marken",
+              "body": "Verstehe besser, welche öffentlichen Beitragsthemen bei der Zielgruppe spürbare Reaktionen hervorrufen."
+            },
+            {
+              "title": "Bewertung von Influencer-Kampagnen",
+              "body": "Vergleiche konsistente Interaktionswerte, wenn du potenzielle Creator-Kooperationen vorab prüfst."
+            },
+            {
+              "title": "Content-Strategie",
+              "body": "Erkenne Leistungsunterschiede zwischen Reels, Karussells und Einzelbildern anhand sichtbarer Reaktionen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Likes vs. Instagram Engagement Rate",
+          "paragraphs": [
+            "Like-Zahlen messen nur eine einzelne Form der Beitragsinteraktion, während die Engagement Rate durchschnittliche Interaktionen ins Verhältnis zu einer Zielgruppengröße wie Followern oder Reichweite setzt.",
+            "Ein Beitrag mit absolut mehr Likes hat nicht automatisch eine höhere Engagement Rate. Nutze den Instagram Engagement Rate Rechner, um die prozentuale Interaktionsrate je Follower zu berechnen."
+          ]
+        },
+        {
+          "heading": "Warum einen Instagram Likes Viewer ohne Login nutzen?",
+          "items": [
+            {
+              "title": "Keine versehentlichen Doppel-Tipps",
+              "body": "Wer Wettbewerber- oder Creator-Beiträge in einer separaten Browser-Ansicht prüft, riskiert kein versehentliches Liken alter Beiträge über das eigene Konto."
+            },
+            {
+              "title": "Schnellerer Vergleich mehrerer Beiträge",
+              "body": "Sieh strukturierte Like-Durchschnitte und Interaktionsübersichten direkt nebeneinander statt Zahlen mühsam von Hand mitzuschreiben."
+            },
+            {
+              "title": "Kein Passwort und keine Erweiterung nötig",
+              "body": "Nutze DolphinRadar direkt in Chrome oder im mobilen Safari, ohne deine Instagram-Zugangsdaten preiszugeben."
+            },
+            {
+              "title": "Ehrliches Reporting im öffentlichen Rahmen",
+              "body": "Trennt klar zwischen öffentlich sichtbaren Beitrags-Likes und privaten Like-Verläufen – für realistische und regelkonforme Auswertungen."
+            }
+          ]
+        },
+        {
+          "heading": "Datenverfügbarkeit & Grenzen bei öffentlichen Likes",
+          "paragraphs": [
+            "Like-Zahlen können durch Privatsphäre-Einstellungen, entfernte Beiträge oder technische Zugriffsbeschränkungen ausgeblendet bzw. nicht verfügbar sein. Fehlt eine sichtbare Zahl, bedeutet das nicht, dass ein Beitrag null Likes erhalten hat.",
+            "Das Tool schaltet keine eingeschränkten Beiträge frei und liefert keine vollständigen privaten Interaktionshistorien. Beispielberichte verwenden klar gekennzeichnete Demoprofile, damit du den genauen Berichtsaufbau vorab prüfen kannst."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Likes Viewer?",
+          "a": "Es ist eine Online-Oberfläche, die verfügbare öffentliche Like- und Engagement-Informationen übersichtlich aufbereitet."
+        },
+        {
+          "q": "Kann ich jeden Beitrag sehen, den jemand auf Instagram geliked hat?",
+          "a": "Nein. Vollständige persönliche Like-Verläufe lassen sich über öffentliche Profile nicht zuverlässig abrufen."
+        },
+        {
+          "q": "Ist der Instagram Likes Viewer kostenlos?",
+          "a": "Ja. Der interaktive Likes Viewer und der Beispielbericht lassen sich kostenlos online testen."
+        },
+        {
+          "q": "Kann ich Instagram Likes ohne Login ansehen?",
+          "a": "Die Beispieloberfläche erfordert keinerlei Instagram-Zugangsdaten."
+        },
+        {
+          "q": "Kann ich ausgeblendete Instagram Like-Zahlen sichtbar machen?",
+          "a": "Nein. Vom Account ausgeblendete oder eingeschränkte Kennzahlen lassen sich nicht zuverlässig wiederherstellen."
+        },
+        {
+          "q": "Kann ich Likes auf privaten Beiträgen prüfen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Wie berechne ich durchschnittliche Instagram Likes?",
+          "a": "Teile die Summe der sichtbaren Likes durch die Anzahl der berücksichtigten Beiträge mit sichtbarem Zähler."
+        },
+        {
+          "q": "Sind Likes dasselbe wie Engagement?",
+          "a": "Nein. Likes sind nur eine von mehreren Engagement-Formen."
+        },
+        {
+          "q": "Wie kann ich das Engagement von Instagram-Beiträgen fair vergleichen?",
+          "a": "Nutze eine einheitliche Beitragsstichprobe und vergleichbare Interaktionskennzahlen."
+        },
+        {
+          "q": "Lassen sich über Likes Fake-Follower erkennen?",
+          "a": "Nein. Likes allein können die Echtheit einer Zielgruppe nicht beweisen."
+        },
+        {
+          "q": "Was ist ein Instagram Engagement Viewer?",
+          "a": "Er bündelt verfügbare öffentliche Interaktionskennzahlen wie Likes und Kommentare in einer Ansicht."
+        },
+        {
+          "q": "Kann ein Likes Viewer Profil- oder Beitragsbesucher anzeigen?",
+          "a": "Nein. Aufrufe, Besucher und Likes sind völlig unterschiedliche Dinge."
+        },
+        {
+          "q": "Kann ich den Viewer für Influencer-Recherche nutzen?",
+          "a": "Öffentliche Interaktionswerte können eine fundierte Vorauswahl von Creatorn sinnvoll unterstützen."
+        },
+        {
+          "q": "Warum fehlen Likes manchmal in einem Bericht?",
+          "a": "Sichtbarkeitseinstellungen und technische Erfassungsgrenzen können die Verfügbarkeit beeinflussen."
+        },
+        {
+          "q": "Sind die gezeigten Beispiel-Likes Live-Daten?",
+          "a": "Nein. Die Beispielwerte veranschaulichen das Reporting-Layout."
+        }
+      ],
+      "finalCta": {
+        "heading": "Instagram-Engagement über reine Likes hinaus verstehen",
+        "body": "Nutze den Instagram Kommentar-Viewer und den Engagement Rate Rechner, um zusätzliche öffentliche Interaktionskennzahlen auszuwerten.",
+        "ctaText": "Öffentliche Instagram Likes Analyse öffnen",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-following-viewer",
+      "name": "Instagram Following Viewer",
+      "shortTitle": "Following Viewer",
+      "badge": "Following-Liste",
+      "heroTitle": "Instagram Following Viewer – Wem folgt jemand auf Instagram? Liste ansehen",
+      "description": "Entdecke öffentlich zugängliche Following-Informationen mit einem übersichtlichen Online Instagram Following Viewer. Prüfe Account-Verbindungen, Gefolgt-Zahlen und historische Listenvergleiche – ohne dein eigenes Instagram-Konto zu verknüpfen.",
+      "metaTitle": "Instagram Following Viewer – Öffentliche Listen ansehen | DolphinRadar",
+      "metaDescription": "Mit dem DolphinRadar Instagram Following Viewer öffentliche Following-Listen ansehen, Account-Verbindungen prüfen und Follow-Änderungen ohne Login vergleichen.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Öffentliche Following-Daten",
+        "Direkt im Browser",
+        "Ohne Instagram-Passwort"
+      ],
+      "highlights": [
+        "Strukturierte öffentliche Following-Listen und Gefolgt-Zahlen direkt im Browser",
+        "Historische Following-Snapshots vergleichen, ohne Instagram-Zugangsdaten zu teilen",
+        "Klare Trennung zwischen ausgehenden Follows (Following) und eingehenden Followern"
+      ],
+      "howToSteps": [
+        "Gib einen öffentlichen Profilnamen ein oder wähle ein interaktives Beispielprofil.",
+        "Prüfe verfügbare Following-Snapshots und ausgehende Account-Verbindungen.",
+        "Vergleiche zeitlich aufeinanderfolgende Beobachtungen, um Änderungen in der Following-Liste zu erkennen."
+      ],
+      "richSections": [
+        {
+          "heading": "Wem folgt jemand auf Instagram? Liste online ansehen",
+          "items": [
+            {
+              "title": "Schritt 1: Öffentliches Instagram-Handle einfügen",
+              "body": "Gib einen beliebigen öffentlichen Benutzernamen oder Profillink in den Online Following Viewer ein, ohne dich in dein eigenes Instagram-Konto einzuloggen."
+            },
+            {
+              "title": "Schritt 2: Strukturierte Following-Tabelle durchsuchen",
+              "body": "Sieh dir verfügbare ausgehende Account-Verbindungen, Kategorien und Gefolgt-Summen übersichtlich auf Desktop oder Smartphone an."
+            },
+            {
+              "title": "Schritt 3: Snapshots vergleichen & als CSV exportieren",
+              "body": "Nutze periodische Snapshots, um neu hinzugekommene Follows über die Zeit nachzuvollziehen und saubere CSV-Tabellen für deine Recherche zu exportieren."
+            }
+          ]
+        },
+        {
+          "heading": "Ist die Instagram Following-Liste chronologisch sortiert?",
+          "paragraphs": [
+            "Man sollte nicht davon ausgehen, dass Instagram Following-Listen Accounts in exakter chronologischer Reihenfolge anzeigen. Die Sortierung variiert je nach Oberfläche, verfügbaren Informationen und Plattformverhalten.",
+            "Eine belastbare zeitliche Auswertung erfordert daher vergleichbare historische Snapshots statt Annahmen über die Position eines Kontos in einer aktuellen Liste."
+          ]
+        },
+        {
+          "heading": "So vergleichst du Instagram Following-Listen zuverlässig",
+          "items": [
+            {
+              "title": "Schritt 1: Ausgangs-Snapshot erfassen",
+              "body": "Lege eine Ausgangsbeobachtung der verfügbaren öffentlichen Following-Liste an, statt dich auf die dynamische Sortierung in der Instagram-App zu verlassen."
+            },
+            {
+              "title": "Schritt 2: Spätere Snapshots abgleichen",
+              "body": "Vergleiche neuere Momentaufnahmen mit deiner Basislinie, um neu gefolgte oder nicht mehr enthaltene Accounts objektiv sichtbar zu machen."
+            },
+            {
+              "title": "Schritt 3: Exportieren & mit Kontext auswerten",
+              "body": "Lade strukturierte CSV-Tabellen herunter und bewerte neue Verbindungen als Recherche-Signale – wobei der Erkennungszeitpunkt nicht mit der genauen Follow-Minute gleichzusetzen ist."
+            }
+          ]
+        },
+        {
+          "heading": "Welche Informationen zeigt ein Instagram Following Viewer?",
+          "items": [
+            {
+              "title": "Öffentliche ausgehende Following-Liste",
+              "body": "Untersuche die öffentlichen Creator, Marken und Community-Accounts, denen ein Profil folgt, in einer aufgeräumten Tabelle statt in einem engen Smartphone-Fenster."
+            },
+            {
+              "title": "Gefolgt-Zahl & Verhältnis-Kontext",
+              "body": "Betrachte die gesamte Following-Zahl neben den Followern, um einzuschätzen, ob ein Profil gezielt kuratiert oder breit folgt."
+            },
+            {
+              "title": "Zeitpunktbezogene Following-Snapshots",
+              "body": "Erfasse strukturierte Beobachtungen zu festen Stichtagen als objektive Vergleichsbasis für künftige Neuzugänge oder Entfolgungen."
+            },
+            {
+              "title": "Kategorie- & Branchensignale",
+              "body": "Gruppiere ausgehende Follows nach Nischen (Agenturen, Fotografen, Partnermarken), um Creator-Entdeckung und Wettbewerbsanalysen zu beschleunigen."
+            }
+          ]
+        },
+        {
+          "heading": "Following Viewer vs. Follower Tracker",
+          "paragraphs": [
+            "Der Instagram Following Viewer betrachtet ausgehende Follows (Accounts, denen ein Profil folgt), während der Instagram Follower Tracker eingehende Zielgruppenbeziehungen (Accounts, die dem Profil folgen) analysiert.",
+            "Der Instagram Unfollower Tracker vergleicht wiederum historische Follower-Beobachtungen, um mögliche Zielgruppenverluste zu erkennen. Jedes Werkzeug erfüllt damit eine eigene Aufgabe in der Social-Media-Analyse."
+          ]
+        },
+        {
+          "heading": "Öffentliche Following-Recherche für Marken & Marketing-Teams",
+          "paragraphs": [
+            "Account-Verbindungen beweisen keine persönlichen Beziehungen, Sponsorings oder geschäftlichen Vereinbarungen. Solche Zusammenhänge sollten stets unabhängig geprüft werden."
+          ],
+          "items": [
+            {
+              "title": "Creator-Entdeckung",
+              "body": "Nutze öffentlich sichtbare Branchenverbindungen, um passende Creator und Unternehmensprofile in deiner Nische zu finden."
+            },
+            {
+              "title": "Recherche zu Markenpartnerschaften",
+              "body": "Nutze öffentliche Account-Informationen als einen Baustein für die vorbereitende Marketing- und Kampagnenrecherche."
+            },
+            {
+              "title": "Branchennetzwerk-Analyse",
+              "body": "Verstehe öffentlich beobachtbare Verknüpfungen zwischen Organisationen, Marken und Fach-Communities."
+            }
+          ]
+        },
+        {
+          "heading": "Warum den Instagram Following Viewer ohne Login nutzen?",
+          "items": [
+            {
+              "title": "Keine Fehlannahmen durch App-Sortierung",
+              "body": "Instagram ordnet Following-Listen in der App dynamisch neu. Snapshot-basierte Ansichten setzen auf nachvollziehbare Vergleiche statt auf Rätselraten."
+            },
+            {
+              "title": "Wettbewerbsrecherche getrennt halten",
+              "body": "Prüfe öffentliche Following-Berichte im Browser, ohne das Instagram-Konto deiner Marke zu verbinden oder Sitzungsspuren zu hinterlassen."
+            },
+            {
+              "title": "Komfortabler Desktop- & CSV-Workflow",
+              "body": "Scanne ausgehende Marken- und Creator-Verbindungen auf großem Bildschirm und exportiere CSV-Listen statt endlos am Handy zu scrollen."
+            },
+            {
+              "title": "Klare Trennung von Followern",
+              "body": "Trennt ausgehende Following-Verbindungen eindeutig von eingehendem Follower-Wachstum, damit dein Team beide Kennzahlen niemals vermischt."
+            }
+          ]
+        },
+        {
+          "heading": "Kostenloser Zugang zum Following-Bericht",
+          "paragraphs": [
+            "Der interaktive Following-Bericht lässt sich kostenlos im Browser testen. Die Abdeckung einer Following-Liste hängt von der öffentlichen Sichtbarkeit des Profils und der vorhandenen Snapshot-Historie ab."
+          ]
+        },
+        {
+          "heading": "Genauigkeit & Grenzen bei Following-Daten",
+          "paragraphs": [
+            "Öffentliche Following-Listen können unvollständig oder zeitweise nicht verfügbar sein. Gelöschte oder deaktivierte Accounts, Privatsphäre-Änderungen und geänderte Benutzernamen können historische Vergleiche beeinflussen.",
+            "Eine einzelne aktuelle Following-Liste kann keine exakten historischen Zeitpunkte rekonstruieren. Das DolphinRadar Beispiel-Dashboard arbeitet mit anschaulichen Demobeobachtungen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Following Viewer?",
+          "a": "Es ist eine Online-Oberfläche, die verfügbare öffentliche Following-Informationen strukturiert darstellt."
+        },
+        {
+          "q": "Kann ich Instagram Following-Listen ohne Login ansehen?",
+          "a": "Du kannst DolphinRadar nutzen, ohne ein persönliches Instagram-Konto zu verbinden."
+        },
+        {
+          "q": "Sind Instagram Following-Listen chronologisch geordnet?",
+          "a": "Nicht zuverlässig."
+        },
+        {
+          "q": "Wie erkenne ich, wem jemand auf Instagram zuletzt gefolgt ist?",
+          "a": "Über vergleichbare historische Snapshots, sofern ausreichende öffentliche Following-Daten vorliegen."
+        },
+        {
+          "q": "Kann ich die exakte Uhrzeit eines Follows sehen?",
+          "a": "Nicht allein aus einer aktuellen Liste."
+        },
+        {
+          "q": "Was ist ein Following-Snapshot?",
+          "a": "Eine Momentaufnahme der zu einem bestimmten Zeitpunkt verfügbaren öffentlichen Following-Informationen."
+        },
+        {
+          "q": "Kann ich private Following-Listen ansehen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Ist Following dasselbe wie Follower?",
+          "a": "Nein. Following bezeichnet ausgehende Account-Verbindungen – also Accounts, denen ein Profil selbst folgt."
+        },
+        {
+          "q": "Beweist ein Follow eine geschäftliche Partnerschaft?",
+          "a": "Nein."
+        },
+        {
+          "q": "Hilft der Following Viewer bei der Creator-Suche?",
+          "a": "Öffentliche Unternehmens- und Creator-Verbindungen können wertvolle erste Recherchehinweise liefern."
+        },
+        {
+          "q": "Kann sich die Following-Zahl verändern?",
+          "a": "Ja. Account-Verbindungen sowie die Verfügbarkeit von Profilen ändern sich laufend."
+        },
+        {
+          "q": "Kann ich frühere Following-Listen vergleichen?",
+          "a": "Nur dann, wenn vergleichbare historische Snapshots vorhanden sind."
+        },
+        {
+          "q": "Brauche ich eine App für den Following Viewer?",
+          "a": "Nein. Das Tool läuft zu 100 % im Browser."
+        },
+        {
+          "q": "Ist der Instagram Following Viewer kostenlos?",
+          "a": "Du kannst das Beispiel-Dashboard und die zentralen Browser-Tools kostenlos testen."
+        },
+        {
+          "q": "Enthält der Following-Beispielbericht Live-Daten?",
+          "a": "Nein. Er dient der Veranschaulichung."
+        }
+      ],
+      "finalCta": {
+        "heading": "Weitere Instagram Zielgruppen-Tools entdecken",
+        "body": "Nutze den Instagram Follower Tracker für Zielgruppenwachstum, den Profil Viewer für öffentliche Account-Infos und den Engagement Rate Rechner für Interaktionswerte.",
+        "ctaText": "Instagram Following-Berichte entdecken",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-comment-viewer",
+      "name": "Instagram Kommentar-Viewer",
+      "shortTitle": "Kommentar-Viewer",
+      "badge": "Engagement-Log",
+      "heroTitle": "Instagram Kommentar-Viewer – Öffentliche Instagram Kommentare analysieren",
+      "description": "Verstehe Gespräche auf Instagram weit über reine Likes und Follower-Zahlen hinaus. Unser öffentlicher Kommentar-Viewer für Instagram zeigt, wie sich öffentlich zugängliche Kommentare, Zielgruppen-Feedback und Community-Interaktionen übersichtlich in strukturierten Engagement-Berichten auswerten lassen.",
+      "metaTitle": "Instagram Kommentare analysieren – Kommentar-Viewer | DolphinRadar",
+      "metaDescription": "Öffentliche Instagram Kommentare analysieren, Zielgruppen-Feedback auswerten und Community-Signale im öffentlichen Kommentar-Viewer prüfen – ohne Login.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Öffentliche Kommentardaten",
+        "Direkt im Browser",
+        "Ohne Instagram-Passwort"
+      ],
+      "highlights": [
+        "Öffentliche Instagram Kommentare, wiederkehrende Fragen und Zielgruppen-Feedback strukturiert bündeln",
+        "Echte Community-Diskussionen sauber von passiven Likes und generischem Spam unterscheiden",
+        "Browserbasierter Kommentar-Viewer ohne Instagram-Login und mit klaren Grenzen für öffentliche Daten"
+      ],
+      "howToSteps": [
+        "Starte mit einem öffentlichen Unternehmens- oder Creator-Profil und wähle eine repräsentative Auswahl an Beiträgen.",
+        "Gruppiere wiederkehrende Produktfragen, Kundenanliegen und typische Reaktionen aus der Zielgruppe.",
+        "Prüfe Tonalität und Kontext manuell – besonders bei Humor, Sarkasmus oder mehrsprachigen Antworten."
+      ],
+      "richSections": [
+        {
+          "heading": "So kannst du öffentliche Instagram Kommentare analysieren",
+          "items": [
+            {
+              "title": "Schritt 1: Öffentliches Profil eingeben oder Demo wählen",
+              "body": "Gib ein öffentliches Instagram-Handle ein oder öffne direkt im Browser ein interaktives Beispielkonto – ganz ohne Passwort."
+            },
+            {
+              "title": "Schritt 2: Öffentlichen Kommentar-Stream öffnen",
+              "body": "Durchsuche sichtbare Kommentare, Diskussionsthemen und zugehörige Beiträge in einer aufgeräumten Oberfläche statt endlos am Handy zu scrollen."
+            },
+            {
+              "title": "Schritt 3: Kommentare mit Engagement-Kennzahlen verbinden",
+              "body": "Betrachte die Gesprächstiefe gemeinsam mit Likes und Follower-Zahlen, um echtes Community-Feedback klar von passiven Klicks zu trennen."
+            }
+          ]
+        },
+        {
+          "heading": "Warum Instagram Kommentare für die Analyse so wertvoll sind",
+          "items": [
+            {
+              "title": "Ungefilterte Käuferfragen aufdecken",
+              "body": "Anders als passive Likes offenbaren öffentliche Kommentare konkrete Fragen zu Preisen, Größen, Inhaltsstoffen und Versand, die direkt Produktseiten verbessern."
+            },
+            {
+              "title": "Echte Community-Tiefe erkennen",
+              "body": "Durchdachte Rückfragen und Antworten zeigen, ob eine Zielgruppe den Empfehlungen eines Creators wirklich vertraut oder nur weiterscrollt."
+            },
+            {
+              "title": "Neue Content-Themen früh entdecken",
+              "body": "Wiederkehrende Fragen in Kommentarspalten liefern deinem Marketing-Team fertige Ideen für künftige Reels, Karussells und FAQ-Bereiche."
+            },
+            {
+              "title": "Reine Stückzahl reicht niemals aus",
+              "body": "Rohe Kommentarzahlen lassen sich durch Bots oder Gewinnspiele leicht aufblähen – erst der Blick auf echte Gesprächsthemen macht die Auswertung belastbar."
+            }
+          ]
+        },
+        {
+          "heading": "Was du mit einem öffentlichen Kommentar-Viewer Instagram entdecken kannst",
+          "items": [
+            {
+              "title": "Strukturierte öffentliche Kommentare",
+              "body": "Sieh dir sichtbare Kommentare direkt neben dem zugehörigen Beitrag im Browser an, statt auf dem Smartphone ständig auf „Weitere Kommentare laden“ zu tippen."
+            },
+            {
+              "title": "Kommentarvolumen & Interaktionsverhältnisse",
+              "body": "Verfolge sichtbare Diskussionszahlen über mehrere Beiträge hinweg und vergleiche das Kommentarvolumen mit Likes, um echte Gesprächstreiber zu finden."
+            },
+            {
+              "title": "Wiederkehrendes Zielgruppen-Feedback",
+              "body": "Filtere gehäufte Produktfragen, Preisanfragen, Größenwünsche und Funktionsideen heraus, die in lebhaften Kommentar-Threads sonst untergehen."
+            },
+            {
+              "title": "Community- & Creator-Muster",
+              "body": "Erkenne wiederkehrende Themen, aktive Community-Signale und wie Creator bei Produktlaunches oder Kampagnen auf ihre Follower eingehen."
+            }
+          ]
+        },
+        {
+          "heading": "Schritt-für-Schritt: Instagram-Beitragskommentare richtig auswerten",
+          "items": [
+            {
+              "title": "Schritt 1: Repräsentative Stichprobe wählen",
+              "body": "Wähle ein relevantes öffentliches Marken- oder Creator-Profil und betrachte Kommentare aus mehreren Beiträgen statt aus nur einem einzelnen viralen Thread."
+            },
+            {
+              "title": "Schritt 2: Wiederkehrende Themen clustern",
+              "body": "Fasse ähnliche Produktfragen, Einwände und Lob thematisch zusammen, damit klare Muster für Produkt-, Support- und Content-Teams sichtbar werden."
+            },
+            {
+              "title": "Schritt 3: Tonalität & Kontext manuell prüfen",
+              "body": "Bewerte wichtige Kommentar-Threads stets mit menschlichem Urteilsvermögen – insbesondere bei Humor, Ironie, Slang oder mehrsprachigen Reaktionen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Kommentaranalyse für Marken in der Praxis",
+          "paragraphs": [
+            "Stell dir vor, eine Marke stellt in einem Instagram-Beitrag ein neues Hautpflegeprodukt vor. In den öffentlichen Kommentaren tauchen Fragen zu Inhaltsstoffen, Verfügbarkeit, Preis und Hautverträglichkeit auf.",
+            "Werden diese wiederkehrenden Fragen gebündelt, liefert das wertvolles Kampagnen-Feedback. Die Marke kann damit Produktbeschreibungen, Kundenkommunikation und künftige Inhalte gezielt verbessern.",
+            "Dies ist ein anschauliches Anwendungsbeispiel und kein Live-Kundenbericht."
+          ]
+        },
+        {
+          "heading": "Instagram Kommentar-Analytics für Social Listening",
+          "items": [
+            {
+              "title": "Kundenfeedback & FAQ-Mining",
+              "body": "Erkenne häufige Produktfragen und Reibungspunkte aus öffentlichen Diskussionen, um sie direkt in Captions und Landingpages zu beantworten."
+            },
+            {
+              "title": "Qualitätsprüfung bei Influencern",
+              "body": "Blicke hinter reine Kommentarzahlen und prüfe, ob die Zielgruppe eines Creators echte Rückfragen stellt oder nur generischen Emoji-Spam hinterlässt."
+            },
+            {
+              "title": "Launch- & Marken-Monitoring",
+              "body": "Verfolge öffentliche Reaktionen auf Produktneuheiten, Preisanpassungen und saisonale Kampagnen zentral in einem strukturierten Arbeitsbereich."
+            },
+            {
+              "title": "Redaktions- & Content-Planung",
+              "body": "Verwandle wiederkehrende Zielgruppenfragen aus Kommentarspalten in nachfragestarke Reels, Karussells und hilfreiche Erklärformate."
+            }
+          ]
+        },
+        {
+          "heading": "Kommentarqualität vs. reines Kommentar-Engagement",
+          "paragraphs": [
+            "Eine hohe Anzahl an Kommentaren bedeutet nicht automatisch eine hochwertige Interaktion mit der Zielgruppe. Manche Kommentare sind repetitiv, werblich, themenfremd oder automatisiert erzeugt.",
+            "Eine aussagekräftige Kommentaranalyse berücksichtigt deshalb Relevanz, Kontext und wiederkehrende Themen zusätzlich zur reinen Menge. Automatisierte Einschätzungen sollten niemals als gesicherte Tatsachen über Einzelpersonen behandelt werden."
+          ]
+        },
+        {
+          "heading": "Warum den Instagram Kommentar-Viewer ohne Login nutzen?",
+          "items": [
+            {
+              "title": "Lange Threads ohne App-Reibung lesen",
+              "body": "Lies öffentliche Diskussionen übersichtlich am Desktop oder im mobilen Browser, ohne in der Instagram-App ständig die Scroll-Position zu verlieren."
+            },
+            {
+              "title": "Markenrecherche sauber getrennt halten",
+              "body": "Analysiere Wettbewerbslaunches und Creator-Kommentarspalten, ohne dich mit deinem privaten oder geschäftlichen Instagram-Konto einzuloggen."
+            },
+            {
+              "title": "Kommentare mit Likes & ER kombinieren",
+              "body": "Bewerte die Gesprächstiefe direkt neben Like-Zahlen und Engagement Rates in einem gemeinsamen DolphinRadar Analyse-Arbeitsbereich."
+            },
+            {
+              "title": "Klare Grenzen für öffentliche Daten",
+              "body": "Strikt auf öffentlich sichtbare Diskussionen ausgelegt – ohne falsche Versprechen zu Direktnachrichten, privaten Beiträgen oder gelöschten Kommentaren."
+            }
+          ]
+        },
+        {
+          "heading": "Datenabdeckung und Grenzen bei öffentlichen Kommentaren",
+          "paragraphs": [
+            "Der Viewer greift nicht auf private Beiträge, Direktnachrichten, gelöschte Kommentare oder eingeschränkte Unterhaltungen zu. Zudem ist nicht zwingend jeder einzelne öffentliche Kommentar in einem Abfrageergebnis enthalten.",
+            "Das Tool kann keine vollständige Historie aller Kommentare garantieren, die ein bestimmtes Konto jemals verfasst hat. Beispielberichte verwenden klar gekennzeichnete Demoprofile, um das Dashboard-Format zu veranschaulichen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Kommentar-Viewer?",
+          "a": "Eine Online-Oberfläche, die verfügbare öffentliche Instagram-Kommentarinformationen übersichtlich strukturiert."
+        },
+        {
+          "q": "Kann ich Instagram Kommentare ohne Login ansehen?",
+          "a": "Ja. DolphinRadar erfordert keinen persönlichen Instagram-Login."
+        },
+        {
+          "q": "Kann ich alle Kommentare sehen, die jemand jemals auf Instagram geschrieben hat?",
+          "a": "Nein. Eine vollständige, kontoübergreifende Kommentarhistorie ist nicht öffentlich zugänglich."
+        },
+        {
+          "q": "Kann ich gelöschte Instagram Kommentare wiederherstellen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich Kommentare unter privaten Beiträgen ansehen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Ist der Instagram Kommentar-Viewer kostenlos?",
+          "a": "Ja. Der interaktive Kommentar-Viewer und der Beispielbericht lassen sich kostenlos online testen."
+        },
+        {
+          "q": "Hilft die Kommentaranalyse bei der Kundenrecherche?",
+          "a": "Ja. Öffentliches Kundenfeedback liefert wertvolle Hinweise für Produkt, Support und Marketing."
+        },
+        {
+          "q": "Kann ich einen Kommentar-Viewer für Social Listening nutzen?",
+          "a": "Verfügbare öffentliche Diskussionen können ein sauber abgegrenztes Social Listening sinnvoll unterstützen."
+        },
+        {
+          "q": "Können Kommentare Fake-Engagement aufdecken?",
+          "a": "Kommentare liefern hilfreiche Anhaltspunkte, können die Echtheit eines Kontos allein jedoch nicht abschließend beweisen."
+        },
+        {
+          "q": "Erkennt eine automatisierte Auswertung Sarkasmus zuverlässig?",
+          "a": "Nicht durchgängig. Eine menschliche Einordnung bleibt daher wichtig."
+        },
+        {
+          "q": "Kann ich mehrsprachige Kommentare analysieren?",
+          "a": "Das hängt von der jeweiligen Sprachunterstützung und den verfügbaren öffentlichen Daten ab."
+        },
+        {
+          "q": "Sind immer alle öffentlichen Kommentare in einem Bericht enthalten?",
+          "a": "Nicht zwingend. Datenverfügbarkeit und Erfassungsgrenzen können die Abdeckung beeinflussen."
+        },
+        {
+          "q": "Sind Kommentaranzahl und Stimmung (Sentiment) dasselbe?",
+          "a": "Nein. Die Anzahl misst das reine Volumen, während das Sentiment die Tonalität einzuordnen versucht."
+        },
+        {
+          "q": "Kann ich auf Instagram Direktnachrichten zugreifen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Stammen die Beispiel-Kommentarberichte aus Live-Daten?",
+          "a": "Nein. Die Beispielergebnisse dienen ausschließlich der Veranschaulichung."
+        }
+      ],
+      "finalCta": {
+        "heading": "Öffentliches Instagram-Engagement tiefer verstehen",
+        "body": "Kombiniere die Kommentaranalyse mit dem Instagram Likes Viewer und dem Engagement Rate Rechner für noch mehr Kontext zur Beitragsperformance.",
+        "ctaText": "Instagram Kommentar-Analyse öffnen",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-profile-viewer",
+      "name": "Instagram Profil anonym ansehen – Profil Viewer",
+      "shortTitle": "Profil Viewer",
+      "badge": "Anonyme Ansicht",
+      "heroTitle": "Instagram Profil anonym ansehen – Instagram Profil Viewer ohne Konto",
+      "description": "Entdecke öffentliche Instagram-Profilinformationen, ohne dein persönliches Instagram-Konto zu verbinden. Der DolphinRadar Instagram Profil Viewer ohne Konto zeigt, wie sich Profildetails, Follower-Statistiken, öffentliche Inhalte und Engagement-Insights in einer übersichtlichen Profilansicht bündeln lassen.",
+      "metaTitle": "Instagram Profil anonym ansehen – Profil Viewer | DolphinRadar",
+      "metaDescription": "Instagram Profil anonym ansehen und öffentliche Profile, Follower-Statistiken sowie Engagement mit dem Instagram Profil Viewer ohne Konto prüfen – kostenlos.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Öffentliche Profile",
+        "Kostenlos online",
+        "Direkt im Browser",
+        "Ohne Instagram-Login"
+      ],
+      "highlights": [
+        "Öffentliche Profil-Bio, Follower-/Following-Statistiken und Engagement-Überblick sauber ansehen",
+        "Keine Login-Sperren, keine App-Installation und volle Unterstützung für Desktop und Smartphone",
+        "Direkt verknüpft mit Following Viewer, Engagement Rate Rechner und Aktivitätsberichten"
+      ],
+      "howToSteps": [
+        "Gib ein öffentliches Instagram-Handle oder eine Profil-URL in die Suchleiste ein.",
+        "Öffne die Profilübersicht oder wähle ein Beispiel-Creator-Konto, um alle Kennzahlen-Panels zu prüfen.",
+        "Sieh dir die angezeigten Profilstatistiken an und wechsle direkt in verwandte DolphinRadar Analyse-Tools."
+      ],
+      "richSections": [
+        {
+          "heading": "So kannst du ein Instagram Profil anonym ansehen ohne Login",
+          "items": [
+            {
+              "title": "Schritt 1: Instagram-Benutzernamen oder URL eingeben",
+              "body": "Füge ein beliebiges öffentliches Instagram-Handle in das Suchfeld ein – ganz ohne App-Hinweise oder störende Web-Login-Wände."
+            },
+            {
+              "title": "Schritt 2: Öffentliche Profilübersicht öffnen",
+              "body": "Prüfe Bio-Text, Follower- und Following-Zahlen sowie sichtbare Engagement-Highlights auf einem aufgeräumten Browser-Bildschirm."
+            },
+            {
+              "title": "Schritt 3: Tiefergehende Aktivitätsberichte erkunden",
+              "body": "Springe direkt aus der Profilübersicht weiter zum Story Viewer, Following Viewer oder zum vollständigen interaktiven Beispielbericht."
+            }
+          ]
+        },
+        {
+          "heading": "Was ist ein Instagram Profil Viewer ohne Konto?",
+          "paragraphs": [
+            "Ein Instagram Profil Viewer ist ein Online-Tool, das öffentlich zugängliche Instagram-Profilinformationen strukturiert aufbereitet. Eine öffentliche Profilabfrage kann Benutzernamen, Biografien, Follower-Zahlen, Following-Zahlen sowie weitere verfügbare Profildetails umfassen.",
+            "Im Unterschied zu privaten Account-Analyse-Tools beschränkt sich ein öffentlicher Profil Viewer strikt auf Informationen, die legitim und öffentlich abrufbar sind."
+          ]
+        },
+        {
+          "heading": "Öffentliches Instagram Profil analysieren: 6 zentrale Profilstatistiken",
+          "paragraphs": [
+            "Die Profil-Checker-Oberfläche zeigt sechs zentrale Kennzahlen auf Account-Ebene im direkten Überblick."
+          ],
+          "items": [
+            {
+              "title": "Öffentliche Profildaten",
+              "body": "Prüfe Handle, Anzeigename, Kategorie-Label und vollständigen Bio-Text in einem klaren Desktop- oder Mobil-Header ohne Login-Aufforderung."
+            },
+            {
+              "title": "Follower-Zahl",
+              "body": "Nutze die erfasste öffentliche Zielgruppengröße als erste Basis, um Reichweite und Größenordnung eines Creators einzuordnen."
+            },
+            {
+              "title": "Following-Zahl",
+              "body": "Sieh nach, wie vielen Accounts ein Profil selbst folgt, um einzuschätzen, ob es gezielt kuratiert oder sehr breit folgt."
+            },
+            {
+              "title": "Öffentliche Content-Indikatoren",
+              "body": "Prüfe sichtbare Beitragszahlen, Veröffentlichungsrhythmus und aktive Inhaltsthemen über aktuelle öffentliche Uploads hinweg."
+            },
+            {
+              "title": "Berechnete Engagement-Kennzahlen",
+              "body": "Erkenne, wie sich sichtbare Likes und Kommentare im Verhältnis zur Follower-Zahl zu vergleichbaren Engagement Rates verbinden."
+            },
+            {
+              "title": "Strukturierte Account-Übersicht",
+              "body": "Führe Bio-Kontext, Aktivitätsveränderungen und KI-Themenzusammenfassungen zusammen, um ein Profil in Sekunden einzuschätzen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Profil Viewer vs. Instagram Analyse Tool",
+          "paragraphs": [
+            "Ein Instagram Profil Viewer stellt vor allem verfügbare öffentliche Profildaten übersichtlich dar, während ein Instagram Analyse Tool diese Kennzahlen zusätzlich für Zielgruppen- und Content-Recherchen auswertet.",
+            "Ein Profil-Analyzer kann etwa Engagement Rates berechnen, öffentliche Werte vergleichen und relevante Content-Themen zusammenfassen, sofern genügend Daten vorliegen. DolphinRadar zeigt, wie Profilansicht und Analyse nahtlos zusammenspielen."
+          ]
+        },
+        {
+          "heading": "So nutzt du den Online Instagram Profil Viewer Schritt für Schritt",
+          "items": [
+            {
+              "title": "Schritt 1: Nach einem öffentlichen Benutzernamen suchen",
+              "body": "Tippe ein öffentliches Instagram-Handle ein oder füge die vollständige Profil-URL in die DolphinRadar-Suchleiste ein."
+            },
+            {
+              "title": "Schritt 2: Profilübersicht erkunden",
+              "body": "Prüfe Follower-Kennzahlen, Bio-Kontext und Engagement-Zusammenfassungen – oder klicke auf einen Beispiel-Creator, um jedes Dashboard-Panel zu testen."
+            },
+            {
+              "title": "Schritt 3: Account-Statistiken auswerten",
+              "body": "Überblicke Follower-Zahlen, Following-Werte, Bio-Positionierung und sichtbare Engagement-Highlights auf einem einzigen Bildschirm."
+            },
+            {
+              "title": "Schritt 4: Zu ergänzenden Tools wechseln",
+              "body": "Wechsle für tiefere Auswertungen direkt in den Engagement Rate Rechner, den Following Viewer oder den vollständigen Beispielbericht."
+            }
+          ]
+        },
+        {
+          "heading": "Influencer Recherche und Profil-Audit für Marken & Agenturen",
+          "paragraphs": [
+            "Eine öffentliche Profilanalyse liefert keine privaten Zielgruppen-Demografien, keine tatsächlichen Verkaufszahlen und keinen endgültigen Beweis für die Echtheit eines Creators."
+          ],
+          "items": [
+            {
+              "title": "Influencer-Recherche",
+              "body": "Prüfe öffentliche Creator-Profile, thematische Positionierung und verfügbare Engagement-Werte, bevor du Marken-Kooperationen planst."
+            },
+            {
+              "title": "Creator-Entdeckung",
+              "body": "Finde relevante öffentliche Creator deutlich schneller, indem du Bios, Nischen-Kategorien und sichtbare Content-Themen systematisch durchsiehst."
+            },
+            {
+              "title": "Markenprofil-Analyse",
+              "body": "Verstehe, wie Unternehmen Produkte, Leistungen und Markenidentität in öffentlichen Biografien und Story-Highlights präsentieren."
+            },
+            {
+              "title": "Instagram Wettbewerbsanalyse",
+              "body": "Vergleiche öffentliche Profilpositionierung, Content-Formate und sichtbare Interaktionswerte konkurrierender Marken direkt miteinander."
+            }
+          ]
+        },
+        {
+          "heading": "Warum unseren Instagram Profil Viewer ohne Konto wählen?",
+          "items": [
+            {
+              "title": "Ohne Login-Sperren browsen",
+              "body": "Umgehe häufige Instagram-Login-Popups im Web und prüfe öffentliche Profilübersichten sauber, ohne Passwort oder Cookies zu teilen."
+            },
+            {
+              "title": "Alle wichtigen Kennzahlen auf einen Blick",
+              "body": "Sieh Bio-Kontext, Follower-/Following-Verhältnis und Engagement-Highlights nebeneinander statt zwischen zahlreichen Tabs zu wechseln."
+            },
+            {
+              "title": "Verbunden mit 9 ergänzenden Tools",
+              "body": "Wechsle nahtlos von der Profilübersicht zum Story Viewer, Following Viewer, Kommentar-Viewer oder Engagement Rate Rechner."
+            },
+            {
+              "title": "Klare Grenzen bei öffentlichen Daten",
+              "body": "Strikt auf öffentlich zugängliche Konten begrenzt – verspricht niemals Profilbesucher, private Insights oder den Zugriff auf private Konten."
+            }
+          ]
+        },
+        {
+          "heading": "Was verraten öffentliche Instagram-Profildaten wirklich?",
+          "paragraphs": [
+            "Öffentliche Account-Informationen helfen dabei zu verstehen, wie sich ein Creator oder Unternehmen online positioniert. Sichtbare Follower-Zahlen, Profilbeschreibungen und öffentliche Interaktionen bieten wertvollen Recherche-Kontext.",
+            "Private Instagram Insights, Direktnachrichten, Profilbesucher, verborgene Zielgruppendaten und eingeschränkte Inhalte lassen sich über eine öffentliche Profilabfrage jedoch nicht zuverlässig abrufen."
+          ]
+        },
+        {
+          "heading": "Kostenloser Instagram Profil Viewer im Browser",
+          "paragraphs": [
+            "Erkunde die interaktive DolphinRadar-Profiloberfläche, ohne dein eigenes Instagram-Konto zu verknüpfen. Integrierte Beispielprofile lassen dich jedes Dashboard-Panel sowie den CSV-Export direkt prüfen.",
+            "Die Verfügbarkeit einzelner Abfragen hängt von den Privatsphäre-Einstellungen des Kontos und den jeweiligen Tarifgrenzen ab."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Was ist ein Instagram Profil Viewer?",
+          "a": "Es ist ein Online-Tool, das verfügbare öffentliche Informationen eines Instagram-Kontos übersichtlich anzeigt."
+        },
+        {
+          "q": "Kann ich ein Instagram Profil anonym ansehen ohne Login?",
+          "a": "Du kannst DolphinRadar nutzen, ohne ein persönliches Instagram-Konto zu verbinden."
+        },
+        {
+          "q": "Funktioniert der Instagram Profil Viewer komplett online?",
+          "a": "Ja. Das Tool läuft zu 100 % direkt im Browser."
+        },
+        {
+          "q": "Kann ich private Instagram-Profile ansehen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich sehen, wer mein Instagram-Profil besucht?",
+          "a": "Nein. Öffentliche Profildaten können keine vollständige Besucherliste anzeigen."
+        },
+        {
+          "q": "Was ist ein Instagram Profil-Analyzer?",
+          "a": "Ein Werkzeug, das verfügbare Profil- und Engagement-Kennzahlen strukturiert auswertet."
+        },
+        {
+          "q": "Kann ich ein öffentliches Instagram Profil analysieren ohne Registrierung?",
+          "a": "Du kannst das Tool testen, ohne ein Instagram-Konto zu verknüpfen."
+        },
+        {
+          "q": "Kann ich Instagram Follower-Statistiken prüfen?",
+          "a": "Öffentliche Follower-Zahlen können angezeigt werden, sofern sie verfügbar sind."
+        },
+        {
+          "q": "Kann ich auf private Instagram Insights zugreifen?",
+          "a": "Nein."
+        },
+        {
+          "q": "Kann ich öffentliche Profile auch auf dem Smartphone ansehen?",
+          "a": "Ja. Die Website ist vollständig für mobile Browser optimiert."
+        },
+        {
+          "q": "Hilft die Profilanalyse bei der Influencer-Recherche?",
+          "a": "Öffentliche Daten liefern einen nützlichen ersten Überblick zur Einordnung von Creatorn."
+        },
+        {
+          "q": "Kann ein Profil Viewer private Kontoaktivitäten aufdecken?",
+          "a": "Nein."
+        },
+        {
+          "q": "Garantiert eine Profilanalyse genaue Zielgruppen-Demografien?",
+          "a": "Nein. Für private Zielgruppendaten sind entsprechend autorisierte Kontodaten erforderlich."
+        },
+        {
+          "q": "Ist der Instagram Profil Viewer kostenlos?",
+          "a": "Ja. Der interaktive Profil Viewer und der Beispielbericht lassen sich kostenlos online erkunden."
+        },
+        {
+          "q": "Stammen die Beispiel-Profilstatistiken aus Live-Daten?",
+          "a": "Nein. Die integrierten Beispielprofile nutzen klar gekennzeichnete Demodaten, damit du den Berichtsaufbau prüfen kannst."
+        }
+      ],
+      "finalCta": {
+        "heading": "Weitere Instagram Analyse-Tools entdecken",
+        "body": "Entdecke auch den Instagram Story Viewer für öffentliche Stories, den Following Viewer für Account-Verbindungen und den Engagement Rate Rechner für Interaktionskennzahlen.",
+        "ctaText": "Instagram Profil Viewer erkunden",
+        "href": "/sample-report"
+      }
+    }
+  ],
+  "ui": {
+    "languageLabel": "Sprache",
+    "switchLanguageAria": "Sprache wechseln",
+    "auth": {
+      "signIn": "Anmelden",
+      "signOut": "Abmelden",
+      "creditsUnit": "Credits",
+      "creditsShort": "Cr",
+      "balanceLabel": "Guthaben:",
+      "plans": "Tarife",
+      "pageTitle": "Anmelden | DolphinRadar",
+      "pageDescription": "Melde dich mit Google bei DolphinRadar an, um Credits, gespeicherte Watchlists öffentlicher Profile und Tarif-Upgrades zu verwalten.",
+      "heading": "Bei DolphinRadar anmelden",
+      "lead": "Melde dich mit Google an, um 20 Willkommens-Credits freizuschalten, deinen Analyse-Arbeitsbereich zu synchronisieren und auf Starter, Pro Growth oder Agency upzugraden. Kostenlose Tools bleiben ohne Anmeldung nutzbar.",
+      "errorTemplate": "Die Anmeldung konnte nicht abgeschlossen werden ({error}). Bitte versuche es erneut.",
+      "continueWithGoogle": "Mit Google fortfahren",
+      "legalPrefix": "Mit der Anmeldung akzeptierst du unsere",
+      "legalAnd": "und",
+      "termsLink": "Nutzungsbedingungen",
+      "privacyLink": "Datenschutzerklärung"
+    },
+    "pricingControls": {
+      "annualToggle": "Jährliche Abrechnung (Bis zu 33 % sparen)",
+      "monthlyToggle": "Monatliche Abrechnung",
+      "monthlyUnit": "/ Monat",
+      "saveAnnualTemplate": "Mit jährlicher Abrechnung sparen ({price}/Monat)",
+      "ctaStarter": "Mit Starter loslegen",
+      "ctaPro": "Auf Pro Growth upgraden",
+      "ctaAgency": "Agency abonnieren",
+      "checkoutLoading": "Sicherer Checkout wird gestartet...",
+      "checkoutError": "Checkout-Sitzung konnte nicht gestartet werden",
+      "checkoutFailed": "Checkout fehlgeschlagen"
+    },
+    "paySuccess": {
+      "pageTitle": "Bestellstatus | DolphinRadar",
+      "pageDescription": "Serverseitig verifizierte Bestellbestätigung und Credit-Guthaben bei DolphinRadar.",
+      "confirmingHeading": "Bestellung wird bestätigt...",
+      "orderRefPrefix": "Bestellreferenz:",
+      "lookupHeading": "Bestellabfrage",
+      "lookupFallback": "Bitte melde dich mit dem Google-Konto an, das beim Checkout verwendet wurde, um deinen Bestellstatus anzusehen.",
+      "signInToView": "Anmelden, um Bestellung anzusehen",
+      "backToPricing": "Zurück zu den Preisen",
+      "badgeConfirmed": "Zahlung bestätigt",
+      "badgeProcessing": "Zahlung wird verarbeitet",
+      "activatedTemplate": "{product} aktiviert",
+      "waitingHeading": "Warte auf Zahlungsbestätigung",
+      "paidDesc": "Deine Zahlung wurde verifiziert und deine DolphinRadar-Credits wurden automatisch gutgeschrieben.",
+      "pendingDesc": "Deine Zahlung wird gerade von unserem Zahlungsdienstleister abgeschlossen. Diese Seite aktualisiert sich automatisch.",
+      "orderRefLabel": "Bestellreferenz:",
+      "planLabel": "Tarif:",
+      "amountLabel": "Betrag:",
+      "creditsIncludedLabel": "Enthaltene Credits:",
+      "currentBalanceLabel": "Aktuelles Guthaben:",
+      "openToolkitCta": "Instagram Toolkit öffnen",
+      "returnHomeCta": "Zur Startseite"
+    },
+    "sampleLabels": {
+      "trendRising": "steigend",
+      "trendSteady": "stabil",
+      "trendNew": "neu",
+      "typeLike": "Like",
+      "typeComment": "Kommentar",
+      "typeReel": "Reel-Interaktion",
+      "days": {
+        "Mon": "Mo",
+        "Tue": "Di",
+        "Wed": "Mi",
+        "Thu": "Do",
+        "Fri": "Fr",
+        "Sat": "Sa",
+        "Sun": "So"
+      }
+    }
+  },
+  "pageVisualAlts": {
+    "/": "Übersicht des DolphinRadar Instagram Aktivität Tracker Dashboards mit wöchentlichem Aktivitätspuls und Engagement-Kennzahlen ohne Login",
+    "/sample-report": "Interaktiver DolphinRadar Instagram Aktivitätsbericht als Beispielreport mit 7-Tage-Aktivitäts-Heatmap und KI-Interessenwolke",
+    "/tools": "Übersicht aller 10 kostenlosen browserbasierten DolphinRadar Instagram Analyse Tools und anonymen Viewer",
+    "/pricing": "Vergleichsgrafik der transparenten DolphinRadar Tarife Starter, Pro Growth und Agency",
+    "/faq": "Übersicht des DolphinRadar Hilfe-Centers mit Antworten zu Tracking ohne Login, Datenschutzgrenzen und Opt-out-Anfragen",
+    "/about": "Unabhängige Architektur von DolphinRadar für öffentliche Instagram-Daten und transparente Analysemethodik",
+    "/contact": "DolphinRadar E-Mail-Support-Desk und Übersicht für Opt-out-Anfragen öffentlicher Profile",
+    "/privacy": "Datenschutz-Sicherheitsschild von DolphinRadar ohne Instagram-Passwort nach DSGVO- und CCPA-Grundsätzen",
+    "/terms": "Zusammenfassung der DolphinRadar Nutzungsbedingungen mit Hinweis auf unabhängige Plattform und verantwortungsvolle Recherche",
+    "/refund-policy": "Transparenter 4-Schritte-Ablauf der DolphinRadar Rückerstattungsrichtlinie von Antrag über Prüfung bis zur Erstattung",
+    "/cookie-policy": "Minimale Cookie-Einstellungen bei DolphinRadar mit essenziellen Sitzungsfunktionen, aggregierter Analyse und ohne Werbe-Pixel",
+    "/tools/anonymous-instagram-story-viewer": "DolphinRadar Instagram Story Viewer zur Vorschau öffentlicher Stories im Browser ohne Login",
+    "/tools/instagram-recent-follower-tracker": "DolphinRadar Instagram Follower Tracker mit 7-Tage-Verlauf des öffentlichen Follower-Wachstums",
+    "/tools/instagram-unfollowers-tracker": "DolphinRadar Instagram Unfollower Tracker mit Snapshot-Vergleich von Bindung und Entfolgungen",
+    "/tools/instagram-engagement-calculator": "DolphinRadar Instagram Engagement Rate Rechner mit Benchmark-Skala für durchschnittliche Likes und Kommentare pro Beitrag",
+    "/tools/instagram-hashtag-generator": "Kostenloser DolphinRadar Instagram Hashtag Generator mit ausgewogenen Themen-, Nischen- und Community-Hashtags",
+    "/tools/instagram-shadowban-checker": "DolphinRadar Instagram Shadowban Test mit Diagnose-Radar für Hashtag-Hygiene, Sichtbarkeit und Reichweitensignale",
+    "/tools/instagram-likes-viewer": "DolphinRadar Instagram Likes Viewer mit Übersicht der meistgelikten öffentlichen Karussells, Reels und Fotobeiträge",
+    "/tools/instagram-following-viewer": "DolphinRadar Instagram Following Viewer mit Netzwerkansicht öffentlicher Following-Kreise nach Creator-Nischen",
+    "/tools/instagram-comment-viewer": "DolphinRadar Instagram Kommentar-Viewer mit strukturierten öffentlichen Kommentar-Threads und Zielgruppen-Feedback",
+    "/tools/instagram-profile-viewer": "DolphinRadar Instagram Profil Viewer zur anonymen Vorschau von Bio, Follower-Statistiken und Beitragsraster ohne Konto"
+  }
+}

@@ -45,7 +45,7 @@ body {
   padding: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "Yu Gothic", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans Arabic", Tahoma, "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.6;
   overflow-x: hidden;
@@ -339,7 +339,7 @@ textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding-left: 10px;
+  padding-inline-start: 10px;
   color: var(--text-muted);
   flex-shrink: 0;
 }
@@ -405,7 +405,7 @@ textarea {
 .result-card {
   margin: 28px auto 0;
   max-width: 780px;
-  text-align: left;
+  text-align: start;
   background: #ffffff;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
@@ -724,7 +724,7 @@ textarea {
 
 .data-table th,
 .data-table td {
-  text-align: left;
+  text-align: start;
   padding: 12px 14px;
   border-bottom: 1px solid var(--border);
 }
@@ -985,7 +985,7 @@ textarea {
 .callout-case {
   background: linear-gradient(135deg, #f7f5ff 0%, #eef2ff 100%);
   border: 1px solid var(--border-strong);
-  border-left: 5px solid var(--primary);
+  border-inline-start: 5px solid var(--primary);
   border-radius: var(--radius-md);
   padding: 28px 32px;
 }
@@ -1095,6 +1095,13 @@ textarea {
 }
 
 @media (max-width: 720px) {
+  .btn,
+  .tab-btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    line-height: 1.35;
+  }
   .timeline-grid,
   .timeline-grid-4,
   .checklist-grid,
@@ -1135,4 +1142,137 @@ textarea {
     border-radius: 14px;
     margin-bottom: 22px;
   }
+}
+
+/* Compact Collapsed Language Switcher */
+.lang-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-strong);
+  background: #ffffff;
+  color: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-trigger:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.lang-trigger-dark {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: #e4e3f2;
+}
+
+.lang-trigger-dark:hover {
+  border-color: #a79bff;
+  color: #ffffff;
+}
+
+.lang-trigger-mobile {
+  width: 100%;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.lang-menu {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 8px);
+  width: 310px;
+  max-width: calc(100vw - 32px);
+  max-height: 360px;
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 16px;
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-md);
+  z-index: 90;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.lang-menu-up {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+
+.lang-menu-mobile {
+  position: static;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 8px;
+  box-shadow: none;
+}
+
+.lang-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text);
+  background: transparent;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.lang-option:hover {
+  background: var(--surface);
+  color: var(--primary);
+}
+
+.lang-option.active {
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.lang-option-code {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  min-width: 22px;
+}
+
+.lang-option.active .lang-option-code {
+  color: var(--primary);
+}
+
+.lang-option-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* RTL Bidirectional Polish (Scoped strictly to dir="rtl") */
+html[dir="rtl"] body {
+  font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, "Inter", Arial, sans-serif;
+}
+
+html[dir="rtl"] .faq-item summary {
+  text-align: right;
+}
+
+html[dir="rtl"] .mobile-drawer-links a {
+  text-align: right;
+}
+
+html[dir="rtl"] .editorial-split {
+  text-align: right;
 }

@@ -2,7 +2,8 @@
 
 import React, { useMemo, useState } from "react";
 import { HomeSearchWidget } from "./HomeSearchWidget";
-import { getMessages } from "@/i18n";
+import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n";
 
 const HASHTAG_PRESETS: Record<string, string[]> = {
   travel: [
@@ -29,10 +30,15 @@ const HASHTAG_PRESETS: Record<string, string[]> = {
 
 export function ToolInteractiveClient({
   mode,
+  locale = DEFAULT_LOCALE,
+  tools,
+  searchWidget,
 }: {
   mode: "lookup" | "hashtags" | "calculator" | "shadowban";
+  locale?: Locale;
+  tools: Messages["tools"];
+  searchWidget: Messages["searchWidget"];
 }) {
-  const { tools } = getMessages("en");
   const [followers, setFollowers] = useState("25000");
   const [avgLikes, setAvgLikes] = useState("920");
   const [avgComments, setAvgComments] = useState("48");
@@ -75,7 +81,7 @@ export function ToolInteractiveClient({
   }, [sbTags]);
 
   if (mode === "lookup") {
-    return <HomeSearchWidget />;
+    return <HomeSearchWidget locale={locale} t={searchWidget} />;
   }
 
   if (mode === "calculator") {
@@ -184,7 +190,7 @@ export function ToolInteractiveClient({
           ))}
         </div>
 
-        <div className="tag-cloud">
+        <div className="tag-cloud" dir="ltr">
           {generatedTags.map((tag) => (
             <span key={tag} className="cloud-pill" style={{ fontSize: 14 }}>
               {tag}

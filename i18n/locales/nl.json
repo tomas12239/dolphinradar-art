@@ -1,0 +1,3347 @@
+{
+  "meta": {
+    "brandName": "DolphinRadar",
+    "siteTitle": "DolphinRadar — Instagram Activiteit Tracker & Profiel Analyseren",
+    "titleTemplate": "%s | DolphinRadar",
+    "shortDescription": "Bekijk openbare Instagram-activiteit, volgersgroei, engagement-inzichten en CSV-voorbeeldrapporten met DolphinRadar. Instagram statistieken bekijken zonder inloggen."
+  },
+  "header": {
+    "bannerPrefix": "Instagram statistieken bekijken zonder inloggen —",
+    "bannerCta": "Open interactief voorbeeldrapport →",
+    "homeAria": "DolphinRadar Startpagina",
+    "navAria": "Hoofdnavigatie",
+    "openMenuAria": "Menu openen",
+    "closeMenuAria": "Menu sluiten",
+    "nav": {
+      "features": "Functies",
+      "sampleReport": "Voorbeeldrapport",
+      "toolkit": "Toolkit",
+      "pricing": "Prijzen",
+      "helpCenter": "Helpcentrum"
+    },
+    "freeToolsCta": "Gratis Tools",
+    "viewSampleCta": "Bekijk voorbeeld",
+    "mobileSampleCta": "Open voorbeeldrapport"
+  },
+  "footer": {
+    "tagline": "Alles-in-één toolkit voor Instagram-analyses en openbare profielactiviteit. Strikt ontworpen voor openbaar toegankelijke profielen — zonder inloggen op Instagram en zonder toegang tot privéaccounts of DM's.",
+    "supportLabel": "Ondersteuning:",
+    "columns": {
+      "product": "Product",
+      "toolkit": "Instagram Toolkit",
+      "companyLegal": "Bedrijf & Juridisch"
+    },
+    "links": {
+      "sampleReport": "Interactief Voorbeeldrapport",
+      "pricing": "Prijzen & Pakketten",
+      "toolkit": "Instagram Toolkit",
+      "faq": "Helpcentrum & Veelgestelde vragen",
+      "about": "Over DolphinRadar",
+      "contact": "Contact & Verwijderverzoek",
+      "privacy": "Privacybeleid",
+      "terms": "Gebruiksvoorwaarden",
+      "refund": "Terugbetalingsbeleid",
+      "cookie": "Cookiebeleid"
+    },
+    "copyright": "© 2026 DolphinRadar. Alle rechten voorbehouden.",
+    "disclaimer": "Onafhankelijk analyseplatform. Niet gelieerd aan of goedgekeurd door Instagram of Meta."
+  },
+  "home": {
+    "eyebrow": "DolphinRadar · Openbare Instagram-analyses in je browser",
+    "h1Line1": "DolphinRadar Instagram Activiteit Tracker",
+    "h1Line2": "& Openbaar Instagram Profiel Analyseren",
+    "leadBrand": "DolphinRadar",
+    "leadBody": "brengt openbare volgersgroei, interactiepatronen en een gestructureerd Instagram activiteitenrapport CSV samen in één overzichtelijk online dashboard — zonder inloggen op Instagram.",
+    "trustBadges": [
+      "Zonder Instagram-login",
+      "Direct in je browser",
+      "Alleen openbare data",
+      "Gratis tools & demo"
+    ],
+    "previewSection": {
+      "kicker": "Interactief voorbeeldrapport",
+      "heading": "Een kijkje in een DolphinRadar Instagram Activiteitenrapport",
+      "subtitle": "Ontdek hoe DolphinRadar periodieke momentopnames van recente volgers, ontvolgers, openbare likes, reacties, AI-interessenwolken en CSV-exports overzichtelijk bundelt — op basis van duidelijk gemarkeerde demodata."
+    },
+    "whatIsSection": {
+      "kicker": "Productuitleg",
+      "heading": "Wat is de DolphinRadar Instagram Activiteit Tracker?",
+      "paragraphs": [
+        "Een Instagram activiteit tracker is een online analysetool die waarneembare, openbare Instagram-gegevens ordent in gestructureerde rapporten. Het helpt creators, marketeers en onderzoekers een Instagram profiel analyseren op volgerstrends, zichtbare interacties en publieke activiteit zonder elk bericht handmatig door te spitten.",
+        "DolphinRadar combineert volgersgroei-analyse, engagement-inzichten, activiteitentijdlijnen en downloadbare Instagram activiteitenrapport CSV-bestanden in één browsergebaseerde werkruimte — zonder ooit om je Instagram-wachtwoord of sessiecookies te vragen.",
+        "Bekijk het interactieve voorbeeldrapport hierboven om te zien hoe openbare Instagram-activiteit wordt gestructureerd voor influencer onderzoek op Instagram voor merken, campagneplanning en concurrentieanalyse op Instagram voor bureaus."
+      ]
+    },
+    "featuresSection": {
+      "kicker": "Wat je kunt analyseren",
+      "heading": "Ontdek Instagram-activiteit en doelgroepinzichten met DolphinRadar",
+      "subtitle": "Gebouwd rond waarneembare openbare profieldata, periodieke momentopnames en heldere analyserapporten voor teams én individuele gebruikers."
+    },
+    "howToSection": {
+      "kicker": "Zo werkt het",
+      "heading": "Hoe kun je een openbaar Instagram profiel analyseren met DolphinRadar?",
+      "subtitle": "Van een openbare Instagram-gebruikersnaam naar een overzichtelijke activiteitentijdlijn en CSV-rapport — direct in je desktop- of mobiele browser.",
+      "steps": [
+        {
+          "badge": "Stap 01",
+          "title": "Voer een openbare gebruikersnaam in",
+          "description": "Typ een openbare Instagram-handle of plak een profiel-URL in DolphinRadar. Geen Instagram-login, Chrome-extensie of app-installatie nodig."
+        },
+        {
+          "badge": "Stap 02",
+          "title": "Bekijk gestructureerde inzichten",
+          "description": "Analyseer volgersgroei, zichtbare likes en reacties, activiteitengeschiedenis en door AI gegroepeerde onderwerpen in één overzichtelijk dashboard."
+        },
+        {
+          "badge": "Stap 03",
+          "title": "Exporteer CSV & deel rapporten",
+          "description": "Download gestructureerde CSV-rapporten om Instagram gegevens exporteren naar CSV eenvoudig te maken voor spreadsheets, influencer-shortlists, concurrentieanalyse of klantpresentaties."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "kicker": "Waarom DolphinRadar",
+      "heading": "Waarom kiezen voor de online DolphinRadar Instagram Activiteit Tracker?",
+      "subtitle": "Instagram statistieken bekijken zonder inloggen — gebouwd met focus op accountveiligheid, heldere dashboards en transparante datagrenzen."
+    },
+    "whoSection": {
+      "kicker": "Voor wie is dit bedoeld?",
+      "heading": "Wie profiteert van DolphinRadar Instagram-analyses?",
+      "subtitle": "Ontwikkeld voor marketeers, merken, creators, bureaus en onderzoekers die gestructureerde openbare Instagram-statistieken nodig hebben zonder handmatig bijhouden.",
+      "audiences": [
+        {
+          "title": "Influencer Marketing Teams",
+          "description": "Voer gericht influencer onderzoek op Instagram voor merken uit en beoordeel content, doelgroeptrends en engagement voordat je een samenwerking aangaat."
+        },
+        {
+          "title": "Social Media Managers",
+          "description": "Bekijk engagementrapporten, publicatieritme en openbare profielstatistieken om contentkalenders en prestatieanalyses te onderbouwen."
+        },
+        {
+          "title": "Merken & Bedrijven",
+          "description": "Ondersteun concurrentieanalyse en merkmonitoring door openbare samenwerkingen, nieuwe volgers en doelgroepverschuivingen gestructureerd te volgen."
+        },
+        {
+          "title": "Marketingbureaus",
+          "description": "Gebruik concurrentieanalyse op Instagram voor bureaus om meerdere openbare accounts te monitoren, creators te selecteren en strakke CSV-rapporten voor klanten te exporteren."
+        },
+        {
+          "title": "Content Creators",
+          "description": "Volg volgersgroei en interactiepatronen binnen jouw niche om contentformats te vergelijken en je strategie aan te scherpen."
+        },
+        {
+          "title": "Social Media Onderzoekers",
+          "description": "Werk met geordende openbare profielgegevens, periodieke momentopnames en downloadbare CSV-bestanden voor verantwoord engagementonderzoek."
+        }
+      ]
+    },
+    "dataCoverageSection": {
+      "kicker": "Transparantie & grenzen",
+      "heading": "DolphinRadar datadekking, nauwkeurigheid & beperkingen",
+      "subtitle": "Duidelijke grenzen over wat openbare Instagram-analysetools wel en niet kunnen zien.",
+      "cards": [
+        {
+          "badge": "Alleen openbare data",
+          "title": "Waarneembare openbare signalen",
+          "body": "DolphinRadar werkt strikt met openbaar toegankelijke Instagram-informatie. De beschikbaarheid hangt af van wat Instagram op het moment van de momentopname openbaar toont."
+        },
+        {
+          "badge": "Periodieke momentopnames",
+          "title": "Timing & volledigheid",
+          "body": "Activiteitenrapporten vergelijken waarneembare veranderingen tussen meetmomenten. Een rapport legt mogelijk niet elke interactie vast en een gedetecteerde wijziging valt niet altijd samen met het exacte tijdstip van de actie."
+        },
+        {
+          "badge": "Voorbeeldrapporten",
+          "title": "Voorbeeld- vs. gevolgde profielen",
+          "body": "Interactieve voorbeeldrapporten gebruiken duidelijk gelabelde demoprofielen, zodat je eerst de exacte dashboardstructuur en CSV-export kunt bekijken voordat je eigen openbare accounts volgt."
+        },
+        {
+          "badge": "Geen privétoegang",
+          "title": "Strikte privacygrenzen",
+          "body": "DolphinRadar heeft nooit toegang tot privéaccounts op Instagram, directe berichten (DM's), Stories voor Beste Vrienden of verborgen accountactiviteit."
+        }
+      ]
+    },
+    "toolkitSection": {
+      "kicker": "Gratis Instagram Toolkit",
+      "heading": "10 Gratis Instagram Tools Online & Viewers van DolphinRadar",
+      "subtitle": "Gebruik gespecialiseerde gratis Instagram tools online voor Instagram engagement rate berekenen, Instagram stories anoniem bekijken, profiel- en volglijstchecks, likes, reacties, hashtags en bereikcontroles.",
+      "openPrefix": "Open"
+    },
+    "pricingSection": {
+      "kicker": "Prijzen & Pakketten",
+      "heading": "DolphinRadar Prijzen & Pakketten voor Creators en Bureaus",
+      "subtitle": "Begin met onze gratis browsertools en interactieve voorbeeldrapporten, of kies Starter, Pro Growth of Agency voor doorlopende monitoring van openbare accounts.",
+      "viewAllCta": "Bekijk alle pakketten & terugbetalingsbeleid →"
+    },
+    "faqSection": {
+      "kicker": "Veelgestelde vragen",
+      "heading": "Veelgestelde vragen over DolphinRadar (20 antwoorden)",
+      "subtitle": "Heldere antwoorden over nauwkeurigheid, gratis gebruik, veilig analyseren zonder inloggen, CSV-exports, bureaugebruik en privacygrenzen."
+    },
+    "ctaSection": {
+      "heading": "Ontdek nu jouw interactieve DolphinRadar activiteitenrapport",
+      "body": "Bekijk ons interactieve voorbeelddashboard, test de CSV-export of probeer direct onze gratis engagement calculator — zonder inloggen op Instagram.",
+      "primaryCta": "Bekijk voorbeeldrapport",
+      "secondaryCta": "Probeer gratis Instagram tools"
+    }
+  },
+  "searchWidget": {
+    "formAria": "Instagram profiel analyseren",
+    "inputAria": "Instagram-gebruikersnaam of profiel-URL",
+    "placeholder": "Voer Instagram-gebruikersnaam of profiel-URL in (bijv. @wanderlust.maya)",
+    "submitIdle": "Nu analyseren",
+    "submitLoading": "Analyseren...",
+    "quickDemoLabel": "Probeer direct een demo:",
+    "samplePrompt": "Liever eerst alle grafieken en CSV-exports bekijken?",
+    "sampleLink": "Open volledig voorbeeldrapport →",
+    "demoBadge": "Interactief demorapport",
+    "liveBadge": "Live openbare momentopname",
+    "openFullReport": "Open volledig rapport →",
+    "kpiFollowers": "Volgers",
+    "kpiEngagement": "Engagement",
+    "kpiNewFollows": "7d Nieuw gevolgd",
+    "kpiUnfollows": "7d Ontvolgd",
+    "aiHighlightTitle": "AI-gedragshoogtepunt",
+    "noticeBadge": "Openbare opzoeking",
+    "noticeHeadingPrefix": "Live opzoeking voor @",
+    "noticeHeadingSuffix": "vereist een actief volgpakket",
+    "noticeFallbackHandle": "account",
+    "exploreDemoBtn": "Open voorbeeldrapport →",
+    "networkError": "De analysetool is momenteel niet bereikbaar. Probeer het opnieuw of open een voorbeeldrapport."
+  },
+  "sampleReport": {
+    "pageTitle": "Interactief Instagram Activiteitenrapport Voorbeeld",
+    "pageDescription": "Verken een volledig DolphinRadar voorbeeldrapport met recente volgers, ontvolgers, interactieritme, AI-interessenwolk en werkende CSV-export.",
+    "kicker": "Interactief demodashboard",
+    "heading": "Voorbeeldrapport Instagram Activiteitenanalyse",
+    "subtitle": "Elk profiel hieronder is een illustratieve demodataset die laat zien hoe DolphinRadar openbare volgactiviteit, likes, AI-onderwerpclustering en een Instagram activiteitenrapport CSV ordent.",
+    "bottomCta": "Ontdek gratis Instagram Toolkit →",
+    "demoProfileLabel": "Demoprofiel:",
+    "exportCsvIdle": "Exporteer CSV-rapport",
+    "exportCsvDone": "CSV gedownload ✓",
+    "peakWindowLabel": "Meest actieve tijdslot",
+    "kpiFollowers": "Volgers",
+    "kpiFollowing": "Volgend",
+    "kpiEngagement": "Engagement Rate",
+    "kpiDelta": "Wekelijkse volgmutatie",
+    "tabsAria": "Rapportsecties",
+    "tabs": {
+      "overview": "Overzicht & AI-inzichten",
+      "follows": "Recent gevolgd & ontvolgd",
+      "engagements": "Likes & Reacties",
+      "interests": "AI-interessenwolk"
+    },
+    "overview": {
+      "aiBadge": "AI-samenvatting",
+      "aiTitle": "Belangrijkste gedragsobservaties",
+      "cadenceBadge": "7-daags ritme",
+      "cadenceTitle": "Waargenomen openbare interacties",
+      "chartAria": "Staafdiagram wekelijkse interacties"
+    },
+    "follows": {
+      "filterAll": "Alle activiteit",
+      "filterFollowed": "Nieuw gevolgd",
+      "filterUnfollowed": "Ontvolgd",
+      "colAccount": "Account",
+      "colCategory": "Categorie",
+      "colEvent": "Gebeurtenis",
+      "colFollowers": "Volgers",
+      "colDetected": "Gedetecteerd",
+      "statusFollowed": "Gevolgd",
+      "statusUnfollowed": "Ontvolgd"
+    },
+    "engagements": {
+      "targetPrefix": "Doelprofiel:"
+    },
+    "interests": {
+      "badge": "AI-onderwerpmodellering",
+      "title": "Gewogen interessenwolk",
+      "subtitle": "Onderwerpen worden geclusterd op basis van openbare accountcategorieën, recente volgacties en zichtbare berichtinteracties in dit illustratieve voorbeeldrapport."
+    },
+    "csvHeaders": [
+      "Gebruikersnaam",
+      "Weergavenaam",
+      "Categorie",
+      "Actie",
+      "Gedetecteerd op",
+      "Volgers",
+      "Wederzijds signaal"
+    ],
+    "csvYes": "Ja",
+    "csvNo": "Nee"
+  },
+  "tools": {
+    "indexTitle": "Gratis Instagram Tools Online — Trackers & Calculators",
+    "indexDescription": "Ontdek de 10 gratis Instagram tools online van DolphinRadar: anonieme story viewer, volgers- en ontvolgers-trackers, engagement calculator, hashtag generator en shadowban check.",
+    "indexKicker": "Instagram Toolkit",
+    "indexHeading": "Alles-in-één Gratis Instagram Tools Online",
+    "indexSubtitle": "Snelle browsertools voor creators, merkmarketeers en onderzoekers. Instagram statistieken bekijken zonder inloggen.",
+    "launchCta": "Start tool →",
+    "breadcrumbHome": "Home",
+    "breadcrumbToolkit": "Toolkit",
+    "highlightsBadge": "Belangrijkste voordelen",
+    "highlightsHeading": "Wat deze tool helpt controleren",
+    "howToBadge": "Zo werkt het",
+    "howToHeading": "Snelle gids in 3 stappen",
+    "faqKicker": "Tool FAQ",
+    "faqHeadingPrefix": "Veelgestelde vragen over",
+    "notFoundTitle": "Tool niet gevonden",
+    "calculator": {
+      "followersLabel": "Aantal Instagram-volgers",
+      "likesLabel": "Gemiddelde likes per bericht",
+      "commentsLabel": "Gemiddelde reacties per bericht",
+      "rateLabel": "Engagement Rate",
+      "tierLabel": "Benchmarkniveau",
+      "reachLabel": "Geschat bereik per post",
+      "tierExcellent": "Uitstekend (Top 10%)",
+      "tierStrong": "Sterk",
+      "tierAverage": "Gemiddeld",
+      "tierBelow": "Onder benchmark"
+    },
+    "hashtags": {
+      "placeholder": "Voer je onderwerp, zoekwoord of niche in",
+      "inputAria": "Hashtag-onderwerp",
+      "copyIdle": "Kopieer alle tags",
+      "copyDone": "15 tags gekopieerd ✓",
+      "presetsLabel": "Voorbeelden:"
+    },
+    "shadowban": {
+      "handleLabel": "Openbare Instagram-gebruikersnaam (optioneel)",
+      "handlePlaceholder": "@jouwaccount",
+      "tagsLabel": "Recente bericht-hashtags om te controleren",
+      "runBtn": "Start bereik- & hashtagcontrole",
+      "resultTitle": "Controleresultaat",
+      "resultForPrefix": "voor",
+      "flaggedPrefix": "Gevonden:",
+      "flaggedMiddle": "spamgevoelige hashtag(s):",
+      "cleanMsg": "Geen spamgevoelige hashtags gedetecteerd in je selectie.",
+      "summaryTemplate": "{count} hashtag(s) gedetecteerd. De aanbevolen richtlijn is 5–12 relevante nichetags per bericht. Vermijd herhaalde engagement-pod-hashtags om je Explore-bereik te beschermen."
+    },
+    "sectionLabels": {
+      "steps": "Stappenplan",
+      "why": "Belangrijkste voordelen",
+      "compare": "Vergelijking naast elkaar",
+      "compareLeft": "Kernbegrip",
+      "compareRight": "Belangrijkste verschil",
+      "case": "Praktijkvoorbeeld",
+      "notice": "Datagrenzen & betrouwbaarheid"
+    }
+  },
+  "pricing": {
+    "pageTitle": "Prijzen & Pakketten",
+    "pageDescription": "Vergelijk de DolphinRadar Starter-, Pro Growth- en Agency-pakketten voor openbare Instagram-analyses, AI-interessenwolken en CSV-exports.",
+    "kicker": "Transparante pakketten",
+    "heading": "Eenvoudige prijzen voor Creators, Marketeers & Bureaus",
+    "subtitle": "Gebruik onze gratis Instagram tools online en interactieve voorbeeldrapporten, of kies Starter, Pro Growth of Agency voor het volgen van meerdere openbare accounts.",
+    "annualSuffix": "/ maand (jaarlijks gefactureerd)",
+    "monthlyPrefix": "of",
+    "monthlySuffix": "/maand bij maandelijkse facturatie",
+    "customHeading": "Rapportage op maat nodig of vragen over facturatie?",
+    "customPrefix": "Mail naar",
+    "customMiddle": "of bekijk ons",
+    "refundLinkText": "Terugbetalingsbeleid"
+  },
+  "faq": {
+    "pageTitle": "Helpcentrum & Veelgestelde vragen",
+    "pageDescription": "Antwoorden op veelgestelde vragen over DolphinRadar, Instagram statistieken bekijken zonder inloggen, privacygrenzen, CSV-exports en ondersteuning.",
+    "kicker": "Helpcentrum",
+    "heading": "Veelgestelde vragen",
+    "subtitle": "Alles wat je moet weten over hoe DolphinRadar omgaat met openbare Instagram-analyses, privacy en ondersteuning.",
+    "contactCta": "Nog vragen? Neem contact op met support"
+  },
+  "legal": {
+    "effectiveDate": "Ingangsdatum: 2 december 2026 · Laatst bijgewerkt: 2 december 2026",
+    "summaryLabel": "In één oogopslag",
+    "relatedPoliciesLabel": "Gerelateerde beleidsregels & pagina's",
+    "contactActionText": "Mail naar support@dolphinradar.art",
+    "about": {
+      "pageTitle": "Over ons",
+      "pageDescription": "Ontdek hoe DolphinRadar transparante, browsergebaseerde openbare Instagram-analyses, interactieve voorbeeldrapporten en 10 gratis tools zonder inloggen bouwt.",
+      "badge": "Over DolphinRadar",
+      "heading": "Over DolphinRadar",
+      "intro": "DolphinRadar is een onafhankelijk, browsergebaseerd analyseplatform voor Instagram-activiteit, ontwikkeld voor marketeers, creators, bureaus en onderzoekers die heldere inzichten in openbare profielen willen — zonder ooit Instagram-wachtwoorden te delen of risicovolle apps te installeren.",
+      "summaryPoints": [
+        "Onafhankelijk webplatform op https://www.dolphinradar.art — niet gelieerd aan of goedgekeurd door Instagram of Meta.",
+        "Strikt ontworpen rond openbaar toegankelijke Instagram-profielen en transparante periodieke momentopnames.",
+        "Geen Instagram-wachtwoord, sessiecookie, browserextensie of mobiele APK vereist.",
+        "Directe menselijke ondersteuning en privacyverzoeken voor openbare profielen via support@dolphinradar.art binnen 1–2 werkdagen."
+      ],
+      "sections": [
+        {
+          "title": "1. Waarom we DolphinRadar hebben gebouwd",
+          "paragraphs": [
+            "Openbare Instagram-accounts handmatig beoordelen kost veel tijd, is foutgevoelig en lastig vast te leggen. In de standaard Instagram-app worden volglijsten dynamisch herschikt, vragen gemiddelde engagementcijfers om handmatige spreadsheets en loop je bij concurrentieonderzoek het risico per ongeluk ergens op te tikken vanuit een persoonlijk of zakelijk account.",
+            "DolphinRadar brengt waarneembare openbare profielstatistieken, chronologische momentopname-vergelijkingen, engagement calculators en overzichtelijke CSV-rapporten samen in één rustige browseromgeving."
+          ]
+        },
+        {
+          "title": "2. Wat DolphinRadar vandaag biedt",
+          "paragraphs": [
+            "DolphinRadar combineert gestructureerde activiteitendashboards met 10 gerichte browsertools die uitsluitend zijn gebouwd voor openbaar toegankelijke Instagram-accounts."
+          ],
+          "bullets": [
+            "Interactief Voorbeeldrapport voor Activiteit: verken demodashboards met meerdere tabbladen voor volgersmutaties, recente volgers en ontvolgers, zichtbare likes en reacties, AI-interessenwolken en werkende CSV-downloads.",
+            "10 Gratis Instagram Tools Online: waaronder de Instagram Engagement Rate Calculator, Hashtag Generator, Shadowban- & Bereikcheck, Anonieme Story Viewer, Volgers- & Ontvolgers-trackers, Following Viewer, Likes Viewer, Reacties Viewer en Profiel Viewer.",
+            "Heldere methodologische gidsen: elke toolpagina publiceert transparante formules, uitgewerkte rekenvoorbeelden en duidelijke datagrenzen in plaats van overdreven beloftes."
+          ]
+        },
+        {
+          "title": "3. Wie DolphinRadar gebruikt",
+          "bullets": [
+            "Influencer Marketing Teams die engagement rates, reactiekwaliteit en niche-aansluiting van creators toetsen vóór een samenwerking.",
+            "Merken & MKB-bedrijven die openbare concurrentiecampagnes, Story-formats en terugkerende klantvragen in openbare reacties volgen.",
+            "Marketingbureaus die consistente, spreadsheetklare CSV-overzichten opstellen voor meerdere openbare klantaccounts.",
+            "Content Creators & Onderzoekers die volgersgroei, doelgroepretentie en onderwerptrends bestuderen zonder de veiligheid van hun account in gevaar te brengen."
+          ]
+        },
+        {
+          "title": "4. Strikte normen voor openbare data & privacy",
+          "paragraphs": [
+            "Accountveiligheid en respect voor platformgrenzen vormen een vast uitgangspunt van onze architectuur."
+          ],
+          "bullets": [
+            "Geen Instagram-inloggegevens: we vragen nooit om je Instagram-gebruikersnaam, wachtwoord, tweefactorcodes of sessiecookies.",
+            "Uitsluitend openbaar bereik: DolphinRadar kan geen privéaccounts, Stories voor Beste Vrienden, verborgen aantallen likes of directe berichten (DM's) openen.",
+            "Eerlijke labeling: voorbeeldrapporten zijn duidelijk gemarkeerd als illustratieve demodata en vergelijkingen onderscheiden altijd waarnemingsdata van exacte gebeurtenistijdstippen."
+          ]
+        },
+        {
+          "title": "5. Onafhankelijkheid & Contact",
+          "paragraphs": [
+            "DolphinRadar is een onafhankelijk analyseproduct en is niet gelieerd aan, gesponsord door of goedgekeurd door Instagram of Meta Platforms, Inc.",
+            "Voor productvragen, bureau-aanvragen, technische feedback of verwijderverzoeken voor openbare profielen mail je naar support@dolphinradar.art. We reageren binnen 1–2 werkdagen."
+          ]
+        }
+      ],
+      "cta": "Bekijk interactief voorbeeldrapport →"
+    },
+    "contact": {
+      "pageTitle": "Contact & Ondersteuning",
+      "pageDescription": "Neem contact op met het DolphinRadar-supportteam via support@dolphinradar.art voor technische hulp, factuurvragen of privacyverzoeken.",
+      "badge": "Support & Privacydesk",
+      "heading": "Contact opnemen met DolphinRadar",
+      "intro": "Hulp nodig bij een analyserapport, feedback over een van onze 10 Instagram-tools, of een vraag over facturatie of privacy? Mail rechtstreeks naar ons supportteam.",
+      "cardTitle": "Direct support-e-mailadres",
+      "cardNote": "Gebruikelijke reactietijd: binnen 1–2 werkdagen. Vermeld bij voorkeur de relevante pagina-URL, openbare gebruikersnaam of bestelreferentie zodat we je snel kunnen helpen.",
+      "optOutTitle": "Privacy- & verwijderverzoeken voor openbare profielen",
+      "optOutPrefix": "Ben je de eigenaar van een openbaar Instagram-profiel en wil je een verzoek indienen over gegevensverwerking of verwijdering? Mail naar",
+      "optOutSuffix": "met als onderwerp Privacy Inquiry en je openbare gebruikersnaam."
+    },
+    "privacy": {
+      "pageTitle": "Privacybeleid",
+      "pageDescription": "Lees het Privacybeleid van DolphinRadar over wat wij niet verzamelen, technische serverlogs, browseropslag, openbare data en jouw AVG/GDPR- en CCPA-rechten.",
+      "badge": "Juridisch · Privacy",
+      "heading": "Privacybeleid",
+      "intro": "DolphinRadar (\"wij\", \"ons\" of \"onze\") beheert https://www.dolphinradar.art. Dit Privacybeleid legt helder uit welke gegevens worden verwerkt wanneer je onze website bezoekt of onze tools gebruikt, wat wij strikt nooit verzamelen en hoe je jouw privacyrechten kunt uitoefenen.",
+      "summaryPoints": [
+        "Wij vragen, verzamelen of bewaren nooit je Instagram-wachtwoord, sessiecookies of privéberichten.",
+        "Wij openen geen privéaccounts op Instagram, Stories voor Beste Vrienden of afgeschermde doelgroepgegevens.",
+        "Wij verkopen je persoonsgegevens niet aan datahandelaren of externe advertentienetwerken.",
+        "Je kunt op elk moment inzage, correctie, verwijdering of opt-out voor een openbaar profiel aanvragen via support@dolphinradar.art."
+      ],
+      "sections": [
+        {
+          "title": "1. Gegevens die wij strikt niet verzamelen",
+          "paragraphs": [
+            "DolphinRadar is zo ontworpen dat je openbare Instagram-analyses en gratis tools kunt gebruiken zonder je persoonlijke socialmedia-accounts bloot te stellen."
+          ],
+          "bullets": [
+            "Geen Instagram-inloggegevens, wachtwoorden, authenticatietokens of sessiecookies.",
+            "Geen toegang tot privéaccounts op Instagram, afgeschermde volgerslijsten, Stories voor Beste Vrienden of directe berichten (DM's).",
+            "Geen achtergrondtracking op apparaten via mobiele APK's of ingrijpende browserextensies."
+          ]
+        },
+        {
+          "title": "2. Technische & operationele gegevens",
+          "paragraphs": [
+            "Wanneer je https://www.dolphinradar.art bezoekt, kunnen standaard webinfrastructuurlogs automatisch worden verwerkt door onze edge-hostingprovider (Cloudflare) om pagina's betrouwbaar te leveren, DDoS-aanvallen af te weren en geautomatiseerd misbruik te voorkomen."
+          ],
+          "bullets": [
+            "Netwerkmetadata zoals IP-adres, geschatte regio, HTTP-statuscode, opgevraagd pad en tijdstempel.",
+            "Browsertype, schermformaat en user-agent, uitsluitend gebruikt voor compatibiliteit en beveiliging.",
+            "Door de gebruiker ingevoerde toolwaarden (zoals calculatorgetallen, hashtag-zoekwoorden of openbare handles) die worden verwerkt om direct jouw resultaat te tonen."
+          ]
+        },
+        {
+          "title": "3. Gegevens die je vrijwillig verstrekt",
+          "paragraphs": [
+            "Als je mailt naar support@dolphinradar.art met een supportvraag, samenwerkingsverzoek, terugbetalingsaanvraag of privacymelding, verwerken wij je e-mailadres en de inhoud van je bericht uitsluitend om te antwoorden en je verzoek af te handelen.",
+            "Wanneer je kiest voor een betaald pakket worden betaalgegevens (zoals creditcardnummers) uitsluitend verwerkt door PCI-gecertificeerde betaalproviders en nooit op onze servers opgeslagen."
+          ]
+        },
+        {
+          "title": "4. Openbare profielinformatie & illustratieve voorbeelddata",
+          "paragraphs": [
+            "DolphinRadar werkt strikt met openbaar toegankelijke Instagram-profielinformatie naast duidelijk gelabelde voorbeelddatasets.",
+            "Wij combineren openbare profielobservaties niet met privéprofielen of niet-openbare platformgegevens."
+          ]
+        },
+        {
+          "title": "5. Cookies & lokale browseropslag",
+          "paragraphs": [
+            "Wij gebruiken minimale essentiële browseropslag voor betrouwbare paginalevering, bescherming tegen misbruik en het onthouden van actieve interfacekeuzes (zoals het gekozen tabblad in het voorbeeldrapport). Raadpleeg ons Cookiebeleid voor alle details en browserinstellingen."
+          ]
+        },
+        {
+          "title": "6. Hoe wij gegevens gebruiken",
+          "bullets": [
+            "Om snelle en veilige weergave op desktop- en mobiele browsers te waarborgen.",
+            "Om te reageren op klantvragen, technische meldingen, factuurvragen en privacyverzoeken.",
+            "Om onze Gebruiksvoorwaarden te handhaven en misbruik zoals ongeautoriseerd scrapen of DDoS-verkeer te detecteren.",
+            "Wij verkopen of verhuren nooit persoonlijke contactgegevens of e-mailadressen aan derden."
+          ]
+        },
+        {
+          "title": "7. Bewaartermijnen & beveiliging",
+          "paragraphs": [
+            "Beveiligingslogs van de infrastructuur worden slechts kort bewaard zolang nodig voor stabiliteit en misbruikpreventie. E-mailcorrespondentie met support bewaren wij niet langer dan redelijkerwijs nodig om je vraag op te lossen of te voldoen aan wettelijke en administratieve verplichtingen.",
+            "Al het verkeer met DolphinRadar is versleuteld via HTTPS/TLS en wij hanteren strikte toegangscontroles voor supportinboxen en hostingomgevingen."
+          ]
+        },
+        {
+          "title": "8. Jouw privacyrechten (AVG/GDPR, UK GDPR & CCPA)",
+          "paragraphs": [
+            "Afhankelijk van je woonplaats — waaronder de Europese Economische Ruimte (Nederland en België), het Verenigd Koninkrijk en Californië — heb je mogelijk het recht om:"
+          ],
+          "bullets": [
+            "Bevestiging te vragen of wij persoonsgegevens van jou verwerken en een kopie op te vragen.",
+            "Correctie van onjuiste gegevens of verwijdering van supportcorrespondentie aan te vragen.",
+            "Een opt-out- of verwijderverzoek in te dienen als je de eigenaar bent van een openbare Instagram-gebruikersnaam.",
+            "Bezwaar te maken tegen bepaalde verwerkingen of deze te laten beperken waar toepasselijke wetgeving dat toestaat."
+          ]
+        },
+        {
+          "title": "9. Privacy van kinderen",
+          "paragraphs": [
+            "DolphinRadar is bedoeld voor een algemeen publiek van 13 jaar en ouder (of 16 jaar en ouder waar vereist onder lokale privacywetgeving zoals de AVG). Wij verzamelen niet bewust persoonsgegevens van kinderen. Neem direct contact op als je vermoedt dat een kind gegevens per e-mail heeft gedeeld."
+          ]
+        },
+        {
+          "title": "10. Wijzigingen & contact",
+          "paragraphs": [
+            "Wij kunnen dit Privacybeleid periodiek bijwerken naarmate ons platform zich ontwikkelt. Belangrijke wijzigingen worden zichtbaar gemaakt via de ingangsdatum bovenaan deze pagina.",
+            "Wil je een privacyrecht uitoefenen of heb je vragen? Mail naar support@dolphinradar.art met als onderwerp Privacy Inquiry. Wij reageren binnen 1–2 werkdagen."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "pageTitle": "Gebruiksvoorwaarden",
+      "pageDescription": "Lees de Gebruiksvoorwaarden van DolphinRadar voor browsergebaseerde Instagram-analyserapporten, 10 gratis tools, toegestaan gebruik, facturatie en disclaimers.",
+      "badge": "Juridisch · Voorwaarden",
+      "heading": "Gebruiksvoorwaarden",
+      "intro": "Welkom bij DolphinRadar (https://www.dolphinradar.art). Door onze website, interactieve voorbeeldrapporten of gratis Instagram-tools (gezamenlijk de \"Dienst\") te bezoeken of te gebruiken, ga je akkoord met deze Gebruiksvoorwaarden.",
+      "summaryPoints": [
+        "Gebruik DolphinRadar rechtmatig voor openbaar onderzoek, contentplanning en analyses — nooit voor intimidatie, stalking of het omzeilen van privacy.",
+        "DolphinRadar is een onafhankelijke dienst en is niet gelieerd aan Instagram of Meta Platforms, Inc.",
+        "Interactieve voorbeeldrapporten tonen de dashboardstructuur met illustratieve demodata; bereik- of verkoopresultaten worden niet gegarandeerd.",
+        "Betaalde pakketten en abonnementen worden transparant gefactureerd volgens het door jou gekozen pakket en de facturatieperiode."
+      ],
+      "sections": [
+        {
+          "title": "1. Geschiktheid & aanvaarding",
+          "paragraphs": [
+            "Je moet minimaal 13 jaar oud zijn (of de wettelijke minimumleeftijd in jouw land hebben bereikt) om de Dienst te gebruiken. Gebruik je DolphinRadar namens een bedrijf, merk of bureau, dan verklaar je bevoegd te zijn die organisatie aan deze Voorwaarden te binden."
+          ]
+        },
+        {
+          "title": "2. Reikwijdte van de Dienst",
+          "paragraphs": [
+            "DolphinRadar biedt browsergebaseerde Instagram-tools (waaronder de Engagement Rate Calculator, Hashtag Generator en Bereikcheck), interactieve voorbeeldrapporten en analysepakketten voor openbare profielen.",
+            "Pakketlimieten, rapportagefrequentie en tarieven staan vóór aankoop overzichtelijk vermeld op onze Prijzenpagina."
+          ]
+        },
+        {
+          "title": "3. Toegestaan gebruik & verboden gedragingen",
+          "paragraphs": [
+            "Je stemt ermee in DolphinRadar verantwoord en volgens alle geldende wetten te gebruiken. Het is niet toegestaan om:"
+          ],
+          "bullets": [
+            "De Dienst te gebruiken om personen lastig te vallen, te stalken, te intimideren, te doxen of hun privacy- of wettelijke rechten te schenden.",
+            "Privacy-instellingen te proberen omzeilen, privéaccounts op Instagram te openen, DM's te verzamelen of geautomatiseerde accountacties (zoals massaal volgen of ontvolgen) uit te voeren.",
+            "Geautomatiseerde bots, DDoS-aanvallen, reverse-engineeringscripts of ongeautoriseerd scrapen op de infrastructuur van DolphinRadar uit te voeren.",
+            "Illustratieve voorbeeldrapporten of schattingen van derden te presenteren als officiële Instagram Insights of juridisch bewijs."
+          ]
+        },
+        {
+          "title": "4. Onafhankelijkheid & geen affiliatie",
+          "paragraphs": [
+            "DolphinRadar is een onafhankelijke webapplicatie. Wij zijn niet gelieerd aan, geautoriseerd door, onderhouden door, gesponsord door of goedgekeurd door Instagram of Meta Platforms, Inc. Alle merknamen van derden behoren toe aan hun respectieve eigenaren en worden uitsluitend ter beschrijving gebruikt."
+          ]
+        },
+        {
+          "title": "5. Gegevensnauwkeurigheid & analytische beperkingen",
+          "paragraphs": [
+            "Openbare socialmediacijfers zijn afhankelijk van zichtbaarheid op externe platforms, meetintervallen en accountinstellingen. DolphinRadar garandeert daarom niet dat een openbare momentopname elke interactie vastlegt, exacte tijdstippen weergeeft of nepvolgers dan wel interne platformmaatregelen aantoont.",
+            "Calculators, hashtagsuggesties en bereikchecklists worden uitsluitend aangeboden voor informatieve en planningsdoeleinden."
+          ]
+        },
+        {
+          "title": "6. Prijzen, facturatie & terugbetalingen",
+          "paragraphs": [
+            "Onze kern-browsertools en interactieve voorbeeldrapporten zijn gratis te gebruiken. Betaalde Starter-, Pro Growth- en Agency-pakketten worden transparant gefactureerd volgens de gekozen facturatiecyclus. Opzeggingen en terugbetalingen vallen onder ons Terugbetalingsbeleid."
+          ]
+        },
+        {
+          "title": "7. Intellectueel eigendom",
+          "paragraphs": [
+            "Alle originele sitecode, interfaceontwerpen, SVG-illustraties, documentatie en redactionele teksten op https://www.dolphinradar.art zijn eigendom van DolphinRadar en mogen niet zonder voorafgaande schriftelijke toestemming in bulk worden gekopieerd of doorverkocht als concurrerende dienst. Je mag uiteraard voorbeeld-CSV-rapporten exporteren voor eigen interne beoordeling."
+          ]
+        },
+        {
+          "title": "8. Beschikbaarheid & wijzigingen",
+          "paragraphs": [
+            "Wij kunnen tools, datasets of functies op elk moment toevoegen, aanpassen, tijdelijk pauzeren of beëindigen om prestaties, beveiliging of naleving van regels te waarborgen."
+          ]
+        },
+        {
+          "title": "9. Uitsluiting van garanties",
+          "paragraphs": [
+            "DE DIENST WORDT AANGEBODEN \"ZOALS DEZE IS\" EN \"ZOALS BESCHIKBAAR\", ZONDER ENIGE EXPLICIETE OF IMPLICIETE GARANTIE, MET INBEGRIP VAN GARANTIES VAN VERKOOPBAARHEID, GESCHIKTHEID VOOR EEN BEPAALD DOEL OF NIET-INBREUK. WIJ GARANDEREN GEEN ONONDERBROKEN TOEGANG EN GEEN SPECIFIEKE VOLGERS-, BEREIK- OF OMZETRESULTATEN."
+          ]
+        },
+        {
+          "title": "10. Beperking van aansprakelijkheid",
+          "paragraphs": [
+            "VOOR ZOVER WETTELIJK TOEGESTAAN IS DOLPHINRADAR NIET AANSPRAKELIJK VOOR ENIGE INDIRECTE, INCIDENTELE, BIJZONDERE, GEVOLG- OF PUNITIEVE SCHADE, NOCH VOOR VERLIES VAN GEGEVENS, WINST OF GOODWILL VOORTVLOEIEND UIT HET GEBRUIK OF NIET KUNNEN GEBRUIKEN VAN DE DIENST."
+          ]
+        },
+        {
+          "title": "11. Wijzigingen in voorwaarden & contact",
+          "paragraphs": [
+            "Wij kunnen deze Voorwaarden periodiek herzien door een bijgewerkte versie op deze pagina te plaatsen. Voortgezet gebruik van de Dienst nadat wijzigingen van kracht worden geldt als aanvaarding van de herziene Voorwaarden.",
+            "Vragen over deze Voorwaarden kun je sturen naar support@dolphinradar.art."
+          ]
+        }
+      ]
+    },
+    "refund": {
+      "pageTitle": "Terugbetalingsbeleid",
+      "pageDescription": "Duidelijk 14-dagen terugbetalingsbeleid, opzegregels, bescherming bij facturatiefouten en stapsgewijs supportproces voor DolphinRadar.",
+      "badge": "Juridisch · Facturatie & Terugbetalingen",
+      "heading": "Terugbetalingsbeleid",
+      "intro": "Wij houden softwarefacturatie eerlijk, transparant en overzichtelijk. Dit Terugbetalingsbeleid legt onze 14-dagen bedenktijd voor eerste aankopen, de opzegregels voor abonnementen en de procedure voor facturatiehulp uit.",
+      "summaryPoints": [
+        "14 dagen terugbetalingsgarantie bij eerste aankopen wanneer de dienst niet aansluit bij het gedocumenteerde openbare databereik.",
+        "Volledige en snelle terugbetaling bij dubbele afschrijvingen, facturatiefouten of vastgestelde technische leveringsstoringen.",
+        "Zeg lopende abonnementen op elk moment vóór je volgende verlengingsdatum op — zonder verborgen opzegkosten.",
+        "Persoonlijke facturatieondersteuning via support@dolphinradar.art met beoordeling binnen 1–2 werkdagen."
+      ],
+      "sections": [
+        {
+          "title": "1. 14 dagen terugbetalingsperiode voor eerste aankopen",
+          "paragraphs": [
+            "Nieuwe klanten kunnen binnen 14 kalenderdagen na hun eerste betaling een volledige terugbetaling aanvragen als de dienst niet overeenkomt met het beschreven openbare databereik of de beloofde rapportagefuncties niet levert.",
+            "Aanvragen worden zorgvuldig beoordeeld aan de hand van accountactiviteit en leveringsgegevens, zodat eerlijke klanten altijd beschermd zijn tegen factuurproblemen terwijl misbruik via bulkexports wordt voorkomen."
+          ]
+        },
+        {
+          "title": "2. Facturatiefouten, dubbele afschrijvingen & technische storingen",
+          "paragraphs": [
+            "Ongeacht het gekozen pakket heb je recht op een volledige en spoedige terugbetaling in de volgende situaties:"
+          ],
+          "bullets": [
+            "Je bent dubbel gefactureerd voor dezelfde bestelling door een betaalprovider- of netwerkfout.",
+            "Er is een bedrag afgeschreven nadat je tijdig vóór de verlengingsdatum had opgezegd.",
+            "Een geverifieerde platformstoring of technisch defect verhinderde dat je tijdens je betaalde periode toegang had tot betaalde functies."
+          ]
+        },
+        {
+          "title": "3. Abonnement opzeggen & verlengingen",
+          "paragraphs": [
+            "Je kunt een doorlopend abonnement op elk moment vóór je volgende geplande verlengingsdatum opzeggen. Na opzegging stopt de automatische verlenging direct en behoud je toegang tot het einde van je lopende betaalde periode.",
+            "Voor ongebruikte dagen binnen een reeds gestarte verlengingsperiode worden doorgaans geen gedeeltelijke terugbetalingen uitgekeerd, tenzij dwingend consumentenrecht anders bepaalt."
+          ]
+        },
+        {
+          "title": "4. Zo vraag je een terugbetaling aan",
+          "bullets": [
+            "Stap 1: Mail naar support@dolphinradar.art met als onderwerp Refund Request.",
+            "Stap 2: Vermeld het e-mailadres van je aankoop, de transactiedatum, het bestel- of factuurnummer en een korte toelichting.",
+            "Stap 3: Ons supportteam beoordeelt je aanvraag en reageert binnen 1–2 werkdagen.",
+            "Stap 4: Goedgekeurde terugbetalingen worden teruggestort via je oorspronkelijke betaalmethode en verschijnen doorgaans binnen 5–10 werkdagen op je rekening, afhankelijk van je bank of kaartuitgever."
+          ]
+        },
+        {
+          "title": "5. Directe oplossing vóór een terugboeking (chargeback)",
+          "paragraphs": [
+            "Zie je een onverwachte of onbekende afschrijving? Mail dan eerst naar support@dolphinradar.art voordat je een geschil bij je bank of creditcardmaatschappij opent. Directe e-mailverzoeken worden aanzienlijk sneller opgelost dan formele chargeback-procedures."
+          ]
+        },
+        {
+          "title": "6. Wettelijke consumentenrechten",
+          "paragraphs": [
+            "Niets in dit Terugbetalingsbeleid beperkt dwingende wettelijke rechten die je hebt op grond van het consumentenrecht in jouw land van verblijf."
+          ]
+        }
+      ]
+    },
+    "cookie": {
+      "pageTitle": "Cookiebeleid",
+      "pageDescription": "Lees hoe DolphinRadar essentiële browseropslag en cookies gebruikt voor snelle, betrouwbare openbare Instagram-analyses en gratis online tools.",
+      "badge": "Juridisch · Cookies",
+      "heading": "Cookiebeleid",
+      "intro": "Dit Cookiebeleid legt uit hoe DolphinRadar (https://www.dolphinradar.art) cookies en vergelijkbare browseropslagtechnieken gebruikt wanneer je onze website bezoekt.",
+      "summaryPoints": [
+        "Uitsluitend minimale essentiële opslag — gericht op beveiliging, snelheid en soepele toolinteracties.",
+        "Wij verzamelen nooit jouw Instagram-sessiecookies of externe social-logintokens.",
+        "Je kunt cookies op elk moment wissen of blokkeren via de instellingen van Chrome, Safari, Firefox of Edge."
+      ],
+      "sections": [
+        {
+          "title": "1. Wat zijn cookies & browseropslag?",
+          "paragraphs": [
+            "Cookies zijn kleine tekstbestanden die je browser opslaat bij een websitebezoek. Moderne webapplicaties gebruiken daarnaast lichte lokale opslag (zoals sessionStorage of localStorage) om tijdelijke interfacekeuzes te onthouden zonder gegevens naar externe servers te sturen."
+          ]
+        },
+        {
+          "title": "2. Welke opslag gebruikt DolphinRadar?",
+          "bullets": [
+            "Strikt noodzakelijke & beveiligingscookies: gebruikt door onze edge-infrastructuurprovider (Cloudflare) om te beschermen tegen geautomatiseerd misbruik, legitiem browserverkeer te verifiëren en pagina's snel en betrouwbaar te houden.",
+            "Interfacestatus & voorkeuren: lichte client-side opslag terwijl je schakelt tussen tabbladen in het interactieve Voorbeeldrapport, calculatorwaarden aanpast of volglijsttabellen filtert."
+          ]
+        },
+        {
+          "title": "3. Wat wij niet gebruiken",
+          "bullets": [
+            "Wij lezen, openen of vragen nooit om jouw sessiecookies van Instagram.com.",
+            "Wij plaatsen geen opdringerige retargeting-advertentienetwerken van derden op onze gratis tools."
+          ]
+        },
+        {
+          "title": "4. Cookies beheren of uitschakelen",
+          "paragraphs": [
+            "In de meeste browsers kun je cookies bekijken, verwijderen of blokkeren via Instellingen → Privacy en beveiliging. Het blokkeren van strikt noodzakelijke beveiligingscookies kan invloed hebben op edge-beveiligingscontroles, maar alle informatieve pagina's en calculators blijven leesbaar."
+          ]
+        },
+        {
+          "title": "5. Updates & contact",
+          "paragraphs": [
+            "Wij controleren dit Cookiebeleid periodiek zodat het nauwkeurig blijft aansluiten op onze browseropslagpraktijken. Vragen? Mail naar support@dolphinradar.art."
+          ]
+        }
+      ]
+    }
+  },
+  "notFound": {
+    "badge": "404 Niet gevonden",
+    "heading": "Pagina niet gevonden",
+    "body": "De opgevraagde pagina bestaat niet of is verplaatst. Ga terug naar de startpagina of open direct ons interactieve voorbeeldrapport.",
+    "homeCta": "Terug naar Home",
+    "sampleCta": "Open voorbeeldrapport"
+  },
+  "api": {
+    "invalidUsername": "Voer een geldige openbare Instagram-gebruikersnaam of profiel-URL in.",
+    "upstreamTimeout": "De externe aanbieder voor openbare gegevens reageerde te traag. Bekijk in de tussentijd een interactief voorbeeldrapport.",
+    "providerNotConfigured": "Live opzoekingen van openbare profielen zijn beschikbaar via actieve volgpakketten. Probeer direct @wanderlust.maya, @studio.kairo of @techcraft.lab, of mail naar support@dolphinradar.art voor monitoring op maat."
+  },
+  "useCases": [
+    {
+      "eyebrow": "Volgers- & doelgroeptrends",
+      "title": "Analyse van Instagram volgersgroei",
+      "description": "Begrijp hoe openbare volgersaantallen, recente volgacties en doelgroepverschuivingen zich over periodieke momentopnames ontwikkelen voor creator- en merkonderzoek.",
+      "bullets": [
+        "Historische vergelijking van volgers- en volglijstmutaties",
+        "Categorielabels bij nieuw gevolgde openbare profielen",
+        "Gebouwd voor professionele Instagram volgers tracker workflows"
+      ]
+    },
+    {
+      "eyebrow": "Zichtbare interacties",
+      "title": "Openbare Instagram Engagement-analyse",
+      "description": "Ontdek hoe zichtbare likes, reacties en berichtinteracties worden gebundeld in overzichtelijke engagementrapporten voor contentanalyse.",
+      "bullets": [
+        "Gestructureerde tijdlijn voor likes en reacties bekijken",
+        "Benchmarks voor engagement rate en publicatieritme",
+        "Onderscheid echte gesprekken van passieve likes"
+      ]
+    },
+    {
+      "eyebrow": "Gestructureerde dashboards",
+      "title": "Instagram Activiteitenrapporten",
+      "description": "Verken een interactief online Instagram-analysedashboard met activiteitentijdlijnen, interactiecijfers en openbare profielsamenvattingen.",
+      "bullets": [
+        "Alle openbare signalen overzichtelijk in één weergave",
+        "Werkt direct als online Instagram activiteit tracker",
+        "Nooit meer eindeloos scrollen door willekeurig gesorteerde lijsten"
+      ]
+    },
+    {
+      "eyebrow": "Onderwerpinzichten",
+      "title": "AI-gestuurde Content-inzichten",
+      "description": "Ontdek hoe AI-samenvattingen waarneembare contentthema's, interactiepatronen en creator-interesses vertalen naar bruikbare marketinginzichten.",
+      "bullets": [
+        "Gewogen AI-interessenwolk per niche en trend",
+        "Heldere gedragssamenvattingen in begrijpelijk Nederlands per profiel",
+        "Ideaal voor influencer onderzoek op Instagram voor merken"
+      ]
+    },
+    {
+      "eyebrow": "Klaar voor spreadsheets",
+      "title": "Instagram gegevens exporteren naar CSV",
+      "description": "Download gestructureerde CSV-voorbeeldrapporten voor spreadsheetanalyses, campagne-evaluaties, marketingrapportages en klantpresentaties.",
+      "bullets": [
+        "CSV-export met één klik vanuit het rapportdashboard",
+        "Strakke kolommen voor gebruikersnamen, categorieën en data",
+        "Direct klaar voor Excel, Google Sheets en bureaupresentaties"
+      ]
+    }
+  ],
+  "advantages": [
+    {
+      "title": "Zonder inloggen op Instagram",
+      "description": "Gebruik onze Instagram activiteit tracker zonder account of wachtwoord — je deelt nooit je Instagram-inloggegevens of sessiecookies.",
+      "icon": "shield"
+    },
+    {
+      "title": "Overzichtelijke activiteitenrapporten",
+      "description": "Bekijk een interactief analysedashboard dat Instagram-activiteit en engagementcijfers helder en scanbaar presenteert.",
+      "icon": "eye"
+    },
+    {
+      "title": "Gebouwd voor marketing & onderzoek",
+      "description": "Ontwikkeld voor influencer onderzoek op Instagram voor merken, concurrentieanalyse, doelgroeptrends en campagneplanning.",
+      "icon": "spark"
+    },
+    {
+      "title": "100% browsergebaseerde tools",
+      "description": "Gebruik onze gratis Instagram tools online op desktop of mobiel zonder een APK of Chrome-extensie te installeren.",
+      "icon": "globe"
+    },
+    {
+      "title": "Transparante datagrenzen",
+      "description": "Strikt gebouwd voor openbare profielen. Geen toegang tot privéaccounts, directe berichten of afgeschermde content.",
+      "icon": "check"
+    },
+    {
+      "title": "Gestructureerde CSV-rapporten",
+      "description": "Exporteer overzichtelijke Instagram activiteitenrapport CSV-bestanden klaar voor spreadsheets, onderzoek en klantdecks.",
+      "icon": "file"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Wat is een Instagram activiteit tracker?",
+      "a": "Een Instagram activiteit tracker is een webgebaseerde analysetool die openbaar zichtbare profielgegevens — zoals volgerstrends, recente volgacties, openbare likes en reactiepatronen — bundelt in overzichtelijke activiteitenrapporten."
+    },
+    {
+      "q": "Hoe werkt een Instagram activiteit tracker?",
+      "a": "In plaats van te koppelen aan je persoonlijke Instagram-account vergelijkt een openbare tracker waarneembare momentopnames van een publiek profiel over tijd en toont veranderingen in een online dashboard."
+    },
+    {
+      "q": "Is de Instagram activiteit tracker gratis?",
+      "a": "Je kunt het interactieve DolphinRadar-voorbeeldrapport verkennen, CSV-exports testen en onze gratis Instagram tools online — waaronder de Engagement Rate Calculator, Hashtag Generator en Shadowban Check — gratis zonder registratie gebruiken."
+    },
+    {
+      "q": "Heb ik een Instagram-account nodig om DolphinRadar te gebruiken?",
+      "a": "Nee. Je kunt Instagram statistieken bekijken zonder inloggen en hebt geen Instagram-account, wachtwoord of sessiecookie nodig voor onze online viewers of gratis tools."
+    },
+    {
+      "q": "Kan ik de tracker online gebruiken zonder een app te downloaden?",
+      "a": "Ja. DolphinRadar werkt 100% in je desktop- of mobiele browser zonder APK-download of Chrome-extensie."
+    },
+    {
+      "q": "Welke openbare Instagram-gegevens kan ik analyseren?",
+      "a": "Afhankelijk van de openbare beschikbaarheid richten publieke analysetools zich op volgers- en volglijstaantallen, waarneembare volgmutaties, zichtbare likes en reacties, engagement rates en openbare Stories."
+    },
+    {
+      "q": "Kan ik volgersgroei op Instagram analyseren?",
+      "a": "Ja. Met een gestructureerde volgersanalyse vergelijk je volgersaantallen en netto groei of daling per periode, zodat creators en marketeers doelgroepontwikkelingen helder in kaart brengen."
+    },
+    {
+      "q": "Hoe zie je wie iemand is gaan volgen op Instagram?",
+      "a": "Omdat Instagram de volglijst in de app dynamisch herschikt, geeft een enkele lijst geen betrouwbare chronologie. Met periodieke momentopnames van een openbaar profiel kun je vergelijkbare volglijsten naast elkaar leggen en nieuw waargenomen volgacties overzichtelijk bekijken."
+    },
+    {
+      "q": "Hoe nauwkeurig zijn Instagram activiteit trackers?",
+      "a": "De nauwkeurigheid hangt af van wat Instagram op elk meetmoment openbaar toont. Publieke trackers bieden waardevolle richtinggevende inzichten, maar leggen niet altijd elke interactie of de exacte minuut van een actie vast."
+    },
+    {
+      "q": "Hoe vaak worden Instagram-analysegegevens bijgewerkt?",
+      "a": "DolphinRadar bundelt periodieke momentopnames van openbare profielen in gestructureerde wekelijkse en campagne-rapportages, in plaats van te leunen op afgeschermde realtime feeds."
+    },
+    {
+      "q": "Kan ik Instagram gegevens exporteren naar CSV?",
+      "a": "Ja. Je kunt de werkende CSV-export direct testen in ons interactieve voorbeeldrapport om de exacte kolomindeling voor Excel of Google Sheets te bekijken."
+    },
+    {
+      "q": "Hoe kan ik mijn Instagram engagement rate berekenen?",
+      "a": "Gebruik onze gratis Instagram Engagement Rate Calculator met de standaardformule: (Gemiddelde likes + Gemiddelde reacties) ÷ Volgers × 100, inclusief benchmark-context voor nano-, micro-, mid-tier- en macro-accounts."
+    },
+    {
+      "q": "Kan ik DolphinRadar gebruiken voor influencer onderzoek op Instagram voor merken?",
+      "a": "Ja. Influencer-marketingteams beoordelen engagement rates, kwaliteit van reacties en onderwerpclusters om doelgroepmatch te controleren en eerdere merksamenwerkingen te spotten vóór een campagne."
+    },
+    {
+      "q": "Is deze tool geschikt voor concurrentieanalyse op Instagram voor bureaus?",
+      "a": "Ja. Merken en bureaus gebruiken openbare activiteitenrapporten om het publicatieritme van concurrenten, nieuw gevolgde creators of partners en verschuivende contentthema's te volgen."
+    },
+    {
+      "q": "Kunnen marketingbureaus meerdere accounts tegelijk analyseren?",
+      "a": "Ja. Pro Growth ondersteunt tot 15 openbare accounts en Agency ondersteunt tot 50 openbare accounts met campagne-watchlists en klantklare CSV-exports."
+    },
+    {
+      "q": "Wat is het verschil tussen volgers en volgend (following)?",
+      "a": "Volgers zijn accounts die zich abonneren op de berichten van een profiel, terwijl volgend (de volglijst) bestaat uit de accounts die het profiel zelf heeft gekozen om te volgen."
+    },
+    {
+      "q": "Kan deze tool privéaccounts op Instagram bekijken?",
+      "a": "Nee. DolphinRadar respecteert privacy-instellingen strikt en kan geen privéaccounts, afgeschermde volgerslijsten of beperkte content bekijken."
+    },
+    {
+      "q": "Kan een Instagram-analysetool verborgen activiteit onthullen?",
+      "a": "Nee. Openbare analysetools hebben geen toegang tot directe berichten (DM's), Stories voor Beste Vrienden, opgeslagen collecties of andere niet-openbare activiteit."
+    },
+    {
+      "q": "Is het voorbeeldrapport gebaseerd op live gegevens?",
+      "a": "Nee. Het interactieve voorbeeldrapport maakt gebruik van duidelijk gelabelde demoprofielen zodat je de dashboardindeling, tabbladen en CSV-export veilig kunt verkennen."
+    },
+    {
+      "q": "Hoe vraag ik verwijdering van mijn openbare profielgegevens aan?",
+      "a": "Mail naar support@dolphinradar.art met als onderwerp Privacy Inquiry en je openbare gebruikersnaam. Ons team reageert binnen 1–2 werkdagen."
+    }
+  ],
+  "pricingPlans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "tagline": "Voor gebruikers die openbare profielinzichten verkennen",
+      "monthlyPrice": "$14.99",
+      "annualPrice": "$9.99",
+      "badge": "",
+      "features": [
+        "Volg tot 3 openbare Instagram-accounts",
+        "Wekelijkse samenvattingen van volgers & ontvolgers",
+        "AI-interessenwolk & onderwerpcategorisatie",
+        "Volledige toegang tot alle 10 Instagram Toolkit-tools",
+        "CSV-gegevensexport"
+      ],
+      "cta": "Bekijk eerst het voorbeeld"
+    },
+    {
+      "id": "pro",
+      "name": "Pro Growth",
+      "tagline": "Meest gekozen door marketeers, creators & onderzoekers",
+      "monthlyPrice": "$29.99",
+      "annualPrice": "$19.99",
+      "badge": "Meest gekozen",
+      "features": [
+        "Volg tot 15 openbare Instagram-accounts",
+        "Snellere verversingsfrequentie & interactielogboeken",
+        "Diepgaande AI-gedragsinzichten & doelgroepoverlap",
+        "Onbeperkte CSV-exports & deelbare samenvattingen",
+        "Prioriteit per e-mail (support@dolphinradar.art)"
+      ],
+      "cta": "Bekijk eerst het voorbeeld"
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "tagline": "Voor merk- en bureauteams die op schaal creators toetsen",
+      "monthlyPrice": "$79.99",
+      "annualPrice": "$54.99",
+      "badge": "Beste waarde",
+      "features": [
+        "Volg tot 50 openbare Instagram-accounts",
+        "Multi-campagne watchlists & directe vergelijkingen",
+        "Klantklare CSV-exports & flexibel rapportageritme",
+        "Persoonlijke onboarding & prioriteit-SLA",
+        "Volledige toegang tot alle Instagram Toolkit-tools"
+      ],
+      "cta": "Neem contact op met Sales"
+    }
+  ],
+  "toolkitItems": [
+    {
+      "slug": "anonymous-instagram-story-viewer",
+      "name": "Anonieme Instagram Story Viewer",
+      "shortTitle": "Story Viewer",
+      "badge": "Privacytool",
+      "heroTitle": "Instagram Stories Anoniem Bekijken – Online Story Viewer zonder inloggen",
+      "description": "Met de anonieme Instagram story viewer van DolphinRadar kun je openbare Instagram Stories, Hoogtepunten en creator-content bekijken in je browser. Ontdek een rustige manier om beschikbare openbare verhalen te bekijken zonder je persoonlijke Instagram-account te koppelen of een app te installeren.",
+      "metaTitle": "Instagram Stories Anoniem Bekijken – Zonder Login | DolphinRadar",
+      "metaDescription": "Openbare Instagram stories anoniem bekijken en Hoogtepunten verkennen met de online Story Viewer van DolphinRadar. Geen Instagram-account of app nodig.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Zonder Instagram-login",
+        "Gratis online",
+        "Direct in de browser",
+        "Alleen openbare profielen"
+      ],
+      "highlights": [
+        "Geen Instagram-login, wachtwoord of sessiecookies vereist",
+        "Anonieme Instagram story viewer voor Stories en Hoogtepunten op desktop en mobiel",
+        "Strikt ontworpen voor openbaar toegankelijke Instagram-profielen"
+      ],
+      "howToSteps": [
+        "Typ de gebruikersnaam van een openbaar Instagram-account of plak de profiel-URL in het zoekveld.",
+        "Open de openbare Story Viewer of kies een voorbeeldprofiel om de interface te verkennen.",
+        "Bekijk beschikbare Story-content en verken bijbehorende openbare profielinformatie."
+      ],
+      "richSections": [
+        {
+          "heading": "Wat is een anonieme Instagram Story Viewer?",
+          "paragraphs": [
+            "Een anonieme Instagram story viewer is een browsergebaseerde tool waarmee je beschikbare openbare Instagram Stories kunt bekijken zonder je persoonlijke Instagram-account te koppelen.",
+            "In tegenstelling tot de standaard Instagram-app biedt een online tool voor Instagram stories anoniem bekijken een overzichtelijke interface om openbare foto- en video-Stories rustig te inspecteren.",
+            "DolphinRadar brengt openbare Story-weergave, profielanalyses en gratis Instagram tools online samen in één werkruimte."
+          ]
+        },
+        {
+          "heading": "Hoe kun je anoniem Instagram stories bekijken zonder account?",
+          "paragraphs": [
+            "Verken onze online Story Viewer in drie eenvoudige stappen. Je hebt geen Instagram-wachtwoord of app-installatie nodig om de tool te gebruiken."
+          ],
+          "items": [
+            {
+              "title": "Voer een Instagram-gebruikersnaam in",
+              "body": "Typ de gebruikersnaam van een openbaar Instagram-account of plak de profiel-URL in het zoekveld."
+            },
+            {
+              "title": "Open de Story Viewer",
+              "body": "Start de openbare Story Viewer of kies een demoprofiel om direct de weergave-interface te zien."
+            },
+            {
+              "title": "Bekijk beschikbare Stories",
+              "body": "Inspecteer getoonde Story-content en ontdek gerelateerde openbare profielstatistieken."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Hoogtepunten (Highlights) online bekijken",
+          "paragraphs": [
+            "Instagram Stories zijn tijdelijke berichten die meestal na 24 uur verdwijnen, terwijl Hoogtepunten (Highlights) geselecteerde Stories zijn die creators blijvend op hun profiel bewaren.",
+            "De Highlight Viewer-ervaring ordent beschikbare openbare Hoogtepunten naast actieve Stories in één helder overzicht.",
+            "Ontdek hoe merken productlanceringen presenteren, creators reisverslagen bundelen en bedrijven aankondigingen vastleggen via Instagram Highlights."
+          ]
+        },
+        {
+          "heading": "Wat kun je bekijken met onze IG Story Viewer?",
+          "items": [
+            {
+              "title": "Actieve openbare foto-Stories",
+              "body": "Bekijk openbare beeld-Stories op volledig formaat in een rustige browserlay-out zonder per ongeluk door te tikken of inlogpop-ups te activeren."
+            },
+            {
+              "title": "Korte video-Stories",
+              "body": "Zie hoe creators en merken verticale Story-clips van 15 tot 60 seconden, productdemo's en kijkjes achter de schermen opbouwen op openbare profielen."
+            },
+            {
+              "title": "Opgeslagen Instagram Hoogtepunten",
+              "body": "Blader door blijvende Highlight-bundels op thema — zoals prijzen, veelgestelde vragen, lanceringen of reisgidsen — lang nadat de 24 uur voorbij zijn."
+            },
+            {
+              "title": "Profiel- & activiteitscontext",
+              "body": "Combineer openbaar Story-onderzoek met biografie, volgersaantallen en engagementoverzichten zodat je het hele account achter elke Story begrijpt."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom kiezen voor de online Story Viewer van DolphinRadar?",
+          "items": [
+            {
+              "title": "Houd onderzoek gescheiden van je persoonlijke feed",
+              "body": "Bekijk concurrentielanceringen of Story-formats zonder je persoonlijke Instagram-algoritme te beïnvloeden of per ongeluk vanaf een zakelijk account te tikken."
+            },
+            {
+              "title": "Geen inlogcookies of risicovolle apps",
+              "body": "Werk rechtstreeks in Chrome, Safari of mobiele browsers zonder Instagram-wachtwoord, browserextensie of externe APK."
+            },
+            {
+              "title": "Geschikt voor zowel Stories als Hoogtepunten",
+              "body": "Bekijk tijdelijke 24-uursberichten naast blijvende Highlight-collecties in één afleidingsvrije desktop- of mobiele werkruimte."
+            },
+            {
+              "title": "Eerlijke grenzen voor openbare data",
+              "body": "Strikt beperkt tot openbare accounts — beweert nooit privéprofielen, Stories voor Beste Vrienden of verwijderde media te kunnen ontgrendelen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Story Viewer voor merken, creators en marketeers",
+          "items": [
+            {
+              "title": "Merkonderzoek op Stories",
+              "body": "Onderzoek hoe openbare merken productlanceringen, acties en aankondigingen vormgeven via Stories."
+            },
+            {
+              "title": "Concurrentieanalyse van Stories",
+              "body": "Bestudeer openbare storytelling-formats van concurrenten en doe relevante contentideeën op voor jouw branche."
+            },
+            {
+              "title": "Creator-contentonderzoek",
+              "body": "Begrijp hoe creators visuele updates, productdemonstraties en openbare Hoogtepunten structureren."
+            },
+            {
+              "title": "Creatieve inspiratie",
+              "body": "Ontdek openbare Story-opzetten die je eigen visuele contentstrategie kunnen versterken."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Stories vs. Hoogtepunten (Highlights)",
+          "paragraphs": [
+            "Instagram Stories verlopen doorgaans na 24 uur, tenzij ze eerder worden verwijderd of als Hoogtepunt worden opgeslagen.",
+            "Hoogtepunten blijven zichtbaar op een openbaar profiel nadat de oorspronkelijke Story-termijn is verstreken.",
+            "Een openbare Story Viewer kan verwijderde content niet herstellen en geen toegang garanderen tot verlopen Stories."
+          ]
+        },
+        {
+          "heading": "Is DolphinRadar een gratis Instagram Story Viewer?",
+          "paragraphs": [
+            "DolphinRadar biedt gratis browsertoegang tot de Instagram Story Viewer-interface.",
+            "Je kunt de voorbeeldinterface direct verkennen zonder een Instagram-account te koppelen. Beschikbaarheid van live content hangt af van de privacy-instellingen van het account en actieve pakketlimieten."
+          ]
+        },
+        {
+          "heading": "Beschikbaarheid en privacy van openbare Stories",
+          "paragraphs": [
+            "Deze tool is uitsluitend bedoeld voor openbaar toegankelijke Instagram-content.",
+            "Privéaccounts, Stories voor Beste Vrienden, afgeschermde Hoogtepunten en verwijderde media zijn niet toegankelijk.",
+            "Het bekijken zonder je persoonlijke Instagram-login betekent niet automatisch dat er op platformniveau helemaal geen weergavelogboek bestaat.",
+            "Voorbeeldcontent illustreert de weergave-interface en is geen geverifieerd live Instagram-resultaat."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een anonieme Instagram Story Viewer?",
+          "a": "Het is een online interface die beschikbare openbare Stories weergeeft zonder dat je hoeft in te loggen met je persoonlijke Instagram-account."
+        },
+        {
+          "q": "Kun je anoniem Instagram stories bekijken zonder account?",
+          "a": "Ja, met compatibele viewers voor openbare data kun je beschikbare publieke content in je browser verkennen. Bij DolphinRadar bekijk je openbare Stories en voorbeeldprofielen online zonder inloggen."
+        },
+        {
+          "q": "Is de Instagram Story Viewer van DolphinRadar gratis?",
+          "a": "Je kunt de online viewer en voorbeeldprofielen gratis proberen."
+        },
+        {
+          "q": "Kan ik IG Stories bekijken zonder registratie?",
+          "a": "Ja. Je gebruikt DolphinRadar direct in je browser zonder een Instagram-account te koppelen."
+        },
+        {
+          "q": "Kan ik privé Instagram Stories bekijken?",
+          "a": "Nee. Privécontent valt volledig buiten de ondersteunde reikwijdte."
+        },
+        {
+          "q": "Kan ik Stories voor Beste Vrienden anoniem bekijken?",
+          "a": "Nee. Stories voor Beste Vrienden zijn afgeschermde content en nooit openbaar toegankelijk."
+        },
+        {
+          "q": "Kan ik Instagram Hoogtepunten online bekijken?",
+          "a": "De viewer is ontworpen om beschikbare openbare Hoogtepunten te ondersteunen waar deze publiek toegankelijk zijn."
+        },
+        {
+          "q": "Kan ik verlopen Instagram Stories terugzien?",
+          "a": "Doorgaans niet, tenzij de content nog beschikbaar is als openbaar Hoogtepunt."
+        },
+        {
+          "q": "Heb ik een app nodig voor de online Story Viewer?",
+          "a": "Nee. De tool draait rechtstreeks in je browser op desktop en mobiel."
+        },
+        {
+          "q": "Garandeert kijken zonder inloggen volledige anonimiteit?",
+          "a": "Nee. Niet inloggen met je eigen account en nul registratie op platformniveau zijn twee verschillende zaken."
+        },
+        {
+          "q": "Waarom is een Instagram Story niet beschikbaar?",
+          "a": "De Story kan verlopen, verwijderd of afgeschermd zijn door de eigenaar van het account."
+        },
+        {
+          "q": "Kan ik de IG Story Viewer op mijn telefoon gebruiken?",
+          "a": "Ja. De website is volledig geoptimaliseerd voor mobiele browsers."
+        },
+        {
+          "q": "Kan ik de viewer gebruiken voor merkonderzoek?",
+          "a": "Ja, openbare Story-content ondersteunt verantwoord marketing-, concurrentie- en contentonderzoek."
+        },
+        {
+          "q": "Toont deze tool privéberichten (DM's) op Instagram?",
+          "a": "Nee."
+        },
+        {
+          "q": "Zijn de voorbeeld-Stories live Instagram-resultaten?",
+          "a": "Nee. Ingebouwde voorbeeldprofielen gebruiken duidelijk gelabelde demodata om de interface te demonstreren."
+        }
+      ],
+      "finalCta": {
+        "heading": "Ontdek meer openbare Instagram-tools",
+        "body": "Bekijk ook de Instagram Profiel Viewer voor openbare accountgegevens, de Engagement Rate Calculator voor interactiecijfers en de Instagram Activiteit Tracker voor uitgebreide rapporten.",
+        "ctaText": "Verken de gratis Instagram Story Viewer",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-recent-follower-tracker",
+      "name": "Instagram Volgers Tracker",
+      "shortTitle": "Volgers Tracker",
+      "badge": "Volgactiviteit",
+      "heroTitle": "Instagram Volgers Tracker – Volgersgroei & Recente Volgers Bijhouden",
+      "description": "Volg verschuivingen in een Instagram-publiek met een online Instagram volgers tracker. Bekijk volgersaantallen, nieuw gedetecteerde volgers, historische vergelijkingen en rapporten om volgersgroei Instagram bijhouden eenvoudig te maken — zonder je persoonlijke account te koppelen.",
+      "metaTitle": "Instagram Volgers Tracker – Groei & Inzichten | DolphinRadar",
+      "metaDescription": "Volgersgroei Instagram bijhouden met de online Instagram volgers tracker van DolphinRadar. Bekijk recente volgers en historische veranderingen zonder inloggen.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Online Volgers Checker",
+        "Geen Instagram-wachtwoord",
+        "Openbare datarapporten"
+      ],
+      "highlights": [
+        "Vergelijk volgersaantallen en nieuw waargenomen volgers over verschillende periodes",
+        "Geen Instagram-login, wachtwoord of externe app vereist",
+        "Browsergebaseerde groeirapporten met overzichtelijke CSV-export"
+      ],
+      "howToSteps": [
+        "Leg de eerste momentopname vast met het beschikbare volgersaantal en ondersteunde doelgroepgegevens.",
+        "Vergelijk latere waarnemingen met deze uitgangsmeting door de tijd heen.",
+        "Beoordeel gedetecteerde nieuwe volgers, verliezen en netto volgersgroei per rapportageperiode."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je volgersgroei op Instagram bijhouden?",
+          "items": [
+            {
+              "title": "Stap 1: Voer een openbare Instagram-gebruikersnaam in",
+              "body": "Start met een openbaar Instagram-profiel of plak de profiel-URL — zonder Instagram-login of app-download."
+            },
+            {
+              "title": "Stap 2: Leg een nulmeting vast",
+              "body": "Bewaar het startaantal volgers en de beschikbare momentopname zodat latere groei objectief te meten is."
+            },
+            {
+              "title": "Stap 3: Vergelijk groei per periode",
+              "body": "Volg netto aanwas, groeipercentages en nieuw waargenomen volgers per week of campagne in één gestructureerde tijdlijn."
+            }
+          ]
+        },
+        {
+          "heading": "Wat laat een Instagram Volgers Checker zien?",
+          "items": [
+            {
+              "title": "Nieuw gedetecteerde openbare volgers",
+              "body": "Breng nieuwe accounts tussen vergelijkbare momentopnames in kaart, zodat je nieuwe creator-connecties, merkfans of plotselinge pieken herkent."
+            },
+            {
+              "title": "Periode-op-periode volgersmutaties",
+              "body": "Vergelijk exacte volgersaantallen over weken of campagnes om te zien of een profiel versnelt, stabiliseert of afzwakt."
+            },
+            {
+              "title": "Balans tussen winst en verlies",
+              "body": "Bekijk netto groei naast waargenomen dalingen wanneer lijsthistorie beschikbaar is, zodat een stabiel totaal geen hoog verloop verbergt."
+            },
+            {
+              "title": "Chronologische groeitijdlijn",
+              "body": "Vervang losse handmatige checks door een strak historisch logboek dat je als CSV kunt exporteren voor klantdecks of campagne-evaluaties."
+            }
+          ]
+        },
+        {
+          "heading": "Zo werkt een Instagram volgers tracker",
+          "items": [
+            {
+              "title": "Stap 1: Leg een basismomentopname vast",
+              "body": "Registreer het beginvolume aan volgers en beschikbare lijstgegevens van het openbare profiel als helder referentiepunt."
+            },
+            {
+              "title": "Stap 2: Vergelijk opeenvolgende momentopnames",
+              "body": "Leg latere metingen naast de nulmeting om nieuwe volgers en netto publieksverschuivingen objectief vast te leggen in plaats van te gissen op basis van app-volgorde."
+            },
+            {
+              "title": "Stap 3: Analyseer tijdlijn & exporteer CSV",
+              "body": "Bekijk groeisnelheid per rapportageperiode en download gestructureerde tabellen om te koppelen aan engagement- en campagnedata."
+            }
+          ]
+        },
+        {
+          "heading": "Rekenvoorbeeld voor Instagram volgersgroei",
+          "paragraphs": [
+            "Stel dat een creator aan het begin van een campagne 15.000 volgers heeft en aan het einde 15.600 volgers. De netto volgersgroei bedraagt 600 volgers.",
+            "Het groeipercentage is: (15.600 − 15.000) ÷ 15.000 × 100 = 4%.",
+            "Het account realiseerde dus 4% netto groei in de gemeten periode. Netto groei alleen geeft niet het exacte aantal afzonderlijke volg- en ontvolgacties weer."
+          ]
+        },
+        {
+          "heading": "Instagram Volgers vs. Volgend (Following)",
+          "paragraphs": [
+            "Volgers zijn accounts die een profiel volgen. Volgend (following) verwijst naar de accounts die het profiel zelf volgt.",
+            "Een Instagram Volgers Tracker richt zich op inkomende doelgroeprol en publieksgroei. De Instagram Following Viewer is bedoeld voor uitgaande verbindingen op de volglijst.",
+            "Dit onderscheid helpt je meteen de juiste analysetool te kiezen."
+          ]
+        },
+        {
+          "heading": "Volgersanalyse voor marketing en creatorgroei",
+          "items": [
+            {
+              "title": "Doelgroepanalyse bij influencers",
+              "body": "Beoordeel publieksgroei samen met openbare engagementcijfers bij influencer onderzoek op Instagram voor merken."
+            },
+            {
+              "title": "Groeimonitoring voor creators",
+              "body": "Vergelijk volgersgroei tussen verschillende contentformats en publicatieperiodes."
+            },
+            {
+              "title": "Campagne-effect meten",
+              "body": "Volg publieksbeweging rond productlanceringen, winacties en marketingcampagnes."
+            },
+            {
+              "title": "Socialmedia-rapportages",
+              "body": "Orden volgersaantallen en groeicijfers overzichtelijk voor interne teams of klantpresentaties."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom onze tool voor volgersgroei Instagram bijhouden verkennen?",
+          "items": [
+            {
+              "title": "Kijk verder dan één statisch volgersgetal",
+              "body": "Een enkel cijfer op een profiel zegt weinig over momentum. Vergelijkingen over tijd tonen of een publiek echt groeit of stilvalt."
+            },
+            {
+              "title": "Zie direct het effect van campagnes",
+              "body": "Leg groeipercentages naast lanceringen, Reels-series of samenwerkingen om te ontdekken wat daadwerkelijk volgers oplevert."
+            },
+            {
+              "title": "Geen risico op accountblokkades",
+              "body": "In tegenstelling tot telefoonapps die om je Instagram-login vragen, draait DolphinRadar in je browser en raakt het je inloggegevens nooit aan."
+            },
+            {
+              "title": "Klaar voor bureau- en teamrapportages",
+              "body": "Combineer groeitrends met engagementcijfers en CSV-samenvattingen in plaats van elke week handmatig screenshots te maken."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe nauwkeurig is Instagram volgers tracking?",
+          "paragraphs": [
+            "De nauwkeurigheid hangt af van datavolledigheid, openbare toegankelijkheid van het account en meetfrequentie.",
+            "Een nieuw gedetecteerde volger heeft niet per definitie precies op het moment van registratie op Volgen gedrukt.",
+            "Onvolledige volgerslijsten, verwijderde accounts en gewijzigde privacy-instellingen kunnen historische vergelijkingen beïnvloeden.",
+            "Voorbeeldrapporten gebruiken duidelijk gelabelde demoprofielen om de dashboardstructuur en CSV-export te tonen."
+          ]
+        },
+        {
+          "heading": "Gratis Instagram Volgers Tracker",
+          "paragraphs": [
+            "Verken het interactieve volgersrapport direct zonder een Instagram-account te koppelen.",
+            "Verversingsintervallen, accountlimieten en pakketten staan overzichtelijk vermeld op onze Prijzenpagina."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Volgers Tracker?",
+          "a": "Het is een tool die beschikbare volgersaantallen, doelgroepmutaties en historische volgersgroei overzichtelijk ordent."
+        },
+        {
+          "q": "Kan ik recente volgers op Instagram bekijken?",
+          "a": "Nieuw waargenomen volgers kunnen worden herkend wanneer vergelijkbare volgerslijst-momentopnames beschikbaar zijn."
+        },
+        {
+          "q": "Kan ik Instagram-volgers bijhouden zonder inloggen?",
+          "a": "Ja. DolphinRadar draait in je browser zonder dat je Instagram-inloggegevens hoeft te delen."
+        },
+        {
+          "q": "Staat de Instagram-volgerslijst in chronologische volgorde?",
+          "a": "De huidige volgorde van een volgerslijst mag niet worden beschouwd als betrouwbare chronologische tijdlijn."
+        },
+        {
+          "q": "Kan ik het exacte tijdstip van een nieuwe volger zien?",
+          "a": "Niet per se. Het moment van waarneming en het exacte tijdstip van de actie kunnen verschillen."
+        },
+        {
+          "q": "Wat is het Instagram volgersgroeipercentage?",
+          "a": "Dat is de procentuele verandering in het aantal volgers tussen twee meetmomenten."
+        },
+        {
+          "q": "Kan volgersgroei negatief zijn?",
+          "a": "Ja. Negatieve groei geeft een daling aan in het waargenomen volgersaantal."
+        },
+        {
+          "q": "Kan ik volgersanalyses gebruiken voor influenceronderzoek?",
+          "a": "Ja. Groeicijfers bieden waardevolle context naast engagement en contentkwaliteit."
+        },
+        {
+          "q": "Kan volgersgroei nepvolgers aantonen?",
+          "a": "Nee. Groeipatronen alleen kunnen de echtheid van een publiek niet onomstotelijk vaststellen."
+        },
+        {
+          "q": "Kan ik volgerslijsten van privéaccounts analyseren?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik volgershistorie terugzien van vóór de start van tracking?",
+          "a": "Alleen wanneer geschikte eerdere waarnemingen al beschikbaar zijn."
+        },
+        {
+          "q": "Vereist de volgers tracker een mobiele app?",
+          "a": "Nee. De tool werkt 100% in je browser."
+        },
+        {
+          "q": "Kan ik volgersaantallen vergelijken over verschillende campagnes?",
+          "a": "Ja, mits er consistente meetgegevens beschikbaar zijn."
+        },
+        {
+          "q": "Kan ik Instagram volgersanalyses exporteren?",
+          "a": "Het voorbeelddashboard toont direct de gestructureerde CSV-rapportindeling."
+        },
+        {
+          "q": "Bevatten de voorbeeld-volgersrapporten live gegevens?",
+          "a": "Nee. Ingebouwde voorbeeldrapporten gebruiken duidelijk gemarkeerde demoprofielen zodat je het dashboard en de CSV-opmaak kunt inspecteren."
+        }
+      ],
+      "finalCta": {
+        "heading": "Begrijp jouw Instagram-doelgroep volledig",
+        "body": "Combineer de Instagram Volgers Tracker met de Ontvolgers Tracker en Engagement Rate Calculator voor een completer beeld van publieksprestaties.",
+        "ctaText": "Verken Instagram Volgersanalyses",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-unfollowers-tracker",
+      "name": "Instagram Ontvolgers Tracker",
+      "shortTitle": "Ontvolgers Tracker",
+      "badge": "Doelgroepaudit",
+      "heroTitle": "Wie Heeft Mij Ontvolgd op Instagram – Ontvolgers Bekijken zonder Wachtwoord",
+      "description": "Ontdek volgersverlies, doelgroepverloop en retentietrends met DolphinRadar voor Instagram ontvolgers bekijken zonder wachtwoord. Begrijp hoe historische volgersvergelijkingen zichtbaar maken wie heeft ontvolgd op Instagram — zonder ooit je inloggegevens af te staan.",
+      "metaTitle": "Wie Heeft Mij Ontvolgd op Instagram – Zonder Wachtwoord | DolphinRadar",
+      "metaDescription": "Zien wie heeft mij ontvolgd op Instagram en volgersverloop analyseren? Bekijk ontvolgersrapporten en retentietrends online met DolphinRadar — zonder wachtwoord.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Geen Instagram-wachtwoord",
+        "Online rapporten",
+        "Gratis online toegang"
+      ],
+      "highlights": [
+        "Vergelijk historische volgers-momentopnames zonder je Instagram-wachtwoord te delen",
+        "Volg verloren volgers, nieuwe volgers, netto mutaties en doelgroepverloop (churn)",
+        "Browsergebaseerde rapporten zonder mobiele app of automatische ontvolgacties"
+      ],
+      "howToSteps": [
+        "Start met een eerste nulmeting van de beschikbare volgerslijst.",
+        "Vergelijk latere momentopnames om verschillen tussen meetpunten zichtbaar te maken.",
+        "Beoordeel verloop (churn) samen met nieuwe aanwas en engagementcijfers."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe zie je wie heeft mij ontvolgd op Instagram?",
+          "items": [
+            {
+              "title": "Stap 1: Leg een eerste volgers-momentopname vast",
+              "body": "Eén huidige lijst kan nooit laten zien wie eerder is vertrokken — begin daarom met een basismomentopname van de openbare volgersdata."
+            },
+            {
+              "title": "Stap 2: Voer een vervolgvergelijking uit",
+              "body": "Leg een nieuwere vergelijkbare momentopname naast je nulmeting om accounts te markeren die niet meer in de lijst voorkomen."
+            },
+            {
+              "title": "Stap 3: Bekijk verliezen naast nieuwe volgers",
+              "body": "Beoordeel gedetecteerde dalingen naast nieuw gewonnen volgers en netto groei voor een realistisch beeld van je retentie."
+            }
+          ]
+        },
+        {
+          "heading": "Volgersverlies op Instagram door de tijd heen volgen",
+          "items": [
+            {
+              "title": "Waargenomen volgersverlies",
+              "body": "Herken accounts die wel in een eerdere momentopname stonden maar niet meer in een latere vergelijkbare lijst voorkomen."
+            },
+            {
+              "title": "Aanwas versus verloop naast elkaar",
+              "body": "Vergelijk nieuwe volgers met geregistreerde ontvolgers in dezelfde periode om te zien hoeveel groei wordt gecompenseerd door uitstroom."
+            },
+            {
+              "title": "Netto retentietrend",
+              "body": "Meet of je publiek stabiel blijft na een nieuwe contentrichting, gewijzigde postfrequentie of betaalde campagne."
+            },
+            {
+              "title": "Overzicht per week of maand",
+              "body": "Orden retentieverschuivingen per rapportageperiode in plaats van te vertrouwen op giswerk of losse handmatige checks."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe werkt een Instagram ontvolgers tracker?",
+          "items": [
+            {
+              "title": "Stap 1: Leg een basislijst vast",
+              "body": "Sla een eerste vergelijkbare volgers-momentopname op — een losse actuele lijst laat immers nooit eerdere vertrekkers zien."
+            },
+            {
+              "title": "Stap 2: Vergelijk latere momentopnames",
+              "body": "Match nieuwe metingen met het startpunt om ontbrekende accounts te signaleren, rekening houdend met gedeactiveerde profielen of gewijzigde gebruikersnamen."
+            },
+            {
+              "title": "Stap 3: Beoordeel verloop met context",
+              "body": "Combineer uitstroomcijfers met postfrequentie en engagement rate om normaal verloop te onderscheiden van contentproblemen."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe analyseer je doelgroepverloop (churn) op Instagram?",
+          "paragraphs": [
+            "Doelgroepverloop (churn) beschrijft het verlies aan volgers tijdens een gekozen rapportageperiode.",
+            "Stel bijvoorbeeld dat een account start met 10.000 volgers en tijdens de meetperiode 200 volgers verliest: het illustratieve verlooppercentage is 2% op basis van de startomvang.",
+            "Wint datzelfde account 300 volgers bij, dan is de netto groei 100 volgers. Door verloop naast aanwas te bekijken krijg je een veel completer beeld van je publieksontwikkeling."
+          ]
+        },
+        {
+          "heading": "Wie volgt mij niet terug of heeft mij ontvolgd op Instagram?",
+          "paragraphs": [
+            "Ontvolgers zijn accounts die een profiel eerder volgden, maar niet langer voorkomen in een vergelijkbare latere volgerslijst.",
+            "Accounts die jou niet terugvolgen hebben je profiel mogelijk nooit gevolgd.",
+            "Dit zijn twee verschillende statistieken waarvoor verschillende datavergelijkingen nodig zijn."
+          ]
+        },
+        {
+          "heading": "Retentieanalyse voor creators en merken",
+          "paragraphs": [
+            "Volgersverlies toont niet aan waarom een specifiek persoon of account is gestopt met volgen."
+          ],
+          "items": [
+            {
+              "title": "Evaluatie van contentformats",
+              "body": "Onderzoek of verschuivingen in volgers samenvallen met nieuwe formats of een ander publicatieritme."
+            },
+            {
+              "title": "Campagne-evaluatie",
+              "body": "Bekijk volgerswinst en -verlies rond winacties, samenwerkingen en marketingcampagnes."
+            },
+            {
+              "title": "Accountbeheer voor creators",
+              "body": "Begrijp langetermijntrends in publieksbinding en trouwe volgers."
+            },
+            {
+              "title": "Rapportage voor marketingbureaus",
+              "body": "Orden beschikbare doelgroepobservaties overzichtelijk voor klantrapportages."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom Instagram ontvolgers bekijken zonder wachtwoord?",
+          "items": [
+            {
+              "title": "Bescherm je account tegen veiligheidsmeldingen",
+              "body": "Mobiele massa-ontvolgapps lokken vaak Instagram-beveiligingschecks of tijdelijke blokkades uit. DolphinRadar vraagt nooit om je wachtwoord of cookies."
+            },
+            {
+              "title": "Onderscheid echte ontvolgers van niet-terugvolgers",
+              "body": "Laat misleidende lijsten van niet-terugvolgers links liggen en richt je op echte retentieverschillen tussen meetmomenten."
+            },
+            {
+              "title": "Alleen rapportage — geen risicovolle automatisering",
+              "body": "Uitsluitend gebouwd voor analyse en retentie-inzicht, zonder geautomatiseerde ontvolgacties die tegen platformregels ingaan."
+            },
+            {
+              "title": "Combineer verloop met engagementcontext",
+              "body": "Bekijk volgersverlies altijd naast engagement rates en groeitrends, zodat je niet overreageert op normale wekelijkse schommelingen."
+            }
+          ]
+        },
+        {
+          "heading": "Gratis toegang tot het ontvolgers-voorbeeldrapport",
+          "paragraphs": [
+            "Het interactieve voorbeeldrapport is gratis te verkennen en laat zien hoe nieuwe volgers, ontvolgers en retentietrends worden gerapporteerd.",
+            "Doorlopende detectie van ontvolgers hangt af van vergelijkbare historische volgers-momentopnames over meerdere meetperiodes."
+          ]
+        },
+        {
+          "heading": "Nauwkeurigheid en databeperkingen bij ontvolgers",
+          "paragraphs": [
+            "Een Instagram ontvolgers tracker kan geen volledige geschiedenis reconstrueren vanuit één actuele momentopname.",
+            "De meetfrequentie en volledigheid van de openbare lijst bepalen hoe bruikbaar de vergelijkingen zijn.",
+            "De tool opent geen privéaccounts en voert geen automatische ontvolgacties uit. Voorbeeldrapporten zijn illustratief en geen live trackingresultaten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Ontvolgers Tracker?",
+          "a": "Een tool die historische volgersmetingen vergelijkt om mogelijk volgersverlies zichtbaar te maken."
+        },
+        {
+          "q": "Kan ik zien wie mij heeft ontvolgd voordat tracking begon?",
+          "a": "Alleen wanneer er al geschikte eerdere volgersgegevens beschikbaar zijn."
+        },
+        {
+          "q": "Is de Instagram Ontvolgers Checker gratis?",
+          "a": "Ja. Ons interactieve voorbeeldrapport en de gratis toolkit-tools zijn kosteloos online te verkennen."
+        },
+        {
+          "q": "Kan ik ontvolgers bekijken zonder Instagram-wachtwoord?",
+          "a": "Ja, DolphinRadar vraagt nooit om je Instagram-wachtwoord of inloggegevens."
+        },
+        {
+          "q": "Kan ik het exacte tijdstip zien waarop iemand mij ontvolgde?",
+          "a": "Momentopname-vergelijkingen tonen doorgaans het waarnemingsmoment en niet het exacte tijdstip van ontvolgen."
+        },
+        {
+          "q": "Zijn ontvolgers en mensen die niet terugvolgen hetzelfde?",
+          "a": "Nee. Ontvolgers volgden het account eerder wél, terwijl niet-terugvolgers je mogelijk nooit hebben gevolgd."
+        },
+        {
+          "q": "Stuurt Instagram meldingen bij individuele ontvolgers?",
+          "a": "Instagram geeft standaard geen losse meldingen wanneer iemand je ontvolgt."
+        },
+        {
+          "q": "Kan de tracker volgerslijsten van privéaccounts inzien?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan deze tool automatisch accounts ontvolgen op Instagram?",
+          "a": "Nee. De tool is uitsluitend bedoeld voor analyse en rapportage."
+        },
+        {
+          "q": "Kunnen verwijderde accounts zichtbaar worden als volgersverlies?",
+          "a": "Ja. Een ontbrekend account kan meerdere oorzaken hebben, zoals deactivatie of een verwijderd profiel."
+        },
+        {
+          "q": "Wat is doelgroepverloop (churn) op Instagram?",
+          "a": "Dat beschrijft het deel van de volgers dat tijdens een gekozen rapportageperiode wegvalt."
+        },
+        {
+          "q": "Is volgers verliezen altijd een slecht teken?",
+          "a": "Nee. Doelgroepverschuivingen vragen altijd om context zoals niche-focus en engagement."
+        },
+        {
+          "q": "Kan ik volgersverlies vergelijken met engagement?",
+          "a": "Ja. Samen geven deze cijfers een veel beter beeld van de gezondheid van een account."
+        },
+        {
+          "q": "Laat een ontvolgersrapport zien waarom iemand is ontvolgd?",
+          "a": "Nee. Een lijstverandering verklaart nooit iemands persoonlijke motivatie."
+        },
+        {
+          "q": "Bevat het voorbeeld-ontvolgersrapport live data?",
+          "a": "Nee. Ingebouwde voorbeeldrapporten gebruiken duidelijk gelabelde demoprofielen om de rapportagevorm te tonen."
+        }
+      ],
+      "finalCta": {
+        "heading": "Begrijp volgersverlies en volgersgroei in samenhang",
+        "body": "Bekijk de Instagram Volgers Tracker voor groeitrends en de Engagement Rate Calculator voor interactiecijfers.",
+        "ctaText": "Verken Instagram Ontvolgersanalyses",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-engagement-calculator",
+      "name": "Gratis Instagram Engagement Rate Calculator",
+      "shortTitle": "Engagement Calculator",
+      "badge": "Gratis calculator",
+      "heroTitle": "Instagram Engagement Rate Berekenen – Gratis Engagement Calculator",
+      "description": "Direct je Instagram engagement rate berekenen op basis van aantal volgers, gemiddelde likes en gemiddelde reacties. Onze gratis engagement calculator Instagram helpt creators, merken en marketingteams om contentprestaties eerlijk te vergelijken en influencers te beoordelen.",
+      "metaTitle": "Instagram Engagement Rate Berekenen – Gratis | DolphinRadar",
+      "metaDescription": "Snel Instagram engagement rate berekenen met volgers, gemiddelde likes en reacties. Gratis online engagement calculator Instagram met formule en rekenvoorbeeld.",
+      "mode": "calculator",
+      "trustBadges": [
+        "Gratis online calculator",
+        "Zonder inloggen",
+        "Direct resultaat",
+        "Heldere formule"
+      ],
+      "highlights": [
+        "Bereken resultaten zonder een Instagram-account te koppelen",
+        "Transparante formule op basis van volgers met direct percentage",
+        "Vergelijk creators en concurrenten met exact dezelfde invoer"
+      ],
+      "howToSteps": [
+        "Vul het aantal Instagram-volgers, gemiddelde likes per bericht en gemiddelde reacties per bericht in.",
+        "Bekijk direct het berekende engagementpercentage en de benchmark-context.",
+        "Vergelijk gelijkwaardige accounts op basis van dezelfde representatieve steekproef van berichten."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je Instagram engagement rate berekenen?",
+          "items": [
+            {
+              "title": "Stap 1: Vul het openbare volgersaantal in",
+              "body": "Voer het huidige totaal aantal volgers van het account in als consistente noemer om creators van vergelijkbare omvang eerlijk te toetsen."
+            },
+            {
+              "title": "Stap 2: Voeg gemiddelde likes & reacties toe",
+              "body": "Vul de gemiddelde zichtbare likes en reacties in over een representatieve reeks recente berichten of Reels — eventueel zonder extreme uitschieters."
+            },
+            {
+              "title": "Stap 3: Vergelijk direct met benchmarks",
+              "body": "Lees het engagementpercentage op volgersbasis direct af en zet meerdere creators naast elkaar met exact dezelfde formule."
+            }
+          ]
+        },
+        {
+          "heading": "Formule voor Instagram Engagement Rate",
+          "paragraphs": [
+            "Engagement Rate (%) = (Gemiddelde likes + Gemiddelde reacties) ÷ Volgers × 100",
+            "Deze interactieratio op volgersbasis meet de gemiddelde zichtbare interacties ten opzichte van de totale publieksomvang.",
+            "De formule is ideaal voor het vergelijken van openbaar zichtbare creatorcijfers wanneer besloten bereik- of weergavecijfers (Insights) niet beschikbaar zijn."
+          ]
+        },
+        {
+          "heading": "Rekenvoorbeeld Instagram Engagement Rate",
+          "paragraphs": [
+            "Stel dat een Instagram-creator 20.000 volgers heeft, gemiddeld 780 likes per bericht ontvangt en gemiddeld 60 reacties per bericht krijgt.",
+            "De gemiddelde totale interactie is 840. Engagement Rate = 840 ÷ 20.000 × 100.",
+            "De resulterende engagement rate is 4,2%."
+          ]
+        },
+        {
+          "heading": "Wat is een goede Instagram engagement rate?",
+          "paragraphs": [
+            "Wat als een goede engagement rate geldt hangt af van accountgrootte, branche, contentformat, meetperiode en gebruikte rekenmethode.",
+            "Een engagement rate van 4% kan in de ene niche sterk zijn, maar is geen universele norm. Vergelijk altijd accounts van vergelijkbare omvang en met hetzelfde contenttype via dezelfde formule.",
+            "Gebruik voor betrouwbare benchmarks brancheonderzoek met duidelijke steekproefgrootte, jaartal en meetmethode."
+          ]
+        },
+        {
+          "heading": "Instagram engagementstatistieken uitgelegd",
+          "items": [
+            {
+              "title": "Aantal volgers (noemer)",
+              "body": "De totale publieksomvang waarmee interacties worden genormaliseerd, zodat een account met 15K volgers en een met 150K eerlijk op percentage vergeleken worden."
+            },
+            {
+              "title": "Gemiddelde zichtbare likes",
+              "body": "Het gemiddelde aantal likes over een vaste reeks recente berichten — een indicator voor directe visuele aantrekkingskracht in de feed."
+            },
+            {
+              "title": "Gemiddelde openbare reacties",
+              "body": "Het gemiddelde aantal reacties op diezelfde berichten — vaak een sterker signaal van community-vertrouwen en koopintentie dan likes alleen."
+            },
+            {
+              "title": "Gecombineerde Engagement Rate (%)",
+              "body": "Gemiddelde likes plus reacties gedeeld door volgers keer 100, voor een snelle en herhaalbare maatstaf bij influencer-shortlists."
+            }
+          ]
+        },
+        {
+          "heading": "Engagement Rate op volgers vs. bereik vs. weergaven",
+          "paragraphs": [
+            "Engagement rate op volgersbasis zet interacties af tegen het totaal aantal volgers. Bereikgebaseerde engagement vergelijkt interacties met bereikte accounts, en weergavegebaseerde engagement met videoweergaven.",
+            "Elke formule meet een ander aspect van prestaties. Vergelijk uitkomsten daarom nooit zonder rekening te houden met de noemer.",
+            "De engagement calculator Instagram van DolphinRadar werkt met de transparante formule op volgersbasis."
+          ]
+        },
+        {
+          "heading": "Influencer Engagement Calculator voor marketingteams",
+          "items": [
+            {
+              "title": "Influencers screenen vóór contact",
+              "body": "Filter opgeblazen volgersaantallen er in seconden uit door te toetsen of recente berichten daadwerkelijk proportionele likes en reacties opleveren."
+            },
+            {
+              "title": "Eerlijke vergoedingen beoordelen",
+              "body": "Vergelijk engagementpercentages van geselecteerde creators vóór onderhandelingen, zodat je campagnebudget naar echt betrokken doelgroepen gaat."
+            },
+            {
+              "title": "Concurrentiecontent benchmarken",
+              "body": "Meet hoe concurrerende merken presteren op Reels versus carrousels met exact dezelfde formule op openbare berichten."
+            },
+            {
+              "title": "Klantklare campagnerapportages",
+              "body": "Zet transparante, herleidbare engagementcijfers rechtstreeks in bureaupresentaties zonder gedoe met foutgevoelige spreadsheetformules."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom onze gratis engagement calculator Instagram gebruiken?",
+          "items": [
+            {
+              "title": "Altijd appels met appels vergelijken",
+              "body": "Voorkom verwarring tussen bereik- en volgerspercentages — elke berekening gebruikt één vaste, doorzichtige formule."
+            },
+            {
+              "title": "Direct resultaat, zonder drempels",
+              "body": "Zie live herberekeningen terwijl je typt, zonder betaalmuur, e-mailverplichting of Instagram-koppeling."
+            },
+            {
+              "title": "Geschikt voor foto's, carrousels & Reels",
+              "body": "Vul gemiddelde Reel- of carrouselinteracties in om te ontdekken welk format het hoogste interactierendement oplevert."
+            },
+            {
+              "title": "Gebouwd voor eerlijke benchmarks",
+              "body": "Benoemt duidelijk de grenzen van de maatstaf — beweert nooit dat volgers-engagement privé-Insights vervangt of echtheid van volgers bewijst."
+            }
+          ]
+        },
+        {
+          "heading": "Zo maak je jouw engagementberekening nauwkeuriger",
+          "items": [
+            {
+              "title": "Gebruik een vaste steekproef",
+              "body": "Neem voor elk account dat je vergelijkt hetzelfde aantal recente berichten (bijvoorbeeld de laatste 10–12 niet-vastgezette posts)."
+            },
+            {
+              "title": "Sluit verborgen like-aantallen uit",
+              "body": "Vul nooit nul in voor berichten waarvan de creator het aantal likes heeft verborgen — laat die buiten beschouwing zodat je gemiddelde zuiver blijft."
+            },
+            {
+              "title": "Let op virale uitschieters",
+              "body": "Eén virale Reel kan het gemiddelde flink oprekken; kijk naast het gemiddelde ook naar de mediaan voordat je een deal sluit."
+            },
+            {
+              "title": "Vergelijk binnen hetzelfde format",
+              "body": "Zet Reels naast Reels en carrousels naast carrousels, en houd volgers- en bereikpercentages strikt gescheiden."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Engagement Rate Calculator?",
+          "a": "Het is een tool die het percentage interacties berekent ten opzichte van een gekozen doelgroepmaatstaf zoals volgers."
+        },
+        {
+          "q": "Hoe bereken ik de Instagram engagement rate?",
+          "a": "Tel de gemiddelde likes en reacties bij elkaar op, deel door het aantal volgers en vermenigvuldig met 100."
+        },
+        {
+          "q": "Is deze Instagram engagement calculator gratis?",
+          "a": "Ja, de calculator wordt aangeboden als gratis online tool."
+        },
+        {
+          "q": "Wat betekent ER Calculator op Instagram?",
+          "a": "ER staat voor Engagement Rate. Een ER calculator berekent deze interactieratio direct voor je."
+        },
+        {
+          "q": "Moet ik inloggen op Instagram?",
+          "a": "Nee. De calculator werkt volledig op basis van de waarden die je zelf invoert."
+        },
+        {
+          "q": "Is een engagement rate van 5% goed?",
+          "a": "In veel niches is 5% sterk, maar een zinvolle beoordeling hangt altijd af van accountomvang en branche."
+        },
+        {
+          "q": "Kan ik engagement berekenen voor Instagram Reels?",
+          "a": "Ja. Vul simpelweg de gemiddelde likes en reacties van je Reels in bij de volgersformule."
+        },
+        {
+          "q": "Tellen opslaan (saves) en delen (shares) mee in deze berekening?",
+          "a": "Nee. Deze openbare calculator rekent met zichtbare likes en reacties."
+        },
+        {
+          "q": "Kan engagement rate nepvolgers opsporen?",
+          "a": "Nee. Engagementcijfers alleen kunnen de authenticiteit van een publiek niet sluitend aantonen."
+        },
+        {
+          "q": "Kan een engagement rate boven de 100% uitkomen?",
+          "a": "Ja. Gemiddelde interacties kunnen het aantal volgers overstijgen, vooral wanneer berichten of Reels veel niet-volgers bereiken."
+        },
+        {
+          "q": "Is engagement rate hetzelfde als bereik?",
+          "a": "Nee. Bereik meet het aantal unieke accounts dat een bericht ziet; engagement rate meet de interactieverhouding."
+        },
+        {
+          "q": "Kan ik de Instagram Engagement Checker gebruiken voor concurrentieonderzoek?",
+          "a": "Ja, zolang je vergelijkbare openbare cijfers gebruikt."
+        },
+        {
+          "q": "Hoeveel Instagram-berichten moet ik meenemen?",
+          "a": "Gebruik een vaste, representatieve groep recente berichten zoals de laatste 10 tot 12 posts."
+        },
+        {
+          "q": "Wat als het aantal volgers nul is?",
+          "a": "Dan is de engagement rate op volgersbasis wiskundig niet gedefinieerd."
+        },
+        {
+          "q": "Kan ik verkopen voorspellen op basis van engagement rate?",
+          "a": "Nee. Engagement is slechts één factor binnen het bredere commerciële resultaat."
+        }
+      ],
+      "finalCta": {
+        "heading": "Bereken engagement vóór je volgende Instagram-campagne",
+        "body": "Gebruik de gratis Instagram Engagement Rate Calculator van DolphinRadar om creators te vergelijken, content te evalueren en consistente marketingrapporten te maken.",
+        "ctaText": "Nu Instagram engagement rate berekenen",
+        "href": "#calc-followers"
+      }
+    },
+    {
+      "slug": "instagram-hashtag-generator",
+      "name": "Gratis Instagram Hashtag Generator",
+      "shortTitle": "Hashtag Generator",
+      "badge": "Groeitool",
+      "heroTitle": "Gratis Instagram Hashtag Generator – Hashtags Genereren voor Reels & Posts",
+      "description": "Ontdek relevante hashtag-ideeën voor je volgende bericht, Reel of zakelijke campagne. Met onze gratis Instagram hashtag generator kun je direct hashtags genereren voor Reels, nichetags vinden en sterkere Instagram-bijschriften voorbereiden.",
+      "metaTitle": "Gratis Instagram Hashtag Generator voor Reels | DolphinRadar",
+      "metaDescription": "Direct relevante Instagram-hashtags genereren op zoekwoord, niche of onderwerp. Vind uitgebalanceerde hashtags voor Reels, posts, creators en bedrijven.",
+      "mode": "hashtags",
+      "trustBadges": [
+        "Gratis online tool",
+        "Suggesties op onderwerp",
+        "Kopiëren met één klik"
+      ],
+      "highlights": [
+        "Genereer onderwerpgerichte hashtags op zoekwoord, niche of contentformat",
+        "Met één klik kopiëren voor Reels, foto's, carrousels en campagnes",
+        "100% in je browser zonder Instagram-login of accountaanmaak"
+      ],
+      "howToSteps": [
+        "Beschrijf je content met een zoekwoord, productcategorie of onderwerp.",
+        "Bekijk de gegenereerde suggesties en kies tags die bij jouw doelgroep passen.",
+        "Verfijn je selectie en kopieer de hashtags rechtstreeks in je Instagram-bijschrift."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram-hashtags genereren op zoekwoord",
+          "paragraphs": [
+            "Begin met een zoekwoord dat de kern van je bericht nauwkeurig omschrijft. De DolphinRadar Instagram hashtag generator groepeert gerelateerde suggesties in overzichtelijke onderwerpsets.",
+            "Verken bredere categorieën, specifieke nichetags en relevante community-termen voordat je jouw definitieve selectie aan je bijschrift toevoegt."
+          ]
+        },
+        {
+          "heading": "Hashtags genereren voor Reels, foto's en campagnes",
+          "items": [
+            {
+              "title": "Reels Hashtag Generator",
+              "body": "Vind gerichte hashtag-ideeën voor korte video's, leerzame Reels, tutorials en productdemonstraties."
+            },
+            {
+              "title": "Instagram-fotoberichten",
+              "body": "Ontdek hashtags die jouw fotografie, lifestyle-, mode- of productbeelden helder omschrijven."
+            },
+            {
+              "title": "Carrousel-content",
+              "body": "Vind onderwerptags voor educatieve carrousels, collecties en stapsgewijze gidsen."
+            },
+            {
+              "title": "Merkcampagnes",
+              "body": "Stel relevante hashtag-vocabulaire samen voor lanceringen, acties en merkverhalen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram-hashtags voor kleine bedrijven & lokale ondernemers",
+          "paragraphs": [
+            "Kleine bedrijven en lokale merken gebruiken onderwerpspecifieke hashtags om producten, diensten, branches en regio's duidelijk te maken. Onderstaande voorbeelden zijn illustratieve ideeën en geen live trenddata."
+          ],
+          "items": [
+            {
+              "title": "Koffiebars & Horeca",
+              "body": "#specialtycoffee #koffiebar #koffiebranderij #lokalekoffie"
+            },
+            {
+              "title": "Fitnessstudio's & Coaches",
+              "body": "#krachttraining #fitnessstudio #personaltraining #mobiliteit"
+            },
+            {
+              "title": "Modemerken & Boetieks",
+              "body": "#minimalistischemode #dagelijksestijl #modeontwerp #outfitinspiratie"
+            },
+            {
+              "title": "Beauty- & Huidverzorgingsmerken",
+              "body": "#huidverzorging #skincareroutine #beautytips #makeuptips"
+            }
+          ]
+        },
+        {
+          "heading": "Zo gebruik je onze gratis IG Hashtag Generator",
+          "items": [
+            {
+              "title": "Stap 1: Voer je kernonderwerp in",
+              "body": "Typ een concreet product, niche of thema (zoals specialty coffee of minimalistische mode) in plaats van één vaag verzamelwoord."
+            },
+            {
+              "title": "Stap 2: Scan de gegroepeerde voorstellen",
+              "body": "Bekijk de mix van brede, niche- en community-hashtags om termen te kiezen waar jouw doelgroep echt op zoekt."
+            },
+            {
+              "title": "Stap 3: Beperk tot 5–12 relevante tags",
+              "body": "Schrap alles wat minder goed past, zodat je bijschrift scherp aansluit op de inhoud en Instagram-categorisatie."
+            },
+            {
+              "title": "Stap 4: Kopieer en plak direct",
+              "body": "Gebruik de kopieerknop om jouw samengestelde set direct in je Reel, carrousel of fotobericht te plakken."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe vind je echt relevante Instagram-hashtags?",
+          "items": [
+            {
+              "title": "Stap 1: Benoem het precieze onderwerp van je post",
+              "body": "Omschrijf wat er daadwerkelijk te zien is in je foto of Reel — concrete onderwerpen werken beter dan algemene modewoorden."
+            },
+            {
+              "title": "Stap 2: Combineer niche- en community-termen",
+              "body": "Paar 2–3 bredere categorietags aan 5–8 gerichte niche-, branche- of locatietags."
+            },
+            {
+              "title": "Stap 3: Filter niet-relevante virale tags weg",
+              "body": "Laat losse populaire tags zonder inhoudelijk verband weg, zodat Instagram je post aan de juiste doelgroep toont."
+            }
+          ]
+        },
+        {
+          "heading": "Brede hashtags vs. nichetags vs. community-hashtags",
+          "paragraphs": [
+            "Brede hashtags beschrijven grote hoofdthema's zoals reizen, fitness of mode. Nichetags benoemen specifiekere interesses zoals specialty coffee, minimalistische mode of architectuurfotografie.",
+            "Community-hashtags verbinden gedeelde interesses of vakgebieden. Kies per bericht een relevante combinatie die aansluit bij jouw doel en publiek."
+          ]
+        },
+        {
+          "heading": "Voor wie is de Instagram Hashtag Tool geschikt?",
+          "items": [
+            {
+              "title": "Content Creators & Reels-makers",
+              "body": "Versnel je dagelijkse workflow met frisse, op onderwerp afgestemde hashtagsets voor tutorials, vlogs en korte Reels."
+            },
+            {
+              "title": "Ondernemers & MKB",
+              "body": "Bouw heldere product-, dienst- en lokale community-sets voor cafés, studio's, webshops en lokale merken."
+            },
+            {
+              "title": "Social Media Managers",
+              "body": "Houd je campagnevocabulaire fris over maandelijkse contentkalenders zonder steeds hetzelfde blokje tags te hergebruiken."
+            },
+            {
+              "title": "Marketingbureaus",
+              "body": "Brainstorm direct in de browser over nichegerichte hashtaggroepen voor lanceringen en meerdere klantaccounts."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom kiezen voor DolphinRadar's gratis Hashtag Generator?",
+          "items": [
+            {
+              "title": "Doorbreek herhalend kopieer-en-plakgedrag",
+              "body": "Steeds dezelfde 30 algemene tags gebruiken schaadt de relevantie van je bijschrift. Genereer in seconden een frisse set per bericht."
+            },
+            {
+              "title": "Uitgebalanceerde brede + nichetermen",
+              "body": "Combineert vindbare categorietermen met gerichte niche- en communitytags zodat je inhoud bij geïnteresseerde kijkers landt."
+            },
+            {
+              "title": "Geen spammy engagement-pod-tags",
+              "body": "Vermijdt lage-kwaliteit follow-for-follow-hashtags die vooral bots aantrekken in plaats van echte klanten of volgers."
+            },
+            {
+              "title": "Snelle browserworkflow zonder login",
+              "body": "Genereer en kopieer schone tagsets op desktop of mobiel zonder een Instagram-account te koppelen."
+            }
+          ]
+        },
+        {
+          "heading": "Garanderen Instagram-hashtags meer bereik?",
+          "paragraphs": [
+            "Nee. Hashtags bieden geen garantie op weergaven, engagement, volgers of verkopen. Relevantie van je content, originaliteit, kijktijd, bijschriftkwaliteit en aanbevelingen spelen allemaal een grote rol.",
+            "Houd je aan de actuele richtlijnen van Instagram en kies liever een gerichte set relevante hashtags. De voorstellen zijn onderwerpideeën en geen geverifieerde live zoekvolume- of populariteitsdata."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Hashtag Generator?",
+          "a": "Het is een tool die relevante hashtag-ideeën voorstelt op basis van een ingevoerd onderwerp of zoekwoord."
+        },
+        {
+          "q": "Is de Hashtag Generator van DolphinRadar gratis?",
+          "a": "Ja, de hashtag-interface is volledig gratis online te gebruiken."
+        },
+        {
+          "q": "Kan ik de Instagram Hashtag Generator zonder registratie gebruiken?",
+          "a": "Ja, je hoeft geen account aan te maken en geen Instagram-profiel te koppelen."
+        },
+        {
+          "q": "Kan ik hashtags genereren voor Reels op Instagram?",
+          "a": "Ja. Voer simpelweg een zoekwoord of thema in dat jouw Reel beschrijft."
+        },
+        {
+          "q": "Kan ik hashtags maken voor kleine bedrijven?",
+          "a": "Ja. Gebruik een relevante product-, branche- of dienstenbeschrijving."
+        },
+        {
+          "q": "Zijn alle voorgestelde hashtags op dit moment trending?",
+          "a": "Nee. Onderwerpsuggesties zijn iets anders dan geverifieerde live trends."
+        },
+        {
+          "q": "Garanderen hashtags meer volgers?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik gegenereerde Instagram-hashtags direct kopiëren?",
+          "a": "Ja, met één klik kopieer je alle voorgestelde hashtags naar je klembord."
+        },
+        {
+          "q": "Zijn niche-hashtags beter dan brede hashtags?",
+          "a": "Geen van beide is altijd beter; het draait om hoe goed de tags bij je inhoud passen."
+        },
+        {
+          "q": "Moet ik op elk bericht dezelfde hashtags gebruiken?",
+          "a": "Stem je hashtags bij voorkeur per bericht af op het concrete onderwerp."
+        },
+        {
+          "q": "Kan ik hashtags genereren voor een productlancering?",
+          "a": "Ja. Voer de productcategorie of het campagnethema in."
+        },
+        {
+          "q": "Publiceert deze tool automatisch berichten op Instagram?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik locatiegebonden hashtags gebruiken?",
+          "a": "Ja, zolang ze de inhoud of locatie van je bedrijf nauwkeurig beschrijven."
+        },
+        {
+          "q": "Vervangen hashtags goede Instagram SEO?",
+          "a": "Nee. Duidelijke bijschriften, profielpositionering en sterke content zijn minstens zo belangrijk."
+        },
+        {
+          "q": "Moet ik een app downloaden voor de IG Hashtag Generator?",
+          "a": "Nee. De tool werkt volledig in je browser."
+        }
+      ],
+      "finalCta": {
+        "heading": "Maak relevantere Instagram-content",
+        "body": "Genereer gerichte hashtag-ideeën voor je volgende bericht en gebruik daarna de Engagement Rate Calculator om resultaten te meten.",
+        "ctaText": "Gratis Instagram-hashtags genereren",
+        "href": "#top"
+      }
+    },
+    {
+      "slug": "instagram-shadowban-checker",
+      "name": "Instagram Shadowban Check",
+      "shortTitle": "Shadowban Check",
+      "badge": "Diagnostiek",
+      "heroTitle": "Instagram Shadowban Check – Instagram Bereik Controleren & Zichtbaarheid Testen",
+      "description": "Plots minder Instagram-bereik, lagere Reel-weergaven of verminderde zichtbaarheid? Gebruik onze gratis online Instagram shadowban check om je Instagram bereik controleren makkelijker te maken, risicovolle hashtags op te sporen en praktische herstelstappen te doorlopen.",
+      "metaTitle": "Gratis Instagram Shadowban Check & Bereiktest | DolphinRadar",
+      "metaDescription": "Minder bereik op Instagram? Doe de gratis Instagram shadowban check van DolphinRadar, controleer spamgevoelige hashtags en volg concrete herstelstappen.",
+      "mode": "shadowban",
+      "trustBadges": [
+        "Gratis online check",
+        "Geen Instagram-wachtwoord",
+        "Bereik-diagnose"
+      ],
+      "highlights": [
+        "Controleer hashtagrelevantie en herhalende, spamgevoelige tagpatronen",
+        "Praktische herstelchecklist gekoppeld aan officiële Instagram Accountstatus-stappen",
+        "Browsergebaseerde bereikcontrole zonder Instagram-wachtwoord"
+      ],
+      "howToSteps": [
+        "Vul waar gewenst je openbare gebruikersnaam en recente bericht-hashtags in.",
+        "Start de controle om mogelijke aandachtspunten en verbeteracties te zien.",
+        "Verifieer accountspecifieke meldingen altijd via je officiële Instagram Accountstatus en Insights."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe doe je een Instagram shadowban check?",
+          "items": [
+            {
+              "title": "Stap 1: Open je officiële Instagram Accountstatus",
+              "body": "Ga eerst in Instagram naar Instellingen → Accountstatus om officiële meldingen over verwijderde content of aanbevelingsbeperkingen te controleren."
+            },
+            {
+              "title": "Stap 2: Voer een openbare hashtag- & signaalcheck uit",
+              "body": "Test je recente hashtags en taggewoontes in DolphinRadar om spamgevoelige tags of overmatig herhaalde tagblokken te herkennen."
+            },
+            {
+              "title": "Stap 3: Vergelijk meerdere recente berichten",
+              "body": "Bekijk het bereik buiten volgers over 5–10 vergelijkbare berichten of Reels om normale schommelingen te onderscheiden van echte bereikdalingen."
+            }
+          ]
+        },
+        {
+          "heading": "Wat is een Instagram shadowban?",
+          "paragraphs": [
+            "Shadowban is een informele term voor verminderde zichtbaarheid of beperkte verspreiding van berichten op Instagram.",
+            "Prestaties op Instagram kunnen schommelen door aanbevelingsgeschiktheid, platformrichtlijnen, veranderende doelgroepinteresse en normale variatie in interactie.",
+            "Een lager bereik bewijst niet automatisch dat een account daadwerkelijk is beperkt of 'shadowbanned'."
+          ]
+        },
+        {
+          "heading": "Signalen van verminderde zichtbaarheid op Instagram",
+          "paragraphs": [
+            "Mogelijke signalen zijn onder meer lager bereik onder niet-volgers bij vergelijkbare posts, minder weergaven op soortgelijke Reels, terugvallend Explore-verkeer, lagere interactie over meerdere weken en meldingen in Accountstatus over aanbevelingen.",
+            "Deze signalen vragen altijd om nader onderzoek en vormen op zichzelf geen definitief bewijs van sancties."
+          ]
+        },
+        {
+          "heading": "Waarom daalt mijn Instagram-bereik plotseling?",
+          "items": [
+            {
+              "title": "Meldingen rond aanbevelingsgeschiktheid",
+              "body": "Eén grensgeval-Reel, herplaatste video met watermerk of gemarkeerde tekst kan tijdelijk invloed hebben op aanbevelingen buiten je volgers."
+            },
+            {
+              "title": "Spammy of steeds herhaalde hashtags",
+              "body": "Niet-relevante trending tags of engagement-pod-hashtags (zoals #follow4follow) verstoren onderwerpherkenning en kunnen distributie remmen."
+            },
+            {
+              "title": "Lagere kijktijd en retentie",
+              "body": "Als kijktijd, saves of shares teruglopen ten opzichte van eerdere posts, verspreidt het algoritme berichten vanzelf minder breed buiten je kernpubliek."
+            },
+            {
+              "title": "Normale format- & seizoensschommelingen",
+              "body": "Overstappen van Reels naar stilstaande posts of publiceren tijdens rustigere periodes geeft vaak tijdelijke dipjes zonder enige platformbeperking."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe controleer je je officiële Instagram Accountstatus?",
+          "items": [
+            {
+              "title": "Stap 1: Ga naar Accountinstellingen",
+              "body": "Open de officiële Instagram-app, tik op het profielmenu en scroll naar Accountstatus onder Hulp en ondersteuning."
+            },
+            {
+              "title": "Stap 2: Bekijk aanbevelingsgeschiktheid",
+              "body": "Controleer de groene vinkjes of waarschuwingen onder Verwijderde content, Wat niet kan worden aanbevolen en Functies die je niet kunt gebruiken."
+            },
+            {
+              "title": "Stap 3: Volg officiële herstelstappen",
+              "body": "Bewerk of verwijder gemarkeerde berichten indien nodig, vraag een herziening aan waar mogelijk en gebruik de DolphinRadar-checklist om herhaling te voorkomen."
+            }
+          ]
+        },
+        {
+          "heading": "Wat helpt onze Instagram bereikcontrole je nakijken?",
+          "items": [
+            {
+              "title": "Risicovolle & spamgevoelige hashtags",
+              "body": "Scan je recente hashtagset op bekende engagement-pod-termen, overbelasting (>15–20 tags) en herhalende blokken die vindbaarheid schaden."
+            },
+            {
+              "title": "Officiële Accountstatus-checklist",
+              "body": "Doorloop precies de schermen in Instagram waar daadwerkelijke beperkingen en verwijderingen officieel worden gemeld."
+            },
+            {
+              "title": "Heldere onderwerp- & bijschriftsignalen",
+              "body": "Controleer of je teksten en tags scherp aansluiten bij je visuele niche zodat Instagram weet aan welke kijkers je bericht getest moet worden."
+            },
+            {
+              "title": "Context over meerdere berichten",
+              "body": "Vergelijk resultaten over 5–10 vergelijkbare posts of Reels in plaats van conclusies te trekken uit één zwakkere upload."
+            }
+          ]
+        },
+        {
+          "heading": "Zo gebruik je de Instagram Shadowban Check van DolphinRadar",
+          "items": [
+            {
+              "title": "Stap 1: Vul handle & recente hashtags in",
+              "body": "Plak je openbare gebruikersnaam en het exacte hashtagblok van een recent minder presterend bericht of Reel in het controleveld."
+            },
+            {
+              "title": "Stap 2: Start de risico- & hygiënescan",
+              "body": "Zie direct of er spamgevoelige tags, te veel hashtags of veelvoorkomende bereikknelpunten aanwezig zijn."
+            },
+            {
+              "title": "Stap 3: Check je officiële Accountstatus",
+              "body": "Bevestig aanbevelingsgeschiktheid in Instagram Instellingen → Accountstatus en pas de herstelchecklist toe."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram-bereik herstellen: praktische vervolgstappen",
+          "paragraphs": [
+            "Controleer officiële accountmeldingen, lees de actuele richtlijnen voor content en aanbevelingen na, verwijder misleidende of niet-relevante hashtags, focus op originele content, vergelijk gelijksoortige posts over meerdere weken en gebruik Instagram's bezwaaroptie waar van toepassing.",
+            "Geen enkele externe tool kan herstel van distributie of bereik garanderen."
+          ]
+        },
+        {
+          "heading": "Voor wie is een Instagram bereikcontrole nuttig?",
+          "items": [
+            {
+              "title": "Content Creators",
+              "body": "Onderzoek plotselinge verschuivingen in zichtbaarheid en hashtagkwaliteit op je creatoraccount."
+            },
+            {
+              "title": "Reels-makers",
+              "body": "Analyseer mogelijke oorzaken wanneer weergaven op korte video's teruglopen."
+            },
+            {
+              "title": "Social Media Managers",
+              "body": "Toets hashtaghygiëne en publicatiegewoontes over meerdere zakelijke profielen."
+            },
+            {
+              "title": "Marketingteams",
+              "body": "Onderzoek contentprestaties en zichtbaarheidssignalen voordat campagnestrategieën worden omgegooid."
+            }
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Shadowban Check?",
+          "a": "Het is een aanvullende controletool die helpt mogelijke zichtbaarheids- en hashtagproblemen te onderzoeken."
+        },
+        {
+          "q": "Kan deze tool bevestigen dat Instagram mij heeft geshadowband?",
+          "a": "Nee. Openbare data van derden kan interne handhavingsbeslissingen van Instagram nooit met zekerheid bewijzen."
+        },
+        {
+          "q": "Is de Instagram Shadowban Check gratis?",
+          "a": "Ja, de online bereik- en hashtagcontrole is gratis te gebruiken."
+        },
+        {
+          "q": "Waar zie ik officiële Instagram-beperkingen?",
+          "a": "Via Instellingen → Accountstatus in de officiële Instagram-app."
+        },
+        {
+          "q": "Waarom krijgen mijn Instagram Reels minder weergaven?",
+          "a": "Mogelijke oorzaken zijn kijktijd, doelgroepinteresse, aanbevelingsgeschiktheid en normale variatie."
+        },
+        {
+          "q": "Betekent lage engagement dat mijn account beperkt is?",
+          "a": "Nee."
+        },
+        {
+          "q": "Zijn hashtags de oorzaak van elk bereikprobleem?",
+          "a": "Nee. Bereik hangt af van meerdere factoren."
+        },
+        {
+          "q": "Kan een Shadowban Checker mijn bereik herstellen?",
+          "a": "Nee."
+        },
+        {
+          "q": "Hoe lang duurt een Instagram shadowban?",
+          "a": "Er bestaat geen vaste of universele duur voor zichtbaarheidsproblemen."
+        },
+        {
+          "q": "Moet ik mijn Instagram-wachtwoord invoeren?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik de interne handhavingsstatus van een ander account zien?",
+          "a": "Nee."
+        },
+        {
+          "q": "Herkenning van alle beperkte hashtags: is dat 100% volledig?",
+          "a": "Geen enkele externe checker kan een volledig of continu actueel overzicht van alle platformbeperkingen garanderen."
+        },
+        {
+          "q": "Is aanbevelingsgeschiktheid hetzelfde als engagement rate?",
+          "a": "Nee. Geschiktheid gaat over mogelijke distributie, terwijl engagement daadwerkelijke interacties meet."
+        },
+        {
+          "q": "Vervangt deze tool Instagram Accountstatus?",
+          "a": "Nee. De tool biedt aanvullende controle en praktisch hersteladvies."
+        },
+        {
+          "q": "Is herstel van bereik gegarandeerd?",
+          "a": "Nee."
+        }
+      ],
+      "finalCta": {
+        "heading": "Begrijp jouw Instagram-contentprestaties beter",
+        "body": "Gebruik de Instagram Hashtag Generator voor scherpere onderwerptags en de Engagement Rate Calculator om zichtbare interacties te meten.",
+        "ctaText": "Start de Instagram Bereikcontrole",
+        "href": "#sb-handle"
+      }
+    },
+    {
+      "slug": "instagram-likes-viewer",
+      "name": "Instagram Likes Viewer",
+      "shortTitle": "Likes Viewer",
+      "badge": "Activiteitenviewer",
+      "heroTitle": "Instagram Likes Bekijken – Openbare Likes & Interacties Analyseren",
+      "description": "Met de online Instagram Likes Viewer van DolphinRadar kun je eenvoudig openbare Instagram likes bekijken en berichtinteracties in kaart brengen. Ontdek hoe openbare likes en interacties analyseren werkt in overzichtelijke rapporten — zonder inloggen.",
+      "metaTitle": "Instagram Likes Bekijken – Openbare Analyse | DolphinRadar",
+      "metaDescription": "Openbare Instagram likes bekijken, gemiddelde berichtinteracties berekenen en engagement analyseren in je browser met DolphinRadar. Zonder Instagram-login.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Openbare likes",
+        "Direct online",
+        "Geen Instagram-wachtwoord",
+        "Gratis online"
+      ],
+      "highlights": [
+        "Orden openbaar zichtbare like-aantallen en gemiddelde likes per bericht",
+        "Vergelijk interactie tussen contentformats zonder in te loggen op Instagram",
+        "Heldere grenzen rond verborgen like-aantallen en privégeschiedenissen"
+      ],
+      "howToSteps": [
+        "Kies een vaste groep openbare berichten of een ingebouwd demoprofiel.",
+        "Noteer beschikbare like-aantallen zonder verborgen cijfers als nul te rekenen.",
+        "Vergelijk gemiddelde likes naast reacties en de engagement rate."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je openbare Instagram likes bekijken?",
+          "items": [
+            {
+              "title": "Stap 1: Voer een openbare gebruikersnaam in",
+              "body": "Typ een openbare Instagram-handle of profiellink in de DolphinRadar-viewer — er wordt nooit om je eigen Instagram-login gevraagd."
+            },
+            {
+              "title": "Stap 2: Open het likes- & interactieoverzicht",
+              "body": "Bekijk zichtbare likes per bericht en het gemiddelde aantal likes over recente openbare posts in één strakke browsertabel."
+            },
+            {
+              "title": "Stap 3: Combineer likes met reacties & ER",
+              "body": "Beoordeel likes naast openbare reacties en engagement rate om echte publieksrespons te meten."
+            }
+          ]
+        },
+        {
+          "heading": "Wat ontdek je met openbare likes en interacties analyseren?",
+          "items": [
+            {
+              "title": "Openbare likes per bericht",
+              "body": "Bekijk zichtbare liketotalen over de recente openbare berichten van een account zonder eindeloos tegels aan te klikken."
+            },
+            {
+              "title": "Betrouwbare gemiddelde likes",
+              "body": "Bereken een representatief gemiddelde over een vaste reeks posts zodat één virale uitschieter je beeld niet vertekent."
+            },
+            {
+              "title": "Likes in combinatie met reacties",
+              "body": "Zet zichtbare likes naast reactieactiviteit om te zien of volgers alleen snel dubbelklikken of daadwerkelijk in gesprek gaan."
+            },
+            {
+              "title": "Prestaties per format & thema",
+              "body": "Herken welke openbare onderwerpen, carrousels of Reels consistent sterkere zichtbare reacties oproepen voor content- en concurrentieonderzoek."
+            }
+          ]
+        },
+        {
+          "heading": "Kun je iemands volledige Instagram-likegeschiedenis zien?",
+          "paragraphs": [
+            "Een volledige persoonlijke likegeschiedenis is doorgaans niet openbaar beschikbaar via publieke Instagram-profielen. Zichtbare interacties op individuele berichten tonen slechts een deel van iemands activiteit.",
+            "Een Instagram Likes Viewer kan dus nooit garanderen elk bericht te tonen dat iemand ooit heeft geliket of afgeschermde interactielogs onthullen."
+          ]
+        },
+        {
+          "heading": "Hoe analyseer je likes op Instagram-berichten?",
+          "items": [
+            {
+              "title": "Stap 1: Kies een representatieve steekproef",
+              "body": "Selecteer een vaste reeks recente openbare berichten (bijvoorbeeld de laatste 5 tot 12 posts) in plaats van een profiel op één hit te beoordelen."
+            },
+            {
+              "title": "Stap 2: Sluit verborgen like-aantallen uit",
+              "body": "Noteer alleen zichtbare aantallen likes en tel verborgen tellers nooit mee als nul, zodat je gemiddelde eerlijk blijft."
+            },
+            {
+              "title": "Stap 3: Zet naast reacties & engagement rate",
+              "body": "Deel de totale zichtbare likes door het aantal geldige berichten en vergelijk het gemiddelde met reacties en engagement rate."
+            }
+          ]
+        },
+        {
+          "heading": "Rekenvoorbeeld Instagram likes-analyse",
+          "paragraphs": [
+            "Stel dat vijf geselecteerde berichten respectievelijk 120, 180, 150, 210 en 240 zichtbare likes ontvangen. Het totaal is 900 zichtbare likes.",
+            "Het gemiddelde aantal likes per bericht is 900 ÷ 5 = 180. Dat geeft een veel betrouwbaarder startpunt dan kijken naar één los bericht."
+          ]
+        },
+        {
+          "heading": "Instagram Likes Viewer voor marketing en creatoronderzoek",
+          "items": [
+            {
+              "title": "Interactieanalyse van creators",
+              "body": "Beoordeel gemiddelde openbare interacties als onderdeel van breder content- en creatoronderzoek."
+            },
+            {
+              "title": "Merk- en contentonderzoek",
+              "body": "Ontdek welke openbare thema's de sterkste zichtbare reacties oproepen bij de doelgroep."
+            },
+            {
+              "title": "Influencercampagnes toetsen",
+              "body": "Vergelijk consistente interactiecijfers bij het selecteren van mogelijke samenwerkingspartners."
+            },
+            {
+              "title": "Contentstrategie aanscherpen",
+              "body": "Zie verschillen in zichtbare prestaties tussen Reels, carrousels en losse fotoberichten."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Likes vs. Instagram Engagement Rate",
+          "paragraphs": [
+            "Like-aantallen meten één type interactie, terwijl engagement rate gemiddelde interacties afzet tegen een publieksmaatstaf zoals volgers of bereik.",
+            "Een bericht met meer likes heeft niet automatisch een hogere engagement rate. Gebruik onze Engagement Rate Calculator om het exacte percentage te berekenen."
+          ]
+        },
+        {
+          "heading": "Waarom Instagram likes bekijken zonder inloggen?",
+          "items": [
+            {
+              "title": "Nooit meer per ongeluk dubbelklikken",
+              "body": "Onderzoek naar concurrenten of creators in een losse browseromgeving voorkomt dat je per ongeluk een oud bericht liket vanaf je eigen account."
+            },
+            {
+              "title": "Sneller meerdere berichten vergelijken",
+              "body": "Zie gestructureerde likegemiddelden en overzichten naast elkaar in plaats van handmatig cijfers op te tellen."
+            },
+            {
+              "title": "Geen wachtwoord of extensie vereist",
+              "body": "Gebruik DolphinRadar direct in Chrome of mobiele Safari zonder je Instagram-inloggegevens te delen."
+            },
+            {
+              "title": "Eerlijke rapportage binnen openbare grenzen",
+              "body": "Maakt helder onderscheid tussen zichtbare berichtlikes en besloten persoonlijke likegeschiedenissen voor betrouwbare marketinganalyses."
+            }
+          ]
+        },
+        {
+          "heading": "Beschikbaarheid en beperkingen van openbare likes",
+          "paragraphs": [
+            "Like-aantallen kunnen verborgen of niet beschikbaar zijn door privacy-instellingen, verwijderde berichten of toegangsbeperkingen. Het ontbreken van een teller betekent niet dat een post nul likes had.",
+            "De tool opent geen privéberichten en levert geen volledige persoonlijke likegeschiedenis. Voorbeeldrapporten gebruiken gelabelde demoprofielen om de lay-out te tonen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Likes Viewer?",
+          "a": "Een online interface die beschikbare openbare like- en interactiecijfers overzichtelijk presenteert."
+        },
+        {
+          "q": "Kan ik elk bericht zien dat iemand ooit heeft geliket op Instagram?",
+          "a": "Nee. Volledige persoonlijke likegeschiedenissen zijn niet betrouwbaar opvraagbaar via openbare profielen."
+        },
+        {
+          "q": "Is de Instagram Likes Checker gratis?",
+          "a": "Ja. De interactieve likes viewer en het voorbeeldrapport zijn gratis online te verkennen."
+        },
+        {
+          "q": "Kan ik Instagram likes bekijken zonder inloggen?",
+          "a": "Ja, de voorbeeldinterface vraagt niet om jouw Instagram-inloggegevens."
+        },
+        {
+          "q": "Kan ik verborgen aantallen likes op Instagram zichtbaar maken?",
+          "a": "Nee. Afgeschermde statistieken kunnen niet betrouwbaar worden achterhaald."
+        },
+        {
+          "q": "Kan ik likes op privéberichten controleren?",
+          "a": "Nee."
+        },
+        {
+          "q": "Hoe bereken ik het gemiddelde aantal Instagram-likes?",
+          "a": "Deel het totaal aantal zichtbare likes door het aantal geldige berichten in je steekproef."
+        },
+        {
+          "q": "Zijn likes hetzelfde als engagement?",
+          "a": "Nee. Likes zijn slechts één onderdeel van totale interactie."
+        },
+        {
+          "q": "Hoe vergelijk ik interactie tussen Instagram-berichten?",
+          "a": "Gebruik vaste steekproeven van berichten en dezelfde interactiemaatstaven."
+        },
+        {
+          "q": "Kunnen likes nepvolgers aantonen?",
+          "a": "Nee. Likes alleen bewijzen niet of een publiek authentiek is."
+        },
+        {
+          "q": "Wat is een Instagram Engagement Viewer?",
+          "a": "Een overzicht waarin beschikbare interacties zoals likes en reacties samen worden getoond."
+        },
+        {
+          "q": "Laat een Likes Viewer zien wie mijn bericht heeft bekeken?",
+          "a": "Nee. Weergaven en likes zijn verschillende gegevens en bezoekerslijsten zijn niet openbaar."
+        },
+        {
+          "q": "Kan ik de viewer gebruiken voor influenceronderzoek?",
+          "a": "Ja, openbare interactiecijfers vormen een nuttig onderdeel van creator-evaluatie."
+        },
+        {
+          "q": "Waarom kunnen likes ontbreken in een rapport?",
+          "a": "Zichtbaarheidsinstellingen en beperkingen bij openbare gegevens kunnen beschikbaarheid beïnvloeden."
+        },
+        {
+          "q": "Zijn de getoonde voorbeeldlikes live gegevens?",
+          "a": "Nee. Voorbeeldcijfers illustreren de rapportage-interface."
+        }
+      ],
+      "finalCta": {
+        "heading": "Ontdek Instagram-engagement verder dan likes alleen",
+        "body": "Gebruik de Instagram Reacties Viewer en Engagement Rate Calculator voor nog meer context rond openbare interacties.",
+        "ctaText": "Verken Openbare Instagram Likes-analyses",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-following-viewer",
+      "name": "Instagram Following Viewer",
+      "shortTitle": "Volglijst Viewer",
+      "badge": "Volglijst",
+      "heroTitle": "Zien Wie Iemand Volgt op Instagram – Openbare Volglijst Bekijken Online",
+      "description": "Wil je zien wie iemand volgt op Instagram via een overzichtelijke online Instagram volglijst bekijken-tool? Verken openbare accountverbindingen, volgaantallen en historische vergelijkingen zonder je persoonlijke Instagram-account te koppelen.",
+      "metaTitle": "Zien Wie Iemand Volgt op Instagram – Volglijst | DolphinRadar",
+      "metaDescription": "Openbare Instagram volglijst bekijken, accountconnecties verkennen en zien wie iemand volgt op Instagram met DolphinRadar — direct online zonder inloggen.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Openbare volglijstdata",
+        "Direct in je browser",
+        "Geen Instagram-wachtwoord"
+      ],
+      "highlights": [
+        "Overzichtelijke openbare volglijsten en volgaantallen direct in je browser",
+        "Vergelijk historische volglijst-momentopnames zonder Instagram-inloggegevens te delen",
+        "Helder onderscheid tussen uitgaande volglijst (volgend) en inkomende volgers"
+      ],
+      "howToSteps": [
+        "Voer een openbare gebruikersnaam in of kies een interactief voorbeeldaccount.",
+        "Bekijk beschikbare volglijst-momentopnames en uitgaande accountverbindingen.",
+        "Vergelijk opeenvolgende waarnemingen om nieuw gedetecteerde volgacties te zien."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je zien wie iemand volgt op Instagram?",
+          "items": [
+            {
+              "title": "Stap 1: Plak een openbare Instagram-gebruikersnaam",
+              "body": "Voer een openbaar profiel of profiel-URL in de online Following Viewer in zonder in te loggen op je eigen Instagram-account."
+            },
+            {
+              "title": "Stap 2: Bekijk de gestructureerde volglijst",
+              "body": "Verken beschikbare uitgaande connecties, categorieën en volgaantallen overzichtelijk op desktop of mobiel."
+            },
+            {
+              "title": "Stap 3: Vergelijk momentopnames & exporteer CSV",
+              "body": "Gebruik periodieke momentopnames om nieuw toegevoegde accounts in beeld te brengen en exporteer schone CSV-tabellen voor onderzoek."
+            }
+          ]
+        },
+        {
+          "heading": "Hoe zie je wie iemand is gaan volgen op Instagram? (Chronologie)",
+          "paragraphs": [
+            "De standaard Instagram-volglijst staat niet betrouwbaar in exacte chronologische volgorde. De sortering verschilt per interface, beschikbare data en platformgedrag.",
+            "Voor betrouwbare analyse van recente volgacties zijn vergelijkbare momentopnames over tijd nodig, in plaats van aannames over de positie van een account in één actuele lijst."
+          ]
+        },
+        {
+          "heading": "Zo vergelijk je openbare Instagram-volglijsten",
+          "items": [
+            {
+              "title": "Stap 1: Leg een start-momentopname vast",
+              "body": "Maak een nulmeting van de beschikbare openbare volglijst in plaats van te vertrouwen op Instagram's wisselende app-volgorde."
+            },
+            {
+              "title": "Stap 2: Vergelijk volgende momentopnames",
+              "body": "Leg nieuwere metingen naast de nulmeting om nieuw gevolgde of verwijderde accounts objectief zichtbaar te maken."
+            },
+            {
+              "title": "Stap 3: Exporteer & beoordeel met context",
+              "body": "Download overzichtelijke CSV-tabellen en behandel nieuwe connecties als onderzoekssignalen — waarbij de detectiedatum losstaat van het exacte volgmoment."
+            }
+          ]
+        },
+        {
+          "heading": "Welke informatie toont een Instagram volglijst viewer?",
+          "items": [
+            {
+              "title": "Openbare uitgaande volglijst",
+              "body": "Bekijk welke openbare creators, merken en community-accounts een profiel volgt in een heldere, doorzoekbare tabel."
+            },
+            {
+              "title": "Volgaantal & verhouding met volgers",
+              "body": "Beoordeel het totaal aantal gevolgde accounts naast het volgersaantal om te zien of een profiel selectief of massaal volgt."
+            },
+            {
+              "title": "Tijdsgebonden volglijst-momentopnames",
+              "body": "Leg gestructureerde waarnemingen op vaste momenten vast als objectieve basis om toekomstige wijzigingen te herkennen."
+            },
+            {
+              "title": "Categorie- & branchesignalen",
+              "body": "Groepeer uitgaande volgacties per niche (bureaus, fotografen, partnermerken) om creator- en concurrentieonderzoek te versnellen."
+            }
+          ]
+        },
+        {
+          "heading": "Following Viewer vs. Volgers Tracker",
+          "paragraphs": [
+            "De Instagram Following Viewer richt zich op uitgaande volgacties (wie het profiel volgt), terwijl de Instagram Volgers Tracker draait om inkomende volgers.",
+            "De Instagram Ontvolgers Tracker vergelijkt historische volgersmetingen om mogelijk volgersverlies te signaleren. Elke tool beantwoordt zo een eigen analysevraag."
+          ]
+        },
+        {
+          "heading": "Openbaar volglijstonderzoek voor merken en marketingteams",
+          "paragraphs": [
+            "Een volgconnectie bewijst geen persoonlijke relatie, sponsordeal of zakelijke overeenkomst. Bevestig dergelijke verbanden altijd via onafhankelijke bronnen."
+          ],
+          "items": [
+            {
+              "title": "Creators ontdekken",
+              "body": "Verken openbaar zichtbare brancheconnecties om relevante creators en zakelijke accounts binnen je niche te vinden."
+            },
+            {
+              "title": "Oriëntatie op merksamenwerkingen",
+              "body": "Gebruik openbare accountinformatie als één van de voorbereidende bronnen voor marketingonderzoek."
+            },
+            {
+              "title": "Branchenetwerk in kaart brengen",
+              "body": "Begrijp openbaar zichtbare relaties tussen merken, bureaus en vakgemeenschappen."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom een Instagram volglijst bekijken zonder inloggen?",
+          "items": [
+            {
+              "title": "Geen valse aannames door app-sortering",
+              "body": "Instagram schudt volglijsten in de app continu door elkaar. Momentopname-vergelijking biedt structuur in plaats van giswerk."
+            },
+            {
+              "title": "Houd concurrentieonderzoek gescheiden",
+              "body": "Bekijk openbare volglijstrapporten in je browser zonder het zakelijke Instagram-account van je merk te koppelen."
+            },
+            {
+              "title": "Rustiger werken op desktop met CSV",
+              "body": "Scan uitgaande merk- en creatorconnecties op een groot scherm en exporteer CSV-overzichten in plaats van eindeloos scrollen op je telefoon."
+            },
+            {
+              "title": "Heldere scheiding van volgerscijfers",
+              "body": "Houdt uitgaande volglijst (volgend) strikt gescheiden van inkomende volgersgroei, zodat teams deze cijfers nooit door elkaar halen."
+            }
+          ]
+        },
+        {
+          "heading": "Gratis toegang tot het volglijst-voorbeeldrapport",
+          "paragraphs": [
+            "Het interactieve volglijstrapport is gratis te verkennen. Dekking van de volglijst hangt af van openbare profielzichtbaarheid en beschikbare momentopnames."
+          ]
+        },
+        {
+          "heading": "Nauwkeurigheid en beperkingen van volglijstdata",
+          "paragraphs": [
+            "Openbare volglijsten kunnen onvolledig of niet beschikbaar zijn. Verwijderde accounts, deactivaties, privacywijzigingen en veranderde gebruikersnamen kunnen historische vergelijkingen beïnvloeden.",
+            "Een actuele volglijst alleen kan nooit exacte historische volgmomenten reconstrueren. Het voorbeelddashboard van DolphinRadar toont illustratieve waarnemingen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Following Viewer?",
+          "a": "Een online interface die beschikbare openbare volglijstgegevens overzichtelijk weergeeft."
+        },
+        {
+          "q": "Kan ik een Instagram volglijst bekijken zonder inloggen?",
+          "a": "Ja, je kunt DolphinRadar verkennen zonder een persoonlijk Instagram-account te koppelen."
+        },
+        {
+          "q": "Staan Instagram-volglijsten in chronologische volgorde?",
+          "a": "Niet betrouwbaar."
+        },
+        {
+          "q": "Hoe zie je wie iemand is gaan volgen op Instagram?",
+          "a": "Gebruik vergelijkbare historische momentopnames wanneer voldoende openbare volglijstdata beschikbaar is."
+        },
+        {
+          "q": "Kan ik het exacte tijdstip zien waarop iemand iemand volgde?",
+          "a": "Niet op basis van één huidige lijst alleen."
+        },
+        {
+          "q": "Wat is een volglijst-momentopname?",
+          "a": "Een vastlegging van de beschikbare openbare volglijst op een specifiek meetmoment."
+        },
+        {
+          "q": "Kan ik volglijsten van privéaccounts bekijken?",
+          "a": "Nee."
+        },
+        {
+          "q": "Is volgend (following) hetzelfde als volgers?",
+          "a": "Nee. Volgend verwijst naar uitgaande connecties die het profiel zelf volgt."
+        },
+        {
+          "q": "Bewijst een volgactie een zakelijke samenwerking?",
+          "a": "Nee."
+        },
+        {
+          "q": "Helpt volglijstinformatie bij het vinden van creators?",
+          "a": "Ja, openbare merk- en creatorconnecties bieden nuttige oriënterende context."
+        },
+        {
+          "q": "Kan het aantal gevolgde accounts veranderen?",
+          "a": "Ja, door nieuwe volgacties, ontvolgen of gewijzigde accountbeschikbaarheid."
+        },
+        {
+          "q": "Kan ik oude volglijsten met elkaar vergelijken?",
+          "a": "Alleen wanneer vergelijkbare historische waarnemingen bestaan."
+        },
+        {
+          "q": "Heb ik een app nodig voor de Following Viewer?",
+          "a": "Nee. De tool werkt 100% in je browser."
+        },
+        {
+          "q": "Is de Instagram Following Checker gratis?",
+          "a": "Je kunt het voorbeelddashboard en de gratis browsertools kosteloos verkennen."
+        },
+        {
+          "q": "Bevat het voorbeeld-volglijstrapport live gegevens?",
+          "a": "Nee. Het rapport is illustratief."
+        }
+      ],
+      "finalCta": {
+        "heading": "Ontdek meer Instagram doelgroeptools",
+        "body": "Gebruik de Instagram Volgers Tracker voor publieksgroei, de Profiel Viewer voor openbare accountinfo en de Engagement Rate Calculator voor interactiecijfers.",
+        "ctaText": "Verken Instagram Volglijstrapporten",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-comment-viewer",
+      "name": "Instagram Reacties Viewer",
+      "shortTitle": "Reacties Viewer",
+      "badge": "Interactielogboek",
+      "heroTitle": "Instagram Reacties Bekijken & Openbare Reacties Analyseren",
+      "description": "Begrijp echte Instagram-gesprekken verder dan likes en volgersaantallen. Met DolphinRadar kun je openbare Instagram reacties bekijken en openbare Instagram reacties analyseren om klantvragen, feedback en community-interacties helder in kaart te brengen.",
+      "metaTitle": "Instagram Reacties Bekijken – Publieke Analyse | DolphinRadar",
+      "metaDescription": "Openbare Instagram reacties bekijken en publieke feedback overzichtelijk analyseren in je browser met DolphinRadar. Zonder Instagram-login of app.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Openbare reactiedata",
+        "Direct in je browser",
+        "Geen Instagram-wachtwoord"
+      ],
+      "highlights": [
+        "Orden openbare Instagram-reacties, terugkerende vragen en klantfeedback",
+        "Onderscheid echte community-gesprekken van passieve likes of algemene spam",
+        "Browsergebaseerde viewer zonder inloggen en met strikte openbare datagrenzen"
+      ],
+      "howToSteps": [
+        "Begin met een openbaar merk- of creatorprofiel en kies een representatieve groep berichten.",
+        "Groepeer terugkerende productvragen, bezwaren en reacties uit het publiek.",
+        "Beoordeel toon en context handmatig — zeker bij humor, sarcasme of meertalige reacties."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je openbare Instagram reacties bekijken?",
+          "items": [
+            {
+              "title": "Stap 1: Voer een openbaar profiel in of kies een demo",
+              "body": "Typ een openbare Instagram-handle of klik op een interactief voorbeeldaccount in je browser — zonder wachtwoord."
+            },
+            {
+              "title": "Stap 2: Open het openbare reactieoverzicht",
+              "body": "Blader door zichtbare reacties, gespreksthema's en bijbehorende berichten in één strak paneel zonder mobiele scroll-ruis."
+            },
+            {
+              "title": "Stap 3: Combineer reacties met engagementcijfers",
+              "body": "Bekijk gespreksdiepte naast likes en volgersaantallen om echte betrokkenheid te onderscheiden van vluchtige tikken."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom openbare Instagram reacties analyseren zo waardevol is",
+          "items": [
+            {
+              "title": "Ongefilterde klantvragen blootleggen",
+              "body": "Anders dan passieve likes tonen reacties concrete vragen over prijzen, maten, ingrediënten en levertijden die je direct voor productpagina's kunt gebruiken."
+            },
+            {
+              "title": "Echte community-diepte herkennen",
+              "body": "Inhoudelijke gesprekken heen en weer laten zien of volgers de aanbevelingen van een creator echt vertrouwen."
+            },
+            {
+              "title": "Direct nieuwe contentideeën vinden",
+              "body": "Terugkerende vragen in reactiethreads leveren kant-en-klare onderwerpen op voor volgende Reels, carrousels en FAQ's."
+            },
+            {
+              "title": "Volume alleen zegt niet alles",
+              "body": "Ruwe reactietellers kunnen worden opgedreven door winacties of bots — de echte gespreksinhoud lezen houdt je analyse scherp."
+            }
+          ]
+        },
+        {
+          "heading": "Wat helpt een Instagram Reacties Analyzer je ontdekken?",
+          "items": [
+            {
+              "title": "Gestructureerde openbare reacties",
+              "body": "Bekijk zichtbare reacties bij het bijbehorende bericht in een overzichtelijke browserweergave zonder eindeloos op 'Meer reacties laden' te tikken."
+            },
+            {
+              "title": "Reactievolume & verhoudingen",
+              "body": "Volg zichtbare gespreksaantallen per bericht en vergelijk ze met likes om te zien welke posts echte discussie aanwakkeren."
+            },
+            {
+              "title": "Terugkerende publieksfeedback",
+              "body": "Haal herhaalde productvragen, prijsvragen, maatverzoeken en wensen snel uit drukke reactiethreads."
+            },
+            {
+              "title": "Community- & creatorpatronen",
+              "body": "Zie terugkerende onderwerpen, actieve thema's en hoe creators op hun volgers reageren tijdens lanceringen en campagnes."
+            }
+          ]
+        },
+        {
+          "heading": "Zo analyseer je reacties op Instagram-berichten",
+          "items": [
+            {
+              "title": "Stap 1: Kies een representatieve selectie",
+              "body": "Selecteer een relevant openbaar merk- of creatorprofiel en bekijk reacties over meerdere berichten in plaats van één virale thread."
+            },
+            {
+              "title": "Stap 2: Bundel terugkerende thema's",
+              "body": "Cluster herhaalde vragen, bezwaren en complimenten zodat duidelijke patronen ontstaan voor product-, support- en contentteams."
+            },
+            {
+              "title": "Stap 3: Controleer toon en context handmatig",
+              "body": "Lees belangrijke threads met menselijk inzicht na — zeker bij humor, sarcasme, straattaal of meertalige antwoorden."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram reactieanalyse voor merken (voorbeeld)",
+          "paragraphs": [
+            "Stel dat een merk een nieuw huidverzorgingsproduct introduceert via een Instagram-bericht. De openbare reacties bevatten vaak vragen over ingrediënten, verkrijgbaarheid, prijs en geschiktheid voor gevoelige huid.",
+            "Door deze terugkerende vragen te groeperen krijgt het merk directe campagnefeedback om productomschrijvingen, klantcommunicatie en vervolgcontent te verbeteren.",
+            "Dit is een illustratief voorbeeld en geen live klantrapport."
+          ]
+        },
+        {
+          "heading": "Reactieanalyse voor social listening & merkonderzoek",
+          "items": [
+            {
+              "title": "Klantfeedback & FAQ-onderzoek",
+              "body": "Herken veelgestelde productvragen en twijfels in openbare reacties zodat je die direct in bijschriften en landingspagina's kunt beantwoorden."
+            },
+            {
+              "title": "Kwaliteitstoets bij influencers",
+              "body": "Kijk voorbij het kale aantal reacties om te zien of een publiek echte vragen stelt of alleen algemene emoji-spam plaatst."
+            },
+            {
+              "title": "Lanceringen & merkmonitoring",
+              "body": "Volg publieke reacties op nieuwe productaankondigingen, prijswijzigingen en seizoenscampagnes op één plek."
+            },
+            {
+              "title": "Redactionele contentplanning",
+              "body": "Zet terugkerende vragen uit reactiethreads om in relevante Reels, carrousels en duidelijke uitlegvideo's."
+            }
+          ]
+        },
+        {
+          "heading": "Reactiekwaliteit vs. reactievolume",
+          "paragraphs": [
+            "Een hoog aantal reacties betekent niet automatisch hoogwaardige betrokkenheid. Een deel van de reacties kan herhalend, promotioneel, off-topic of geautomatiseerd zijn.",
+            "Zinvolle reactieanalyse combineert relevantie, context en terugkerende thema's met aantallen. Behandel geautomatiseerde interpretaties nooit als vaststaande feiten over personen."
+          ]
+        },
+        {
+          "heading": "Waarom Instagram reacties bekijken zonder inloggen?",
+          "items": [
+            {
+              "title": "Lees lange threads zonder mobiele frustratie",
+              "body": "Bekijk openbare discussies rustig op desktop of mobiel zonder je scrollpositie in de Instagram-app kwijt te raken."
+            },
+            {
+              "title": "Houd merkonderzoek volledig gescheiden",
+              "body": "Analyseer concurrentielanceringen en creator-reacties zonder in te loggen op je persoonlijke of zakelijke Instagram-account."
+            },
+            {
+              "title": "Combineer reacties met likes & ER",
+              "body": "Beoordeel gespreksdiepte rechtstreeks naast likes en engagement rates binnen één DolphinRadar-werkruimte."
+            },
+            {
+              "title": "Heldere naleving van openbare datagrenzen",
+              "body": "Strikt ontworpen voor openbaar zichtbare discussies — beweert nooit DM's, privéberichten of verwijderde reacties te openen."
+            }
+          ]
+        },
+        {
+          "heading": "Datadekking en beperkingen van openbare reacties",
+          "paragraphs": [
+            "De viewer heeft geen toegang tot privéberichten, directe berichten (DM's), verwijderde reacties of afgeschermde gesprekken. Ook is niet elke openbare reactie gegarandeerd aanwezig in een dataverzameling.",
+            "De tool garandeert geen volledig overzicht van alle reacties die één account ooit elders heeft geplaatst. Voorbeeldrapporten gebruiken duidelijk gelabelde demoprofielen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Reacties Viewer?",
+          "a": "Een interface die beschikbare openbare Instagram-reacties gestructureerd weergeeft."
+        },
+        {
+          "q": "Kan ik Instagram reacties bekijken zonder inloggen?",
+          "a": "Ja, DolphinRadar vereist geen persoonlijke Instagram-login."
+        },
+        {
+          "q": "Kan ik alle reacties zien die iemand ooit op Instagram heeft geplaatst?",
+          "a": "Nee. Een volledige accountbrede reactiegeschiedenis is niet openbaar beschikbaar."
+        },
+        {
+          "q": "Kan ik verwijderde Instagram-reacties terughalen?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik reacties op privéposts bekijken?",
+          "a": "Nee."
+        },
+        {
+          "q": "Is de Instagram Reacties Checker gratis?",
+          "a": "Ja. De interactieve viewer en het voorbeeldrapport zijn gratis online te verkennen."
+        },
+        {
+          "q": "Helpt reactieanalyse bij klantonderzoek?",
+          "a": "Ja. Openbare klantvragen en feedback bieden waardevolle inzichten voor bedrijven."
+        },
+        {
+          "q": "Kan ik een reacties viewer gebruiken voor social listening?",
+          "a": "Ja, beschikbare openbare discussies ondersteunen gericht en verantwoord social listening."
+        },
+        {
+          "q": "Kunnen reacties nep-engagement bewijzen?",
+          "a": "Reacties geven nuttige signalen, maar kunnen echtheid niet op zichzelf sluitend bewijzen."
+        },
+        {
+          "q": "Herkennen automatische analyses sarcasme?",
+          "a": "Niet betrouwbaar genoeg. Menselijke interpretatie blijft essentieel."
+        },
+        {
+          "q": "Kan ik meertalige reacties analyseren?",
+          "a": "Dat hangt af van taalondersteuning en beschikbare openbare data."
+        },
+        {
+          "q": "Staan altijd alle openbare reacties in een rapport?",
+          "a": "Niet per definitie. Beschikbaarheid en verzamelingslimieten kunnen de dekking beïnvloeden."
+        },
+        {
+          "q": "Zijn aantal reacties en sentiment hetzelfde?",
+          "a": "Nee. Aantallen meten volume, terwijl sentiment probeert de toon te duiden."
+        },
+        {
+          "q": "Kan ik directe berichten (DM's) op Instagram inzien?",
+          "a": "Nee."
+        },
+        {
+          "q": "Zijn de voorbeeld-reactierapporten live gegevens?",
+          "a": "Nee. Voorbeeldresultaten zijn illustratief."
+        }
+      ],
+      "finalCta": {
+        "heading": "Begrijp openbare Instagram-betrokkenheid volledig",
+        "body": "Combineer reactieonderzoek met de Instagram Likes Viewer en Engagement Rate Calculator voor extra context over contentprestaties.",
+        "ctaText": "Verken Instagram Reactieanalyses",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-profile-viewer",
+      "name": "Anonieme Instagram Profiel Viewer",
+      "shortTitle": "Profiel Viewer",
+      "badge": "Anoniem bekijken",
+      "heroTitle": "Instagram Profiel Anoniem Bekijken – Profiel Viewer zonder Account",
+      "description": "Wil je een Instagram profiel anoniem bekijken zonder in te loggen? De Instagram profiel viewer zonder account van DolphinRadar laat zien hoe bio-informatie, volgersstatistieken, openbare content en engagementinzichten samenkomen om elk openbaar Instagram profiel analyseren eenvoudig te maken.",
+      "metaTitle": "Instagram Profiel Anoniem Bekijken – Zonder Account | DolphinRadar",
+      "metaDescription": "Openbaar Instagram profiel anoniem bekijken en statistieken analyseren met de online Profiel Viewer van DolphinRadar. Gratis in je browser, zonder account.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Openbare profielen",
+        "Gratis online",
+        "Direct in je browser",
+        "Zonder Instagram-login"
+      ],
+      "highlights": [
+        "Bekijk openbare bio, volgers- en volglijststatistieken en engagementoverzicht helder op één scherm",
+        "Geen inlogmuren, geen app-installatie en volledig geschikt voor desktop & mobiel",
+        "Direct verbonden met Volglijst Viewer, Engagement Calculator en Activiteitenrapporten"
+      ],
+      "howToSteps": [
+        "Voer een openbare Instagram-gebruikersnaam of profiel-URL in de zoekbalk in.",
+        "Open het profieloverzicht of kies een voorbeeldcreator om elk statistiekenpaneel te bekijken.",
+        "Bestudeer de profielstatistieken en schakel direct door naar gerelateerde DolphinRadar-tools."
+      ],
+      "richSections": [
+        {
+          "heading": "Hoe kun je een Instagram profiel anoniem bekijken zonder login?",
+          "items": [
+            {
+              "title": "Stap 1: Voer een gebruikersnaam of URL in",
+              "body": "Plak een openbare Instagram-handle in het zoekveld — zonder hinderlijke app-meldingen of webinlogmuren."
+            },
+            {
+              "title": "Stap 2: Open het openbare profieloverzicht",
+              "body": "Bekijk de volledige bio, volgers- en volglijstaantallen en zichtbare engagementhighlights in één overzichtelijk browserscherm."
+            },
+            {
+              "title": "Stap 3: Duik dieper in activiteitenrapporten",
+              "body": "Spring vanuit de profielsamenvatting direct door naar de Story Viewer, Volglijst Viewer of het volledige interactieve Voorbeeldrapport."
+            }
+          ]
+        },
+        {
+          "heading": "Wat is een Instagram Profiel Viewer zonder account?",
+          "paragraphs": [
+            "Een Instagram Profiel Viewer is een online tool die openbaar toegankelijke profielinformatie gestructureerd weergeeft. Een openbare opzoeking kan gebruikersnamen, biografieën, volgersaantallen, volgaantallen en andere beschikbare accountgegevens bevatten.",
+            "In tegenstelling tot besloten accountanalytics beperkt een openbare viewer zich strikt tot informatie die legitiem publiek toegankelijk is."
+          ]
+        },
+        {
+          "heading": "Zo kun je een Instagram profiel analyseren op zes kerncijfers",
+          "paragraphs": [
+            "De Instagram Profiel Checker laat zes essentiële accountstatistieken in samenhang zien."
+          ],
+          "items": [
+            {
+              "title": "Openbare accountgegevens",
+              "body": "Bekijk gebruikersnaam, weergavenaam, categorielabel en volledige biografie in één strakke desktop- of mobiele header zonder inlogpop-ups."
+            },
+            {
+              "title": "Aantal volgers",
+              "body": "Beoordeel het geregistreerde openbare volgersaantal als startpunt om het bereik en de schaal van een creator in te schatten."
+            },
+            {
+              "title": "Aantal volgend (following)",
+              "body": "Controleer hoeveel accounts een profiel zelf volgt om te zien of er selectief wordt gecureerd of breed wordt gevolgd."
+            },
+            {
+              "title": "Openbare contentindicatoren",
+              "body": "Bekijk zichtbare aantallen berichten, publicatieritme en actieve contentthema's over recente openbare uploads."
+            },
+            {
+              "title": "Berekende engagementcijfers",
+              "body": "Zie hoe zichtbare likes en reacties samen met het volgersaantal vergelijkbare engagementpercentages op profielniveau opleveren."
+            },
+            {
+              "title": "Gestructureerd accountoverzicht",
+              "body": "Breng biocontext, activiteitsmutaties en AI-onderwerpsamenvattingen samen zodat je een profiel in enkele seconden kunt beoordelen."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Profiel Viewer vs. Instagram Profiel Analyseren",
+          "paragraphs": [
+            "Een Instagram Profiel Viewer toont vooral beschikbare openbare accountgegevens, terwijl een profiel-analyzer die statistieken interpreteert voor doelgroep- en contentonderzoek.",
+            "Een analyzer kan engagement rates berekenen, openbare cijfers vergelijken en terugkerende thema's samenvatten wanneer er voldoende data beschikbaar is. DolphinRadar laat zien hoe bekijken en analyseren elkaar versterken."
+          ]
+        },
+        {
+          "heading": "Zo gebruik je onze online IG Profiel Viewer",
+          "items": [
+            {
+              "title": "Stap 1: Zoek op een openbare gebruikersnaam",
+              "body": "Typ een openbare Instagram-handle of plak de volledige profiel-URL in de DolphinRadar-zoekbalk."
+            },
+            {
+              "title": "Stap 2: Verken het profieloverzicht",
+              "body": "Inspecteer volgersstatistieken, biografie en engagement-samenvattingen — of klik op een voorbeeldcreator om elk dashboardpaneel te openen."
+            },
+            {
+              "title": "Stap 3: Beoordeel accountstatistieken",
+              "body": "Bekijk volgersaantallen, volgaantallen, positionering in de bio en zichtbare interacties op één scherm."
+            },
+            {
+              "title": "Stap 4: Schakel door naar verwante tools",
+              "body": "Ga direct verder naar de Engagement Rate Calculator, Following Viewer of het volledige Voorbeeldrapport voor diepere analyse."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram profielanalyse voor influencer marketing",
+          "paragraphs": [
+            "Openbare profielanalyse toont geen besloten demografische publieksgegevens, werkelijke verkoopcijfers of gegarandeerde echtheid van een creator."
+          ],
+          "items": [
+            {
+              "title": "Influenceronderzoek",
+              "body": "Verken openbare creatorprofielen, contentpositionering en beschikbare engagementcijfers voordat je samenwerkingen plant."
+            },
+            {
+              "title": "Creators ontdekken",
+              "body": "Vind sneller passende openbare creators door bio's, nichecategorieën en zichtbare contentthema's te scannen."
+            },
+            {
+              "title": "Merkprofielen bestuderen",
+              "body": "Begrijp hoe bedrijven producten, diensten en merkidentiteit neerzetten via openbare bio's en Hoogtepunten."
+            },
+            {
+              "title": "Concurrentieanalyse",
+              "body": "Vergelijk openbare profielpositionering, contentformats en zichtbare interactiecijfers van concurrerende merken."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom kiezen voor onze anonieme Instagram Profiel Viewer?",
+          "items": [
+            {
+              "title": "Bladeren zonder inlogmuren",
+              "body": "Omzeil herhaalde webinlogpop-ups en bekijk openbare profieloverzichten rustig zonder je wachtwoord of cookies te delen."
+            },
+            {
+              "title": "Alle kerncijfers in één overzicht",
+              "body": "Zie biocontext, volgers/volgend-verhoudingen en engagementhighlights naast elkaar zonder te wisselen tussen tabbladen."
+            },
+            {
+              "title": "Gekoppeld aan 9 aanvullende tools",
+              "body": "Schakel naadloos door van een profieloverzicht naar Story Viewer, Following Viewer, Reacties Viewer of Engagement Calculator."
+            },
+            {
+              "title": "Heldere openbare datagrenzen",
+              "body": "Strikt beperkt tot openbaar toegankelijke accounts — belooft nooit profielbezoekers, besloten Insights of privéprofielen te tonen."
+            }
+          ]
+        },
+        {
+          "heading": "Wat laten openbare Instagram-profielgegevens zien?",
+          "paragraphs": [
+            "Openbare accountinformatie helpt begrijpen hoe een creator of bedrijf zichzelf online presenteert. Zichtbare volgersaantallen, bio-omschrijvingen en openbare interacties geven waardevolle onderzoekscontext.",
+            "Besloten Instagram Insights, directe berichten (DM's), profielbezoekers, verborgen publieksdemografie en afgeschermde content zijn echter niet opvraagbaar via een openbare profielviewer."
+          ]
+        },
+        {
+          "heading": "Gratis Instagram Profiel Viewer",
+          "paragraphs": [
+            "Verken de interactieve profielinterface van DolphinRadar zonder je Instagram-account te koppelen. Met ingebouwde demoprofielen inspecteer je elk dashboardpaneel en elke CSV-export.",
+            "Beschikbaarheid van live opzoekingen hangt af van privacy-instellingen van het account en actieve pakketlimieten."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat is een Instagram Profiel Viewer?",
+          "a": "Een online tool die beschikbare openbare Instagram-accountgegevens overzichtelijk weergeeft."
+        },
+        {
+          "q": "Kan ik een Instagram profiel anoniem bekijken zonder login?",
+          "a": "Ja, je kunt DolphinRadar gebruiken zonder een Instagram-account te koppelen."
+        },
+        {
+          "q": "Werkt de anonieme Instagram profiel viewer online?",
+          "a": "Ja. De tool draait 100% in je browser."
+        },
+        {
+          "q": "Kan ik privé Instagram-profielen bekijken?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik zien wie mijn Instagram-profiel bezoekt?",
+          "a": "Nee. Openbare profielgegevens geven nooit een lijst van profielbezoekers vrij."
+        },
+        {
+          "q": "Wat is een Instagram Profiel Analyzer?",
+          "a": "Een tool die beschikbare openbare profiel- en engagementcijfers interpreteert en samenvat."
+        },
+        {
+          "q": "Kan ik een Instagram profiel analyzer gebruiken zonder registratie?",
+          "a": "Ja, je verkent de tool zonder een Instagram-account te koppelen."
+        },
+        {
+          "q": "Kan ik Instagram volgersstatistieken controleren?",
+          "a": "Ja, openbare volgersaantallen worden getoond waar deze beschikbaar zijn."
+        },
+        {
+          "q": "Kan ik besloten Instagram Insights inzien?",
+          "a": "Nee."
+        },
+        {
+          "q": "Kan ik openbare profielen op mijn telefoon bekijken?",
+          "a": "Ja. De website werkt soepel op mobiele browsers."
+        },
+        {
+          "q": "Helpt profielanalyse bij influenceronderzoek?",
+          "a": "Ja, openbare gegevens geven nuttige eerste context voor het beoordelen van creators."
+        },
+        {
+          "q": "Kan een profielviewer privéactiviteit tonen?",
+          "a": "Nee."
+        },
+        {
+          "q": "Garandeert profielanalyse nauwkeurige demografische publieksgegevens?",
+          "a": "Nee. Besloten publieksdemografie vereist officiële geautoriseerde Insights-toegang."
+        },
+        {
+          "q": "Is de Instagram Profiel Checker gratis?",
+          "a": "Ja. De interactieve profielviewer en het voorbeeldrapport zijn gratis online te verkennen."
+        },
+        {
+          "q": "Bevatten de voorbeeld-profielstatistieken live data?",
+          "a": "Nee. Ingebouwde voorbeeldprofielen gebruiken duidelijk gelabelde demodata zodat je de rapportindeling kunt inspecteren."
+        }
+      ],
+      "finalCta": {
+        "heading": "Ontdek meer Instagram-analysetools",
+        "body": "Verken de Instagram Story Viewer voor openbare Stories, de Volglijst Viewer voor accountconnecties en de Engagement Rate Calculator voor interactiecijfers.",
+        "ctaText": "Verken de Instagram Profiel Viewer",
+        "href": "/sample-report"
+      }
+    }
+  ],
+  "ui": {
+    "languageLabel": "Taal",
+    "switchLanguageAria": "Taal wisselen",
+    "auth": {
+      "signIn": "Inloggen",
+      "signOut": "Uitloggen",
+      "creditsUnit": "credits",
+      "creditsShort": "cr",
+      "balanceLabel": "Saldo:",
+      "plans": "Pakketten",
+      "pageTitle": "Inloggen | DolphinRadar",
+      "pageDescription": "Log in met Google om credits, opgeslagen openbare profiel-watchlists en pakketupgrades te beheren op DolphinRadar.",
+      "heading": "Inloggen bij DolphinRadar",
+      "lead": "Log in met Google voor 20 welkomstcredits, synchroniseer je analysewerkruimte en upgrade naar Starter, Pro Growth of Agency. Onze gratis tools blijven altijd bruikbaar zonder inloggen.",
+      "errorTemplate": "Het inloggen is niet voltooid ({error}). Probeer het opnieuw.",
+      "continueWithGoogle": "Doorgaan met Google",
+      "legalPrefix": "Door in te loggen ga je akkoord met onze",
+      "legalAnd": "en ons",
+      "termsLink": "Gebruiksvoorwaarden",
+      "privacyLink": "Privacybeleid"
+    },
+    "pricingControls": {
+      "annualToggle": "Jaarlijks betalen (Bespaar tot 33%)",
+      "monthlyToggle": "Maandelijks betalen",
+      "monthlyUnit": "/ maand",
+      "saveAnnualTemplate": "Bespaar met jaarlijkse facturatie ({price}/mnd)",
+      "ctaStarter": "Start met Starter",
+      "ctaPro": "Upgrade naar Pro Growth",
+      "ctaAgency": "Kies Agency",
+      "checkoutLoading": "Beveiligde betaling starten...",
+      "checkoutError": "Kan betaalsessie niet starten",
+      "checkoutFailed": "Betaling mislukt"
+    },
+    "paySuccess": {
+      "pageTitle": "Bestelstatus | DolphinRadar",
+      "pageDescription": "Door de server geverifieerde orderbevestiging en creditsaldo op DolphinRadar.",
+      "confirmingHeading": "Je bestelling wordt bevestigd...",
+      "orderRefPrefix": "Bestelreferentie:",
+      "lookupHeading": "Bestelling opzoeken",
+      "lookupFallback": "Log in met het Google-account dat je bij het afrekenen hebt gebruikt om je bestelstatus te bekijken.",
+      "signInToView": "Log in om bestelling te zien",
+      "backToPricing": "Terug naar Prijzen",
+      "badgeConfirmed": "Betaling bevestigd",
+      "badgeProcessing": "Betaling wordt verwerkt",
+      "activatedTemplate": "{product} geactiveerd",
+      "waitingHeading": "Wachten op betalingsbevestiging",
+      "paidDesc": "Je betaling is geverifieerd en je DolphinRadar-creditsaldo is automatisch bijgewerkt.",
+      "pendingDesc": "Je betaling wordt afgerond door onze betaalprovider. Deze pagina ververst automatisch.",
+      "orderRefLabel": "Bestelreferentie:",
+      "planLabel": "Pakket:",
+      "amountLabel": "Bedrag:",
+      "creditsIncludedLabel": "Inbegrepen credits:",
+      "currentBalanceLabel": "Huidig saldo:",
+      "openToolkitCta": "Open Instagram Toolkit",
+      "returnHomeCta": "Terug naar Home"
+    },
+    "sampleLabels": {
+      "trendRising": "stijgend",
+      "trendSteady": "stabiel",
+      "trendNew": "nieuw",
+      "typeLike": "Like",
+      "typeComment": "Reactie",
+      "typeReel": "Reel-interactie",
+      "days": {
+        "Mon": "Ma",
+        "Tue": "Di",
+        "Wed": "Wo",
+        "Thu": "Do",
+        "Fri": "Vr",
+        "Sat": "Za",
+        "Sun": "Zo"
+      }
+    }
+  },
+  "pageVisualAlts": {
+    "/": "Overzicht van het DolphinRadar Instagram activiteit tracker dashboard met wekelijkse activiteitspuls en engagementstatistieken zonder inloggen",
+    "/sample-report": "Interactief DolphinRadar Instagram activiteitenrapport voorbeeld met 7-daagse activiteitenmatrix en AI-interessenclusters",
+    "/tools": "Overzicht van alle 10 gratis Instagram tools online van DolphinRadar voor profielanalyse en anoniem bekijken in de browser",
+    "/pricing": "Overzichtelijke vergelijking van de DolphinRadar Starter-, Pro Growth- en Agency-pakketten",
+    "/faq": "DolphinRadar Helpcentrum-overzicht met kernantwoorden over analyseren zonder inloggen, privacygrenzen en verwijderverzoeken",
+    "/about": "Onafhankelijke onderzoeksarchitectuur en transparante analysemethodiek van DolphinRadar voor openbare Instagram-data",
+    "/contact": "Directe e-mailondersteuning en privacy-verwijderingsdesk van DolphinRadar",
+    "/privacy": "Privacy-first beveiligingsschild van DolphinRadar zonder wachtwoorden, afgestemd op AVG/GDPR- en CCPA-richtlijnen",
+    "/terms": "Samenvatting van de DolphinRadar Gebruiksvoorwaarden met nadruk op onafhankelijkheid en verantwoord openbaar onderzoek",
+    "/refund-policy": "Transparant 4-stappenoverzicht van het DolphinRadar terugbetalingsbeleid van aanvraag tot uitbetaling",
+    "/cookie-policy": "Minimale cookie-instellingen van DolphinRadar met essentiële sessiebeveiliging en zonder advertentiepixels van derden",
+    "/tools/anonymous-instagram-story-viewer": "DolphinRadar anonieme Instagram story viewer met HD-voorvertoning om Instagram stories anoniem te bekijken zonder inloggen",
+    "/tools/instagram-recent-follower-tracker": "DolphinRadar Instagram volgers tracker met 7-daagse weergave van openbare volgersgroei",
+    "/tools/instagram-unfollowers-tracker": "DolphinRadar ontvolgers tracker die laat zien wie heeft ontvolgd op Instagram via retentie- en verloopgrafieken",
+    "/tools/instagram-engagement-calculator": "DolphinRadar engagement calculator voor Instagram engagement rate berekenen op basis van gemiddelde likes en reacties",
+    "/tools/instagram-hashtag-generator": "Gratis DolphinRadar Instagram hashtag generator met gebalanceerde kern-, niche- en community-hashtagclusters",
+    "/tools/instagram-shadowban-checker": "DolphinRadar Instagram shadowban check met diagnostische radar voor hashtagkwaliteit, zichtbaarheid en bereiksignalen",
+    "/tools/instagram-likes-viewer": "DolphinRadar tool voor Instagram likes bekijken met overzichtskaarten van best presterende openbare Reels, carrousels en foto's",
+    "/tools/instagram-following-viewer": "DolphinRadar netwerkgrafiek voor zien wie iemand volgt op Instagram en openbare volglijsten per niche",
+    "/tools/instagram-comment-viewer": "DolphinRadar tool voor Instagram reacties bekijken met gestructureerde openbare reactiethreads en gespreksthema's",
+    "/tools/instagram-profile-viewer": "DolphinRadar tool voor Instagram profiel anoniem bekijken met openbare bio, volgersstatistieken en berichtenoverzicht zonder account"
+  }
+}

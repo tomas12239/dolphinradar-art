@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { DEMO_PROFILES } from "@/lib/sample-data";
-import { getMessages } from "@/i18n";
+import { DEFAULT_LOCALE, isLocale, loadMessages } from "@/i18n";
 
 function normalizeUsername(raw: string): string {
   let s = raw.trim();
@@ -11,7 +11,9 @@ function normalizeUsername(raw: string): string {
 }
 
 export async function GET(request: NextRequest) {
-  const { api: t } = getMessages("en");
+  const rawLocale = request.nextUrl.searchParams.get("locale");
+  const locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
+  const { api: t } = await loadMessages(locale);
   const raw = request.nextUrl.searchParams.get("username") || "";
   const handle = normalizeUsername(raw);
 
@@ -20,7 +22,7 @@ export async function GET(request: NextRequest) {
   }
 
   const demoMatch = DEMO_PROFILES.find(
-    (p) => p.handle.toLowerCase() === handle || p.handle.replace(/\./g, "") === handle.replace(/\./g, "")
+    (p) => p.handle.toLowerCase() === handle || p.handle.replace(/\./g, "") === handle.replace(/\./g, ""),
   );
   if (demoMatch) {
     return NextResponse.json({ status: "demo", query: handle, profile: demoMatch });

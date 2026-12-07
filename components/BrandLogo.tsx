@@ -1,9 +1,7 @@
 import React from "react";
-import { getMessages } from "@/i18n";
+import { SITE_CONFIG } from "@/lib/site-config";
 
 export function BrandLogo({ inverted = false }: { inverted?: boolean }) {
-  const { meta } = getMessages("en");
-
   return (
     <span style={{ display: "inline-flex", alignItems: "center", gap: 10 }}>
       <svg
@@ -39,7 +37,7 @@ export function BrandLogo({ inverted = false }: { inverted?: boolean }) {
           color: inverted ? "#ffffff" : "#111118",
         }}
       >
-        {meta.brandName}
+        {SITE_CONFIG.brandName}
       </span>
     </span>
   );

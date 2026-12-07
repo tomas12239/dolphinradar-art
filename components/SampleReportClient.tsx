@@ -2,12 +2,19 @@
 
 import React, { useMemo, useState } from "react";
 import { DEMO_PROFILES, type DemoProfileReport } from "@/lib/sample-data";
-import { getMessages } from "@/i18n";
+import type { Messages } from "@/i18n";
 
 type TabId = "overview" | "follows" | "engagements" | "interests";
 
-export function SampleReportClient({ initialHandle }: { initialHandle?: string }) {
-  const { sampleReport: t } = getMessages("en");
+export function SampleReportClient({
+  initialHandle,
+  t,
+  sampleLabels,
+}: {
+  initialHandle?: string;
+  t: Messages["sampleReport"];
+  sampleLabels: Messages["ui"]["sampleLabels"];
+}) {
   const defaultProfile =
     DEMO_PROFILES.find((p) => p.handle === initialHandle) || DEMO_PROFILES[0];
   const [selectedHandle, setSelectedHandle] = useState(defaultProfile.handle);
@@ -17,7 +24,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
 
   const profile: DemoProfileReport = useMemo(
     () => DEMO_PROFILES.find((p) => p.handle === selectedHandle) || DEMO_PROFILES[0],
-    [selectedHandle]
+    [selectedHandle],
   );
 
   const filteredFollows = useMemo(() => {
@@ -27,8 +34,24 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
 
   const maxLikes = useMemo(
     () => Math.max(...profile.weeklyActivity.map((d) => d.likes), 1),
-    [profile]
+    [profile],
   );
+
+  function translateDay(day: string): string {
+    return (sampleLabels.days as Record<string, string>)[day] || day;
+  }
+
+  function translateType(type: "Like" | "Comment" | "Reel Interaction"): string {
+    if (type === "Like") return sampleLabels.typeLike;
+    if (type === "Comment") return sampleLabels.typeComment;
+    return sampleLabels.typeReel;
+  }
+
+  function translateTrend(trend: "rising" | "steady" | "new"): string {
+    if (trend === "rising") return sampleLabels.trendRising;
+    if (trend === "new") return sampleLabels.trendNew;
+    return sampleLabels.trendSteady;
+  }
 
   function handleExportCsv() {
     const rows = [
@@ -37,13 +60,15 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
         `@${f.handle}`,
         f.displayName,
         f.category,
-        f.action,
+        f.action === "followed" ? t.follows.statusFollowed : t.follows.statusUnfollowed,
         f.detectedAt,
         f.followers,
         f.mutualSignal ? t.csvYes : t.csvNo,
       ]),
     ];
-    const csv = rows.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const csv = rows
+      .map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","))
+      .join("\n");
     const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
@@ -87,7 +112,9 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
             </span>
             <div>
               <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
-                <strong style={{ fontSize: 20 }}>@{profile.handle}</strong>
+                <strong style={{ fontSize: 20 }} dir="ltr">
+                  @{profile.handle}
+                </strong>
                 <span className="badge" style={{ marginBottom: 0 }}>
                   {profile.category}
                 </span>
@@ -97,9 +124,11 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
               </div>
             </div>
           </div>
-          <div style={{ fontSize: 13, color: "var(--text-muted)", textAlign: "right" }}>
+          <div style={{ fontSize: 13, color: "var(--text-muted)", textAlign: "end" }}>
             <div>{t.peakWindowLabel}</div>
-            <strong style={{ color: "var(--text)" }}>{profile.activeWindow}</strong>
+            <strong style={{ color: "var(--text)" }} dir="ltr">
+              {profile.activeWindow}
+            </strong>
           </div>
         </div>
 
@@ -118,7 +147,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
           </div>
           <div className="kpi-box">
             <div className="kpi-label">{t.kpiDelta}</div>
-            <div className="kpi-value" style={{ color: "var(--success)" }}>
+            <div className="kpi-value" style={{ color: "var(--success)" }} dir="ltr">
               +{profile.weeklyNewFollows} / -{profile.weeklyUnfollows}
             </div>
           </div>
@@ -173,7 +202,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                       <div className="bar-track">
                         <div className="bar-fill" style={{ height: `${pct}%` }} />
                       </div>
-                      <span className="bar-label">{day.day}</span>
+                      <span className="bar-label">{translateDay(day.day)}</span>
                     </div>
                   );
                 })}
@@ -220,7 +249,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                   {filteredFollows.map((row) => (
                     <tr key={`${row.handle}-${row.detectedAt}`}>
                       <td>
-                        <strong>@{row.handle}</strong>
+                        <strong dir="ltr">@{row.handle}</strong>
                         <div style={{ fontSize: 12, color: "var(--text-muted)" }}>
                           {row.displayName}
                         </div>
@@ -231,7 +260,9 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                           className={`badge ${row.action === "followed" ? "badge-success" : "badge-danger"}`}
                           style={{ marginBottom: 0 }}
                         >
-                          {row.action === "followed" ? t.follows.statusFollowed : t.follows.statusUnfollowed}
+                          {row.action === "followed"
+                            ? t.follows.statusFollowed
+                            : t.follows.statusUnfollowed}
                         </span>
                       </td>
                       <td>{row.followers}</td>
@@ -247,17 +278,21 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
         {activeTab === "engagements" && (
           <div className="grid-2">
             {profile.recentEngagements.map((item) => (
-              <div key={`${item.targetHandle}-${item.detectedAt}`} className="card" style={{ boxShadow: "none" }}>
+              <div
+                key={`${item.targetHandle}-${item.detectedAt}`}
+                className="card"
+                style={{ boxShadow: "none" }}
+              >
                 <div style={{ display: "flex", justifyContent: "space-between", gap: 8, marginBottom: 8 }}>
                   <span className="badge" style={{ marginBottom: 0 }}>
-                    {item.type}
+                    {translateType(item.type)}
                   </span>
                   <span style={{ fontSize: 12, color: "var(--text-muted)" }}>{item.detectedAt}</span>
                 </div>
                 <h3 style={{ fontSize: 17 }}>{item.topic}</h3>
                 <p style={{ marginBottom: 8 }}>{item.snippet}</p>
                 <div style={{ fontSize: 13, fontWeight: 600, color: "var(--primary)" }}>
-                  {t.engagements.targetPrefix} {item.targetHandle}
+                  {t.engagements.targetPrefix} <span dir="ltr">{item.targetHandle}</span>
                 </div>
               </div>
             ))}
@@ -296,7 +331,7 @@ export function SampleReportClient({ initialHandle }: { initialHandle?: string }
                             : "var(--text-muted)",
                     }}
                   >
-                    {tag.weight}% · {tag.trend}
+                    {tag.weight}% · {translateTrend(tag.trend)}
                   </span>
                 </span>
               ))}

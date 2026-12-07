@@ -4,37 +4,54 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BrandLogo } from "./BrandLogo";
-import { AuthHeaderControls } from "./AuthHeaderControls";
-import { getMessages } from "@/i18n";
+import { AuthHeaderControls, type AuthLabels } from "./AuthHeaderControls";
+import { LanguageSwitcher } from "./LanguageSwitcher";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import type { Messages } from "@/i18n";
 
-export function SiteHeader() {
-  const pathname = usePathname();
+interface SiteHeaderProps {
+  locale?: Locale;
+  header: Messages["header"];
+  authLabels: AuthLabels;
+  switchLanguageAria: string;
+}
+
+export function SiteHeader({
+  locale = DEFAULT_LOCALE,
+  header,
+  authLabels,
+  switchLanguageAria,
+}: SiteHeaderProps) {
+  const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
-  const { header } = getMessages("en");
 
   const navLinks = [
-    { href: "/#features", label: header.nav.features },
-    { href: "/sample-report", label: header.nav.sampleReport },
-    { href: "/tools", label: header.nav.toolkit },
-    { href: "/pricing", label: header.nav.pricing },
-    { href: "/faq", label: header.nav.helpCenter },
+    { href: localizePath("/#features", locale), baseHref: "/#features", label: header.nav.features },
+    { href: localizePath("/sample-report", locale), baseHref: "/sample-report", label: header.nav.sampleReport },
+    { href: localizePath("/tools", locale), baseHref: "/tools", label: header.nav.toolkit },
+    { href: localizePath("/pricing", locale), baseHref: "/pricing", label: header.nav.pricing },
+    { href: localizePath("/faq", locale), baseHref: "/faq", label: header.nav.helpCenter },
   ];
+
+  const homeHref = localizePath("/", locale);
+  const sampleHref = localizePath("/sample-report", locale);
+  const toolsHref = localizePath("/tools", locale);
 
   return (
     <>
       <div className="top-banner">
-        {header.bannerPrefix} <Link href="/sample-report">{header.bannerCta}</Link>
+        {header.bannerPrefix} <Link href={sampleHref}>{header.bannerCta}</Link>
       </div>
       <header className="site-header">
         <div className="container header-inner">
-          <Link href="/" className="brand-link" aria-label={header.homeAria}>
+          <Link href={homeHref} className="brand-link" aria-label={header.homeAria}>
             <BrandLogo />
           </Link>
 
           <nav className="nav-desktop" aria-label={header.navAria}>
             {navLinks.map((item) => {
               const active =
-                item.href !== "/#features" &&
+                item.baseHref !== "/#features" &&
                 (pathname === item.href || pathname.startsWith(`${item.href}/`));
               return (
                 <Link
@@ -49,11 +66,16 @@ export function SiteHeader() {
           </nav>
 
           <div className="header-actions">
-            <AuthHeaderControls />
-            <Link href="/tools" className="btn btn-outline btn-sm">
+            <LanguageSwitcher
+              locale={locale}
+              ariaLabel={switchLanguageAria}
+              variant="header"
+            />
+            <AuthHeaderControls locale={locale} labels={authLabels} />
+            <Link href={toolsHref} className="btn btn-outline btn-sm">
               <span>{header.freeToolsCta}</span>
             </Link>
-            <Link href="/sample-report" className="btn btn-primary btn-sm">
+            <Link href={sampleHref} className="btn btn-primary btn-sm">
               <span>{header.viewSampleCta}</span>
             </Link>
           </div>
@@ -87,14 +109,20 @@ export function SiteHeader() {
 
         <div className={`mobile-drawer${open ? " open" : ""}`}>
           <div className="mobile-drawer-links">
-            <AuthHeaderControls mobile />
+            <LanguageSwitcher
+              locale={locale}
+              ariaLabel={switchLanguageAria}
+              variant="mobile"
+              onNavigate={() => setOpen(false)}
+            />
+            <AuthHeaderControls mobile locale={locale} labels={authLabels} />
             {navLinks.map((item) => (
               <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
                 {item.label}
               </Link>
             ))}
             <Link
-              href="/sample-report"
+              href={sampleHref}
               className="btn btn-primary"
               style={{ marginTop: 6 }}
               onClick={() => setOpen(false)}
