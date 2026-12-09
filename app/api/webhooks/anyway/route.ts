@@ -148,6 +148,14 @@ export async function POST(req: Request) {
         }
 
         await fulfillVerifiedAnywayOrder(order, verifiedFields);
+        const guestBillingEmail = (payload.customerEmail || "").trim().toLowerCase();
+        if (guestBillingEmail && guestBillingEmail.includes("@") && order.user_email?.includes("@guest.")) {
+          await sbUpdate(
+            tableName("orders"),
+            `order_no=eq.${encodeURIComponent(order.order_no)}`,
+            { user_email: guestBillingEmail, updated_at: new Date().toISOString() },
+          ).catch(() => {});
+        }
       } else if (order.status !== "paid" && order.status !== "refunded") {
         await sbUpdate(
           tableName("orders"),

@@ -44,6 +44,14 @@ export function GoogleOneTap() {
 
     async function init() {
       try {
+        const pathname = typeof window !== "undefined" ? window.location.pathname : "";
+        if (
+          pathname.includes("/pricing") ||
+          pathname.includes("/pay-success") ||
+          pathname.includes("/checkout")
+        ) {
+          return;
+        }
         const [sessRes, provRes] = await Promise.all([
           fetch("/api/auth/session", { cache: "no-store" }),
           fetch("/api/auth/providers", { cache: "no-store" }),

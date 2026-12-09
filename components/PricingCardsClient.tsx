@@ -42,6 +42,7 @@ export function PricingCardsClient({
         </button>
       </div>
 
+      <style>{`@media (max-width: 768px) { .mobile-paid-first { order: -1; } }`}</style>
       <div className="grid-3">
         {pricingPlans.map((plan) => {
           const sku = resolvePlanSku(plan.id || plan.name, annual);
@@ -57,7 +58,7 @@ export function PricingCardsClient({
           return (
             <article
               key={plan.id}
-              className="card"
+              className={`card${isPro ? " mobile-paid-first" : ""}`}
               style={{
                 display: "flex",
                 flexDirection: "column",
