@@ -1,8 +1,17 @@
 export const runtime = "nodejs";
 
+import { NextResponse } from "next/server";
 import { randomBytes } from "node:crypto";
 import { createAnywayCheckoutSession, isAnywayCheckoutReady } from "@/lib/anyway";
-import { getCurrentUser, resolveAppOrigin } from "@/lib/auth-session";
+import {
+  createAnonymousGuestUser,
+  createGuestRecoveryToken,
+  createSessionToken,
+  getCurrentUser,
+  resolveAppOrigin,
+  SESSION_COOKIE_NAME,
+  sessionCookieOptions,
+} from "@/lib/auth-session";
 import { getPaymentProduct } from "@/lib/payment-catalog";
 import { DEFAULT_LOCALE, isLocale, localizePath } from "@/i18n/config";
 import {
@@ -29,13 +38,13 @@ export async function POST(req: Request) {
       );
     }
 
-    const user = await getCurrentUser();
+    let user = await getCurrentUser();
+    let newlyMintedGuestSessionToken: string | null = null;
     if (!user) {
-      return Response.json(
-        { code: 401, message: "Please sign in with Google to continue" },
-        { status: 401 },
-      );
+      user = await createAnonymousGuestUser();
+      newlyMintedGuestSessionToken = createSessionToken(user);
     }
+    const isGuestUser = user.signin_provider === "guest";
 
     const body = (await req.json().catch(() => ({}))) as {
       product_id?: string;
@@ -135,17 +144,22 @@ export async function POST(req: Request) {
       },
     );
 
-    return Response.json(
+    const res = NextResponse.json(
       {
         code: 0,
         data: {
           order_no: orderNo,
           session_id: sessionId,
           checkout_url: checkoutUrl,
+          is_guest: isGuestUser,
         },
       },
       { status: 200 },
     );
+    if (newlyMintedGuestSessionToken) {
+      res.cookies.set(SESSION_COOKIE_NAME, newlyMintedGuestSessionToken, sessionCookieOptions(baseUrl));
+    }
+    return res;
   } catch (err) {
     const message = err instanceof Error ? err.message : "Checkout failed";
     console.error("[Anyway][Checkout] failed:", message);

@@ -59,7 +59,28 @@ export function PaySuccessClient({
       }
     }
 
-    poll();
+    async function bootstrapAndPoll() {
+      if (typeof window !== "undefined") {
+        const sp = new URLSearchParams(window.location.search);
+        const rt = sp.get("rt");
+        if (rt) {
+          try {
+            const recRes = await fetch("/api/auth/guest-recover", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ token: rt, order_no: orderNo }),
+            });
+            if (recRes.ok) {
+              sp.delete("rt");
+              const nextSearch = sp.toString();
+              window.history.replaceState({}, "", `${window.location.pathname}${nextSearch ? `?${nextSearch}` : ""}`);
+            }
+          } catch {}
+        }
+      }
+      poll();
+    }
+    bootstrapAndPoll();
     return () => {
       alive = false;
     };

@@ -212,6 +212,85 @@ export async function getCurrentUser(): Promise<SiteUser | null> {
   };
 }
 
+export interface GuestRecoveryPayload {
+  kind: "guest_checkout_recovery";
+  sub: string;
+  order_no: string;
+  exp: number;
+}
+
+export function createGuestRecoveryToken(userUuid: string, orderNo: string): string {
+  const payload: GuestRecoveryPayload = {
+    kind: "guest_checkout_recovery",
+    sub: userUuid,
+    order_no: orderNo,
+    exp: Math.floor(Date.now() / 1000) + 7 * 24 * 60 * 60,
+  };
+  return signPayload(payload);
+}
+
+export function verifyGuestRecoveryToken(
+  token: string | undefined | null,
+): GuestRecoveryPayload | null {
+  const parsed = verifySignedToken<GuestRecoveryPayload>(token);
+  if (!parsed || parsed.kind !== "guest_checkout_recovery" || !parsed.sub || !parsed.order_no) {
+    return null;
+  }
+  return parsed;
+}
+
+export async function createAnonymousGuestUser(): Promise<SiteUser> {
+  const uuid = randomUUID();
+  const suffix = randomBytes(6).toString("hex");
+  const email = `g_${suffix}@guest.dolphinradar.art`;
+  const now = new Date().toISOString();
+  const guestUser: SiteUser = {
+    uuid,
+    email,
+    name: "Guest Pass",
+    avatar_url: "",
+    signin_provider: "guest",
+    credits_balance: 0,
+    plan_id: "guest",
+    created_at: now,
+    updated_at: now,
+  };
+  if (isSupabaseConfigured()) {
+    const inserted = await sbInsert<SiteUser>(tableName("users"), { ...guestUser });
+    if (inserted[0]) return inserted[0];
+  }
+  return guestUser;
+}
+
+async function mergeActiveGuestSessionIntoFormalUser(targetUser: SiteUser): Promise<SiteUser> {
+  if (!isSupabaseConfigured()) return targetUser;
+  try {
+    const current = await getCurrentSession();
+    if (!current || current.sub === targetUser.uuid) return targetUser;
+    const guestRows = await sbSelect<SiteUser>(
+      tableName("users"),
+      `uuid=eq.${encodeURIComponent(current.sub)}&select=*&limit=1`,
+    );
+    const guest = guestRows[0];
+    if (!guest || guest.signin_provider !== "guest") return targetUser;
+    const now = new Date().toISOString();
+    await sbUpdate(tableName("orders"), `user_uuid=eq.${encodeURIComponent(guest.uuid)}`, { user_uuid: targetUser.uuid, updated_at: now }).catch(() => {});
+    await sbUpdate(tableName("credits"), `user_uuid=eq.${encodeURIComponent(guest.uuid)}`, { user_uuid: targetUser.uuid }).catch(() => {});
+    const guestPaidCredits = Math.max(0, Number(guest.credits_balance || 0));
+    if (guestPaidCredits > 0) {
+      const nextBalance = Number(targetUser.credits_balance || 0) + guestPaidCredits;
+      const nextPlan = targetUser.plan_id === "free" && guest.plan_id && guest.plan_id !== "guest" ? guest.plan_id : targetUser.plan_id;
+      const updatedTarget = await sbUpdate<SiteUser>(tableName("users"), `uuid=eq.${encodeURIComponent(targetUser.uuid)}`, { credits_balance: nextBalance, plan_id: nextPlan, updated_at: now });
+      await sbUpdate(tableName("users"), `uuid=eq.${encodeURIComponent(guest.uuid)}`, { credits_balance: 0, updated_at: now }).catch(() => {});
+      if (updatedTarget[0]) return updatedTarget[0];
+      return { ...targetUser, credits_balance: nextBalance, plan_id: nextPlan };
+    }
+  } catch (err) {
+    console.warn("[Auth] guest merge warning:", err instanceof Error ? err.message : err);
+  }
+  return targetUser;
+}
+
 export async function upsertGoogleUser(profile: {
   email: string;
   name?: string;
@@ -246,7 +325,7 @@ export async function upsertGoogleUser(profile: {
       `uuid=eq.${encodeURIComponent(existing[0].uuid)}`,
       { name, avatar_url: avatarUrl, updated_at: now },
     );
-    return updated[0] || { ...existing[0], name, avatar_url: avatarUrl };
+    return mergeActiveGuestSessionIntoFormalUser(updated[0] || { ...existing[0], name, avatar_url: avatarUrl });
   }
 
   const uuid = randomUUID();
@@ -288,5 +367,5 @@ export async function upsertGoogleUser(profile: {
     console.error("[Auth] welcome credit log warning:", err instanceof Error ? err.message : err);
   }
 
-  return user;
+  return mergeActiveGuestSessionIntoFormalUser(user);
 }

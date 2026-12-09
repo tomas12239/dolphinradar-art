@@ -80,10 +80,13 @@ export function CheckoutButton({
         onClick={handleCheckout}
         disabled={loading}
         className={className}
-        style={{ ...style, cursor: loading ? "wait" : "pointer" }}
+        style={{ minHeight: 52, fontWeight: 800, fontSize: 16, ...style, cursor: loading ? "wait" : "pointer" }}
       >
         <span>{loading ? loadingLabel : label}</span>
       </button>
+      <div style={{ fontSize: 11.5, opacity: 0.78, textAlign: "center", lineHeight: 1.35 }}>
+        <span>100% Anonymous Checkout · No Sign-Up Required</span>
+      </div>
       {error && (
         <div
           role="alert"
