@@ -3245,6 +3245,320 @@
         "ctaText": "Explore the Instagram Profile Viewer",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "instagram-highlight-viewer",
+      "name": "Instagram Highlight Viewer",
+      "shortTitle": "Highlight Viewer",
+      "badge": "Archive Viewer",
+      "heroTitle": "Instagram Highlight Viewer Without Login",
+      "description": "Open public Instagram Highlights in any browser without signing in. Inspect archived Story albums, covers, and brand reels with zero app installs.",
+      "metaTitle": "Instagram Highlight Viewer — Free Online | DolphinRadar",
+      "metaDescription": "Browse public Instagram Story Highlights online with DolphinRadar's free Instagram Highlight Viewer. No login, app install, or personal account trace required.",
+      "mode": "lookup",
+      "trustBadges": [
+        "No Instagram login required",
+        "Works in desktop and mobile browsers",
+        "Public Story Highlight albums only",
+        "Zero app or extension installs"
+      ],
+      "highlights": [
+        "Open pinned Instagram Story Highlights directly from any public username",
+        "Inspect custom album covers, slide sequence, and archived brand campaigns without signing in",
+        "Keep personal and agency accounts isolated during competitive creative research"
+      ],
+      "howToSteps": [
+        "Enter a public Instagram handle into the lookup bar at the top of this page.",
+        "Wait a moment while the browser retrieves the public profile summary and pinned Highlight albums.",
+        "Review available slides, titles, and archived frames with no login prompt."
+      ],
+      "richSections": [
+        {
+          "heading": "What Makes an Instagram Highlight Viewer Different from Stories?",
+          "paragraphs": [
+            "Standard Instagram Stories disappear after 24 hours unless the creator saves them into a pinned Highlight album directly beneath the profile bio. An instagram highlight viewer focuses on those curated permanent collections—product catalogs, press mentions, event recaps, and tutorial series—so researchers can study evergreen creator messaging in a clean browser tab.",
+            "Because Highlights stay visible for months or years, they act as a structured storefront for public instagram accounts. Checking them through an instagram highlight viewer online lets you review brand positioning, recurring offers, and visual tone without signing into a personal profile."
+          ]
+        },
+        {
+          "heading": "How to View Instagram Highlights Without Login in Three Steps",
+          "paragraphs": [
+            "You do not need a burner account, browser plugin, or mobile APK to view instagram highlights without login. Follow this quick three-step browser workflow."
+          ],
+          "items": [
+            {
+              "title": "Step 1: Type the Public Handle",
+              "body": "Paste the exact username of any public creator or brand into the search bar above. Omit extra spaces or URL fragments so the lookup matches cleanly."
+            },
+            {
+              "title": "Step 2: Load the Pinned Album Row",
+              "body": "Our instagram highlight viewer without account access checks the public profile surface and organizes visible Highlight covers alongside core account metrics."
+            },
+            {
+              "title": "Step 3: Review Archived Frames Privately",
+              "body": "Step through available slides at your own pace to audit creative hooks, link stickers, and campaign timelines in a browser without login."
+            }
+          ]
+        },
+        {
+          "heading": "What You Can Inspect with Our Instagram Highlight Viewer",
+          "paragraphs": [
+            "When you watch instagram highlights online for competitive benchmarking or creator vetting, each album surfaces distinct editorial signals."
+          ],
+          "items": [
+            {
+              "title": "Curated Brand Storylines",
+              "body": "See how brands group FAQs, customer testimonials, and seasonal drops into persistent instagram story highlights beneath their bio."
+            },
+            {
+              "title": "Visual Cover Consistency",
+              "body": "Audit icon sets, typography, and color discipline across creator archives before pitching a co-branded campaign or sponsorship brief."
+            },
+            {
+              "title": "Recurring Offer & Launch Cadence",
+              "body": "Track how frequently a competitor refreshes pricing promos, ambassador codes, or product tutorials across saved highlight collections."
+            },
+            {
+              "title": "Cross-Tool Profile Context",
+              "body": "Pair Highlight review with follower trends and public engagement baselines to verify whether pinned content still reflects active audience demand."
+            }
+          ]
+        },
+        {
+          "heading": "Why Agencies Use an Anonymous Highlight Viewer for Research",
+          "paragraphs": [
+            "Marketing agencies and social media managers routinely inspect dozens of public profiles each week. Running that workflow through an anonymous highlight viewer avoids cross-account clutter."
+          ],
+          "items": [
+            {
+              "title": "Zero Personal Account Exposure",
+              "body": "When teams need to view instagram highlights anonymously, keeping personal credentials completely out of the browser prevents accidental taps or login alerts."
+            },
+            {
+              "title": "Faster Creative Teardowns",
+              "body": "Desktop viewing makes it simple to take structured notes, compare copy angles, and share public research findings across brand research decks."
+            },
+            {
+              "title": "Clean Cross-Device Compatibility",
+              "body": "Access the instagram highlight viewer free from macOS, Windows, iOS, or Android without granting third-party OAuth tokens."
+            },
+            {
+              "title": "Public-Only Compliance Discipline",
+              "body": "DolphinRadar strictly respects account privacy settings and never attempts to bypass private locks or restricted Close Friends lists."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Highlights Viewer After 48 Hours vs. Active Stories",
+          "paragraphs": [
+            "Inside the native Instagram app, the creator's viewer list for a Story frame generally stays visible for up to 48 hours after the original Story was posted. After that 48-hour window expires, Instagram stops displaying individual viewer names on older Highlight slides, though fresh frames added to a Highlight within the first 48 hours still log native app viewers.",
+            "Because an external instagram highlights viewer after 48 hours operates without signing into an Instagram session, it never submits your personal handle to a native viewer roster—even when a brand pins a brand-new Story slide minutes after publishing it."
+          ]
+        },
+        {
+          "heading": "Practical Brand Audit Using Our Free Online Instagram Highlight Viewer",
+          "paragraphs": [
+            "Suppose a skincare team is evaluating twelve mid-tier creators ahead of a Q2 launch. Rather than logging into a corporate Instagram account on multiple laptops, the strategist opens each public profile in our free online instagram highlight viewer to inspect saved Routine, Press, and Discount Code albums. Within fifteen minutes, the team verifies which creators consistently pin sponsor disclosures, maintain tidy cover art, and keep educational slides current—shortlisting the strongest four partners for outreach."
+          ]
+        },
+        {
+          "heading": "Public Scope and Privacy Boundaries for Story Highlights",
+          "paragraphs": [
+            "An instagram highlights viewer can only display albums from public profiles that have not restricted external visibility. Private accounts require an approved follow inside the official Instagram app.",
+            "Highlight availability depends on what the creator currently keeps pinned; deleted slides, expired music rights, or region-locked stickers may not appear in public web snapshots.",
+            "Use DolphinRadar strictly for lawful brand research, journalism, and competitive analysis while respecting creator copyright and platform terms."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How to watch instagram highlights without them knowing?",
+          "a": "Open DolphinRadar's Instagram Highlight Viewer in any browser and enter the public username without logging into Instagram. Because no personal Instagram session is connected, your account name is never sent to the creator's viewer list."
+        },
+        {
+          "q": "Does Instagram show who viewed your Highlights after 48 hours?",
+          "a": "Inside the native Instagram app, viewer lists expire 48 hours after the original Story was published. However, if a creator pins a fresh Story to a Highlight within those first 48 hours, native app viewers are still recorded—whereas browsing without login keeps your handle off the list at all times."
+        },
+        {
+          "q": "Can I view instagram story highlights anonymously for a private account?",
+          "a": "No. Private Instagram accounts restrict all Stories, Highlights, and posts to approved followers inside the official app. DolphinRadar only works with public profiles."
+        },
+        {
+          "q": "Is this instagram highlight viewer free to use on mobile phones?",
+          "a": "Yes. The web interface runs smoothly in Safari, Chrome, and Firefox on both phones and desktops without requiring any app download or registration."
+        },
+        {
+          "q": "Do I need an Instagram account to inspect pinned Highlights?",
+          "a": "No Instagram account is needed. You can look up public creator archives directly from your browser and review available Highlight details without signing in."
+        },
+        {
+          "q": "Why are some Highlight albums missing on a public profile?",
+          "a": "Creators can unpin, archive, or delete Highlights at any time. Temporary Instagram rate limits or age-restricted account settings can also prevent certain albums from appearing publicly."
+        }
+      ],
+      "finalCta": {
+        "heading": "Combine Highlight Review with Full Activity Reports",
+        "body": "Pair Highlight album research with DolphinRadar's weekly follower timelines, engagement breakdowns, and CSV exports in a single browser workspace.",
+        "ctaText": "Open the Interactive Sample Report",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-fake-follower-checker",
+      "name": "Instagram Fake Follower Checker",
+      "shortTitle": "Fake Follower Checker",
+      "badge": "Audience Audit",
+      "heroTitle": "Instagram Fake Follower Checker Online",
+      "description": "Audit public Instagram accounts for suspicious follower spikes, dormant bot clusters, and engagement mismatches before signing any creator deal.",
+      "metaTitle": "Instagram Fake Follower Checker — Free | DolphinRadar",
+      "metaDescription": "Screen public accounts for bot spikes and engagement gaps with DolphinRadar's Instagram Fake Follower Checker. Free browser audit with zero account login.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Zero Instagram password needed",
+        "Public follower & engagement signals",
+        "Built for influencer vetting teams",
+        "Instant browser-based check"
+      ],
+      "highlights": [
+        "Spot abnormal follower surges that diverge sharply from visible likes and comments",
+        "Review public audience quality indicators before committing sponsorship budgets",
+        "Run quick pre-campaign checks across creator accounts without linking your own Instagram login"
+      ],
+      "howToSteps": [
+        "Enter any public Instagram username in the search bar above.",
+        "Review the public follower trajectory, engagement balance, and observable activity ratios.",
+        "Compare the findings against niche benchmarks before approving a brand partnership."
+      ],
+      "richSections": [
+        {
+          "heading": "What an Instagram Fake Follower Checker Actually Measures",
+          "paragraphs": [
+            "Raw follower counts rarely tell the full story of a creator's real reach. An instagram fake follower checker evaluates observable public profile signals—follower-to-following balance, average likes and comments relative to audience size, and sudden vertical jumps in follower volume—to flag accounts that may be inflated by automated scripts or purchased farms.",
+            "Instead of relying on guesswork, running a structured audience quality audit helps marketers distinguish genuine community momentum from inorganic growth bursts. When you check fake followers on instagram systematically, you protect campaign ROI before a single contract is signed."
+          ]
+        },
+        {
+          "heading": "How to Check Fake Followers on Instagram Account Profiles",
+          "paragraphs": [
+            "Use this straightforward three-step workflow to screen public creator accounts in seconds with zero account login."
+          ],
+          "items": [
+            {
+              "title": "Step 1: Enter the Creator Handle",
+              "body": "Type the public Instagram username into the lookup bar at the top of the page. No Instagram password, session cookie, or app authorization is requested."
+            },
+            {
+              "title": "Step 2: Inspect Growth & Ratio Signals",
+              "body": "Compare the visible follower total against recent post likes, comment depth, and following count to run a baseline instagram fake follower check."
+            },
+            {
+              "title": "Step 3: Cross-Check Niche Benchmarks",
+              "body": "Review whether engagement aligns with peers in the same follower tier, and flag abrupt multi-thousand follower spikes that lack a matching viral Reel."
+            }
+          ]
+        },
+        {
+          "heading": "Key Red Flags Surfaced by Our Instagram Bot Follower Checker",
+          "paragraphs": [
+            "While no public scan can inspect private platform logs, an instagram bot follower checker highlights four recurring statistical anomalies."
+          ],
+          "items": [
+            {
+              "title": "Abrupt Stair-Step Follower Spikes",
+              "body": "Legitimate viral posts create a smooth multi-day curve, whereas purchased bot batches often produce sharp overnight jumps followed by steady weekly decay."
+            },
+            {
+              "title": "Collapsed Like-to-Follower Ratios",
+              "body": "An account boasting 100,000 followers yet averaging under 150 likes per post is a classic warning sign when learning how to detect fake followers on instagram."
+            },
+            {
+              "title": "Generic Repetitive Comment Threads",
+              "body": "Strings of identical single-emoji replies or off-topic promotional phrases frequently indicate engagement pods rather than authentic buyer interest."
+            },
+            {
+              "title": "Extreme Following Churn Patterns",
+              "body": "Profiles that aggressively follow and unfollow thousands of accounts each month often accumulate passive or dormant followers who never interact with future posts."
+            }
+          ]
+        },
+        {
+          "heading": "Why Brands Rely on an Instagram Fake Follower Checker Before Paying",
+          "paragraphs": [
+            "Inflated vanity metrics quietly drain sponsorship budgets across consumer brands and marketing agencies. Building a repeatable vetting step prevents costly misallocations."
+          ],
+          "items": [
+            {
+              "title": "Protect Sponsorship Budgets",
+              "body": "Screening creators with an instagram fake follower checker free tool before negotiating rates stops teams from paying premium CPMs for inactive audiences."
+            },
+            {
+              "title": "Faster Agency Shortlisting",
+              "body": "Pair this instagram audit tool fake followers workflow with engagement rate benchmarks to vet twenty candidates in the time it takes to review one manually."
+            },
+            {
+              "title": "Defensible Client Reporting",
+              "body": "Give stakeholders clear, observable metrics—follower ratios, comment quality, and growth steadiness—to justify why specific creator accounts made the final roster."
+            },
+            {
+              "title": "Safe Browser-Only Operation",
+              "body": "Teams can check instagram bot followers free from any work laptop without risking corporate Instagram credentials or triggering security checkpoints."
+            }
+          ]
+        },
+        {
+          "heading": "Organic Growth Velocity vs. Purchased Bot Spikes",
+          "paragraphs": [
+            "Organic growth typically tracks recognizable catalysts: a high-retention Reel, a brand collaboration, press coverage, or seasonal search demand. Likes, saves, and substantive comments climb in step with new followers, and retention holds steady weeks later.",
+            "Purchased bot spikes move in the opposite direction. Follower totals leap abruptly while comment conversations stay flat or generic, and subsequent snapshots show noticeable churn as Instagram purges automated accounts."
+          ]
+        },
+        {
+          "heading": "Sample Influencer Vetting Walkthrough with Our Instagram Audit Tool",
+          "paragraphs": [
+            "Consider a DTC coffee roaster comparing two lifestyle creators who both quote $1,800 per Reel at roughly 65,000 followers. Running both handles through our instagram audit tool reveals that Creator A grew steadily over six months with 3.8% engagement and thoughtful product questions in the comments, while Creator B jumped by 18,000 followers in 48 hours with no breakout Reel and a 0.35% engagement rate. By pausing to detect fake followers upfront, the brand avoids wasted ad spend and books the creator whose audience actually converts."
+          ]
+        },
+        {
+          "heading": "Methodology Limits for a Free Instagram Fake Follower Checker Website",
+          "paragraphs": [
+            "Every free instagram fake follower checker website evaluates publicly observable signals rather than private Meta anti-spam telemetry; treat the output as directional screening evidence, not an official platform verdict.",
+            "Accounts that recently switched niches, took a posting break, or attract lurker-heavy audiences (such as news or reference pages) can show lower engagement without having fake followers on instagram.",
+            "Always combine public automated screening with manual inspection of recent Reels, comment authenticity, and first-party Instagram Insights screenshots requested directly from the creator during brand partnerships."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "How accurate is an instagram fake follower checker?",
+          "a": "A public checker is highly effective at spotting major statistical red flags—such as sudden unnatural follower jumps and severe engagement mismatches—though only Instagram holds internal bot verification data. Always pair automated screening with manual comment checks."
+        },
+        {
+          "q": "Can I check fake followers on instagram without logging in?",
+          "a": "Yes. DolphinRadar inspects public profile signals directly in your browser and never asks for your Instagram password, two-factor code, or account session."
+        },
+        {
+          "q": "What percentage of suspicious followers is normal on real accounts?",
+          "a": "Even healthy, strictly organic public accounts commonly accumulate 5% to 15% inactive, abandoned, or automated spam followers over time simply from appearing on Explore and public hashtags."
+        },
+        {
+          "q": "How to detect fake followers on instagram manually alongside a tool?",
+          "a": "Look for three quick clues: compare recent post likes against total followers, scan comments for repetitive generic emojis, and review a handful of recent followers for missing profile photos or nonsensical handles."
+        },
+        {
+          "q": "Does this instagram bot follower checker work on private profiles?",
+          "a": "No. Private Instagram accounts hide follower lists and post engagement from public view. Only public creator and business accounts can be audited."
+        },
+        {
+          "q": "Will a creator know if I run an audience quality audit on their handle?",
+          "a": "No. Reviewing public metrics through a browser-based audit tool does not send notifications or log your personal Instagram username on the creator's account."
+        }
+      ],
+      "finalCta": {
+        "heading": "Go Deeper with Full Weekly Activity & Growth Tracking",
+        "body": "Move beyond a one-time audit—inspect historical follower velocity, unfollower patterns, and CSV-ready creator reports in DolphinRadar.",
+        "ctaText": "Explore the Interactive Sample Report",
+        "href": "/sample-report"
+      }
     }
   ],
   "ui": {
@@ -3342,6 +3656,8 @@
     "/tools/instagram-likes-viewer": "DolphinRadar Instagram Likes Viewer showcasing top-liked public carousel, reel, and photo post resonance cards",
     "/tools/instagram-following-viewer": "DolphinRadar Instagram Following Viewer network graph mapping public following circles across creator niches",
     "/tools/instagram-comment-viewer": "DolphinRadar Instagram Comment Viewer showing structured public comment threads and audience sentiment mix",
-    "/tools/instagram-profile-viewer": "DolphinRadar Anonymous Instagram Profile Viewer previewing a public creator bio, follower stats, and photo grid without login"
+    "/tools/instagram-profile-viewer": "DolphinRadar Anonymous Instagram Profile Viewer previewing a public creator bio, follower stats, and photo grid without login",
+    "/tools/instagram-highlight-viewer": "DolphinRadar Instagram Highlight Viewer showing pinned public Story Highlight albums and archived slide preview without login",
+    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker displaying public audience authenticity metrics and 14-day follower velocity anomaly chart"
   }
 }

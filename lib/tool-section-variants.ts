@@ -124,6 +124,24 @@ export const TOOL_SECTION_VARIANTS: Record<string, RichSectionVariant[]> = {
     "editorial",
     "editorial",
   ],
+  "instagram-highlight-viewer": [
+    "editorial",
+    "steps",
+    "cards",
+    "why",
+    "compare",
+    "case",
+    "notice",
+  ],
+  "instagram-fake-follower-checker": [
+    "editorial",
+    "steps",
+    "why",
+    "cards",
+    "compare",
+    "case",
+    "notice",
+  ],
 };
 
 export function resolveSectionVariant(

@@ -368,6 +368,40 @@ export function ToolDetailView({
         </div>
       </section>
 
+      {messages.toolkitItems.length > 1 && (
+        <section className="section section-tinted">
+          <div className="container">
+            <div className="section-head">
+              <span className="section-kicker">{t.breadcrumbToolkit}</span>
+              <h2>{messages.footer.columns.toolkit}</h2>
+            </div>
+            <div className="grid-3">
+              {(() => {
+                const others = messages.toolkitItems.filter((item) => item.slug !== tool.slug);
+                const idx = messages.toolkitItems.findIndex((item) => item.slug === tool.slug);
+                const start = Math.max(0, idx) % others.length;
+                const picked = [];
+                for (let i = 0; i < Math.min(3, others.length); i++) {
+                  picked.push(others[(start + i) % others.length]);
+                }
+                return picked.map((rel) => (
+                  <Link
+                    key={rel.slug}
+                    href={localizePath(`/tools/${rel.slug}`, locale)}
+                    className="card"
+                    style={{ display: "block" }}
+                  >
+                    <span className="badge" style={{ marginBottom: 10 }}>{rel.badge}</span>
+                    <h3>{rel.shortTitle}</h3>
+                    <p>{rel.description}</p>
+                  </Link>
+                ));
+              })()}
+            </div>
+          </div>
+        </section>
+      )}
+
       {tool.finalCta && (
         <section className="section" style={{ paddingTop: 10 }}>
           <div className="container">

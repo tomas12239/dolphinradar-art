@@ -40,7 +40,7 @@ export async function GET() {
     "",
     `Check [Pricing & Plans](${absoluteUrl("/pricing")}) for account quotas and plan details.`,
     "",
-    "## 10 Free Online Instagram Toolkit Pages",
+    `## ${toolkitItems.length} Free Online Instagram Toolkit Pages`,
     "",
     ...toolkitItems.map(
       (tool) => `- [${tool.name}](${absoluteUrl(`/tools/${tool.slug}`)}): ${tool.description}`
@@ -59,7 +59,7 @@ export async function GET() {
     "",
     `- [Home](${absoluteUrl("/")}): Main Instagram Activity Tracker overview, interactive demo, 12-section SEO+GEO structure, and 20 FAQs.`,
     `- [Sample Report](${absoluteUrl("/sample-report")}): Standalone interactive dashboard with 3 demo creator profiles and working CSV export.`,
-    `- [Instagram Toolkit](${absoluteUrl("/tools")}): Directory of all 10 specialized Instagram utilities and viewers.`,
+    `- [Instagram Toolkit](${absoluteUrl("/tools")}): Directory of all ${toolkitItems.length} specialized Instagram utilities and viewers.`,
     `- [Pricing & Plans](${absoluteUrl("/pricing")}): Free browser utilities plus Starter, Pro Growth, and Agency plans.`,
     `- [Help Center & FAQ](${absoluteUrl("/faq")}): Complete 20-question knowledge base.`,
     `- [About DolphinRadar](${absoluteUrl("/about")}): Product mission, methodology, public-data standards, and independence disclaimer.`,
@@ -74,8 +74,8 @@ export async function GET() {
     "",
     "## Optional",
     "",
-    `- [Full DolphinRadar overview](${absoluteUrl("/llms-full.txt")}): Comprehensive product reference, methodological notes, all 10 tool summaries, 20 FAQs, and policy details.`,
-    `- [XML sitemap](${absoluteUrl("/sitemap.xml")}): All 21 canonical public pages.`,
+    `- [Full DolphinRadar overview](${absoluteUrl("/llms-full.txt")}): Comprehensive product reference, methodological notes, all ${toolkitItems.length} tool summaries, 20 FAQs, and policy details.`,
+    `- [XML sitemap](${absoluteUrl("/sitemap.xml")}): All ${11 + toolkitItems.length} canonical public pages.`,
     `- [Robots rules](${absoluteUrl("/robots.txt")}): Crawler permissions and sitemap reference.`,
   ];
 

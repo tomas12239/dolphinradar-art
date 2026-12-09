@@ -97,6 +97,14 @@ export const PAGE_VISUALS: Record<string, PageVisualAsset> = {
     src: "/images/pages/tool-profile-viewer.jpg",
     alt: "DolphinRadar Anonymous Instagram Profile Viewer previewing a public creator bio, follower stats, and photo grid without login",
   },
+  "/tools/instagram-highlight-viewer": {
+    src: "/images/pages/tool-highlight-viewer.webp",
+    alt: "DolphinRadar Instagram Highlight Viewer showing pinned public Story Highlight albums and archived slide preview without login",
+  },
+  "/tools/instagram-fake-follower-checker": {
+    src: "/images/pages/tool-fake-follower-checker.webp",
+    alt: "DolphinRadar Instagram Fake Follower Checker displaying public audience authenticity metrics and 14-day follower velocity anomaly chart",
+  },
 };
 
 export function getPageVisual(

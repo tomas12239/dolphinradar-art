@@ -3245,6 +3245,320 @@
         "ctaText": "Wypróbuj podgląd profilu Instagram",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "instagram-highlight-viewer",
+      "name": "Przeglądarka wyróżnień na Instagramie",
+      "shortTitle": "Wyróżnij widza",
+      "badge": "Przeglądarka archiwum",
+      "heroTitle": "Przeglądarka wyróżnień na Instagramie bez logowania",
+      "description": "Otwieraj publiczne skróty z Instagrama w dowolnej przeglądarce bez konieczności logowania się. Przeglądaj zarchiwizowane albumy z historiami, okładki i krążki marek bez instalacji aplikacji.",
+      "metaTitle": "Przeglądarka wyróżnień na Instagramie — bezpłatnie online | DelfinRadar",
+      "metaDescription": "Przeglądaj publiczne najważniejsze momenty na Instagramie online, korzystając z bezpłatnej przeglądarki DolphinRadar na Instagramie. Nie jest wymagane logowanie, instalacja aplikacji ani śledzenie konta osobistego.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Nie wymaga logowania na Instagramie",
+        "Działa w przeglądarkach stacjonarnych i mobilnych",
+        "Tylko albumy z publicznymi atrakcjami",
+        "Zero instalacji aplikacji i rozszerzeń"
+      ],
+      "highlights": [
+        "Otwórz przypięte najważniejsze momenty historii na Instagramie bezpośrednio z dowolnej publicznej nazwy użytkownika",
+        "Przeglądaj niestandardowe okładki albumów, sekwencję slajdów i zarchiwizowane kampanie marki bez logowania się",
+        "Trzymaj konta osobiste i agencyjne odizolowane podczas konkurencyjnych badań kreatywnych"
+      ],
+      "howToSteps": [
+        "Wprowadź publiczny uchwyt Instagrama na pasku wyszukiwania u góry tej strony.",
+        "Poczekaj chwilę, aż przeglądarka pobierze podsumowanie profilu publicznego i przypięte albumy Wyróżnione.",
+        "Przeglądaj dostępne slajdy, tytuły i zarchiwizowane ramki bez konieczności logowania."
+      ],
+      "richSections": [
+        {
+          "heading": "Czym różni się przeglądarka wyróżnień na Instagramie od relacji?",
+          "paragraphs": [
+            "Standardowe historie na Instagramie znikają po 24 godzinach, chyba że twórca zapisze je w przypiętym albumie Wyróżnienia bezpośrednio pod biografią profilu. Przeglądarka najważniejszych wydarzeń na Instagramie skupia się na wybranych stałych kolekcjach — katalogach produktów, wzmiankach prasowych, podsumowaniach wydarzeń i seriach samouczków — dzięki czemu badacze mogą studiować ponadczasowe komunikaty twórców w czystej karcie przeglądarki.",
+            "Ponieważ najważniejsze informacje pozostają widoczne przez miesiące lub lata, pełnią funkcję zorganizowanej witryny sklepowej dla publicznych kont na Instagramie. Przeglądanie ich za pomocą przeglądarki najważniejszych wydarzeń na Instagramie online pozwala sprawdzić pozycję marki, powtarzające się oferty i ton wizualny bez konieczności logowania się do osobistego profilu."
+          ]
+        },
+        {
+          "heading": "Jak wyświetlić najważniejsze momenty na Instagramie bez logowania w trzech krokach",
+          "paragraphs": [
+            "Nie potrzebujesz konta nagrywarki, wtyczki do przeglądarki ani mobilnego pakietu APK, aby oglądać najciekawsze momenty na Instagramie bez logowania. Postępuj zgodnie z tym krótkim, trzyetapowym przepływem pracy w przeglądarce."
+          ],
+          "items": [
+            {
+              "title": "Krok 1: Wpisz uchwyt publiczny",
+              "body": "Wklej dokładną nazwę użytkownika dowolnego publicznego twórcy lub marki w pasku wyszukiwania powyżej. Pomiń dodatkowe spacje lub fragmenty adresu URL, aby wyszukiwanie było czyste."
+            },
+            {
+              "title": "Krok 2: Załaduj wiersz przypiętego albumu",
+              "body": "Nasza przeglądarka najważniejszych wydarzeń na Instagramie bez dostępu do konta sprawdza powierzchnię profilu publicznego i porządkuje widoczne okładki najważniejszych wydarzeń wraz z podstawowymi danymi konta."
+            },
+            {
+              "title": "Krok 3: Przejrzyj zarchiwizowane klatki prywatnie",
+              "body": "Przechodź przez dostępne slajdy we własnym tempie, aby kontrolować kreatywne haki, naklejki z linkami i harmonogramy kampanii w przeglądarce bez logowania."
+            }
+          ]
+        },
+        {
+          "heading": "Co możesz sprawdzić dzięki naszej przeglądarce wyróżnień na Instagramie",
+          "paragraphs": [
+            "Gdy oglądasz online najciekawsze momenty na Instagramie w celu przeprowadzenia porównań konkurencyjnych lub sprawdzenia twórców, każdy album rzuca na światło dzienne wyraźne sygnały redakcyjne."
+          ],
+          "items": [
+            {
+              "title": "Wyselekcjonowane historie marek",
+              "body": "Zobacz, jak marki grupują często zadawane pytania, referencje klientów i sezonowe wpadki w trwałe najważniejsze historie na Instagramie pod swoimi biografiami."
+            },
+            {
+              "title": "Spójność okładki wizualnej",
+              "body": "Sprawdź zestawy ikon, typografię i dyscyplinę kolorystyczną w archiwach twórców, zanim przedstawisz kampanię pod wspólną marką lub wytyczne dotyczące sponsoringu."
+            },
+            {
+              "title": "Oferta cykliczna i częstotliwość uruchamiania",
+              "body": "Śledź, jak często konkurencja odświeża promocje cenowe, kody ambasadorów lub samouczki dotyczące produktów w zapisanych kolekcjach najważniejszych wydarzeń."
+            },
+            {
+              "title": "Kontekst profilu międzynarzędziowego",
+              "body": "Połącz przegląd wyróżnień z trendami obserwujących i bazowymi wartościami zaangażowania publicznego, aby sprawdzić, czy przypięte treści nadal odzwierciedlają aktywne zapotrzebowanie odbiorców."
+            }
+          ]
+        },
+        {
+          "heading": "Dlaczego agencje korzystają z anonimowej przeglądarki najważniejszych momentów w badaniach",
+          "paragraphs": [
+            "Agencje marketingowe i menedżerowie mediów społecznościowych rutynowo sprawdzają co tydzień dziesiątki profili publicznych. Uruchamianie tego przepływu pracy za pośrednictwem anonimowej przeglądarki najważniejszych momentów pozwala uniknąć bałaganu związanego z wieloma kontami."
+          ],
+          "items": [
+            {
+              "title": "Zerowa ekspozycja konta osobistego",
+              "body": "Kiedy zespoły muszą anonimowo przeglądać najciekawsze momenty na Instagramie, całkowite zamknięcie osobistych danych uwierzytelniających poza przeglądarką zapobiega przypadkowym dotknięciom lub alertom dotyczącym logowania."
+            },
+            {
+              "title": "Szybsze twórcze porzucanie",
+              "body": "Przeglądanie na komputerze ułatwia robienie uporządkowanych notatek, porównywanie kątów kopiowania i udostępnianie wyników badań publicznych na platformach badań marki."
+            },
+            {
+              "title": "Czysta kompatybilność między urządzeniami",
+              "body": "Uzyskaj dostęp do przeglądarki najważniejszych wydarzeń na Instagramie za darmo w systemie macOS, Windows, iOS lub Android bez przyznawania tokenów OAuth innych firm."
+            },
+            {
+              "title": "Dyscyplina zgodności dostępna wyłącznie publicznie",
+              "body": "DolphinRadar ściśle przestrzega ustawień prywatności konta i nigdy nie próbuje ominąć prywatnych blokad ani zastrzeżonych list bliskich znajomych."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram wyróżnia widza po 48 godzinach w porównaniu z aktywnymi historiami",
+          "paragraphs": [
+            "W natywnej aplikacji Instagram lista przeglądających klatkę relacji twórcy zazwyczaj pozostaje widoczna do 48 godzin po opublikowaniu oryginalnej relacji. Po wygaśnięciu tego 48-godzinnego okna Instagram przestaje wyświetlać nazwy poszczególnych widzów na starszych slajdach z Najciekawszych, chociaż nowe klatki dodane do Najciekawszych w ciągu pierwszych 48 godzin nadal rejestrują przeglądających aplikacje natywne.",
+            "Ponieważ zewnętrzny Instagram podkreśla widza po 48 godzinach działa bez logowania się do sesji na Instagramie, nigdy nie przesyła Twojego osobistego konta do rodzimej listy widzów – nawet jeśli marka przypina zupełnie nowy slajd z Historią kilka minut po jego opublikowaniu."
+          ]
+        },
+        {
+          "heading": "Praktyczny audyt marki z wykorzystaniem naszej bezpłatnej przeglądarki online wyróżnień na Instagramie",
+          "paragraphs": [
+            "Załóżmy, że zespół ds. pielęgnacji skóry ocenia dwunastu twórców średniej klasy przed premierą w drugim kwartale. Zamiast logować się do firmowego konta na Instagramie na wielu laptopach, specjalista ds. strategii otwiera każdy profil publiczny w naszej bezpłatnej przeglądarce najważniejszych wydarzeń online na Instagramie, aby przeglądać zapisane albumy Rutyny, Prasa i Kody rabatowe. W ciągu piętnastu minut zespół sprawdza, którzy twórcy konsekwentnie przypinają informacje o sponsorach, dbają o schludną okładkę i aktualizują slajdy edukacyjne, tworząc krótką listę czterech najsilniejszych partnerów dotarcia."
+          ]
+        },
+        {
+          "heading": "Zakres publiczny i granice prywatności dla najważniejszych historii",
+          "paragraphs": [
+            "Przeglądarka wyróżnień na Instagramie może wyświetlać tylko albumy z profili publicznych, które nie ograniczyły widoczności zewnętrznej. Konta prywatne wymagają zatwierdzonego obserwatora w oficjalnej aplikacji Instagram.",
+            "Dostępność wyróżnień zależy od tego, co twórca aktualnie przypina; usunięte slajdy, wygasłe prawa do muzyki lub naklejki z zablokowanym regionem mogą nie pojawiać się w publicznych migawkach internetowych.",
+            "Używaj DolphinRadar wyłącznie do zgodnych z prawem badań marki, dziennikarstwa i analiz konkurencji, przy jednoczesnym poszanowaniu praw autorskich twórcy i warunków platformy."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Jak oglądać najważniejsze momenty na Instagramie bez ich wiedzy?",
+          "a": "Otwórz przeglądarkę wyróżnień na Instagramie DolphinRadar w dowolnej przeglądarce i wprowadź publiczną nazwę użytkownika bez logowania się na Instagram. Ponieważ nie jest połączona żadna osobista sesja na Instagramie, nazwa Twojego konta nigdy nie jest wysyłana na listę widzów twórcy."
+        },
+        {
+          "q": "Czy Instagram pokazuje, kto oglądał Twoje najważniejsze momenty po 48 godzinach?",
+          "a": "W natywnej aplikacji Instagram listy widzów wygasają po 48 godzinach od opublikowania oryginalnej relacji. Jeśli jednak twórca przypnie nową historię do najważniejszego wydarzenia w ciągu pierwszych 48 godzin, liczba osób przeglądających aplikację natywną będzie nadal rejestrowana, podczas gdy przeglądanie bez logowania sprawi, że Twój uchwyt będzie zawsze poza listą."
+        },
+        {
+          "q": "Czy mogę anonimowo przeglądać najciekawsze historie na Instagramie na koncie prywatnym?",
+          "a": "Nie. Prywatne konta na Instagramie ograniczają dostęp do wszystkich relacji, najważniejszych wydarzeń i postów do zatwierdzonych obserwujących w oficjalnej aplikacji. DolphinRadar działa tylko z profilami publicznymi."
+        },
+        {
+          "q": "Czy z tej przeglądarki wyróżnień na Instagramie można korzystać bezpłatnie na telefonach komórkowych?",
+          "a": "Tak. Interfejs sieciowy działa płynnie w przeglądarkach Safari, Chrome i Firefox zarówno na telefonach, jak i na komputerach stacjonarnych, bez konieczności pobierania aplikacji lub rejestracji."
+        },
+        {
+          "q": "Czy potrzebuję konta na Instagramie, aby przeglądać przypięte Najciekawsze?",
+          "a": "Nie jest potrzebne konto na Instagramie. Możesz przeglądać publiczne archiwa twórców bezpośrednio w przeglądarce i przeglądać dostępne szczegóły najważniejszych wydarzeń bez konieczności logowania się."
+        },
+        {
+          "q": "Dlaczego w profilu publicznym brakuje niektórych albumów z wybranych momentów?",
+          "a": "Twórcy mogą w dowolnej chwili odpiąć, zarchiwizować lub usunąć najciekawsze momenty. Tymczasowe limity stawek na Instagramie lub ustawienia konta z ograniczeniami wiekowymi mogą również uniemożliwić publiczne wyświetlanie niektórych albumów."
+        }
+      ],
+      "finalCta": {
+        "heading": "Połącz przegląd najważniejszych wydarzeń z pełnymi raportami z aktywności",
+        "body": "Połącz badania albumów z wyróżnieniami z cotygodniowymi osiami czasu obserwujących DolphinRadar, zestawieniami zaangażowania i eksportami CSV w jednym obszarze roboczym przeglądarki.",
+        "ctaText": "Otwórz interaktywny przykładowy raport",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-fake-follower-checker",
+      "name": "Narzędzie do sprawdzania fałszywych obserwujących na Instagramie",
+      "shortTitle": "Fałszywy moduł sprawdzania obserwujących",
+      "badge": "Audyt publiczności",
+      "heroTitle": "Narzędzie do sprawdzania fałszywych obserwujących na Instagramie online",
+      "description": "Przed podpisaniem jakiejkolwiek umowy z twórcą przeprowadź audyt publicznych kont na Instagramie pod kątem podejrzanych wzrostów liczby obserwujących, uśpionych klastrów botów i niezgodności w zaangażowaniu.",
+      "metaTitle": "Narzędzie do sprawdzania fałszywych obserwujących na Instagramie — bezpłatnie | DelfinRadar",
+      "metaDescription": "Sprawdzaj konta publiczne pod kątem wzrostu liczby botów i luk w zaangażowaniu za pomocą narzędzia DolphinRadar do sprawdzania fałszywych obserwujących na Instagramie. Darmowy audyt przeglądarki przy zerowym logowaniu do konta.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Nie potrzeba żadnego hasła do Instagrama",
+        "Publiczne sygnały obserwujące i zaangażowanie",
+        "Stworzony dla zespołów zajmujących się weryfikacją wpływowych osób",
+        "Natychmiastowa kontrola w przeglądarce"
+      ],
+      "highlights": [
+        "Wykrywaj nienormalny wzrost liczby obserwujących, który znacznie odbiega od widocznych polubień i komentarzy",
+        "Przed zatwierdzeniem budżetów sponsorskich dokonaj przeglądu wskaźników jakości publiczności publicznej",
+        "Przeprowadzaj szybkie kontrole przed kampanią na kontach twórców bez łączenia własnego loginu na Instagramie"
+      ],
+      "howToSteps": [
+        "Wpisz dowolną publiczną nazwę użytkownika na Instagramie w pasku wyszukiwania powyżej.",
+        "Przejrzyj trajektorię obserwujących publicznie, saldo zaangażowania i obserwowalne wskaźniki aktywności.",
+        "Porównaj wyniki z niszowymi punktami odniesienia przed zatwierdzeniem partnerstwa marki."
+      ],
+      "richSections": [
+        {
+          "heading": "Co właściwie mierzy narzędzie do sprawdzania fałszywych obserwujących na Instagramie",
+          "paragraphs": [
+            "Surowa liczba obserwujących rzadko odzwierciedla pełną historię prawdziwego zasięgu twórcy. Narzędzie do sprawdzania fałszywych obserwujących na Instagramie ocenia obserwowalne sygnały z profilu publicznego – równowagę między obserwującymi, średnią liczbę polubień i komentarzy w stosunku do wielkości odbiorców oraz nagłe pionowe skoki liczby obserwujących – aby oznaczyć konta, które mogą zostać zawyżone przez automatyczne skrypty lub zakupione farmy.",
+            "Zamiast polegać na domysłach, przeprowadzenie ustrukturyzowanego audytu jakości odbiorców pomaga marketerom odróżnić prawdziwy impuls społeczności od nieorganicznych impulsów wzrostu. Sprawdzając systematycznie fałszywych obserwujących na Instagramie, chronisz ROI kampanii przed podpisaniem pojedynczej umowy."
+          ]
+        },
+        {
+          "heading": "Jak sprawdzić fałszywych obserwujących na profilach kont na Instagramie",
+          "paragraphs": [
+            "Skorzystaj z tego prostego, trzyetapowego przepływu pracy, aby sprawdzić publiczne konta twórców w ciągu kilku sekund, bez konieczności logowania się na konto."
+          ],
+          "items": [
+            {
+              "title": "Krok 1: Wejdź do uchwytu twórcy",
+              "body": "Wpisz publiczną nazwę użytkownika Instagrama w pasku wyszukiwania u góry strony. Nie jest wymagane żadne hasło do Instagrama, plik cookie sesji ani autoryzacja aplikacji."
+            },
+            {
+              "title": "Krok 2: Sprawdź sygnały wzrostu i współczynnika",
+              "body": "Porównaj liczbę widocznych obserwujących z ostatnimi polubieniami postów, głębokością komentarzy i liczbą obserwujących, aby przeprowadzić podstawową kontrolę fałszywych obserwujących na Instagramie."
+            },
+            {
+              "title": "Krok 3: Sprawdź krzyżowo benchmarki niszowe",
+              "body": "Sprawdź, czy zaangażowanie jest zgodne z rówieśnikami na tym samym poziomie obserwujących, i oznacz nagłe wielotysięczne skoki obserwujących, którym brakuje pasującego wirusowego krążka."
+            }
+          ]
+        },
+        {
+          "heading": "Kluczowe czerwone flagi wykryte przez nasz moduł sprawdzania obserwujących botów na Instagramie",
+          "paragraphs": [
+            "Chociaż żadne publiczne skanowanie nie jest w stanie sprawdzić dzienników platformy prywatnej, narzędzie do sprawdzania obserwujących botów na Instagramie podkreśla cztery powtarzające się anomalie statystyczne."
+          ],
+          "items": [
+            {
+              "title": "Nagłe kolce popychacza schodów",
+              "body": "Uzasadnione posty wirusowe tworzą gładką krzywą trwającą wiele dni, podczas gdy zakupione partie botów często powodują gwałtowne skoki w ciągu nocy, po których następuje stały tygodniowy spadek."
+            },
+            {
+              "title": "Zwinięte współczynniki polubień do obserwujących",
+              "body": "Konto, które może pochwalić się 100 000 obserwujących, a jednocześnie ma średnio mniej niż 150 polubień na post, jest klasycznym znakiem ostrzegawczym, gdy uczysz się, jak wykrywać fałszywych obserwujących na Instagramie."
+            },
+            {
+              "title": "Ogólne, powtarzające się wątki komentarzy",
+              "body": "Ciągi identycznych odpowiedzi zawierających pojedyncze emoji lub frazy promocyjne niezwiązane z tematem często wskazują na wzrost zaangażowania, a nie na autentyczne zainteresowanie kupującego."
+            },
+            {
+              "title": "Ekstremalne wzorce rezygnacji",
+              "body": "Profile, które agresywnie obserwują i przestają obserwować tysiące kont każdego miesiąca, często gromadzą pasywnych lub uśpionych obserwujących, którzy nigdy nie wchodzą w interakcję z przyszłymi postami."
+            }
+          ]
+        },
+        {
+          "heading": "Dlaczego marki polegają na narzędziu do sprawdzania fałszywych obserwujących na Instagramie przed dokonaniem płatności",
+          "paragraphs": [
+            "Zawyżone wskaźniki próżności po cichu drenują budżety sponsorskie marek konsumenckich i agencji marketingowych. Zbudowanie powtarzalnego etapu weryfikacji pozwala uniknąć kosztownych błędnych alokacji."
+          ],
+          "items": [
+            {
+              "title": "Chroń budżety sponsorskie",
+              "body": "Sprawdzanie twórców za pomocą darmowego narzędzia do sprawdzania fałszywych obserwujących na Instagramie przed negocjowaniem stawek powstrzymuje zespoły od płacenia premium CPM za nieaktywnych odbiorców."
+            },
+            {
+              "title": "Szybsza lista agencji",
+              "body": "Połącz to narzędzie do kontroli fałszywych obserwujących na Instagramie z testami porównawczymi współczynnika zaangażowania, aby zweryfikować dwudziestu kandydatów w czasie potrzebnym do ręcznego sprawdzenia jednego."
+            },
+            {
+              "title": "Możliwe do obrony raportowanie klientów",
+              "body": "Zapewnij zainteresowanym stronom jasne i możliwe do zaobserwowania wskaźniki – współczynniki obserwujących, jakość komentarzy i stabilność wzrostu – aby uzasadnić, dlaczego określone konta twórców znalazły się w ostatecznym składzie."
+            },
+            {
+              "title": "Bezpieczna obsługa wyłącznie w przeglądarce",
+              "body": "Zespoły mogą sprawdzać obserwujących botów na Instagramie za darmo na dowolnym laptopie służbowym, nie narażając na ryzyko danych logowania na firmowym Instagramie ani nie uruchamiając punktów kontroli bezpieczeństwa."
+            }
+          ]
+        },
+        {
+          "heading": "Prędkość wzrostu organicznego w porównaniu z zakupionymi skokami botów",
+          "paragraphs": [
+            "Wzrost organiczny zazwyczaj podąża za rozpoznawalnymi katalizatorami: rolką o wysokiej retencji, współpracą z marką, doniesieniami prasowymi lub sezonowym popytem na wyszukiwania. Liczba polubień, zapisów i merytorycznych komentarzy rośnie wraz z liczbą nowych obserwujących, a utrzymanie utrzymuje się na stałym poziomie kilka tygodni później.",
+            "Zakupione kolce botów poruszają się w przeciwnym kierunku. Sumy obserwujących gwałtownie rosną, podczas gdy rozmowy w komentarzach pozostają płaskie lub ogólne, a kolejne migawki pokazują zauważalną rezygnację w miarę usuwania automatycznych kont przez Instagram."
+          ]
+        },
+        {
+          "heading": "Przykładowy przewodnik po weryfikacji influencerów za pomocą naszego narzędzia do audytu na Instagramie",
+          "paragraphs": [
+            "Weźmy pod uwagę palarnię kawy DTC porównującą dwóch twórców stylu życia, którzy podają 1800 dolarów za szpulę i mają około 65 000 obserwujących. Przeglądanie obu linków w naszym narzędziu do audytu na Instagramie pokazuje, że Twórca A stale rósł przez sześć miesięcy, wykazując zaangażowanie na poziomie 3,8% i przemyślane pytania dotyczące produktów w komentarzach, podczas gdy Twórca B skoczył o 18 000 obserwujących w 48 godzin bez wybicia się Reel i wskaźnika zaangażowania na poziomie 0,35%. Wstrzymując się, aby od razu wykryć fałszywych obserwujących, marka unika zmarnowanych wydatków na reklamę i rezerwuje twórcę, którego odbiorcy faktycznie dokonują konwersji."
+          ]
+        },
+        {
+          "heading": "Ograniczenia metodologiczne dla bezpłatnej witryny sprawdzającej fałszywych obserwujących na Instagramie",
+          "paragraphs": [
+            "Każda bezpłatna witryna do sprawdzania fałszywych obserwujących na Instagramie ocenia publicznie obserwowalne sygnały, a nie prywatną telemetrię antyspamową Meta; traktuj wyniki jako dowód kierunkowy, a nie oficjalny werdykt platformy.",
+            "Konta, które niedawno zmieniły niszę, zrobiły sobie przerwę w publikowaniu lub przyciągają dużą liczbę widzów (takich jak wiadomości lub strony referencyjne), mogą wykazywać mniejsze zaangażowanie bez posiadania fałszywych obserwujących na Instagramie.",
+            "Zawsze łącz zautomatyzowane publiczne sprawdzanie z ręczną kontrolą najnowszych filmów, autentycznością komentarzy i własnymi zrzutami ekranu z Instagram Insights, wymaganymi bezpośrednio od twórcy podczas współpracy z markami."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Jak dokładne jest narzędzie do sprawdzania fałszywych obserwujących na Instagramie?",
+          "a": "Publiczny moduł sprawdzający jest bardzo skuteczny w wykrywaniu głównych statystycznych sygnałów ostrzegawczych – takich jak nagłe, nienaturalne skoki obserwujących i poważne niedopasowania zaangażowania – chociaż tylko Instagram przechowuje wewnętrzne dane weryfikacyjne bota. Zawsze łącz automatyczne sprawdzanie z ręcznym sprawdzaniem komentarzy."
+        },
+        {
+          "q": "Czy mogę sprawdzić fałszywych obserwujących na Instagramie bez logowania się?",
+          "a": "Tak. DolphinRadar sprawdza sygnały profili publicznych bezpośrednio w Twojej przeglądarce i nigdy nie pyta o hasło do Instagrama, kod dwuskładnikowy ani sesję konta."
+        },
+        {
+          "q": "Jaki procent podejrzanych obserwujących jest normalny na kontach prawdziwych?",
+          "a": "Nawet zdrowe, organiczne konta publiczne zwykle gromadzą od 5% do 15% nieaktywnych, porzuconych lub zautomatyzowanych obserwujących spamujących po prostu dzięki pojawieniu się w Eksploruj i publicznych hashtagach."
+        },
+        {
+          "q": "Jak wykryć fałszywych obserwujących na Instagramie ręcznie za pomocą narzędzia?",
+          "a": "Poszukaj trzech szybkich wskazówek: porównaj liczbę polubień ostatnich postów z liczbą obserwujących, przeszukaj komentarze pod kątem powtarzających się ogólnych emoji i przejrzyj garstkę ostatnich obserwujących pod kątem brakujących zdjęć profilowych lub bezsensownych nicków."
+        },
+        {
+          "q": "Czy ten moduł sprawdzania obserwujących botów na Instagramie działa na profilach prywatnych?",
+          "a": "Nie. Prywatne konta na Instagramie ukrywają listy obserwujących i publikują wpisy angażujące przed opinią publiczną. Kontroli mogą podlegać wyłącznie publiczne konta twórców i konta firmowe."
+        },
+        {
+          "q": "Czy twórca będzie wiedział, czy przeprowadzę audyt jakości odbiorców na jego uchwycie?",
+          "a": "Nie. Przeglądanie wskaźników publicznych za pomocą narzędzia audytu opartego na przeglądarce nie powoduje wysyłania powiadomień ani rejestrowania Twojej osobistej nazwy użytkownika na Instagramie na koncie twórcy."
+        }
+      ],
+      "finalCta": {
+        "heading": "Wejdź głębiej dzięki pełnemu cotygodniowemu śledzeniu aktywności i wzrostu",
+        "body": "Wyjdź poza jednorazowy audyt — sprawdź historyczną prędkość obserwujących, wzorce przestania obserwujących i raporty twórców gotowe do pliku CSV w DolphinRadar.",
+        "ctaText": "Zapoznaj się z interaktywnym przykładowym raportem",
+        "href": "/sample-report"
+      }
     }
   ],
   "ui": {
@@ -3342,6 +3656,8 @@
     "/tools/instagram-likes-viewer": "Przegląd polubień Instagram w DolphinRadar prezentujący najlepiej oceniane publiczne karuzele, Rolki i zdjęcia",
     "/tools/instagram-following-viewer": "Narzędzie DolphinRadar pokazujące kogo obserwuje konto na Instagramie — mapa powiązań i kategorii profili w niszy twórcy",
     "/tools/instagram-comment-viewer": "Analiza komentarzy Instagram w DolphinRadar przedstawiająca uporządkowane wątki dyskusji i główne tematy pytań odbiorców",
-    "/tools/instagram-profile-viewer": "Anonimowe przeglądanie profilu Instagram w DolphinRadar — podgląd publicznego bio, statystyk obserwujących i siatki postów bez konta"
+    "/tools/instagram-profile-viewer": "Anonimowe przeglądanie profilu Instagram w DolphinRadar — podgląd publicznego bio, statystyk obserwujących i siatki postów bez konta",
+    "/tools/instagram-highlight-viewer": "DolphinRadar Instagram Highlight Viewer wyświetlający przypięte publiczne albumy Story Highlight i zarchiwizowany podgląd slajdów bez logowania",
+    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker wyświetlający wskaźniki autentyczności odbiorców publicznych i 14-dniowy wykres anomalii prędkości obserwujących"
   }
 }

@@ -3245,6 +3245,320 @@
         "ctaText": "Instagram Profil Görüntüleyiciyi Keşfet",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "instagram-highlight-viewer",
+      "name": "Instagram Öne Çıkanlar Görüntüleyici",
+      "shortTitle": "Öne Çıkanlar Görüntüleyici",
+      "badge": "Arşiv Görüntüleyici",
+      "heroTitle": "Giriş Yapmadan Instagram Öne Çıkanlar Görüntüleyici",
+      "description": "Giriş yapmadan herhangi bir tarayıcıda herkese açık Instagram Öne Çıkanlar albümlerini açın. Arşivlenmiş hikaye albümlerini ve kapaklarını uygulama kurmadan inceleyin.",
+      "metaTitle": "Instagram Öne Çıkanlar Görüntüleyici — Ücretsiz | DolphinRadar",
+      "metaDescription": "DolphinRadar ücretsiz Instagram Öne Çıkanlar Görüntüleyici ile herkese açık hikaye albümlerini tarayıcıda inceleyin. Giriş veya uygulama kurulumu gerekmez.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Instagram girişi gerekmez",
+        "Masaüstü ve mobil tarayıcılarda çalışır",
+        "Yalnızca herkese açık Öne Çıkanlar albümleri",
+        "Uygulama veya eklenti kurulumu yok"
+      ],
+      "highlights": [
+        "Herkese açık kullanıcı adlarından sabitlenmiş Instagram Öne Çıkanlar albümlerini doğrudan açın",
+        "Giriş yapmadan özel albüm kapaklarını, slayt sırasını ve arşivlenmiş marka kampanyalarını inceleyin",
+        "Rakip kreatif araştırması sırasında kişisel ve ajans hesaplarını ayrı tutun"
+      ],
+      "howToSteps": [
+        "Bu sayfanın üst kısmındaki arama çubuğuna herkese açık bir Instagram kullanıcı adı girin.",
+        "Tarayıcı herkese açık profil özetini ve sabitlenmiş Öne Çıkanlar albümlerini yüklerken kısa bir süre bekleyin.",
+        "Giriş istemi olmadan mevcut slaytları, başlıkları ve arşivlenmiş kareleri inceleyin."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Öne Çıkanlar Görüntüleyiciyi Hikayelerden Ayıran Nedir?",
+          "paragraphs": [
+            "Standart Instagram Hikayeleri, içerik üreticisi onları profil biyografisinin hemen altına sabitlenmiş bir Öne Çıkanlar albümüne kaydetmediği sürece 24 saat sonra kaybolur. Instagram Öne Çıkanlar Görüntüleyici, araştırmacıların kalıcı marka mesajlarını temiz bir tarayıcı sekmesinde inceleyebilmesi için bu kalıcı koleksiyonlara odaklanır.",
+            "Öne Çıkanlar aylarca hatta yıllarca görünür kaldığı için herkese açık hesaplar adına yapılandırılmış bir vitrin görevi görür. Bunları çevrimiçi bir görüntüleyici üzerinden incelemek, kişisel bir profile giriş yapmadan marka konumlandırmasını ve görsel tonu değerlendirmenizi sağlar."
+          ]
+        },
+        {
+          "heading": "Üç Adımda Giriş Yapmadan Instagram Öne Çıkanlar Nasıl İzlenir?",
+          "paragraphs": [
+            "Giriş yapmadan Instagram Öne Çıkanlar albümlerini görüntülemek için yedek hesaba, tarayıcı eklentisine veya mobil uygulamaya ihtiyacınız yoktur. Bu hızlı üç adımlı tarayıcı akışını izleyin."
+          ],
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Kullanıcı Adını Yazın",
+              "body": "Yukarıdaki arama çubuğuna herhangi bir herkese açık içerik üreticisinin veya markanın tam kullanıcı adını yapıştırın."
+            },
+            {
+              "title": "Adım 2: Sabitlenmiş Albüm Satırını Yükleyin",
+              "body": "Hesapsız Instagram Öne Çıkanlar Görüntüleyici herkese açık profil yüzeyini kontrol eder ve görünür Öne Çıkanlar kapaklarını temel hesap metrikleriyle birlikte düzenler."
+            },
+            {
+              "title": "Adım 3: Arşivlenmiş Kareleri Gizlice İnceleyin",
+              "body": "Giriş yapmadan tarayıcıda kreatif kancaları, bağlantı çıkartmalarını ve kampanya zaman çizelgelerini kendi hızınızda inceleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Öne Çıkanlar Görüntüleyicimizle Neleri İnceleyebilirsiniz?",
+          "paragraphs": [
+            "Rakip kıyaslaması veya içerik üreticisi değerlendirmesi için çevrimiçi Öne Çıkanlar izlediğinizde her albüm belirgin editoryal sinyaller sunar."
+          ],
+          "items": [
+            {
+              "title": "Küratörlü Marka Hikayeleri",
+              "body": "Markaların SSS, müşteri yorumları ve sezonluk lansmanları biyografilerinin altındaki kalıcı Öne Çıkanlar albümlerinde nasıl gruplandırdığını görün."
+            },
+            {
+              "title": "Görsel Kapak Tutarlılığı",
+              "body": "Ortak bir kampanya veya sponsorluk brifi sunmadan önce içerik üreticisi arşivlerindeki ikon setlerini, tipografiyi ve renk disiplinini denetleyin."
+            },
+            {
+              "title": "Yinelenen Kampanya ve Lansman Ritmi",
+              "body": "Bir rakibin kayıtlı koleksiyonlarda fiyat kampanyalarını, indirim kodlarını veya ürün rehberlerini ne sıklıkla yenilediğini takip edin."
+            },
+            {
+              "title": "Çapraz Araç Profil Bağlamı",
+              "body": "Sabitlenmiş içeriklerin hâlâ aktif kitle talebini yansıtıp yansıtmadığını doğrulamak için Öne Çıkanlar incelemesini takipçi trendleriyle eşleştirin."
+            }
+          ]
+        },
+        {
+          "heading": "Ajanslar Araştırma İçin Neden Anonim Öne Çıkanlar Görüntüleyici Kullanır?",
+          "paragraphs": [
+            "Pazarlama ajansları ve sosyal medya yöneticileri her hafta onlarca herkese açık profili inceler. Bu iş akışını anonim bir görüntüleyici üzerinden yürütmek hesap karışıklığını önler."
+          ],
+          "items": [
+            {
+              "title": "Sıfır Kişisel Hesap Riski",
+              "body": "Ekiplerin Öne Çıkanlar albümlerini anonim olarak görüntülemesi gerektiğinde kişisel bilgileri tarayıcıdan tamamen uzak tutmak yanlışlıkla dokunmaları ve giriş uyarılarını engeller."
+            },
+            {
+              "title": "Daha Hızlı Kreatif İncelemeler",
+              "body": "Masaüstü görünümü yapılandırılmış notlar almayı, metin açılarını karşılaştırmayı ve herkese açık araştırma bulgularını marka sunumlarında paylaşmayı kolaylaştırır."
+            },
+            {
+              "title": "Temiz Çoklu Cihaz Uyumluluğu",
+              "body": "Üçüncü taraf OAuth izni vermeden macOS, Windows, iOS veya Android üzerinden ücretsiz Instagram Öne Çıkanlar Görüntüleyiciye erişin."
+            },
+            {
+              "title": "Yalnızca Herkese Açık Uyumluluk Disiplini",
+              "body": "DolphinRadar hesap gizlilik ayarlarına kesinlikle saygı duyar ve gizli hesap kilitlerini veya Yakın Arkadaşlar listelerini aşmaya asla çalışmaz."
+            }
+          ]
+        },
+        {
+          "heading": "48 Saat Sonrası Instagram Öne Çıkanlar Görüntüleme vs. Aktif Hikayeler",
+          "paragraphs": [
+            "Resmi Instagram uygulamasında bir Hikaye karesinin görüntüleyenler listesi genellikle orijinal Hikaye paylaşıldıktan sonra 48 saate kadar görünür kalır. Bu 48 saatlik pencere dolduğunda Instagram eski Öne Çıkanlar slaytlarında bireysel görüntüleyen adlarını göstermeyi durdurur; ancak ilk 48 saat içinde eklenen yeni kareler uygulama içi görüntüleyenleri kaydetmeye devam eder.",
+            "Harici bir görüntüleyici Instagram oturumuna giriş yapmadan çalıştığı için, bir marka yeni bir Hikaye slaytını paylaştıktan dakikalar sonra sabitlese bile kişisel kullanıcı adınız yerel görüntüleyen listesine asla gönderilmez."
+          ]
+        },
+        {
+          "heading": "Ücretsiz Çevrimiçi Instagram Öne Çıkanlar Görüntüleyici ile Pratik Marka Denetimi",
+          "paragraphs": [
+            "Bir cilt bakım ekibinin Q2 lansmanı öncesinde on iki orta ölçekli içerik üreticisini değerlendirdiğini düşünün. Stratejist, birden fazla dizüstü bilgisayarda kurumsal bir Instagram hesabına giriş yapmak yerine her herkese açık profili ücretsiz çevrimiçi Instagram Öne Çıkanlar Görüntüleyicimizde açarak Rutin, Basın ve İndirim Kodu albümlerini inceler. On beş dakika içinde ekip hangi içerik üreticilerinin sponsorluk bildirimlerini düzenli sabitlediğini ve güncel eğitim slaytları tuttuğunu doğrulayarak en güçlü dört iş ortağını kısa listeye alır."
+          ]
+        },
+        {
+          "heading": "Hikaye Öne Çıkanları İçin Herkese Açık Kapsam ve Gizlilik Sınırları",
+          "paragraphs": [
+            "Instagram Öne Çıkanlar Görüntüleyici yalnızca harici görünürlüğü kısıtlamamış herkese açık profillerin albümlerini gösterebilir. Gizli hesaplar resmi Instagram uygulaması içinde onaylı takip gerektirir.",
+            "Öne Çıkanlar erişilebilirliği içerik üreticisinin o anda sabitli tuttuğu öğelere bağlıdır; silinmiş slaytlar, süresi dolmuş müzik hakları veya bölge kilitli çıkartmalar herkese açık web anlık görüntülerinde görünmeyebilir.",
+            "DolphinRadar'ı yalnızca yasal marka araştırması, gazetecilik ve rekabet analizi için kullanın; içerik üreticisi telif haklarına ve platform koşullarına saygı gösterin."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Karşı taraf bilmeden Instagram Öne Çıkanlar nasıl izlenir?",
+          "a": "Herhangi bir tarayıcıda DolphinRadar Instagram Öne Çıkanlar Görüntüleyiciyi açın ve Instagram'a giriş yapmadan herkese açık kullanıcı adını girin. Kişisel bir Instagram oturumu bağlı olmadığı için hesap adınız asla görüntüleyenler listesine iletilmez."
+        },
+        {
+          "q": "Instagram 48 saat sonra Öne Çıkanları kimin görüntülediğini gösterir mi?",
+          "a": "Resmi Instagram uygulamasında görüntüleyenler listesi orijinal Hikaye paylaşıldıktan 48 saat sonra sona erer. Ancak içerik üreticisi ilk 48 saat içinde yeni bir Hikayeyi sabitlediyse uygulama içi görüntüleyenler yine de kaydedilir; giriş yapmadan göz atmak kullanıcı adınızı her zaman liste dışında tutar."
+        },
+        {
+          "q": "Gizli bir hesabın Instagram Öne Çıkanlarını anonim olarak görebilir miyim?",
+          "a": "Hayır. Gizli Instagram hesapları tüm Hikayeleri, Öne Çıkanları ve gönderileri yalnızca resmi uygulamadaki onaylı takipçilerle sınırlar. DolphinRadar yalnızca herkese açık profillerle çalışır."
+        },
+        {
+          "q": "Bu Instagram Öne Çıkanlar Görüntüleyici cep telefonlarında ücretsiz mi?",
+          "a": "Evet. Web arayüzü hem telefonlarda hem de masaüstünde Safari, Chrome ve Firefox tarayıcılarında uygulama indirme veya kayıt olmadan sorunsuz çalışır."
+        },
+        {
+          "q": "Sabitlenmiş Öne Çıkanları incelemek için Instagram hesabım olmalı mı?",
+          "a": "Instagram hesabı gerekmez. Herkese açık içerik üreticisi arşivlerini doğrudan tarayıcınızdan arayabilir ve giriş yapmadan mevcut Öne Çıkanlar ayrıntılarını inceleyebilirsiniz."
+        },
+        {
+          "q": "Herkese açık bir profilde bazı Öne Çıkanlar albümleri neden görünmüyor?",
+          "a": "İçerik üreticileri Öne Çıkanları istedikleri zaman sabitlemeden kaldırabilir, arşivleyebilir veya silebilir. Geçici Instagram hız sınırları veya yaş kısıtlamalı hesap ayarları da bazı albümlerin herkese açık görünmesini engelleyebilir."
+        }
+      ],
+      "finalCta": {
+        "heading": "Öne Çıkanlar İncelemesini Tam Aktivite Raporlarıyla Birleştirin",
+        "body": "Öne Çıkanlar albüm araştırmasını DolphinRadar'ın haftalık takipçi zaman çizelgeleri, etkileşim kırılımları ve CSV dışa aktarımlarıyla tek bir tarayıcı alanında birleştirin.",
+        "ctaText": "Etkileşimli Örnek Raporu Aç",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-fake-follower-checker",
+      "name": "Instagram Sahte Takipçi Kontrol Aracı",
+      "shortTitle": "Sahte Takipçi Kontrolü",
+      "badge": "Kitle Denetimi",
+      "heroTitle": "Çevrimiçi Instagram Sahte Takipçi Kontrol Aracı",
+      "description": "Herhangi bir içerik üreticisi anlaşması imzalamadan önce herkese açık Instagram hesaplarını şüpheli takipçi sıçramaları, pasif bot kümeleri ve etkileşim uyumsuzlukları açısından denetleyin.",
+      "metaTitle": "Instagram Sahte Takipçi Kontrol Aracı — Ücretsiz | DolphinRadar",
+      "metaDescription": "DolphinRadar Instagram Sahte Takipçi Kontrol Aracı ile herkese açık hesapları bot sıçramaları ve etkileşim açıkları için tarayın. Giriş gerekmez.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Instagram şifresi gerekmez",
+        "Herkese açık takipçi ve etkileşim sinyalleri",
+        "Influencer değerlendirme ekipleri için tasarlandı",
+        "Anında tarayıcı tabanlı kontrol"
+      ],
+      "highlights": [
+        "Görünür beğeni ve yorumlardan keskin biçimde ayrışan anormal takipçi artışlarını tespit edin",
+        "Sponsorluk bütçelerini ayırmadan önce herkese açık kitle kalitesi göstergelerini inceleyin",
+        "Kendi Instagram girişinizi bağlamadan içerik üreticisi hesaplarında hızlı kampanya öncesi kontroller yapın"
+      ],
+      "howToSteps": [
+        "Yukarıdaki arama çubuğuna herkese açık herhangi bir Instagram kullanıcı adını girin.",
+        "Herkese açık takipçi eğilimini, etkileşim dengesini ve gözlemlenebilir aktivite oranlarını inceleyin.",
+        "Bir marka iş birliğini onaylamadan önce bulguları niş kıyaslamalarıyla karşılaştırın."
+      ],
+      "richSections": [
+        {
+          "heading": "Instagram Sahte Takipçi Kontrol Aracı Gerçekte Neyi Ölçer?",
+          "paragraphs": [
+            "Ham takipçi sayıları bir içerik üreticisinin gerçek erişiminin tamamını nadiren anlatır. Bir Instagram sahte takipçi kontrol aracı, otomatik betikler veya satın alınmış takipçi çiftlikleri tarafından şişirilmiş olabilecek hesapları işaretlemek için herkese açık profil sinyallerini değerlendirir.",
+            "Tahmin yürütmek yerine yapılandırılmış bir kitle kalitesi denetimi çalıştırmak, pazarlamacıların gerçek topluluk ivmesini organik olmayan büyüme patlamalarından ayırmasına yardımcı olur."
+          ]
+        },
+        {
+          "heading": "Instagram Hesap Profillerinde Sahte Takipçi Nasıl Kontrol Edilir?",
+          "paragraphs": [
+            "Hesap girişi olmadan saniyeler içinde herkese açık içerik üreticisi hesaplarını taramak için bu üç adımlı iş akışını izleyin."
+          ],
+          "items": [
+            {
+              "title": "Adım 1: İçerik Üreticisi Kullanıcı Adını Girin",
+              "body": "Sayfanın üst kısmındaki arama çubuğuna herkese açık Instagram kullanıcı adını yazın. Instagram şifresi, oturum çerezi veya uygulama yetkisi istenmez."
+            },
+            {
+              "title": "Adım 2: Büyüme ve Oran Sinyallerini İnceleyin",
+              "body": "Temel bir sahte takipçi kontrolü yapmak için görünür takipçi toplamını son gönderi beğenileri, yorum derinliği ve takip edilen sayısıyla karşılaştırın."
+            },
+            {
+              "title": "Adım 3: Niş Kıyaslamalarıyla Çapraz Kontrol Yapın",
+              "body": "Etkileşimin aynı takipçi kademesindeki emsallerle uyumlu olup olmadığını inceleyin ve eşleşen bir viral Reels olmadan gerçekleşen ani binlerce takipçilik sıçramaları işaretleyin."
+            }
+          ]
+        },
+        {
+          "heading": "Instagram Bot Takipçi Denetleyicimizin Ortaya Çıkardığı Temel Uyarı İşaretleri",
+          "paragraphs": [
+            "Hiçbir herkese açık tarama özel platform günlüklerini inceleyemese de, bir bot takipçi denetleyicisi dört yinelenen istatistiksel anormalliği öne çıkarır."
+          ],
+          "items": [
+            {
+              "title": "Ani Basamaklı Takipçi Sıçramaları",
+              "body": "Gerçek viral gönderiler çok günlük yumuşak bir eğri oluştururken, satın alınmış bot paketleri genellikle ani gecelik sıçramalar ve ardından düzenli haftalık düşüş üretir."
+            },
+            {
+              "title": "Çökmüş Beğeni-Takipçi Oranları",
+              "body": "100.000 takipçiye sahip olup gönderi başına ortalama 150 beğeninin altında kalan bir hesap, Instagram'da sahte takipçi tespitinin klasik bir uyarı işaretidir."
+            },
+            {
+              "title": "Tekrarlayan Genel Yorum Dizileri",
+              "body": "Aynı tek emojili yanıt dizileri veya konu dışı tanıtım ifadeleri genellikle gerçek alıcı ilgisinden ziyade etkileşim gruplarına işaret eder."
+            },
+            {
+              "title": "Aşırı Takip-Takipten Çıkma Döngüleri",
+              "body": "Her ay binlerce hesabı agresif biçimde takip edip bırakan profiller genellikle gelecek gönderilerle hiç etkileşime girmeyen pasif takipçiler biriktirir."
+            }
+          ]
+        },
+        {
+          "heading": "Markalar Ödeme Yapmadan Önce Neden Instagram Sahte Takipçi Kontrol Aracına Güvenir?",
+          "paragraphs": [
+            "Şişirilmiş gösteriş metrikleri tüketici markaları ve pazarlama ajanslarının sponsorluk bütçelerini sessizce eritir. Tekrarlanabilir bir değerlendirme adımı maliyetli hataları önler."
+          ],
+          "items": [
+            {
+              "title": "Sponsorluk Bütçelerini Koruyun",
+              "body": "Ücret pazarlığı yapmadan önce içerik üreticilerini ücretsiz bir sahte takipçi kontrol aracıyla taramak, ekiplerin aktif olmayan kitleler için yüksek CPM ödemesini engeller."
+            },
+            {
+              "title": "Daha Hızlı Ajans Kısa Listelemesi",
+              "body": "Manuel olarak bir adayı inceleyeceğiniz sürede yirmi adayı değerlendirmek için bu denetim iş akışını etkileşim oranı kıyaslamalarıyla eşleştirin."
+            },
+            {
+              "title": "Savunulabilir Müşteri Raporlaması",
+              "body": "Belirli içerik üreticisi hesaplarının neden nihai listeye girdiğini gerekçelendirmek için paydaşlara net ve gözlemlenebilir metrikler sunun."
+            },
+            {
+              "title": "Güvenli Yalnızca Tarayıcı Kullanımı",
+              "body": "Ekipler kurumsal Instagram bilgilerini riske atmadan veya güvenlik doğrulamalarını tetiklemeden herhangi bir iş bilgisayarından bot takipçileri ücretsiz kontrol edebilir."
+            }
+          ]
+        },
+        {
+          "heading": "Organik Büyüme Hızı vs. Satın Alınmış Bot Sıçramaları",
+          "paragraphs": [
+            "Organik büyüme genellikle tanınabilir katalizörleri izler: yüksek izlenme süreli bir Reels, marka iş birliği, basın haberi veya dönemsel arama talebi. Beğeniler, kaydetmeler ve anlamlı yorumlar yeni takipçilerle uyumlu biçimde artar.",
+            "Satın alınmış bot sıçramaları tam tersi yönde hareket eder. Yorum sohbetleri yatay veya genel kalırken takipçi sayıları aniden fırlar ve Instagram otomatik hesapları temizledikçe sonraki anlık görüntülerde belirgin kayıp görülür."
+          ]
+        },
+        {
+          "heading": "Instagram Denetim Aracımızla Örnek Influencer Değerlendirme İncelemesi",
+          "paragraphs": [
+            "Yaklaşık 65.000 takipçide Reels başına 1.800 dolar teklif veren iki yaşam tarzı içerik üreticisini karşılaştıran bir kahve markasını düşünün. Her iki kullanıcı adını denetim aracımızdan geçirmek, İçerik Üreticisi A'nın altı ay boyunca %3,8 etkileşim ve yorumlarda gerçek ürün sorularıyla istikrarlı büyüdüğünü, İçerik Üreticisi B'nin ise öne çıkan bir Reels olmadan 48 saatte 18.000 takipçi sıçraması ve %0,35 etkileşim oranı sergilediğini ortaya koyar."
+          ]
+        },
+        {
+          "heading": "Ücretsiz Instagram Sahte Takipçi Kontrol Web Sitesi İçin Metodoloji Sınırları",
+          "paragraphs": [
+            "Her ücretsiz Instagram sahte takipçi kontrol web sitesi özel Meta anti-spam telemetrisi yerine herkese açık sinyalleri değerlendirir; çıktıyı resmi bir platform kararı değil yönlendirici bir ön tarama kanıtı olarak ele alın.",
+            "Yakın zamanda niş değiştiren, paylaşım molası veren veya haber/referans sayfası gibi pasif okuyucu ağırlıklı kitlelere sahip hesaplar sahte takipçi barındırmadan da daha düşük etkileşim gösterebilir.",
+            "Otomatik taramayı her zaman son Reels videolarının manuel incelemesi, yorum özgünlüğü kontrolü ve marka iş birlikleri sırasında içerik üreticisinden istenen birinci taraf Instagram İstatistikleri ekran görüntüleriyle birleştirin."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Instagram sahte takipçi kontrol aracı ne kadar doğrudur?",
+          "a": "Herkese açık bir denetleyici, ani doğal olmayan takipçi sıçramaları ve ciddi etkileşim uyumsuzlukları gibi büyük istatistiksel uyarı işaretlerini yakalamada oldukça etkilidir; ancak dahili bot doğrulama verileri yalnızca Instagram'da bulunur. Otomatik taramayı her zaman manuel yorum kontrolleriyle destekleyin."
+        },
+        {
+          "q": "Giriş yapmadan Instagram'da sahte takipçi kontrol edebilir miyim?",
+          "a": "Evet. DolphinRadar herkese açık profil sinyallerini doğrudan tarayıcınızda inceler ve asla Instagram şifrenizi, iki faktörlü kodunuzu veya hesap oturumunuzu istemez."
+        },
+        {
+          "q": "Gerçek hesaplarda şüpheli takipçi yüzdesi ne kadar normaldir?",
+          "a": "Sağlıklı ve tamamen organik herkese açık hesaplar bile Keşfet ve herkese açık etiketlerde göründükleri için zamanla %5 ila %15 arasında pasif, terk edilmiş veya otomatik spam takipçi biriktirebilir."
+        },
+        {
+          "q": "Bir aracın yanında Instagram'da sahte takipçi manuel olarak nasıl anlaşılır?",
+          "a": "Üç hızlı ipucuna bakın: son gönderi beğenilerini toplam takipçiyle karşılaştırın, yorumlarda tekrarlayan genel emojileri tarayın ve profil fotoğrafı olmayan veya anlamsız kullanıcı adlı son takipçileri kontrol edin."
+        },
+        {
+          "q": "Bu Instagram bot takipçi denetleyicisi gizli profillerde çalışır mı?",
+          "a": "Hayır. Gizli Instagram hesapları takipçi listelerini ve gönderi etkileşimlerini herkese açık görünümden gizler. Yalnızca herkese açık içerik üreticisi ve işletme hesapları denetlenebilir."
+        },
+        {
+          "q": "Bir içerik üreticisinin hesabında kitle kalitesi denetimi yaptığımda haberi olur mu?",
+          "a": "Hayır. Tarayıcı tabanlı bir denetim aracı üzerinden herkese açık metrikleri incelemek bildirim göndermez ve kişisel Instagram kullanıcı adınızı içerik üreticisinin hesabına kaydetmez."
+        }
+      ],
+      "finalCta": {
+        "heading": "Tam Haftalık Aktivite ve Büyüme Takibiyle Derinleşin",
+        "body": "Tek seferlik bir denetimin ötesine geçin; DolphinRadar içinde geçmiş takipçi hızını, takipten çıkan kalıplarını ve CSV'ye hazır içerik üreticisi raporlarını inceleyin.",
+        "ctaText": "Etkileşimli Örnek Raporu Keşfet",
+        "href": "/sample-report"
+      }
     }
   ],
   "ui": {
@@ -3342,6 +3656,8 @@
     "/tools/instagram-likes-viewer": "En çok beğeni alan herkese açık karusel, Reels ve fotoğraf gönderi kartlarını gösteren DolphinRadar Instagram beğeni analizi aracı",
     "/tools/instagram-following-viewer": "İçerik üreticisi nişleri boyunca herkese açık takip ağlarını haritalayan DolphinRadar Instagram son takip edilenleri görme aracı",
     "/tools/instagram-comment-viewer": "Yapılandırılmış herkese açık yorum dizilerini ve kitle tepki dağılımını gösteren DolphinRadar Instagram yorum analizi aracı",
-    "/tools/instagram-profile-viewer": "Giriş yapmadan açık hesap biyografisi, takipçi istatistikleri ve gönderi akışını gösteren DolphinRadar Instagram hesabı olmadan profil görme aracı"
+    "/tools/instagram-profile-viewer": "Giriş yapmadan açık hesap biyografisi, takipçi istatistikleri ve gönderi akışını gösteren DolphinRadar Instagram hesabı olmadan profil görme aracı",
+    "/tools/instagram-highlight-viewer": "Giriş yapmadan sabitlenmiş herkese açık Hikaye Öne Çıkanlar albümlerini ve arşivlenmiş slayt önizlemesini gösteren DolphinRadar Instagram Öne Çıkanlar Görüntüleyici",
+    "/tools/instagram-fake-follower-checker": "Herkese açık kitle özgünlük metriklerini ve 14 günlük takipçi hızı anomali grafiğini gösteren DolphinRadar Instagram Sahte Takipçi Kontrol Aracı"
   }
 }

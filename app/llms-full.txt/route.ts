@@ -58,7 +58,7 @@ export async function GET() {
     "",
     ...advantages.map((a) => `- **${a.title}:** ${a.description}`),
     "",
-    "## 4. All 10 Dedicated Instagram Toolkit Utilities",
+    `## 4. All ${toolkitItems.length} Dedicated Instagram Toolkit Utilities`,
     "",
     ...toolkitItems.map(
       (tool, idx) =>

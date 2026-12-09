@@ -3245,6 +3245,320 @@
         "ctaText": "Esplora il Visualizzatore Profilo Instagram",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "instagram-highlight-viewer",
+      "name": "Visualizzatore evidenziazioni di Instagram",
+      "shortTitle": "Evidenzia visualizzatore",
+      "badge": "Visualizzatore di archivi",
+      "heroTitle": "Visualizzatore highlight di Instagram senza login",
+      "description": "Apri gli highlights pubblici di Instagram in qualsiasi browser senza effettuare l'accesso. Esamina gli album di storie, le copertine e i resoconti dei brand archiviati senza installazioni di app.",
+      "metaTitle": "Visualizzatore highlight di Instagram: online gratuito | DolphinRadar",
+      "metaDescription": "Sfoglia gli highlights pubblici delle storie di Instagram online con il visualizzatore di highlight di Instagram gratuito di DolphinRadar. Non sono richiesti accesso, installazione di app o traccia dell'account personale.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Non è richiesto l'accesso a Instagram",
+        "Funziona con browser desktop e mobili",
+        "Solo gli album Evidenzia storie pubbliche",
+        "Zero installazioni di app o estensioni"
+      ],
+      "highlights": [
+        "Apri i momenti salienti delle storie di Instagram appuntate direttamente da qualsiasi nome utente pubblico",
+        "Controlla le copertine degli album personalizzate, la sequenza di diapositive e le campagne del marchio archiviate senza effettuare l'accesso",
+        "Mantieni isolati gli account personali e quelli dell'agenzia durante la ricerca creativa competitiva"
+      ],
+      "howToSteps": [
+        "Inserisci un handle Instagram pubblico nella barra di ricerca nella parte superiore di questa pagina.",
+        "Attendi qualche istante mentre il browser recupera il riepilogo del profilo pubblico e gli album evidenziati appuntati.",
+        "Controlla le diapositive, i titoli e i fotogrammi archiviati disponibili senza richiedere l'accesso."
+      ],
+      "richSections": [
+        {
+          "heading": "Cosa rende un visualizzatore di highlight di Instagram diverso dalle storie?",
+          "paragraphs": [
+            "Le storie standard di Instagram scompaiono dopo 24 ore, a meno che il creatore non le salvi in un album in evidenza direttamente sotto la biografia del profilo. Un visualizzatore di highlight di Instagram si concentra su quelle raccolte permanenti curate (cataloghi di prodotti, menzioni stampa, riepiloghi di eventi e serie di tutorial) in modo che i ricercatori possano studiare i messaggi sempreverdi dei creatori in una scheda del browser pulita.",
+            "Poiché gli highlights rimangono visibili per mesi o anni, fungono da vetrina strutturata per gli account Instagram pubblici. Controllarli tramite un visualizzatore di highlight di Instagram online ti consente di rivedere il posizionamento del marchio, le offerte ricorrenti e il tono visivo senza accedere a un profilo personale."
+          ]
+        },
+        {
+          "heading": "Come visualizzare gli highlights di Instagram senza effettuare il login in tre passaggi",
+          "paragraphs": [
+            "Non è necessario un account masterizzatore, un plug-in del browser o un APK mobile per visualizzare i momenti salienti di Instagram senza effettuare l'accesso. Segui questo rapido flusso di lavoro del browser in tre passaggi."
+          ],
+          "items": [
+            {
+              "title": "Passaggio 1: digitare l'handle pubblico",
+              "body": "Incolla il nome utente esatto di qualsiasi creatore o marchio pubblico nella barra di ricerca in alto. Ometti spazi aggiuntivi o frammenti di URL in modo che la ricerca corrisponda in modo pulito."
+            },
+            {
+              "title": "Passaggio 2: carica la riga dell'album appuntato",
+              "body": "Il nostro visualizzatore dei momenti salienti di Instagram senza accesso all'account controlla la superficie del profilo pubblico e organizza le copertine dei momenti salienti visibili insieme alle metriche principali dell'account."
+            },
+            {
+              "title": "Passaggio 3: esamina i frame archiviati in privato",
+              "body": "Esplora le diapositive disponibili al tuo ritmo per controllare gli hook creativi, gli adesivi dei collegamenti e le tempistiche delle campagne in un browser senza effettuare l'accesso."
+            }
+          ]
+        },
+        {
+          "heading": "Cosa puoi controllare con il nostro visualizzatore di highlight di Instagram",
+          "paragraphs": [
+            "Quando guardi i momenti salienti di Instagram online per il benchmarking competitivo o la verifica dei creatori, ogni album presenta segnali editoriali distinti."
+          ],
+          "items": [
+            {
+              "title": "Trame curate del marchio",
+              "body": "Scopri come i brand raggruppano le domande frequenti, le testimonianze dei clienti e i gadget stagionali in storie di Instagram persistenti in evidenza sotto la loro biografia."
+            },
+            {
+              "title": "Coerenza visiva della copertina",
+              "body": "Controlla i set di icone, la tipografia e la disciplina dei colori negli archivi dei creatori prima di presentare una campagna di co-branding o un brief di sponsorizzazione."
+            },
+            {
+              "title": "Offerta ricorrente e cadenza di lancio",
+              "body": "Tieni traccia della frequenza con cui un concorrente aggiorna promozioni sui prezzi, codici ambasciatore o tutorial sui prodotti nelle raccolte di highlight salvate."
+            },
+            {
+              "title": "Contesto del profilo multistrumento",
+              "body": "Associa la revisione delle evidenziazioni alle tendenze dei follower e alle linee di base del coinvolgimento pubblico per verificare se i contenuti fissati riflettono ancora la domanda attiva del pubblico."
+            }
+          ]
+        },
+        {
+          "heading": "Perché le agenzie utilizzano un visualizzatore anonimo di evidenziazioni per la ricerca",
+          "paragraphs": [
+            "Le agenzie di marketing e i gestori dei social media ispezionano regolarmente decine di profili pubblici ogni settimana. L'esecuzione di tale flusso di lavoro tramite un visualizzatore di evidenziazioni anonimo evita confusione tra account."
+          ],
+          "items": [
+            {
+              "title": "Zero esposizione del conto personale",
+              "body": "Quando i team devono visualizzare i momenti salienti di Instagram in modo anonimo, mantenere le credenziali personali completamente fuori dal browser impedisce tocchi accidentali o avvisi di accesso."
+            },
+            {
+              "title": "Smontaggi creativi più rapidi",
+              "body": "La visualizzazione desktop semplifica la presa di appunti strutturati, il confronto degli angoli di copia e la condivisione dei risultati della ricerca pubblica attraverso i gruppi di ricerca del marchio."
+            },
+            {
+              "title": "Compatibilità tra dispositivi pulita",
+              "body": "Accedi gratuitamente al visualizzatore di evidenziazioni di Instagram da macOS, Windows, iOS o Android senza concedere token OAuth di terze parti."
+            },
+            {
+              "title": "Disciplina di conformità riservata al solo pubblico",
+              "body": "DolphinRadar rispetta rigorosamente le impostazioni sulla privacy dell'account e non tenta mai di aggirare i blocchi privati o gli elenchi limitati di amici stretti."
+            }
+          ]
+        },
+        {
+          "heading": "Visualizzatore dei momenti salienti di Instagram dopo 48 ore rispetto alle storie attive",
+          "paragraphs": [
+            "All'interno dell'app nativa di Instagram, l'elenco dei visualizzatori dell'autore per un frame della Storia generalmente rimane visibile fino a 48 ore dopo la pubblicazione della Storia originale. Dopo la scadenza della finestra di 48 ore, Instagram smette di visualizzare i nomi dei singoli visualizzatori sulle diapositive In evidenza più vecchie, anche se i nuovi fotogrammi aggiunti a un Evidenziazione entro le prime 48 ore registrano comunque i visualizzatori di app native.",
+            "Poiché uno spettatore esterno che mette in evidenza Instagram dopo 48 ore funziona senza accedere a una sessione Instagram, non invia mai il tuo nome personale a un elenco di spettatori nativi, anche quando un marchio fissa una nuovissima diapositiva della Storia pochi minuti dopo averla pubblicata."
+          ]
+        },
+        {
+          "heading": "Audit pratico del marchio utilizzando il nostro visualizzatore di highlight online gratuito di Instagram",
+          "paragraphs": [
+            "Supponiamo che un team di cura della pelle stia valutando dodici creatori di livello intermedio prima del lancio del secondo trimestre. Invece di accedere a un account Instagram aziendale su più laptop, lo stratega apre ciascun profilo pubblico nel nostro visualizzatore di evidenziazioni Instagram online gratuito per esaminare gli album salvati di routine, stampa e codici sconto. Entro quindici minuti, il team verifica quali creatori fissano costantemente le divulgazioni degli sponsor, mantengono le copertine ordinate e mantengono aggiornate le diapositive educative, selezionando i quattro partner più forti per la sensibilizzazione."
+          ]
+        },
+        {
+          "heading": "Ambito pubblico e limiti di privacy per i punti salienti della storia",
+          "paragraphs": [
+            "Un visualizzatore dei momenti salienti di Instagram può visualizzare solo gli album dei profili pubblici che non hanno limitato la visibilità esterna. Gli account privati ​​richiedono un seguito approvato all'interno dell'app Instagram ufficiale.",
+            "La disponibilità delle evidenziazioni dipende da ciò che il creatore tiene attualmente bloccato; le diapositive cancellate, i diritti musicali scaduti o gli adesivi bloccati per regione potrebbero non essere visualizzati nelle istantanee web pubbliche.",
+            "Utilizza DolphinRadar esclusivamente per ricerche legali sui marchi, giornalismo e analisi della concorrenza, rispettando il copyright del creatore e i termini della piattaforma."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Come guardare i momenti salienti di Instagram senza che loro lo sappiano?",
+          "a": "Apri il visualizzatore degli highlight di Instagram di DolphinRadar in qualsiasi browser e inserisci il nome utente pubblico senza accedere a Instagram. Poiché non è collegata alcuna sessione personale di Instagram, il nome del tuo account non verrà mai inviato all'elenco dei visualizzatori del creatore."
+        },
+        {
+          "q": "Instagram mostra chi ha visualizzato i tuoi momenti salienti dopo 48 ore?",
+          "a": "All'interno dell'app nativa di Instagram, gli elenchi dei visualizzatori scadono 48 ore dopo la pubblicazione della Storia originale. Tuttavia, se un creatore aggiunge una nuova storia a un momento saliente entro le prime 48 ore, i visualizzatori dell'app nativa vengono comunque registrati, mentre la navigazione senza accesso mantiene il tuo handle sempre fuori dall'elenco."
+        },
+        {
+          "q": "Posso visualizzare i momenti salienti delle storie di Instagram in modo anonimo per un account privato?",
+          "a": "No. Gli account Instagram privati limitano tutte le storie, i momenti salienti e i post ai follower approvati all'interno dell'app ufficiale. DolphinRadar funziona solo con profili pubblici."
+        },
+        {
+          "q": "Questo visualizzatore di highlight di Instagram è gratuito da utilizzare sui telefoni cellulari?",
+          "a": "Sì. L'interfaccia web funziona senza problemi in Safari, Chrome e Firefox sia su telefoni che su desktop senza richiedere il download o la registrazione di app."
+        },
+        {
+          "q": "Ho bisogno di un account Instagram per controllare gli highlights appuntati?",
+          "a": "Non è necessario alcun account Instagram. Puoi cercare gli archivi pubblici dei creatori direttamente dal tuo browser ed esaminare i dettagli Evidenzia disponibili senza effettuare l'accesso."
+        },
+        {
+          "q": "Perché alcuni album in evidenza mancano su un profilo pubblico?",
+          "a": "I creatori possono sbloccare, archiviare o eliminare gli elementi in evidenza in qualsiasi momento. I limiti temporanei di frequenza di Instagram o le impostazioni dell'account con limiti di età possono anche impedire la visualizzazione pubblica di determinati album."
+        }
+      ],
+      "finalCta": {
+        "heading": "Combina la revisione delle evidenziazioni con i report completi delle attività",
+        "body": "Associa la ricerca degli album Evidenzia alle sequenze temporali settimanali dei follower, ai dettagli sul coinvolgimento e alle esportazioni CSV di DolphinRadar in un unico spazio di lavoro del browser.",
+        "ctaText": "Apri il report di esempio interattivo",
+        "href": "/sample-report"
+      }
+    },
+    {
+      "slug": "instagram-fake-follower-checker",
+      "name": "Controllo dei follower falsi di Instagram",
+      "shortTitle": "Controllo follower falsi",
+      "badge": "Controllo del pubblico",
+      "heroTitle": "Controllo online dei follower falsi di Instagram",
+      "description": "Controlla gli account Instagram pubblici per individuare picchi di follower sospetti, cluster di bot dormienti e discrepanze nel coinvolgimento prima di firmare qualsiasi accordo con i creator.",
+      "metaTitle": "Controllo follower falsi di Instagram – gratuito | DolphinRadar",
+      "metaDescription": "Controlla gli account pubblici per rilevare picchi di bot e lacune di coinvolgimento con il controllo dei falsi follower di Instagram di DolphinRadar. Controllo gratuito del browser con accesso zero all'account.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Non è necessaria alcuna password Instagram",
+        "Segnali di follower e coinvolgimento pubblici",
+        "Costruito per i team di valutazione degli influencer",
+        "Controllo istantaneo basato su browser"
+      ],
+      "highlights": [
+        "Individua picchi anomali di follower che divergono nettamente dai Mi piace e dai commenti visibili",
+        "Esaminare gli indicatori di qualità del pubblico pubblico prima di impegnare i budget di sponsorizzazione",
+        "Esegui rapidi controlli pre-campagna sugli account creator senza collegare il tuo accesso Instagram"
+      ],
+      "howToSteps": [
+        "Inserisci qualsiasi nome utente Instagram pubblico nella barra di ricerca in alto.",
+        "Esamina la traiettoria dei follower pubblici, l'equilibrio del coinvolgimento e i rapporti di attività osservabili.",
+        "Confronta i risultati con i benchmark di nicchia prima di approvare una partnership con il marchio."
+      ],
+      "richSections": [
+        {
+          "heading": "Cosa misura effettivamente un falso follower di Instagram",
+          "paragraphs": [
+            "I conteggi grezzi dei follower raramente raccontano la storia completa della reale portata di un creatore. Un sistema di controllo dei falsi follower di Instagram valuta i segnali osservabili del profilo pubblico (equilibrio follower-following, Mi piace e commenti medi relativi alle dimensioni del pubblico e improvvisi salti verticali nel volume dei follower) per contrassegnare gli account che potrebbero essere gonfiati da script automatizzati o fattorie acquistate.",
+            "Invece di fare affidamento su congetture, eseguire un controllo strutturato della qualità del pubblico aiuta gli esperti di marketing a distinguere il vero slancio della comunità dalle esplosioni di crescita inorganica. Quando controlli sistematicamente i follower falsi su Instagram, proteggi il ROI della campagna prima che venga firmato un singolo contratto."
+          ]
+        },
+        {
+          "heading": "Come controllare i follower falsi sui profili degli account Instagram",
+          "paragraphs": [
+            "Utilizza questo semplice flusso di lavoro in tre passaggi per esaminare gli account dei creatori pubblici in pochi secondi senza dover accedere all'account."
+          ],
+          "items": [
+            {
+              "title": "Passaggio 1: inserisci l'ID del creatore",
+              "body": "Digita il nome utente pubblico di Instagram nella barra di ricerca nella parte superiore della pagina. Non è richiesta alcuna password Instagram, cookie di sessione o autorizzazione dell'app."
+            },
+            {
+              "title": "Passaggio 2: ispeziona i segnali di crescita e rapporto",
+              "body": "Confronta il totale dei follower visibili con i Mi piace dei post recenti, la profondità dei commenti e il conteggio dei follower per eseguire un controllo di base dei follower falsi di Instagram."
+            },
+            {
+              "title": "Passaggio 3: controllo incrociato dei benchmark di nicchia",
+              "body": "Verifica se il coinvolgimento è in linea con i colleghi dello stesso livello di follower e segnala picchi improvvisi di migliaia di follower privi di un Reel virale corrispondente."
+            }
+          ]
+        },
+        {
+          "heading": "Principali segnali di allarme emersi dal nostro strumento di controllo dei follower dei bot su Instagram",
+          "paragraphs": [
+            "Sebbene nessuna scansione pubblica sia in grado di ispezionare i log delle piattaforme private, un controllo dei follower dei bot di Instagram evidenzia quattro anomalie statistiche ricorrenti."
+          ],
+          "items": [
+            {
+              "title": "Picchi improvvisi del seguace della scala",
+              "body": "I post virali legittimi creano una curva regolare di più giorni, mentre i lotti di bot acquistati spesso producono bruschi balzi durante la notte seguiti da un costante decadimento settimanale."
+            },
+            {
+              "title": "Rapporti like-follower crollati",
+              "body": "Un account che vanta 100.000 follower ma con una media inferiore a 150 Mi piace per post è un classico segnale di avvertimento quando si impara a individuare i falsi follower su Instagram."
+            },
+            {
+              "title": "Thread di commenti ripetitivi generici",
+              "body": "Stringhe di risposte identiche con una sola emoji o frasi promozionali fuori tema spesso indicano capacità di coinvolgimento piuttosto che un autentico interesse dell'acquirente."
+            },
+            {
+              "title": "Modelli di abbandono estremi seguenti",
+              "body": "I profili che seguono e smettono di seguire in modo aggressivo migliaia di account ogni mese spesso accumulano follower passivi o dormienti che non interagiscono mai con i post futuri."
+            }
+          ]
+        },
+        {
+          "heading": "Perché i marchi si affidano a un controllo dei follower falsi di Instagram prima di pagare",
+          "paragraphs": [
+            "Le metriche di vanità gonfiate drenano silenziosamente i budget di sponsorizzazione tra i marchi di consumo e le agenzie di marketing. La creazione di una fase di verifica ripetibile previene costose allocazioni errate."
+          ],
+          "items": [
+            {
+              "title": "Proteggi i budget di sponsorizzazione",
+              "body": "Lo screening dei creatori con uno strumento gratuito per il controllo dei falsi follower di Instagram prima di negoziare le tariffe impedisce ai team di pagare CPM premium per il pubblico inattivo."
+            },
+            {
+              "title": "Selezione più rapida delle agenzie",
+              "body": "Abbina questo strumento di controllo di Instagram al flusso di lavoro dei follower falsi con i benchmark del tasso di coinvolgimento per esaminare venti candidati nel tempo necessario per esaminarne uno manualmente."
+            },
+            {
+              "title": "Segnalazione di clienti difendibili",
+              "body": "Fornisci alle parti interessate parametri chiari e osservabili (rapporto follower, qualità dei commenti e stabilità della crescita) per giustificare il motivo per cui account di creatori specifici sono stati inclusi nell'elenco finale."
+            },
+            {
+              "title": "Funzionamento sicuro solo tramite browser",
+              "body": "I team possono controllare i follower dei bot Instagram gratuitamente da qualsiasi laptop aziendale senza rischiare le credenziali Instagram aziendali o attivare controlli di sicurezza."
+            }
+          ]
+        },
+        {
+          "heading": "Velocità di crescita organica rispetto ai picchi dei bot acquistati",
+          "paragraphs": [
+            "La crescita organica in genere segue catalizzatori riconoscibili: un Reel ad alta fidelizzazione, una collaborazione con un marchio, una copertura stampa o una domanda di ricerca stagionale. Mi piace, salvataggi e commenti sostanziali crescono di pari passo con i nuovi follower e la fidelizzazione rimane stabile settimane dopo.",
+            "Le punte dei bot acquistati si muovono nella direzione opposta. Il totale dei follower aumenta bruscamente mentre le conversazioni relative ai commenti rimangono piatte o generiche, e le istantanee successive mostrano un notevole abbandono mentre Instagram elimina gli account automatizzati."
+          ]
+        },
+        {
+          "heading": "Esempio di procedura dettagliata per la valutazione degli influencer con il nostro strumento di controllo di Instagram",
+          "paragraphs": [
+            "Consideriamo un torrefattore di caffè DTC che mette a confronto due creatori di lifestyle che quotano entrambi $ 1.800 per bobina con circa 65.000 follower. L'esecuzione di entrambi i contatti attraverso il nostro strumento di controllo di Instagram rivela che il Creator A è cresciuto costantemente nell'arco di sei mesi con un coinvolgimento del 3,8% e domande ponderate sui prodotti nei commenti, mentre il Creator B è aumentato di 18.000 follower in 48 ore senza breakout Reel e un tasso di coinvolgimento dello 0,35%. Facendo una pausa per individuare in anticipo i follower falsi, il brand evita una spesa pubblicitaria sprecata e prenota il creatore il cui pubblico effettivamente converte."
+          ]
+        },
+        {
+          "heading": "Limiti della metodologia per un sito Web gratuito per il controllo dei follower falsi di Instagram",
+          "paragraphs": [
+            "Ogni sito Web gratuito di controllo dei follower falsi di Instagram valuta i segnali osservabili pubblicamente anziché la telemetria anti-spam Meta privata; trattare l’output come prova di screening direzionale, non come verdetto ufficiale della piattaforma.",
+            "Gli account che di recente hanno cambiato nicchia, si sono presi una pausa per pubblicare o attirano un pubblico molto in agguato (come notizie o pagine di riferimento) possono mostrare un coinvolgimento inferiore senza avere follower falsi su Instagram.",
+            "Combina sempre lo screening pubblico automatizzato con l'ispezione manuale dei reel recenti, dell'autenticità dei commenti e degli screenshot di Instagram Insights proprietari richiesti direttamente al creatore durante le partnership con i brand."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Quanto è accurato il controllo dei follower falsi di Instagram?",
+          "a": "Un controllore pubblico è molto efficace nell’individuare i principali segnali d’allarme statistici, come improvvisi aumenti innaturali dei follower e gravi discrepanze nel coinvolgimento, anche se solo Instagram conserva i dati interni di verifica dei bot. Abbina sempre lo screening automatizzato ai controlli manuali dei commenti."
+        },
+        {
+          "q": "Posso controllare i follower falsi su Instagram senza effettuare l'accesso?",
+          "a": "Sì. DolphinRadar ispeziona i segnali del profilo pubblico direttamente nel tuo browser e non richiede mai la password Instagram, il codice a due fattori o la sessione dell'account."
+        },
+        {
+          "q": "Quale percentuale di follower sospetti è normale sui conti reali?",
+          "a": "Anche gli account pubblici sani e rigorosamente organici accumulano comunemente nel tempo dal 5% al 15% di follower spam inattivi, abbandonati o automatizzati semplicemente per la loro apparizione su Esplora e sugli hashtag pubblici."
+        },
+        {
+          "q": "Come rilevare manualmente i follower falsi su Instagram insieme a uno strumento?",
+          "a": "Cerca tre rapidi indizi: confronta i Mi piace dei post recenti con i follower totali, scansiona i commenti per individuare emoji generici ripetitivi ed esamina una manciata di follower recenti per foto del profilo mancanti o handle senza senso."
+        },
+        {
+          "q": "Questo strumento di controllo dei follower dei bot di Instagram funziona sui profili privati?",
+          "a": "No. Gli account Instagram privati nascondono gli elenchi di follower e pubblicano il coinvolgimento dalla vista pubblica. Solo gli account creatori pubblici e aziendali possono essere controllati."
+        },
+        {
+          "q": "Un creatore saprà se eseguo un controllo della qualità del pubblico sul suo handle?",
+          "a": "No. La revisione delle metriche pubbliche tramite uno strumento di controllo basato su browser non invia notifiche né registra il tuo nome utente Instagram personale sull'account del creatore."
+        }
+      ],
+      "finalCta": {
+        "heading": "Approfondisci con il monitoraggio completo delle attività settimanali e della crescita",
+        "body": "Vai oltre un controllo una tantum: esamina la velocità storica dei follower, i modelli di unfollower e i report dei creatori pronti per CSV in DolphinRadar.",
+        "ctaText": "Esplora il report di esempio interattivo",
+        "href": "/sample-report"
+      }
     }
   ],
   "ui": {
@@ -3342,6 +3656,8 @@
     "/tools/instagram-likes-viewer": "Visualizzatore like Instagram DolphinRadar con schede dei post pubblici, caroselli e Reel più apprezzati",
     "/tools/instagram-following-viewer": "Strumento DolphinRadar per vedere chi segue una persona su Instagram con mappa delle connessioni pubbliche per nicchia",
     "/tools/instagram-comment-viewer": "Visualizzatore commenti Instagram DolphinRadar con elenco ordinato dei commenti pubblici e distribuzione dei temi ricorrenti",
-    "/tools/instagram-profile-viewer": "Visualizzatore profilo Instagram anonimo DolphinRadar per vedere profilo Instagram senza account con bio, statistiche follower e griglia post"
+    "/tools/instagram-profile-viewer": "Visualizzatore profilo Instagram anonimo DolphinRadar per vedere profilo Instagram senza account con bio, statistiche follower e griglia post",
+    "/tools/instagram-highlight-viewer": "DolphinRadar Instagram Highlight Viewer che mostra gli album pubblici delle storie evidenziate e l'anteprima delle diapositive archiviate senza effettuare il login",
+    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker che mostra le metriche di autenticità del pubblico pubblico e il grafico delle anomalie della velocità dei follower nell'arco di 14 giorni"
   }
 }

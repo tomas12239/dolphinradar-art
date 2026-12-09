@@ -13,6 +13,7 @@ interface SiteHeaderProps {
   locale?: Locale;
   header: Messages["header"];
   authLabels: AuthLabels;
+  toolkitLinks?: { slug: string; shortTitle: string }[];
   switchLanguageAria: string;
 }
 
@@ -20,10 +21,13 @@ export function SiteHeader({
   locale = DEFAULT_LOCALE,
   header,
   authLabels,
+  toolkitLinks = [],
   switchLanguageAria,
 }: SiteHeaderProps) {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
+  const [mobileToolsOpen, setMobileToolsOpen] = useState(false);
 
   const navLinks = [
     { href: localizePath("/#features", locale), baseHref: "/#features", label: header.nav.features },
@@ -53,13 +57,57 @@ export function SiteHeader({
               const active =
                 item.baseHref !== "/#features" &&
                 (pathname === item.href || pathname.startsWith(`${item.href}/`));
+              if (item.baseHref === "/tools" && toolkitLinks.length > 0) {
+                return (
+                  <div
+                    key={item.href}
+                    className={`nav-dropdown${toolsOpen ? " open" : ""}`}
+                    onMouseEnter={() => setToolsOpen(true)}
+                    onMouseLeave={() => setToolsOpen(false)}
+                  >
+                    <button
+                      type="button"
+                      className={`nav-link nav-dropdown-trigger${active ? " nav-link-active" : ""}`}
+                      aria-expanded={toolsOpen}
+                      aria-haspopup="menu"
+                      onClick={() => setToolsOpen((v) => !v)}
+                    >
+                      <span>{item.label}</span>
+                      <span className="nav-caret" aria-hidden="true">▾</span>
+                    </button>
+                    <div className="nav-dropdown-menu" role="menu">
+                      <Link
+                        href={item.href}
+                        className="nav-dropdown-all"
+                        role="menuitem"
+                        onClick={() => setToolsOpen(false)}
+                      >
+                        <span>{header.freeToolsCta}</span>
+                      </Link>
+                      <div className="nav-dropdown-grid">
+                        {toolkitLinks.map((tool) => (
+                          <Link
+                            key={tool.slug}
+                            href={localizePath(`/tools/${tool.slug}`, locale)}
+                            className="nav-dropdown-item"
+                            role="menuitem"
+                            onClick={() => setToolsOpen(false)}
+                          >
+                            <span>{tool.shortTitle}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                );
+              }
               return (
                 <Link
                   key={item.href}
                   href={item.href}
                   className={`nav-link${active ? " nav-link-active" : ""}`}
                 >
-                  {item.label}
+                  <span>{item.label}</span>
                 </Link>
               );
             })}
@@ -116,11 +164,44 @@ export function SiteHeader({
               onNavigate={() => setOpen(false)}
             />
             <AuthHeaderControls mobile locale={locale} labels={authLabels} />
-            {navLinks.map((item) => (
-              <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
-                {item.label}
-              </Link>
-            ))}
+            {navLinks.map((item) => {
+              if (item.baseHref === "/tools" && toolkitLinks.length > 0) {
+                return (
+                  <div key={item.href} className="mobile-tools-group">
+                    <button
+                      type="button"
+                      className="mobile-tools-toggle"
+                      aria-expanded={mobileToolsOpen}
+                      onClick={() => setMobileToolsOpen((v) => !v)}
+                    >
+                      <span>{item.label}</span>
+                      <span aria-hidden="true">{mobileToolsOpen ? "▴" : "▾"}</span>
+                    </button>
+                    {mobileToolsOpen && (
+                      <div className="mobile-tools-list">
+                        <Link href={item.href} onClick={() => setOpen(false)}>
+                          <span>{header.freeToolsCta}</span>
+                        </Link>
+                        {toolkitLinks.map((tool) => (
+                          <Link
+                            key={tool.slug}
+                            href={localizePath(`/tools/${tool.slug}`, locale)}
+                            onClick={() => setOpen(false)}
+                          >
+                            <span>{tool.shortTitle}</span>
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                );
+              }
+              return (
+                <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
+                  <span>{item.label}</span>
+                </Link>
+              );
+            })}
             <Link
               href={sampleHref}
               className="btn btn-primary"

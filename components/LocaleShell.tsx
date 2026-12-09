@@ -79,6 +79,7 @@ gtag('config', '${SITE_CONFIG.gaMeasurementId}');`}
           locale={locale}
           header={header}
           authLabels={ui.auth}
+          toolkitLinks={footerToolkitLinks}
           switchLanguageAria={ui.switchLanguageAria}
         />
         <main>{children}</main>
