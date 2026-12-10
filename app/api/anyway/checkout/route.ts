@@ -68,11 +68,17 @@ export async function POST(req: Request) {
       tableName("orders"),
       `user_uuid=eq.${encodeURIComponent(user.uuid)}&checkout_attempt_id=eq.${encodeURIComponent(attemptId)}&select=*&limit=1`,
     );
+    let effectiveAttemptId = attemptId;
     if (existing[0]) {
-      if (existing[0].product_id !== product.product_id) {
-        return Response.json({ code: 409, message: "Checkout attempt conflict" }, { status: 409 });
-      }
-      if (existing[0].checkout_url) {
+      const existingAgeMs = Number.isFinite(Date.parse(existing[0].created_at || ""))
+        ? Date.now() - Date.parse(existing[0].created_at || "")
+        : Infinity;
+      const isFreshSameProduct =
+        existing[0].status === "created" &&
+        existing[0].product_id === product.product_id &&
+        existing[0].anyway_status !== "failed" &&
+        existingAgeMs < 20 * 60 * 1000;
+      if (isFreshSameProduct && existing[0].checkout_url) {
         return Response.json(
           {
             code: 0,
@@ -85,12 +91,11 @@ export async function POST(req: Request) {
           { status: 200 },
         );
       }
-      if (existing[0].anyway_status === "failed") {
-        return Response.json(
-          { code: 502, message: "Previous checkout attempt failed; please retry" },
-          { status: 502 },
-        );
+      if (existing[0].status === "paid") {
+        return Response.json({ code: 409, message: "Order already paid" }, { status: 409 });
       }
+      // Stale (>20m), failed, or plan switched: rotate attemptId to mint a fresh checkout session!
+      effectiveAttemptId = `${attemptId.slice(0, 62)}_${Date.now().toString(36)}`;
     }
 
     const orderNo = makeOrderNo();
@@ -108,7 +113,7 @@ export async function POST(req: Request) {
       interval: product.interval,
       credits: product.credits,
       status: "created",
-      checkout_attempt_id: attemptId,
+      checkout_attempt_id: effectiveAttemptId,
       anyway_status: "creating",
       created_at: now,
       updated_at: now,
@@ -129,7 +134,7 @@ export async function POST(req: Request) {
         interval: product.interval,
         successUrl,
         cancelUrl,
-        checkoutAttemptId: attemptId,
+        checkoutAttemptId: effectiveAttemptId,
       });
 
     await sbUpdate(
