@@ -5,7 +5,7 @@ import { PricingCardsClient } from "@/components/PricingCardsClient";
 import { SampleReportClient } from "@/components/SampleReportClient";
 import { PaySuccessClient } from "@/components/PaySuccessClient";
 import { LegalDocumentView } from "@/components/LegalDocumentView";
-import { SITE_CONFIG } from "@/lib/site-config";
+import { absoluteUrl, SITE_CONFIG } from "@/lib/site-config";
 import { localizePath, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n";
 
@@ -111,9 +111,64 @@ export function PricingView({
   locale: Locale;
   messages: Messages;
 }) {
-  const { pricing: t, pricingPlans, ui, pageVisualAlts } = messages;
+  const { pricing: t, pricingPlans, ui, pageVisualAlts, meta } = messages;
+  const pricingUrl = absoluteUrl(localizePath("/pricing", locale));
+  const homeUrl = absoluteUrl(localizePath("/", locale));
+  const parseUsd = (raw: string) => {
+    const m = raw.replace(/,/g, "").match(/\d+(?:\.\d{1,2})?/);
+    return m ? Number(m[0]).toFixed(2) : "0";
+  };
+  const pricingJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "@id": `${pricingUrl}#app`,
+    name: meta.brandName,
+    description: t.subtitle,
+    url: pricingUrl,
+    applicationCategory: "BusinessApplication",
+    operatingSystem: "Web",
+    inLanguage: locale,
+    offers: [
+      {
+        "@type": "Offer",
+        name: `${meta.brandName} Free Public Profile Lookup`,
+        price: "0",
+        priceCurrency: "USD",
+        availability: "https://schema.org/InStock",
+        url: homeUrl,
+        description: "Free browser public Instagram profile checks and sample reports.",
+      },
+      ...pricingPlans.flatMap((plan) => [
+        {
+          "@type": "Offer",
+          name: `${meta.brandName} ${plan.name} (Annual)`,
+          price: parseUsd(plan.annualPrice),
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: `${pricingUrl}#${plan.id}-annual`,
+          description: `${plan.annualPrice}${t.annualSuffix} — ${plan.tagline}`,
+        },
+        {
+          "@type": "Offer",
+          name: `${meta.brandName} ${plan.name} (Monthly)`,
+          price: parseUsd(plan.monthlyPrice),
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: `${pricingUrl}#${plan.id}-monthly`,
+          description: `${plan.monthlyPrice}${t.monthlySuffix} — ${plan.tagline}`,
+        },
+      ]),
+    ],
+  };
+
   return (
     <section className="section">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(pricingJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
       <div className="container">
         <div className="section-head">
           <span className="section-kicker">{t.kicker}</span>

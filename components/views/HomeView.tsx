@@ -31,20 +31,61 @@ export function HomeView({
   } = messages;
 
   const homeUrl = absoluteUrl(localizePath("/", locale));
+  const pricingUrl = absoluteUrl(localizePath("/pricing", locale));
+  const parseUsd = (raw: string) => {
+    const m = raw.replace(/,/g, "").match(/\d+(?:\.\d{1,2})?/);
+    return m ? Number(m[0]).toFixed(2) : "0";
+  };
 
   const homeJsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "SoftwareApplication",
+        "@id": `${homeUrl}#app`,
         name: meta.brandName,
         applicationCategory: "BusinessApplication",
         operatingSystem: "Web",
         url: homeUrl,
+        inLanguage: locale,
         description: meta.shortDescription,
+        featureList: toolkitItems.map((item) => item.name),
+        offers: [
+          {
+            "@type": "Offer",
+            name: `${meta.brandName} Free Public Profile Lookup`,
+            price: "0",
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+            url: homeUrl,
+            description: "Free browser public Instagram profile checks and sample reports without Instagram login.",
+          },
+          ...pricingPlans.flatMap((plan) => [
+            {
+              "@type": "Offer",
+              name: `${meta.brandName} ${plan.name} (Annual)`,
+              price: parseUsd(plan.annualPrice),
+              priceCurrency: "USD",
+              availability: "https://schema.org/InStock",
+              url: `${pricingUrl}#${plan.id}-annual`,
+              description: `${plan.annualPrice}${pricing.annualSuffix} — ${plan.tagline}`,
+            },
+            {
+              "@type": "Offer",
+              name: `${meta.brandName} ${plan.name} (Monthly)`,
+              price: parseUsd(plan.monthlyPrice),
+              priceCurrency: "USD",
+              availability: "https://schema.org/InStock",
+              url: `${pricingUrl}#${plan.id}-monthly`,
+              description: `${plan.monthlyPrice}${pricing.monthlySuffix} — ${plan.tagline}`,
+            },
+          ]),
+        ],
       },
       {
         "@type": "FAQPage",
+        "@id": `${homeUrl}#faq`,
+        inLanguage: locale,
         mainEntity: faqs.map((item) => ({
           "@type": "Question",
           name: item.q,
@@ -61,7 +102,9 @@ export function HomeView({
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(homeJsonLd).replace(/</g, "\\u003c"),
+        }}
       />
 
       {/* 01 Hero */}
