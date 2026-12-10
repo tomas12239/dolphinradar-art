@@ -3559,6 +3559,168 @@
         "ctaText": "Verken het interactieve voorbeeldrapport",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "last30days-social-search",
+      "name": "Last30days Social Search",
+      "shortTitle": "30-dagen zoeken",
+      "badge": "30-dagen inzicht",
+      "heroTitle": "Last30days Social Search online",
+      "description": "Bekijk openbare signalen van de afgelopen 30 dagen, Instagram-volgersgroei en actuele social trends direct in je browser zonder inloggen.",
+      "metaTitle": "Last30days Social Search — Gratis online | DolphinRadar",
+      "metaDescription": "Voer een Last30days Social Search uit op openbare Instagram-profielen en 30-dagen signalen in je browser – gratis en zonder inloggen.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Doorlopend 30-dagen venster",
+        "Geen Instagram-login nodig",
+        "Platformoverstijgende trendcontext",
+        "CSV-export in de browser"
+      ],
+      "highlights": [
+        "Analyseer openbare Instagram-volgersgroei, recente volglijstwijzigingen en interactieritme over 30 dagen",
+        "Koppel creator-activiteit aan verse community-discussies zonder lokale terminalscripts te installeren",
+        "Exporteer overzichtelijke CSV-bestanden voor klantrapporten, influencer-selectie en concurrentieonderzoek"
+      ],
+      "howToSteps": [
+        "Vul bovenin een openbare Instagram-gebruikersnaam in of kies direct een voorbeeldprofiel.",
+        "Bekijk de 30-dagen volgerscurve, zichtbare interactieratio's en opkomende onderwerpclusters.",
+        "Vergelijk de signalen met vergelijkbare accounts en download gestructureerde CSV-overzichten."
+      ],
+      "richSections": [
+        {
+          "heading": "Zo voer je een Last30days Social Search uit in drie stappen",
+          "paragraphs": [
+            "Open een desktop- of mobiele browser om openbare socialmedia-activiteit over de afgelopen 30 dagen te volgen zonder wachtwoord of lokale installatie."
+          ],
+          "items": [
+            {
+              "title": "Stap 1: Voer een openbaar profiel in",
+              "body": "Typ een openbare Instagram-gebruikersnaam in de zoekbalk hierboven of klik op een voorbeeldprofiel om het dashboard direct te bekijken."
+            },
+            {
+              "title": "Stap 2: Bekijk openbare 30-dagen signalen",
+              "body": "Onze socialmedia-zoektool bundelt volgerssnelheid, recente volglijstwijzigingen en het zichtbare postritme van de laatste maand."
+            },
+            {
+              "title": "Stap 3: Vergelijk benchmarks en exporteer CSV",
+              "body": "Leg stijgende onderwerpen naast branchegenoten en download nette CSV-tabellen voor doorlopende merkmonitoring."
+            }
+          ]
+        },
+        {
+          "heading": "Waarom Last30days Social Search beter werkt dan oude webresultaten",
+          "paragraphs": [
+            "Klassieke zoekmachines tonen vaak artikelen van twee of drie jaar geleden, lang nadat de voorkeur van het publiek is verschoven. Een gerichte Last30days Social Search richt zich op verse openbare interacties en laat zien waar creators en communities nu op reageren — van Instagram Reels tot gesprekken op Reddit, X, YouTube en TikTok.",
+            "Deze 30-dagen onderzoeksmethode, bekend van het open-source MIT-project last30days-skill op GitHub, laat zien hoeveel scherper analyses worden zodra oude ruis wegvalt. DolphinRadar brengt die discipline direct naar openbare social profielen in je browser, zonder commandoregel."
+          ]
+        },
+        {
+          "heading": "Zes functies van onze socialmedia-zoekmachine",
+          "paragraphs": [
+            "Gebouwd voor snelle browseranalyse, belicht deze gratis werkruimte zes concrete signalen van recente accountactiviteit."
+          ],
+          "items": [
+            {
+              "title": "Doorlopende 30-dagen momentopnamen",
+              "body": "Meet netto volgerswinst, wekelijkse ontvolgers en plaatsingsritme over de laatste maand in plaats van verouderde totaalcijfers."
+            },
+            {
+              "title": "Signalen uit het volgnetwerk",
+              "body": "Signaleer nieuw gevolgde partners, fotografen en merken op tijd om opkomende samenwerkingen en lanceringen te herkennen."
+            },
+            {
+              "title": "Instagram-trendtracking per niche",
+              "body": "Combineer Instagram-trendtracking met gewogen themaclusters om te zien welke formats en hashtags deze maand sterke reacties oproepen."
+            },
+            {
+              "title": "Context voor socialmedia-vermeldingen",
+              "body": "Koppel openbare vermeldingssignalen aan de toon in reacties om echte kopersvragen rond een lancering helder in kaart te brengen."
+            },
+            {
+              "title": "Browser-OSINT zonder inlogrisico",
+              "body": "Voer socialmedia-OSINT online uit vanuit elk browsertabblad zonder Instagram-wachtwoorden, cookies of app-rechten te delen."
+            },
+            {
+              "title": "Spreadsheet-klare CSV-rapportages",
+              "body": "Download nette volgerslogs en interactiecijfers direct geschikt voor Excel, Google Sheets en wekelijkse teamupdates."
+            }
+          ]
+        },
+        {
+          "heading": "Praktijkvoorbeeld creator-onderzoek met socialmedia-intelligentie",
+          "paragraphs": [
+            "Stel dat een hardloopmerk een voorjaarslancering plant en voor maandag tien regionale Instagram-lopers moet selecteren. In plaats van oude bureaulijsten te hergebruiken, bekijkt de campagneleider via deze gratis socialmedia-zoektool de volgerscurve van de afgelopen 30 dagen, nieuwe gevolgde merken en echte vragen in openbare reacties.",
+            "Binnen een uur blijven vier creators over bij wie het publiek al drie weken actief vraagt naar demping voor onverharde paden, terwijl twee profielen met teruglopende interactie na een nichewissel afvallen. Verse socialmedia-intelligentie houdt elk budget gericht op actuele vraag."
+          ]
+        },
+        {
+          "heading": "30-dagen Social Trend Tracker vs. Traditionele webzoekmachine",
+          "paragraphs": [
+            "Een gerichte 30-dagen social trend tracker geeft voorrang aan actuele community-signalen, zichtbare volgveranderingen en recente reactiedraden uit de afgelopen vier weken. Ideaal voor snelle influencer-audits en campagnes.",
+            "Traditionele webzoekmachines blijven sterk voor tijdloze handleidingen, documentatie en persarchieven, maar lopen vaak weken achter op visuele verschuivingen op sociale netwerken."
+          ]
+        },
+        {
+          "heading": "Wie Last30days Social Search dagelijks gebruikt",
+          "paragraphs": [
+            "Marketingteams, onderzoeksanalisten en zelfstandige creators vertrouwen op gestructureerde 30-dagen snapshots om echte groei te toetsen."
+          ],
+          "items": [
+            {
+              "title": "Marketingbureaus & influencerteams",
+              "body": "Bureaus voeren snelle controles uit voor campagnes om te zien of volgersgroei, reactiekwaliteit en nichefocus deze maand gezond zijn."
+            },
+            {
+              "title": "OSINT-analisten & concurrentieonderzoekers",
+              "body": "Analisten brengen openbare netwerkverschuivingen, interesseclusters en activiteitspatronen in kaart zonder privéaccounts te raken."
+            },
+            {
+              "title": "Zelfstandige creators & merkbeheerders",
+              "body": "Oprichters en creators bestuderen het postritme van branchegenoten en stijgende thema's om Reels en samenwerkingen te plannen."
+            }
+          ]
+        },
+        {
+          "heading": "Grenzen van openbare data bij Last30days Social Search",
+          "paragraphs": [
+            "Elke zoekopdracht op DolphinRadar gebruikt uitsluitend openbaar zichtbare profielgegevens; privéaccounts, directe berichten, Beste Vrienden-Stories en interne Insights blijven onbereikbaar.",
+            "Ingebouwde voorbeeldprofielen (@wanderlust.maya, @studio.kairo en @techcraft.lab) zijn duidelijk gelabeld zodat je grafieken en CSV-export kunt bekijken voor je eigen lijsten volgt.",
+            "DolphinRadar is een onafhankelijke webdienst — niet gelieerd aan Instagram, Meta Platforms, Inc. of de beheerders van mvanhorn/last30days-skill — en verwerkt verwijderverzoeken via support@dolphinradar.art binnen 1–2 werkdagen."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Wat meet een Last30days Social Search precies?",
+          "a": "De tool richt zich op openbaar zichtbare activiteit van de afgelopen 30 dagen — zoals volgersontwikkeling, nieuwe volgersrelaties, zichtbare interactieratio's en onderwerpclusters — zodat beslissingen aansluiten bij het huidige momentum."
+        },
+        {
+          "q": "Is Last30days Social Search gratis of welke pakketten zijn er?",
+          "a": "Basiscontroles in de browser en voorbeeldrapporten zijn gratis zonder Instagram-login. Voor terugkerende watchlists en volledige CSV-export biedt DolphinRadar Starter ($9,99/mnd jaarlijks of $14,99/mnd maandelijks tot 3 accounts), Pro Growth ($19,99/mnd jaarlijks of $29,99/mnd tot 15 accounts) en Agency ($54,99/mnd jaarlijks of $79,99/mnd tot 50 accounts), met 14 dagen terugbetalingsregeling op de eerste aankoop."
+        },
+        {
+          "q": "Hoe verhoudt DolphinRadar zich tot het open-source project last30days-skill op GitHub?",
+          "a": "Het MIT-project last30days-skill op GitHub maakte 30-dagen social onderzoek in CLI-tools populair. DolphinRadar vertaalt die werkwijze naar een directe webomgeving voor openbare Instagram-analyse en CSV-rapportage."
+        },
+        {
+          "q": "Heb ik een Instagram-login of extensie nodig?",
+          "a": "Nee. DolphinRadar werkt direct in desktop- en mobiele browsers zonder Instagram-wachtwoord, tweestapscodes of extensies."
+        },
+        {
+          "q": "Kan deze tool privéaccounts of directe berichten bekijken?",
+          "a": "Nee. DolphinRadar respecteert privacyinstellingen strikt en onderzoekt alleen openbare profielen."
+        },
+        {
+          "q": "Kan ik 30-dagen resultaten exporteren naar CSV?",
+          "a": "Ja. Je kunt de exacte CSV-indeling direct bekijken in het voorbeeldrapport, en betaalde lijsten leveren schone bestanden voor Excel en Google Sheets."
+        }
+      ],
+      "finalCta": {
+        "heading": "Breid je socialmedia-OSINT uit met duidelijke DolphinRadar-pakketten",
+        "body": "Start gratis in je browser of vergelijk Starter, Pro Growth en Agency voor doorlopende 30-dagen watchlists, volgerstijdlijnen en CSV-exports.",
+        "ctaText": "Bekijk pakketten en prijzen",
+        "href": "/pricing"
+      }
     }
   ],
   "ui": {
@@ -3658,6 +3820,7 @@
     "/tools/instagram-comment-viewer": "DolphinRadar tool voor Instagram reacties bekijken met gestructureerde openbare reactiethreads en gespreksthema's",
     "/tools/instagram-profile-viewer": "DolphinRadar tool voor Instagram profiel anoniem bekijken met openbare bio, volgersstatistieken en berichtenoverzicht zonder account",
     "/tools/instagram-highlight-viewer": "DolphinRadar Instagram Highlight Viewer toont vastgezette openbare Story Highlight-albums en gearchiveerde diavoorvertoning zonder inloggen",
-    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker toont authenticiteitsstatistieken van het publiek en een 14-daagse volgersnelheidsafwijkingsgrafiek"
+    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker toont authenticiteitsstatistieken van het publiek en een 14-daagse volgersnelheidsafwijkingsgrafiek",
+    "/tools/last30days-social-search": "DolphinRadar Last30days Social Search dashboard met openbare 30-dagen trendsignalen, Instagram-volgersgroei en onderwerpclusters zonder login"
   }
 }

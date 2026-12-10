@@ -1,0 +1,34 @@
+{
+  "slug": "last30days-social-search",
+  "site": "dolphinradar.art",
+  "frozenAt": "2026-12-10",
+  "source": "Google Suggest real-time expansion + GitHub mvanhorn/last30days-skill metadata (2026-12-10)",
+  "core": [
+    "last30days social search",
+    "last30days skill"
+  ],
+  "secondary": [
+    "social media search engine",
+    "social media search tool",
+    "social media intelligence",
+    "social media trend tracker",
+    "social media mentions search",
+    "social media osint"
+  ],
+  "scene": [
+    "instagram trend tracking",
+    "public social profiles",
+    "creator research",
+    "brand monitoring",
+    "marketing agencies",
+    "recent 30-day window"
+  ],
+  "longtail": [
+    "social search engine free",
+    "social media search tool free",
+    "social media osint online",
+    "track social media activity",
+    "last30days skill github",
+    "free social media research tools"
+  ]
+}

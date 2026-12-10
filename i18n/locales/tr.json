@@ -3559,6 +3559,168 @@
         "ctaText": "Etkileşimli Örnek Raporu Keşfet",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "last30days-social-search",
+      "name": "Last30days Social Search",
+      "shortTitle": "30 Günlük Arama",
+      "badge": "30 Günlük Analiz",
+      "heroTitle": "Last30days Social Search Online",
+      "description": "Son 30 günlük herkese açık sosyal sinyalleri, Instagram takipçi ivmesini ve güncel konu trendlerini şifresiz tarayıcıdan inceleyin.",
+      "metaTitle": "Last30days Social Search — Ücretsiz Online | DolphinRadar",
+      "metaDescription": "Herkese açık Instagram hesapları ve son 30 günlük sosyal medya sinyalleri için şifresiz Last30days Social Search aracını hemen tarayıcıda kullanın.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Son 30 günlük hareketli aralık",
+        "Instagram şifresi gerekmez",
+        "Çoklu platform konu bağlamı",
+        "Tarayıcıdan CSV dışa aktarma"
+      ],
+      "highlights": [
+        "Son 30 günde herkese açık Instagram takipçi ivmesini, yeni takip edilenleri ve etkileşim temposunu inceleyin",
+        "İçerik üretici hareketlerini güncel topluluk sohbetleriyle terminal kurmadan eşleştirin",
+        "Müşteri raporları, influencer seçimi ve rakip takibi için düzenli CSV tabloları indirin"
+      ],
+      "howToSteps": [
+        "Yukarıdaki arama çubuğuna herkese açık bir Instagram kullanıcı adı yazın veya örnek profil seçin.",
+        "Son 30 günlük takipçi eğrisini, görünür etkileşim oranlarını ve öne çıkan konu kümelerini inceleyin.",
+        "Sinyalleri benzer hesaplarla karşılaştırın ve ekibiniz için düzenli CSV özeti indirin."
+      ],
+      "richSections": [
+        {
+          "heading": "Üç Adımda Last30days Social Search Nasıl Yapılır?",
+          "paragraphs": [
+            "Kişisel şifre paylaşmadan veya komut satırı kurulumu yapmadan, masaüstü ya da mobil tarayıcıdan son 30 günlük herkese açık sosyal medya hareketlerini takip edin."
+          ],
+          "items": [
+            {
+              "title": "Adım 1: Herkese Açık Hesap Girin",
+              "body": "Yukarıdaki alana herkese açık herhangi bir Instagram kullanıcı adını yazın veya panel yapısını hemen görmek için örnek profillerden birine dokunun."
+            },
+            {
+              "title": "Adım 2: Son 30 Günlük Sinyalleri İnceleyin",
+              "body": "Sosyal medya arama aracımız görünür takipçi hızını, yeni takip değişikliklerini ve son dört haftalık paylaşım ritmini tek ekranda toplar."
+            },
+            {
+              "title": "Adım 3: Karşılaştırın ve CSV Olarak İndirin",
+              "body": "Yükselen konuları rakip profillerle kıyaslayın ve düzenli marka takibi için hazır CSV tablolarını dışa aktarın."
+            }
+          ]
+        },
+        {
+          "heading": "Last30days Social Search Eski Web Sonuçlarından Neden Üstündür?",
+          "paragraphs": [
+            "Klasik arama motorları çoğu zaman yıllar önce yazılmış blog yazılarını öne çıkarır; oysa izleyici ilgisi çoktan değişmiştir. Last30days Social Search odağını son 30 günlük herkese açık etkileşimlere çevirerek Instagram Reels formatlarından Reddit, X, YouTube ve TikTok tartışmalarına kadar bugün gerçekten neyin konuşulduğunu gösterir.",
+            "GitHub üzerindeki MIT lisanslı açık kaynak last30days-skill projesiyle yaygınlaşan 30 günlük araştırma yaklaşımı, eski gürültü elendiğinde içgörülerin ne kadar keskinleştiğini kanıtlar. DolphinRadar bu disiplini doğrudan tarayıcı içinden herkese açık sosyal profillere taşır."
+          ]
+        },
+        {
+          "heading": "Sosyal Medya Arama Motorumuzun Altı Temel Özelliği",
+          "paragraphs": [
+            "Hızlı tarayıcı analizi için tasarlanan bu ücretsiz sosyal arama alanı, güncel hesap davranışının altı somut boyutunu sunar."
+          ],
+          "items": [
+            {
+              "title": "Hareketli 30 Günlük Anlık Görüntüler",
+              "body": "Yanıltıcı yıllık toplamlar yerine son aydaki net takipçi artışını, haftalık kayıpları ve paylaşım sıklığını ölçün."
+            },
+            {
+              "title": "Takip Ağı İlişki İpuçları",
+              "body": "Yeni takip edilen iş ortaklarını, fotoğrafçıları ve markaları erkenden fark ederek yaklaşan iş birliklerini öngörün."
+            },
+            {
+              "title": "Niş Bazlı Instagram Trend Takibi",
+              "body": "Ağırlıklı konu kümeleriyle Instagram trend takibini birleştirerek bu ay hangi içerik ve etiketlerin gerçek yorum aldığını görün."
+            },
+            {
+              "title": "Sosyal Medya Bahsedilme Bağlamı",
+              "body": "Herkese açık yorum tonunu bahsedilme sinyalleriyle eşleştirip ürün lansmanlarına yönelik gerçek alıcı sorularını ölçün."
+            },
+            {
+              "title": "Şifresiz Tarayıcı OSINT İncelemesi",
+              "body": "Instagram şifresi, çerez veya eklenti izni vermeden standart bir tarayıcı sekmesinden çevrimiçi sosyal OSINT incelemesi yapın."
+            },
+            {
+              "title": "Tablo Uyumlu CSV Raporlaması",
+              "body": "Excel, Google E-Tablolar ve haftalık ekip sunumları için temiz biçimlendirilmiş takipçi ve etkileşim kayıtları indirin."
+            }
+          ]
+        },
+        {
+          "heading": "Sosyal Medya İstihbaratı ile İçerik Üretici Araştırması Örneği",
+          "paragraphs": [
+            "Bahar koleksiyonuna hazırlanan bir koşu ayakkabısı markasının pazartesiye kadar on bölgesel Instagram koşucusunu elemesi gerektiğini düşünün. Ekip lideri eski ajans listelerini kopyalamak yerine bu ücretsiz sosyal arama aracıyla her hesabın son 30 günlük takipçi eğrisini, yeni takip ettiği markaları ve yorumlardaki soruları inceler.",
+            "Bir saat içinde, takipçilerinin son üç haftadır arazi yastıklaması hakkında aktif soru sorduğu dört üretici belirlenir; konu değiştirdiği için etkileşimi düşen iki profil elenir. Güncel sosyal istihbarat kampanya bütçesini gerçek taleple hizalar."
+          ]
+        },
+        {
+          "heading": "30 Günlük Sosyal Trend Takibi vs. Geleneksel Web Araması",
+          "paragraphs": [
+            "30 günlük sosyal trend takibi son dört haftadaki güncel topluluk tepkilerini, görünür takip değişikliklerini ve aktif yorum dizilerini öne çıkarır. Zamanlamanın kritik olduğu influencer denetimleri ve hızlı kampanyalar için idealdir.",
+            "Geleneksel web araması kalıcı kılavuzlar, resmi belgeler ve basın arşivleri için değerli kalır; ancak sosyal platformlardaki hızlı görsel değişimlerin haftalarca gerisinde kalabilir."
+          ]
+        },
+        {
+          "heading": "Last30days Social Search Aracını Kimler Kullanır?",
+          "paragraphs": [
+            "Marka ekipleri, araştırma analistleri ve bağımsız içerik üreticileri karar almadan önce gerçek ivmeyi doğrulamak için 30 günlük özetlere güvenir."
+          ],
+          "items": [
+            {
+              "title": "Pazarlama Ajansları ve Influencer Ekipleri",
+              "body": "Ajanslar kampanya öncesinde bir üreticinin takipçi eğrisinin, yorum kalitesinin ve niş odağının bu ay sağlıklı kalıp kalmadığını hızla doğrular."
+            },
+            {
+              "title": "OSINT Analistleri ve Rakip Araştırmacıları",
+              "body": "Analistler gizli hesaplara dokunmadan herkese açık ağ hareketlerini, ilgi kümelerini ve aktivite zamanlamasını haritalar."
+            },
+            {
+              "title": "Bağımsız Üreticiler ve Marka Yöneticileri",
+              "body": "Kurucular ve üreticiler gelecek ayın Reels takvimini planlamak için benzer hesapların paylaşım ritmini ve yükselen konuları izler."
+            }
+          ]
+        },
+        {
+          "heading": "Last30days Social Search için Herkese Açık Veri Kapsamı",
+          "paragraphs": [
+            "DolphinRadar üzerindeki her sorgu yalnızca herkese açık profil verilerine dayanır; gizli hesaplar, direkt mesajlar, Yakın Arkadaşlar hikâyeleri ve özel istatistikler asla erişilmez.",
+            "Yerleşik örnek hesaplar (@wanderlust.maya, @studio.kairo ve @techcraft.lab) özel takip listeleri oluşturmadan önce grafikleri ve CSV çıktısını görebilmeniz için açıkça etiketlenmiştir.",
+            "DolphinRadar bağımsız bir web hizmetidir; Instagram, Meta Platforms, Inc. veya mvanhorn/last30days-skill geliştiricileriyle bağlantılı değildir ve support@dolphinradar.art adresine iletilen kaldırma taleplerini 1–2 iş günü içinde yanıtlar."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Last30days Social Search gerçekte neyi ölçer?",
+          "a": "Analizi son 30 günde herkese açık olarak gözlemlenebilen hareketlere — takipçi eğrisi, yeni takipler, görünür etkileşim oranları ve ağırlıklı konu temaları — odaklar."
+        },
+        {
+          "q": "Last30days Social Search ücretsiz mi, hangi planlar mevcut?",
+          "a": "Temel tarayıcı sorguları ve örnek raporlar Instagram girişi olmadan ücretsizdir. Düzenli çoklu hesap takibi ve tam CSV aktarımı için Starter (yıllık $9,99/ay veya aylık $14,99/ay, 3 hesaba kadar), Pro Growth (yıllık $19,99/ay veya aylık $29,99/ay, 15 hesaba kadar) ve Agency (yıllık $54,99/ay veya aylık $79,99/ay, 50 hesaba kadar) planları ilk satın almada 14 gün iade penceresiyle sunulur."
+        },
+        {
+          "q": "GitHub'daki açık kaynak last30days-skill projesiyle ilişkisi nedir?",
+          "a": "MIT lisanslı last30days-skill projesi komut satırı araçlarında 30 günlük çoklu platform araştırmasını yaygınlaştırdı. DolphinRadar bu disiplini kurulum gerektirmeyen, Instagram analizine ve CSV raporlamasına odaklı bir web çalışma alanına taşır."
+        },
+        {
+          "q": "Arama yapmak için Instagram şifresi veya eklenti gerekir mi?",
+          "a": "Hayır. DolphinRadar masaüstü ve mobil tarayıcılarda doğrudan çalışır; Instagram şifresi, doğrulama kodu veya tarayıcı eklentisi istemez."
+        },
+        {
+          "q": "Bu araç gizli Instagram hesaplarını veya DM'leri inceleyebilir mi?",
+          "a": "Hayır. DolphinRadar gizlilik ayarlarına tam saygı gösterir ve yalnızca herkese açık profilleri inceler."
+        },
+        {
+          "q": "30 günlük bulgular CSV tablosu olarak dışa aktarılabilir mi?",
+          "a": "Evet. Örnek raporda CSV yapısını hemen test edebilir, ücretli izleme listelerinde Excel ve Google E-Tablolar uyumlu temiz dosyalar indirebilirsiniz."
+        }
+      ],
+      "finalCta": {
+        "heading": "Şeffaf DolphinRadar Planlarıyla Sosyal OSINT Sürecinizi Büyütün",
+        "body": "Tarayıcıda ücretsiz başlayın ya da düzenli 30 günlük izleme listeleri, takipçi zaman çizelgeleri ve müşteri sunumuna hazır CSV raporları için Starter, Pro Growth ve Agency planlarını karşılaştırın.",
+        "ctaText": "Planları ve Fiyatları İncele",
+        "href": "/pricing"
+      }
     }
   ],
   "ui": {
@@ -3658,6 +3820,7 @@
     "/tools/instagram-comment-viewer": "Yapılandırılmış herkese açık yorum dizilerini ve kitle tepki dağılımını gösteren DolphinRadar Instagram yorum analizi aracı",
     "/tools/instagram-profile-viewer": "Giriş yapmadan açık hesap biyografisi, takipçi istatistikleri ve gönderi akışını gösteren DolphinRadar Instagram hesabı olmadan profil görme aracı",
     "/tools/instagram-highlight-viewer": "Giriş yapmadan sabitlenmiş herkese açık Hikaye Öne Çıkanlar albümlerini ve arşivlenmiş slayt önizlemesini gösteren DolphinRadar Instagram Öne Çıkanlar Görüntüleyici",
-    "/tools/instagram-fake-follower-checker": "Herkese açık kitle özgünlük metriklerini ve 14 günlük takipçi hızı anomali grafiğini gösteren DolphinRadar Instagram Sahte Takipçi Kontrol Aracı"
+    "/tools/instagram-fake-follower-checker": "Herkese açık kitle özgünlük metriklerini ve 14 günlük takipçi hızı anomali grafiğini gösteren DolphinRadar Instagram Sahte Takipçi Kontrol Aracı",
+    "/tools/last30days-social-search": "Giriş yapmadan son 30 günlük sosyal trend sinyallerini, Instagram takipçi hızını ve konu analizini gösteren DolphinRadar Last30days Social Search paneli"
   }
 }

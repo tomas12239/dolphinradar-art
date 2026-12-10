@@ -3559,6 +3559,168 @@
         "ctaText": "Zapoznaj się z interaktywnym przykładowym raportem",
         "href": "/sample-report"
       }
+    },
+    {
+      "slug": "last30days-social-search",
+      "name": "Last30days Social Search",
+      "shortTitle": "Wyszukiwanie 30 dni",
+      "badge": "Wywiad 30 dni",
+      "heroTitle": "Last30days Social Search online",
+      "description": "Analizuj publiczne sygnały z ostatnich 30 dni, dynamikę obserwujących na Instagramie i nowe trendy społecznościowe bez logowania.",
+      "metaTitle": "Last30days Social Search — Za darmo online | DolphinRadar",
+      "metaDescription": "Uruchom Last30days Social Search dla publicznych profili Instagram i sygnałów z ostatnich 30 dni prosto w przeglądarce, bez logowania.",
+      "mode": "lookup",
+      "trustBadges": [
+        "Kroczące okno 30 dni",
+        "Bez logowania na Instagram",
+        "Kontekst trendów między platformami",
+        "Eksport CSV w przeglądarce"
+      ],
+      "highlights": [
+        "Sprawdzaj publiczny wzrost obserwujących, nowe obserwowane konta i rytm zaangażowania w oknie 30 dni",
+        "Łącz aktywność twórców ze świeżymi dyskusjami społeczności bez instalowania skryptów w terminalu",
+        "Eksportuj czytelne pliki CSV do raportów dla klientów, selekcji twórców i monitoringu konkurencji"
+      ],
+      "howToSteps": [
+        "Wpisz publiczną nazwę konta na Instagramie w wyszukiwarce u góry lub wybierz profil przykładowy.",
+        "Przejrzyj 30-dniową krzywą obserwujących, widoczne wskaźniki zaangażowania oraz główne klastry tematyczne.",
+        "Porównaj sygnały z podobnymi profilami i pobierz uporządkowany raport CSV dla swojego zespołu."
+      ],
+      "richSections": [
+        {
+          "heading": "Jak wykonać Last30days Social Search w trzech krokach",
+          "paragraphs": [
+            "Otwórz dowolną przeglądarkę na komputerze lub telefonie, aby śledzić publiczną aktywność społecznościową z ostatnich 30 dni bez haseł i konfiguracji konsoli."
+          ],
+          "items": [
+            {
+              "title": "Krok 1: Wpisz publiczny profil",
+              "body": "Wprowadź nazwę dowolnego publicznego konta na Instagramie w polu powyżej albo kliknij profil przykładowy, aby od razu otworzyć panel."
+            },
+            {
+              "title": "Krok 2: Sprawdź publiczne sygnały z 30 dni",
+              "body": "Nasze narzędzie do wyszukiwania w mediach społecznościowych zestawia tempo wzrostu obserwujących, nowe konta obserwowane i rytm publikacji."
+            },
+            {
+              "title": "Krok 3: Porównaj wyniki i wyeksportuj CSV",
+              "body": "Zestaw rosnące tematy z profilami konkurencji i pobierz tabele CSV gotowe do stałego monitoringu marki."
+            }
+          ]
+        },
+        {
+          "heading": "Dlaczego Last30days Social Search wygrywa ze starymi wynikami wyszukiwania",
+          "paragraphs": [
+            "Zwykłe wyszukiwarki często podsuwają artykuły sprzed dwóch lub trzech lat, kiedy preferencje odbiorców zdążyły się już zmienić. Skupienie Last30days Social Search na świeżych interakcjach publicznych pokazuje, na co twórcy i kupujący reagują właśnie teraz — od Rolek na Instagramie po rozmowy na Reddit, X, YouTube i TikToku.",
+            "Ten kroczący model 30-dniowej analizy, spopularyzowany przez projekt open source MIT last30days-skill na GitHubie, pokazuje, jak wyraźnie rośnie trafność po odfiltrowaniu starego szumu. DolphinRadar przenosi tę metodykę na publiczne profile społecznościowe w przeglądarce, bez terminala."
+          ]
+        },
+        {
+          "heading": "Sześć możliwości naszej wyszukiwarki mediów społecznościowych",
+          "paragraphs": [
+            "Zaprojektowana do szybkiej analizy w przeglądarce, ta bezpłatna przestrzeń robocza uwypukla sześć praktycznych wymiarów bieżącej aktywności."
+          ],
+          "items": [
+            {
+              "title": "Kroczące migawki 30-dniowe",
+              "body": "Oceniaj przyrost netto obserwujących, odpływy tygodniowe i tempo publikacji z ostatniego miesiąca zamiast zniekształconych sum historycznych."
+            },
+            {
+              "title": "Sygnały z grafu obserwowanych",
+              "body": "Wychwytuj wcześnie nowych współpracowników, fotografów i obserwowane marki, by lepiej rozumieć rodzące się partnerstwa."
+            },
+            {
+              "title": "Śledzenie trendów Instagrama według niszy",
+              "body": "Łącz śledzenie trendów Instagrama z ważonymi chmurami tematów, aby sprawdzić, które formaty i hashtagi zdobywają odpowiedzi w tym miesiącu."
+            },
+            {
+              "title": "Kontekst wzmianek w mediach społecznościowych",
+              "body": "Zestawiaj sygnały wzmianek z wydźwiękiem publicznych komentarzy, aby ocenić realne pytania klientów przy premierach."
+            },
+            {
+              "title": "Analiza OSINT online bez logowania",
+              "body": "Prowadź rozpoznanie OSINT w mediach społecznościowych z poziomu karty przeglądarki bez podawania haseł Instagrama czy plików cookie."
+            },
+            {
+              "title": "Raporty CSV gotowe do arkuszy",
+              "body": "Pobieraj uporządkowane dzienniki obserwujących i zestawienia zaangażowania dla Excela, Arkuszy Google oraz prezentacji."
+            }
+          ]
+        },
+        {
+          "heading": "Praktyczny przykład analizy twórców z wywiadem społecznościowym",
+          "paragraphs": [
+            "Wyobraź sobie markę obuwia biegowego szykującą wiosenną premierę, która musi do poniedziałku wytypować dziesięciu lokalnych twórców na Instagramie. Zamiast opierać się na zeszłorocznych listach, menedżer kampanii używa tego bezpłatnego narzędzia wyszukiwania społecznościowego, aby przejrzeć 30-dniowy wykres obserwujących, nowe obserwowane marki i pytania w komentarzach.",
+            "W godzinę zespół wyłania czterech twórców, których odbiorcy od trzech tygodni pytają o amortyzację w terenie, odrzucając dwa konta ze spadkiem interakcji po zmianie niszy. Oparcie selekcji na aktualnym wywiadzie społecznościowym łączy budżet z realnym popytem."
+          ]
+        },
+        {
+          "heading": "Tracker trendów 30 dni vs. Tradycyjne wyszukiwanie w sieci",
+          "paragraphs": [
+            "Dedykowany tracker trendów z ostatnich 30 dni stawia na bieżące reakcje społeczności, zauważalne zmiany w obserwowanych i aktywne wątki komentarzy z czterech tygodni. Sprawdza się przy audytach influencerów i dynamicznych kampaniach.",
+            "Tradycyjne wyszukiwanie w sieci pozostaje cenne przy dokumentacji długoterminowej, poradnikach i archiwach prasowych, ale często pozostaje tygodnie za trendami na platformach społecznościowych."
+          ]
+        },
+        {
+          "heading": "Kto korzysta z Last30days Social Search w zespołach",
+          "paragraphs": [
+            "Zespoły marketingowe, analitycy wywiadu i niezależni twórcy polegają na uporządkowanych raportach 30-dniowych przed podjęciem decyzji."
+          ],
+          "items": [
+            {
+              "title": "Agencje marketingowe i zespoły influencerów",
+              "body": "Agencje szybko sprawdzają przed kampanią, czy krzywa obserwujących, jakość komentarzy i tematyka konta utrzymują dobrą dynamikę."
+            },
+            {
+              "title": "Analitycy OSINT i badacze rynku",
+              "body": "Analitycy mapują publiczne powiązania, klastry zainteresowań oraz rytm aktywności bez ingerencji w profile prywatne."
+            },
+            {
+              "title": "Niezależni twórcy i właściciele marek",
+              "body": "Twórcy porównują harmonogram publikacji i rosnące wątki tematyczne, aby zaplanować Rolki i współprace na kolejny miesiąc."
+            }
+          ]
+        },
+        {
+          "heading": "Zakres danych publicznych dla Last30days Social Search",
+          "paragraphs": [
+            "Każde wyszukiwanie w DolphinRadar korzysta wyłącznie z publicznie dostępnych danych profilu; konta prywatne, wiadomości bezpośrednie, relacje Bliskich Znajomych i wewnętrzne statystyki nie są dostępne.",
+            "Wbudowane profile przykładowe (@wanderlust.maya, @studio.kairo i @techcraft.lab) są wyraźnie oznaczone, aby umożliwić sprawdzenie wykresów i formatu CSV przed utworzeniem własnych list.",
+            "DolphinRadar to niezależna usługa webowa — niepowiązana z Instagramem, Meta Platforms, Inc. ani autorami projektu MIT mvanhorn/last30days-skill — i rozpatruje wnioski o wykluczenie wysłane na support@dolphinradar.art w ciągu 1–2 dni roboczych."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Co dokładnie mierzy Last30days Social Search?",
+          "a": "Skupia analizę na publicznej aktywności z ostatnich 30 dni — w tym trendzie obserwujących, nowych obserwowanych kontach, widocznym zaangażowaniu i klastrach tematycznych — dzięki czemu wnioski odzwierciedlają aktualny stan."
+        },
+        {
+          "q": "Czy Last30days Social Search jest bezpłatne i jakie plany są dostępne?",
+          "a": "Podstawowe sprawdzenia w przeglądarce i raporty przykładowe są bezpłatne bez logowania na Instagram. Dla cyklicznego monitoringu i pełnych eksportów CSV DolphinRadar oferuje plany Starter (9,99 $/mies. rocznie lub 14,99 $/mies. miesięcznie do 3 kont), Pro Growth (19,99 $/mies. rocznie lub 29,99 $/mies. do 15 kont) oraz Agency (54,99 $/mies. rocznie lub 79,99 $/mies. do 50 kont) z 14-dniowym okresem zwrotu dla pierwszego zakupu."
+        },
+        {
+          "q": "Jaki jest związek z projektem open source last30days-skill na GitHubie?",
+          "a": "Projekt MIT last30days-skill na GitHubie spopularyzował 30-dniowe badania społecznościowe w narzędziach wiersza poleceń. DolphinRadar przenosi tę zasadę do gotowego interfejsu webowego skoncentrowanego na analityce Instagrama i raportach CSV."
+        },
+        {
+          "q": "Czy muszę logować się na Instagram lub instalować wtyczkę?",
+          "a": "Nie. DolphinRadar działa bezpośrednio w przeglądarce na komputerze i telefonie bez proszenia o hasło Instagrama, kody 2FA ani rozszerzenia."
+        },
+        {
+          "q": "Czy narzędzie analizuje prywatne konta Instagrama lub wiadomości DM?",
+          "a": "Nie. DolphinRadar ściśle przestrzega ustawień prywatności i przetwarza wyłącznie publicznie widoczne profile."
+        },
+        {
+          "q": "Czy mogę wyeksportować wyniki z 30 dni do arkusza CSV?",
+          "a": "Tak. Format CSV można od razu sprawdzić w raporcie przykładowym, a plany monitoringu generują czyste pliki dla Excela i Arkuszy Google."
+        }
+      ],
+      "finalCta": {
+        "heading": "Rozwiń analizę OSINT dzięki przejrzystym planom DolphinRadar",
+        "body": "Zacznij za darmo w przeglądarce albo porównaj Starter, Pro Growth i Agency dla cyklicznych list 30-dniowych, historii obserwujących i eksportu CSV.",
+        "ctaText": "Porównaj plany i ceny",
+        "href": "/pricing"
+      }
     }
   ],
   "ui": {
@@ -3658,6 +3820,7 @@
     "/tools/instagram-comment-viewer": "Analiza komentarzy Instagram w DolphinRadar przedstawiająca uporządkowane wątki dyskusji i główne tematy pytań odbiorców",
     "/tools/instagram-profile-viewer": "Anonimowe przeglądanie profilu Instagram w DolphinRadar — podgląd publicznego bio, statystyk obserwujących i siatki postów bez konta",
     "/tools/instagram-highlight-viewer": "DolphinRadar Instagram Highlight Viewer wyświetlający przypięte publiczne albumy Story Highlight i zarchiwizowany podgląd slajdów bez logowania",
-    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker wyświetlający wskaźniki autentyczności odbiorców publicznych i 14-dniowy wykres anomalii prędkości obserwujących"
+    "/tools/instagram-fake-follower-checker": "DolphinRadar Instagram Fake Follower Checker wyświetlający wskaźniki autentyczności odbiorców publicznych i 14-dniowy wykres anomalii prędkości obserwujących",
+    "/tools/last30days-social-search": "Panel DolphinRadar Last30days Social Search prezentujący publiczne sygnały z ostatnich 30 dni, wzrost obserwujących Instagrama i klastry tematyczne bez logowania"
   }
 }

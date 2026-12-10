@@ -13,10 +13,10 @@ const NON_DEFAULT = [
 const en = JSON.parse(fs.readFileSync(EN_PATH, "utf8"));
 const enKeys = Object.keys(en);
 assert.equal(enKeys.length, 19, "Expected 19 top-level keys in i18n/en.json");
-assert.equal(en.toolkitItems.length, 10, "Expected 10 toolkit items");
+assert.equal(en.toolkitItems.length, 13, "Expected 13 toolkit items");
 assert.equal(en.faqs.length, 20, "Expected 20 homepage FAQs");
 assert.equal(en.pricingPlans.length, 3, "Expected 3 pricing plans");
-assert.equal(Object.keys(en.pageVisualAlts).length, 21, "Expected 21 page visual alts");
+assert.equal(Object.keys(en.pageVisualAlts).length, 24, "Expected 24 page visual alts");
 
 for (const loc of NON_DEFAULT) {
   const file = path.join(LOCALES_DIR, `${loc}.json`);
@@ -24,7 +24,7 @@ for (const loc of NON_DEFAULT) {
   const data = JSON.parse(fs.readFileSync(file, "utf8"));
   assert.deepEqual(Object.keys(data), enKeys, `Top-level key order mismatch in ${loc}`);
   assert.equal(data.meta.brandName, "DolphinRadar", `brandName mutated in ${loc}`);
-  assert.equal(data.toolkitItems.length, 10, `toolkitItems count mismatch in ${loc}`);
+  assert.equal(data.toolkitItems.length, 13, `toolkitItems count mismatch in ${loc}`);
   assert.deepEqual(
     data.toolkitItems.map((t) => t.slug),
     en.toolkitItems.map((t) => t.slug),

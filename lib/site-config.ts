@@ -105,6 +105,10 @@ export const PAGE_VISUALS: Record<string, PageVisualAsset> = {
     src: "/images/pages/tool-fake-follower-checker.webp",
     alt: "DolphinRadar Instagram Fake Follower Checker displaying public audience authenticity metrics and 14-day follower velocity anomaly chart",
   },
+  "/tools/last30days-social-search": {
+    src: "/images/pages/tool-last30days-social-search.webp",
+    alt: "DolphinRadar Last30days Social Search dashboard showing rolling 30-day cross-platform trend signals, Instagram follower velocity, and topic intelligence without login",
+  },
 };
 
 export function getPageVisual(

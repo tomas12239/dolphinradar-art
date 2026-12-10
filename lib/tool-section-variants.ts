@@ -142,6 +142,15 @@ export const TOOL_SECTION_VARIANTS: Record<string, RichSectionVariant[]> = {
     "case",
     "notice",
   ],
+  "last30days-social-search": [
+    "steps",
+    "editorial",
+    "why",
+    "case",
+    "compare",
+    "cards",
+    "notice",
+  ],
 };
 
 export function resolveSectionVariant(

@@ -3,11 +3,11 @@ import { absoluteUrl, buildLanguageAlternates } from "@/lib/site-config";
 import { LOCALES, loadMessages, localizePath } from "@/i18n";
 
 const LAST_MODIFIED = new Date("2026-12-07T00:00:00.000Z");
-const NEW_TOOL_LAST_MODIFIED = new Date("2026-12-09T00:00:00.000Z");
-const NEW_TOOL_PATHS = new Set([
-  "/tools/instagram-highlight-viewer",
-  "/tools/instagram-fake-follower-checker",
-]);
+const PATH_LAST_MODIFIED: Record<string, Date> = {
+  "/tools/instagram-highlight-viewer": new Date("2026-12-09T00:00:00.000Z"),
+  "/tools/instagram-fake-follower-checker": new Date("2026-12-09T00:00:00.000Z"),
+  "/tools/last30days-social-search": new Date("2026-12-10T00:00:00.000Z"),
+};
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const { toolkitItems } = await loadMessages("en");
@@ -44,7 +44,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const locale of LOCALES) {
       entries.push({
         url: absoluteUrl(localizePath(item.path, locale)),
-        lastModified: NEW_TOOL_PATHS.has(item.path) ? NEW_TOOL_LAST_MODIFIED : LAST_MODIFIED,
+        lastModified: PATH_LAST_MODIFIED[item.path] ?? LAST_MODIFIED,
         changeFrequency: item.changeFrequency,
         priority: locale === "en" ? item.priority : Number(Math.max(0.5, item.priority - 0.05).toFixed(2)),
         alternates: { languages },
