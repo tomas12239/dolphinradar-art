@@ -21,7 +21,7 @@ export function PricingCardsClient({
   pricingPlans,
   controls,
 }: PricingCardsClientProps) {
-  const [annual, setAnnual] = useState(true);
+  const [annual, setAnnual] = useState(false);
 
   return (
     <div style={{ display: "grid", gap: 24 }}>
