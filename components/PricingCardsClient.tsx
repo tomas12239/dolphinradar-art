@@ -24,15 +24,62 @@ export function PricingCardsClient({
   const [annual, setAnnual] = useState(false);
 
   return (
-    <div style={{ display: "grid", gap: 24 }}>
+    <div style={{ display: "grid", gap: 20 }}>
+      {/* Low-friction one-time entry pass for single-account / mobile buyers */}
+      <div
+        className="card"
+        style={{
+          padding: compact ? "18px 20px" : "20px 24px",
+          borderColor: "var(--primary)",
+          background: "linear-gradient(135deg, rgba(99, 91, 255, 0.06) 0%, rgba(139, 92, 246, 0.03) 100%)",
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: 16,
+        }}
+      >
+        <div style={{ flex: "1 1 320px", display: "grid", gap: 6 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+            <span className="badge" style={{ marginBottom: 0 }}>
+              <span>One-Time Pass · No Subscription</span>
+            </span>
+            <span
+              className="notranslate"
+              translate="no"
+              style={{ fontSize: 13, fontWeight: 700, color: "var(--primary)" }}
+            >
+              100 Credits · Up to 20 Full Reports
+            </span>
+          </div>
+          <div style={{ fontSize: 19, fontWeight: 800, color: "var(--text)" }}>
+            Instant Report Pass —{" "}
+            <span className="notranslate" translate="no" style={{ color: "var(--primary)" }}>
+              $4.99
+            </span>{" "}
+            <span style={{ fontSize: 13.5, fontWeight: 500, color: "var(--text-secondary)" }}>
+              one-time
+            </span>
+          </div>
+          <div style={{ fontSize: 13.5, color: "var(--text-secondary)", lineHeight: 1.5 }}>
+            Unlock full live Instagram profiles, all recent reels, Story Highlights, authenticity score, CSV exports & tracked watchlist slots right now.
+          </div>
+        </div>
+        <div style={{ flex: "0 1 280px", width: "100%" }}>
+          <CheckoutButton
+            productId="quick_pass"
+            label="Unlock Instant Pass — $4.99"
+            locale={locale}
+            loadingLabel={controls.checkoutLoading}
+            errorFallback={controls.checkoutError}
+            failedFallback={controls.checkoutFailed}
+            className="btn btn-primary"
+            style={{ width: "100%" }}
+          />
+        </div>
+      </div>
+
       <div style={{ display: "flex", justifyContent: "center", gap: 10, flexWrap: "wrap" }}>
-        <button
-          type="button"
-          className={`tab-btn${annual ? " active" : ""}`}
-          onClick={() => setAnnual(true)}
-        >
-          <span>{controls.annualToggle}</span>
-        </button>
         <button
           type="button"
           className={`tab-btn${!annual ? " active" : ""}`}
@@ -40,32 +87,38 @@ export function PricingCardsClient({
         >
           <span>{controls.monthlyToggle}</span>
         </button>
+        <button
+          type="button"
+          className={`tab-btn${annual ? " active" : ""}`}
+          onClick={() => setAnnual(true)}
+        >
+          <span>{controls.annualToggle}</span>
+        </button>
       </div>
 
-      <style>{`@media (max-width: 768px) { .mobile-paid-first { order: -1; } }`}</style>
       <div className="grid-3">
         {pricingPlans.map((plan) => {
           const sku = resolvePlanSku(plan.id || plan.name, annual);
           const displayPrice = annual ? plan.annualPrice : plan.monthlyPrice;
+          const isStarter = plan.id === "starter";
           const isPro = plan.id === "pro";
-          const ctaLabel =
-            plan.id === "starter"
-              ? controls.ctaStarter
-              : plan.id === "pro"
-                ? controls.ctaPro
-                : controls.ctaAgency;
+          const ctaLabel = isStarter
+            ? controls.ctaStarter
+            : isPro
+              ? controls.ctaPro
+              : controls.ctaAgency;
 
           return (
             <article
               key={plan.id}
-              className={`card${isPro ? " mobile-paid-first" : ""}`}
+              className="card"
               style={{
                 display: "flex",
                 flexDirection: "column",
                 justifyContent: "space-between",
                 gap: compact ? 18 : 20,
-                borderColor: isPro ? "var(--primary)" : undefined,
-                boxShadow: isPro && !compact ? "var(--shadow-primary)" : undefined,
+                borderColor: isStarter ? "var(--primary)" : undefined,
+                boxShadow: isStarter && !compact ? "var(--shadow-primary)" : undefined,
               }}
             >
               <div>
@@ -90,7 +143,11 @@ export function PricingCardsClient({
                 </div>
                 <p style={{ marginBottom: 16 }}>{plan.tagline}</p>
                 <div style={{ display: "flex", alignItems: "baseline", gap: 8, marginBottom: 4 }}>
-                  <strong style={{ fontSize: compact ? 30 : 34, letterSpacing: "-0.03em" }}>
+                  <strong
+                    className="notranslate"
+                    translate="no"
+                    style={{ fontSize: compact ? 30 : 34, letterSpacing: "-0.03em" }}
+                  >
                     {displayPrice}
                   </strong>
                   <span style={{ color: "var(--text-muted)", fontSize: 13.5 }}>
@@ -121,7 +178,7 @@ export function PricingCardsClient({
                   loadingLabel={controls.checkoutLoading}
                   errorFallback={controls.checkoutError}
                   failedFallback={controls.checkoutFailed}
-                  className={`btn ${isPro ? "btn-primary" : "btn-secondary"}`}
+                  className={`btn ${isStarter ? "btn-primary" : "btn-secondary"}`}
                   style={{ width: "100%" }}
                 />
               )}

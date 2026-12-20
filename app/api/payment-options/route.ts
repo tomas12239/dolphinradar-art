@@ -1,12 +1,18 @@
 export const runtime = "nodejs";
 
-import { isAnywayCheckoutReady } from "@/lib/anyway";
 import { PAYMENT_CATALOG } from "@/lib/payment-catalog";
+import { isStripeCheckoutReady } from "@/lib/stripe-protocol";
+import { isWhopCheckoutReady } from "@/lib/whop";
 
 export async function GET() {
+  const whopReady = isWhopCheckoutReady();
+  const stripeReady = isStripeCheckoutReady();
   return Response.json(
     {
-      anyway: isAnywayCheckoutReady(),
+      whop: whopReady,
+      stripe: stripeReady,
+      anyway: false,
+      primaryProvider: whopReady ? "whop" : stripeReady ? "stripe" : "none",
       plans: PAYMENT_CATALOG.map((p) => ({
         product_id: p.product_id,
         name: p.name,

@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
+import { trackEvent } from "@/lib/analytics";
 import type { Messages } from "@/i18n";
 
 interface OrderResponse {
@@ -36,10 +37,12 @@ export function PaySuccessClient({
 }) {
   const [data, setData] = useState<OrderResponse | null>(null);
   const [loading, setLoading] = useState(true);
+  const [targetHandle, setTargetHandle] = useState<string>("");
 
   useEffect(() => {
     let alive = true;
     let attempts = 0;
+    let purchaseTracked = false;
 
     async function poll() {
       try {
@@ -50,6 +53,14 @@ export function PaySuccessClient({
         if (!alive) return;
         setData(json);
         setLoading(false);
+        if (json.order?.status === "paid" && !purchaseTracked) {
+          purchaseTracked = true;
+          trackEvent("purchase_confirmed", {
+            order_no: json.order.order_no,
+            value: json.order.amount_cents / 100,
+            currency: json.order.currency,
+          });
+        }
         if (json.order?.status !== "paid" && attempts < 10) {
           attempts += 1;
           setTimeout(poll, 3000);
@@ -62,6 +73,8 @@ export function PaySuccessClient({
     async function bootstrapAndPoll() {
       if (typeof window !== "undefined") {
         const sp = new URLSearchParams(window.location.search);
+        const h = sp.get("handle") || "";
+        if (h) setTargetHandle(h);
         const rt = sp.get("rt");
         if (rt) {
           try {
@@ -89,7 +102,10 @@ export function PaySuccessClient({
   const paySuccessRoute = localizePath(`/pay-success/${orderNo}`, locale);
   const signInRoute = `${localizePath("/auth/signin", locale)}?callbackUrl=${encodeURIComponent(paySuccessRoute)}`;
   const pricingRoute = localizePath("/pricing", locale);
-  const toolsRoute = localizePath("/tools", locale);
+  const workspaceRoute = localizePath("/workspace", locale);
+  const unlockRoute = targetHandle
+    ? localizePath(`/sample-report?handle=${encodeURIComponent(targetHandle)}`, locale)
+    : workspaceRoute;
   const homeRoute = localizePath("/", locale);
 
   if (loading) {
@@ -174,8 +190,8 @@ export function PaySuccessClient({
       </div>
 
       <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
-        <Link href={toolsRoute} className="btn btn-primary">
-          <span>{t.openToolkitCta}</span>
+        <Link href={unlockRoute} className="btn btn-primary">
+          <span>{targetHandle ? `Unlock @${targetHandle} Report →` : "Open Tracking Workspace →"}</span>
         </Link>
         <Link href={homeRoute} className="btn btn-secondary">
           <span>{t.returnHomeCta}</span>

@@ -39,6 +39,10 @@ export function GoogleOneTap() {
     if (typeof navigator !== "undefined" && navigator.webdriver) {
       return;
     }
+    // Never cover the Hero search CTA on mobile viewports where One Tap iframe intercepts clicks
+    if (typeof window !== "undefined" && window.innerWidth < 768) {
+      return;
+    }
 
     let cancelled = false;
 

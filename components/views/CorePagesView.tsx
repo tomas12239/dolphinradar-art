@@ -41,13 +41,17 @@ export function SampleReportView({
         </h2>
         <SampleReportClient
           initialHandle={initialHandle}
+          locale={locale}
           t={t}
           sampleLabels={ui.sampleLabels}
         />
 
-        <div style={{ textAlign: "center", marginTop: 32 }}>
+        <div style={{ display: "flex", justifyContent: "center", gap: 12, flexWrap: "wrap", marginTop: 32 }}>
+          <Link href={localizePath("/pricing", locale)} className="btn btn-primary">
+            <span>Unlock Unlimited Tracking Plans →</span>
+          </Link>
           <Link href={localizePath("/tools", locale)} className="btn btn-outline">
-            {t.bottomCta}
+            <span>{t.bottomCta}</span>
           </Link>
         </div>
       </div>
@@ -170,15 +174,13 @@ export function PricingView({
         }}
       />
       <div className="container">
-        <div className="section-head">
+        <div className="section-head" style={{ marginBottom: 24 }}>
           <span className="section-kicker">{t.kicker}</span>
           <h1 style={{ margin: "0 0 12px", fontSize: "clamp(28px, 4vw, 42px)", fontWeight: 800 }}>
             {t.heading}
           </h1>
           <p>{t.subtitle}</p>
         </div>
-
-        <PageVisualBanner path="/pricing" alt={pageVisualAlts["/pricing"]} compact />
 
         <PricingCardsClient
           locale={locale}

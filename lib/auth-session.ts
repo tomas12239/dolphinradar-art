@@ -276,6 +276,7 @@ async function mergeActiveGuestSessionIntoFormalUser(targetUser: SiteUser): Prom
     const now = new Date().toISOString();
     await sbUpdate(tableName("orders"), `user_uuid=eq.${encodeURIComponent(guest.uuid)}`, { user_uuid: targetUser.uuid, updated_at: now }).catch(() => {});
     await sbUpdate(tableName("credits"), `user_uuid=eq.${encodeURIComponent(guest.uuid)}`, { user_uuid: targetUser.uuid }).catch(() => {});
+    await sbUpdate(tableName("tracked_accounts"), `user_uuid=eq.${encodeURIComponent(guest.uuid)}`, { user_uuid: targetUser.uuid }).catch(() => {});
     const guestPaidCredits = Math.max(0, Number(guest.credits_balance || 0));
     if (guestPaidCredits > 0) {
       const nextBalance = Number(targetUser.credits_balance || 0) + guestPaidCredits;

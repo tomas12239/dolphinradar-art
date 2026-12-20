@@ -72,6 +72,7 @@ export function AuthHeaderControls({
 
   const signInHref = `/api/auth/signin/google?callbackUrl=${encodeURIComponent(pathname)}`;
   const pricingHref = localizePath("/pricing", locale);
+  const workspaceHref = localizePath("/workspace", locale);
 
   if (!loaded || !user) {
     return (
@@ -117,13 +118,18 @@ export function AuthHeaderControls({
               {user.credits_balance} {labels.creditsUnit}
             </span>
           </span>
-          <button
-            type="button"
-            onClick={handleSignOut}
-            className="btn btn-outline btn-sm"
-          >
-            <span>{labels.signOut}</span>
-          </button>
+          <div style={{ display: "flex", gap: 8 }}>
+            <Link href={workspaceHref} className="btn btn-primary btn-sm">
+              <span>Workspace</span>
+            </Link>
+            <button
+              type="button"
+              onClick={handleSignOut}
+              className="btn btn-outline btn-sm"
+            >
+              <span>{labels.signOut}</span>
+            </button>
+          </div>
         </div>
       </div>
     );
@@ -205,22 +211,30 @@ export function AuthHeaderControls({
           </div>
           <div style={{ display: "flex", gap: 8, marginTop: 4 }}>
             <Link
-              href={pricingHref}
+              href={workspaceHref}
               onClick={() => setMenuOpen(false)}
               className="btn btn-primary btn-sm"
               style={{ flex: 1 }}
             >
-              <span>{labels.plans}</span>
+              <span>Workspace</span>
             </Link>
-            <button
-              type="button"
-              onClick={handleSignOut}
-              className="btn btn-outline btn-sm"
+            <Link
+              href={pricingHref}
+              onClick={() => setMenuOpen(false)}
+              className="btn btn-secondary btn-sm"
               style={{ flex: 1 }}
             >
-              <span>{labels.signOut}</span>
-            </button>
+              <span>{labels.plans}</span>
+            </Link>
           </div>
+          <button
+            type="button"
+            onClick={handleSignOut}
+            className="btn btn-outline btn-sm"
+            style={{ width: "100%" }}
+          >
+            <span>{labels.signOut}</span>
+          </button>
         </div>
       )}
     </div>

@@ -1,0 +1,100 @@
+{
+  "catalogVersion": 1,
+  "accountId": "biz_oap5bPzX6k6HsA",
+  "companyName": "DolphinRadar",
+  "site": "https://www.dolphinradar.art",
+  "webhookUrl": "https://www.dolphinradar.art/api/whop/webhook",
+  "products": [
+    {
+      "businessProductId": "quick_pass",
+      "name": "DolphinRadar | Instant Report Pass",
+      "amount": 499,
+      "currency": "usd",
+      "credits": 100,
+      "validMonths": null,
+      "type": "one_time",
+      "billingPeriod": null,
+      "whopProductId": "prod_MsXceZWgPs5nw",
+      "whopPlanId": "plan_OgEp3KP8GqDLG",
+      "purchaseUrl": "https://whop.com/checkout/plan_OgEp3KP8GqDLG"
+    },
+    {
+      "businessProductId": "starter_monthly",
+      "name": "DolphinRadar | Starter Monthly",
+      "amount": 1499,
+      "currency": "usd",
+      "credits": 300,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "whopProductId": "prod_KS46sJhQsmazD",
+      "whopPlanId": "plan_bRNKFBq4aaMVi",
+      "purchaseUrl": "https://whop.com/checkout/plan_bRNKFBq4aaMVi"
+    },
+    {
+      "businessProductId": "starter_yearly",
+      "name": "DolphinRadar | Starter Annual",
+      "amount": 11988,
+      "currency": "usd",
+      "credits": 3600,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "whopProductId": "prod_bxrh5ot3WMlDF",
+      "whopPlanId": "plan_QyQ8hjr0bbx8e",
+      "purchaseUrl": "https://whop.com/checkout/plan_QyQ8hjr0bbx8e"
+    },
+    {
+      "businessProductId": "pro_monthly",
+      "name": "DolphinRadar | Pro Growth Monthly",
+      "amount": 2999,
+      "currency": "usd",
+      "credits": 1000,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "whopProductId": "prod_9us13yRR7gpZ9",
+      "whopPlanId": "plan_IEQ82hs6OMcHu",
+      "purchaseUrl": "https://whop.com/checkout/plan_IEQ82hs6OMcHu"
+    },
+    {
+      "businessProductId": "pro_yearly",
+      "name": "DolphinRadar | Pro Growth Annual",
+      "amount": 23988,
+      "currency": "usd",
+      "credits": 12000,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "whopProductId": "prod_fTqJnzOEAEe5x",
+      "whopPlanId": "plan_jp7hnmRP4VEaL",
+      "purchaseUrl": "https://whop.com/checkout/plan_jp7hnmRP4VEaL"
+    },
+    {
+      "businessProductId": "agency_monthly",
+      "name": "DolphinRadar | Agency Monthly",
+      "amount": 7999,
+      "currency": "usd",
+      "credits": 3500,
+      "validMonths": 1,
+      "type": "subscription",
+      "billingPeriod": "monthly",
+      "whopProductId": "prod_hBkxGh4Xvkj3d",
+      "whopPlanId": "plan_UKuwiqBMzcLkK",
+      "purchaseUrl": "https://whop.com/checkout/plan_UKuwiqBMzcLkK"
+    },
+    {
+      "businessProductId": "agency_yearly",
+      "name": "DolphinRadar | Agency Annual",
+      "amount": 65988,
+      "currency": "usd",
+      "credits": 42000,
+      "validMonths": 12,
+      "type": "subscription",
+      "billingPeriod": "yearly",
+      "whopProductId": "prod_d6TvV1wDZFQlH",
+      "whopPlanId": "plan_lrS6zWbc9GEMD",
+      "purchaseUrl": "https://whop.com/checkout/plan_lrS6zWbc9GEMD"
+    }
+  ]
+}

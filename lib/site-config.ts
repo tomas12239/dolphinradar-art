@@ -130,6 +130,7 @@ export const SITE_CONFIG = {
   contactEmail: process.env.CONTACT_EMAIL || "support@dolphinradar.art",
   ogImagePath: "/images/pages/home-overview.jpg",
   gaMeasurementId: process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-B2YVKC3TJB",
+  clarityProjectId: process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID || "zvxmbmimt0",
   entityMode: "brand_only" as const,
 };
 

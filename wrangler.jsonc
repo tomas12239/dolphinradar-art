@@ -25,15 +25,17 @@
     "SITE_INDEXING_ENABLED": "true",
     "NEXT_PUBLIC_BASE_URL": "https://www.dolphinradar.art",
     "NEXT_PUBLIC_GA_MEASUREMENT_ID": "G-B2YVKC3TJB",
+    "NEXT_PUBLIC_CLARITY_PROJECT_ID": "zvxmbmimt0",
+    "NEXT_PUBLIC_WHOP_ENABLED": "true",
+    "WHOP_CHECKOUT_ENABLED": "true",
+    "WHOP_COMPANY_ID": "biz_oap5bPzX6k6HsA",
+    "PAYMENT_PROJECT_SLUG": "dolphinradar",
     "NEXT_PUBLIC_AUTH_GOOGLE_ID": "943411401824-b00bo32ib361likka14t92704pcbeom4.apps.googleusercontent.com",
     "AUTH_GOOGLE_ID": "943411401824-b00bo32ib361likka14t92704pcbeom4.apps.googleusercontent.com",
     "AUTH_TRUST_HOST": "true",
     "SUPABASE_URL": "https://cpivfosgtrdxrgwqpzgc.supabase.co",
     "DB_TABLE_PREFIX": "dolphinradar_",
-    "ANYWAY_CHECKOUT_ENABLED": "true",
-    "ANYWAY_ORG_ID": "ORG26ZTHH6U5EANHW",
-    "ANYWAY_MERCHANT_API_BASE_URL": "https://merchant-api-prod.anyway.sh",
-    "ANYWAY_PRODUCT_MAP": "{\"starter_monthly\":{\"productId\":\"PRD26RVJ5XJ693YQQ\",\"pricingId\":\"PRC26D387J4DFUKC4\"},\"starter_yearly\":{\"productId\":\"PRD26RI92BZS0T8ZS\",\"pricingId\":\"PRC2655QN8UZ362AM\"},\"pro_monthly\":{\"productId\":\"PRD260V6CJ2T1FFX3\",\"pricingId\":\"PRC26SJMPSKZ49V7C\"},\"pro_yearly\":{\"productId\":\"PRD26IEQLL9WFUPZI\",\"pricingId\":\"PRC26UEIKSM7EK0V5\"},\"agency_monthly\":{\"productId\":\"PRD26EK8L4DIF76BN\",\"pricingId\":\"PRC26TRLPNKG432WH\"},\"agency_yearly\":{\"productId\":\"PRD263N1IP33CBRAO\",\"pricingId\":\"PRC26UP6M6PB51YXS\"}}"
+    "ANYWAY_CHECKOUT_ENABLED": "false"
   },
   "observability": {
     "enabled": true

@@ -578,10 +578,13 @@ textarea {
 }
 
 .kpi-value {
-  font-size: 22px;
+  font-size: clamp(16px, 2.2vw, 22px);
   font-weight: 800;
   color: var(--text);
   margin-top: 4px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Generic Sections */
