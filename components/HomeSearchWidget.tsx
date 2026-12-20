@@ -9,6 +9,8 @@ import type { Messages } from "@/i18n";
 
 interface LiveMeta {
   avatarUrl?: string | null;
+  isVerified?: boolean;
+  isPrivate?: boolean;
   avgLikes?: number;
   avgComments?: number;
   avgPlays?: number;
@@ -18,9 +20,19 @@ interface LiveMeta {
   totalReels?: number;
   totalTopics?: number;
   highlightsCount?: number;
+  authenticityScore?: number;
+  authenticityLabel?: string;
+  totalPersonaCards?: number;
+  totalCrossPlatform?: number;
+  modulesDetectedCount?: number;
+  benchmarks?: {
+    tierLabel?: string;
+    estReachPerReel?: number;
+    estMediaValueMinUsd?: number;
+    estMediaValueMaxUsd?: number;
+  };
   lockedReelsCount?: number;
   lockedTopicsCount?: number;
-  isPrivate?: boolean;
 }
 
 interface AnalyzeResponse {
@@ -35,7 +47,7 @@ interface AnalyzeResponse {
 const LOADING_STEPS = [
   "Connecting to public Instagram profile...",
   "Loading recent reels, highlights & engagement...",
-  "Computing live activity snapshot...",
+  "Scanning 7-platform handle radar & 12-module telemetry...",
 ];
 
 export function HomeSearchWidget({
@@ -57,8 +69,8 @@ export function HomeSearchWidget({
       setLoadingStep(0);
       return;
     }
-    const t1 = setTimeout(() => setLoadingStep(1), 1200);
-    const t2 = setTimeout(() => setLoadingStep(2), 2800);
+    const t1 = setTimeout(() => setLoadingStep(1), 1100);
+    const t2 = setTimeout(() => setLoadingStep(2), 2400);
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
@@ -70,7 +82,10 @@ export function HomeSearchWidget({
     if (!cleaned) return;
     setLoading(true);
     setAvatarFailed(false);
-    trackEvent("analyze_submit", { locale, is_demo: DEMO_PROFILES.some((p) => p.handle === cleaned.replace(/^@/, "")) });
+    trackEvent("analyze_submit", {
+      locale,
+      is_demo: DEMO_PROFILES.some((p) => p.handle === cleaned.replace(/^@/, "")),
+    });
     try {
       const res = await fetch(
         `/api/analyze?username=${encodeURIComponent(cleaned)}&locale=${encodeURIComponent(locale)}`,
@@ -216,9 +231,19 @@ export function HomeSearchWidget({
                       <span className="badge" style={{ marginBottom: 0 }}>
                         <span>{result.status === "demo" ? t.demoBadge : t.liveBadge}</span>
                       </span>
+                      {result.status === "live" && typeof result.meta?.authenticityScore === "number" && (
+                        <span
+                          className="badge badge-success notranslate"
+                          translate="no"
+                          style={{ marginBottom: 0 }}
+                        >
+                          <span>Authenticity {result.meta.authenticityScore}/100</span>
+                        </span>
+                      )}
                     </div>
                     <div style={{ fontSize: 14, color: "var(--text-secondary)", marginTop: 2 }}>
                       {result.profile.displayName}
+                      {result.meta?.benchmarks?.tierLabel ? ` · ${result.meta.benchmarks.tierLabel}` : ""}
                     </div>
                   </div>
                 </div>
@@ -230,7 +255,11 @@ export function HomeSearchWidget({
                     )}
                     className="btn btn-primary btn-sm"
                   >
-                    <span>{t.openFullReport}</span>
+                    <span>
+                      {result.status === "live"
+                        ? `Open Full ${result.meta?.modulesDetectedCount || 12}-Module Report`
+                        : t.openFullReport}
+                    </span>
                   </Link>
                   {result.status === "live" && !result.unlocked && (
                     <Link
@@ -240,7 +269,7 @@ export function HomeSearchWidget({
                       )}
                       className="btn btn-secondary btn-sm"
                     >
-                      <span>Unlock Full Activity →</span>
+                      <span>Unlock Full · $2.49 →</span>
                     </Link>
                   )}
                 </div>
@@ -301,14 +330,89 @@ export function HomeSearchWidget({
                 </div>
               </div>
 
-              <div style={{ marginTop: 18 }}>
+              {/* 12-Module Live Intelligence Readiness Matrix */}
+              {result.status === "live" && result.meta && (
+                <div
+                  style={{
+                    marginTop: 16,
+                    padding: "14px 16px",
+                    borderRadius: 14,
+                    background: "var(--surface)",
+                    border: "1px solid var(--border-strong)",
+                    display: "grid",
+                    gap: 10,
+                  }}
+                >
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                    <span style={{ fontSize: 12.5, fontWeight: 800, color: "var(--primary)", letterSpacing: "0.02em" }}>
+                      {result.meta.modulesDetectedCount || 12} INTELLIGENCE MODULES READY FOR @{result.profile.handle}
+                    </span>
+                    <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+                      Instant Live Data · No IG Login Required
+                    </span>
+                  </div>
+                  <div
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
+                      gap: 8,
+                    }}
+                  >
+                    {[
+                      {
+                        label: "Reels Leaderboard",
+                        val: `${result.meta.totalReels || 0} reels · ${formatCompactNumber(result.meta.avgPlays || 0)} avg views`,
+                      },
+                      {
+                        label: "Story Highlights",
+                        val: `${result.meta.highlightsCount || 0} collections`,
+                      },
+                      {
+                        label: "Authenticity Audit",
+                        val: `${result.meta.authenticityScore ?? "--"}/100 · ${result.meta.authenticityLabel || "Scored"}`,
+                      },
+                      {
+                        label: "AI Persona Matrix",
+                        val: `${result.meta.totalPersonaCards || 6} behavioral cards`,
+                      },
+                      {
+                        label: "Cross-Platform Radar",
+                        val: `${result.meta.totalCrossPlatform || 7} platforms scanned`,
+                      },
+                      {
+                        label: "Compare & Exports",
+                        val: `Est. ${formatCompactNumber(result.meta.benchmarks?.estReachPerReel || 0)} reach · CSV/JSON`,
+                      },
+                    ].map((mod) => (
+                      <div
+                        key={mod.label}
+                        style={{
+                          padding: "8px 10px",
+                          borderRadius: 10,
+                          background: "#fff",
+                          border: "1px solid var(--border)",
+                        }}
+                      >
+                        <div style={{ fontSize: 11, fontWeight: 700, color: "var(--text-muted)" }}>
+                          {mod.label}
+                        </div>
+                        <div style={{ fontSize: 12.5, fontWeight: 700, color: "var(--text)", marginTop: 2 }}>
+                          {mod.val}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              <div style={{ marginTop: 16 }}>
                 <div style={{ fontSize: 13, fontWeight: 700, color: "var(--primary)", marginBottom: 6 }}>
                   {t.aiHighlightTitle}
                 </div>
                 <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.55 }}>
                   {result.profile.aiSummary[0]}
                 </p>
-                {result.status === "live" && !result.unlocked && (result.meta?.lockedReelsCount || 0) > 0 && (
+                {result.status === "live" && !result.unlocked && (
                   <div
                     style={{
                       marginTop: 12,
@@ -324,9 +428,7 @@ export function HomeSearchWidget({
                     }}
                   >
                     <span>
-                      Detected <strong>{result.meta?.totalReels}</strong> public reels &{" "}
-                      <strong>{result.meta?.totalTopics}</strong> topical signals for{" "}
-                      <strong dir="ltr">@{result.profile.handle}</strong>. Open full report to unlock & track daily changes.
+                      Instant Preview loaded for <strong dir="ltr">@{result.profile.handle}</strong>. Open full 12-module report to inspect Reels leaderboard, 7-platform radar, side-by-side compare & unlock everything for <strong>$2.49</strong>.
                     </span>
                     <Link
                       href={localizePath(

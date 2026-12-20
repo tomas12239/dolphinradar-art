@@ -233,7 +233,7 @@ export function WorkspaceClient({ locale = DEFAULT_LOCALE }: { locale?: Locale }
               <div style={{ maxWidth: 280 }}>
                 <CheckoutButton
                   productId="starter_monthly"
-                  label="Upgrade Starter · $14.99/mo"
+                  label="Upgrade Starter · $2.49/mo"
                   locale={locale}
                   className="btn btn-primary btn-sm"
                   style={{ width: "100%" }}

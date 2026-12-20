@@ -24,7 +24,7 @@ export async function POST(req: Request) {
       return Response.json(
         {
           code: "auth_required",
-          message: "Sign in with Google for 20 free credits or unlock instantly with the $4.99 Pass.",
+          message: "Sign in with Google for 20 free credits or unlock instantly with the $2.49 Pass.",
         },
         { status: 401 },
       );

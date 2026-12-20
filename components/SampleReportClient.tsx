@@ -8,7 +8,7 @@ import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
 import { formatCompactNumber, trackEvent } from "@/lib/analytics";
 import type { Messages } from "@/i18n";
 
-type TabId = "overview" | "follows" | "engagements" | "interests";
+type TabId = "overview" | "follows" | "engagements" | "interests" | "cross_platform" | "compare";
 
 interface LiveMeta {
   avatarUrl?: string | null;
@@ -23,15 +23,86 @@ interface LiveMeta {
   totalReels?: number;
   totalTopics?: number;
   highlightsCount?: number;
+  authenticityScore?: number;
+  authenticityLabel?: string;
+  authenticitySignals?: string[];
+  benchmarks?: {
+    tierLabel: string;
+    tierMedianEngagement: number;
+    engagementVsBenchmark: string;
+    followerFollowingRatio: number;
+    viralityMultiplier: number;
+    discussionRate: number;
+    estReachPerReel: number;
+    estMediaValueMinUsd: number;
+    estMediaValueMaxUsd: number;
+  };
+  bioEntities?: {
+    hashtags: string[];
+    mentions: string[];
+    externalDomains: string[];
+    keywords: string[];
+  };
+  personaCards?: Array<{
+    id: string;
+    category: string;
+    title: string;
+    value: string;
+    detail: string;
+  }>;
+  totalPersonaCards?: number;
+  lockedPersonaCards?: number;
+  crossPlatform?: Array<{
+    platform: string;
+    slug: string;
+    handle: string;
+    profileUrl: string;
+    status: "verified_found" | "not_found" | "direct_check";
+    statusLabel: string;
+    note: string;
+  }>;
+  totalCrossPlatform?: number;
+  lockedCrossPlatform?: number;
+  snapshots?: Array<{
+    capturedAt: string;
+    followers: number;
+    following: number;
+    engagementRate: number;
+  }>;
   lockedReelsCount?: number;
   lockedTopicsCount?: number;
-  reels?: Array<{ code: string; url: string; coverUrl?: string | null; likes: number; comments: number; plays: number; caption: string }>;
+  modulesDetectedCount?: number;
+  reels?: Array<{
+    code: string;
+    url: string;
+    coverUrl?: string | null;
+    likes: number;
+    comments: number;
+    plays: number;
+    perReelEr?: number;
+    viralityRatio?: number;
+    caption: string;
+  }>;
   highlights?: Array<{ id: string; title: string; coverUrl: string | null }>;
 }
 
 interface SessionState {
   authenticated: boolean;
   user: { email: string; credits_balance: number; plan_id: string } | null;
+}
+
+interface CompareResult {
+  handle: string;
+  displayName: string;
+  followers: number;
+  following: number;
+  engagementRate: number;
+  avgLikes: number;
+  avgPlays: number;
+  highlightsCount: number;
+  totalReels: number;
+  authenticityScore: number;
+  tierLabel: string;
 }
 
 export function SampleReportClient({
@@ -68,6 +139,13 @@ export function SampleReportClient({
   const [activeTab, setActiveTab] = useState<TabId>("overview");
   const [followFilter, setFollowFilter] = useState<"all" | "followed" | "unfollowed">("all");
   const [exported, setExported] = useState(false);
+  const [exportedJson, setExportedJson] = useState(false);
+
+  // Side-by-side comparison state
+  const [compareInput, setCompareInput] = useState("");
+  const [compareLoading, setCompareLoading] = useState(false);
+  const [compareError, setCompareError] = useState<string | null>(null);
+  const [compareData, setCompareData] = useState<CompareResult | null>(null);
 
   useEffect(() => {
     fetch("/api/auth/session", { cache: "no-store" })
@@ -80,6 +158,10 @@ export function SampleReportClient({
     if (!liveHandle) return;
     let alive = true;
     setLiveLoading(true);
+    setLiveProfile(null);
+    setLiveMeta(null);
+    setLiveUnlocked(false);
+    setUnlockNotice(null);
     setLiveError(null);
     setAvatarFailed(false);
     setFailedCovers({});
@@ -129,6 +211,47 @@ export function SampleReportClient({
     [profile],
   );
 
+  async function runCompareLookup(rawTarget: string) {
+    const cleaned = rawTarget.trim().replace(/^@+/, "").toLowerCase();
+    if (!cleaned) return;
+    setCompareLoading(true);
+    setCompareError(null);
+    trackEvent("compare_profile_submit", { base: profile.handle, target: cleaned, locale });
+    try {
+      const res = await fetch(
+        `/api/analyze?username=${encodeURIComponent(cleaned)}&locale=${encodeURIComponent(locale)}`,
+        { cache: "no-store" },
+      );
+      const data = (await res.json()) as {
+        status: string;
+        profile?: DemoProfileReport;
+        meta?: LiveMeta;
+        message?: string;
+      };
+      if ((data.status === "live" || data.status === "demo") && data.profile) {
+        setCompareData({
+          handle: data.profile.handle,
+          displayName: data.profile.displayName,
+          followers: data.profile.followers,
+          following: data.profile.following,
+          engagementRate: data.profile.engagementRate,
+          avgLikes: data.meta?.avgLikes || 0,
+          avgPlays: data.meta?.avgPlays || 0,
+          highlightsCount: data.meta?.highlightsCount || 0,
+          totalReels: data.meta?.totalReels || data.profile.recentEngagements.length,
+          authenticityScore: data.meta?.authenticityScore || 82,
+          tierLabel: data.meta?.benchmarks?.tierLabel || data.profile.category,
+        });
+      } else {
+        setCompareError(data.message || `No public Instagram profile found for @${cleaned}.`);
+      }
+    } catch {
+      setCompareError("Network error while fetching comparison profile.");
+    } finally {
+      setCompareLoading(false);
+    }
+  }
+
   async function handleUnlockWithCredits() {
     if (!liveProfile || unlocking) return;
     setUnlocking(true);
@@ -153,7 +276,7 @@ export function SampleReportClient({
         setLiveMeta(json.meta || null);
         setLiveUnlocked(true);
         setUnlockNotice(
-          `Unlocked @${json.profile.handle} and added to your Tracking Workspace (-5 credits). Remaining balance: ${json.credits_balance ?? 0} credits.`,
+          `Unlocked all 12 modules for @${json.profile.handle} and added to your Tracking Workspace (-5 credits). Remaining balance: ${json.credits_balance ?? 0} credits.`,
         );
         if (typeof json.credits_balance === "number" && session.user) {
           setSession({
@@ -162,7 +285,7 @@ export function SampleReportClient({
           });
         }
       } else {
-        setUnlockNotice(json.message || "Upgrade below to unlock full report & continuous tracking.");
+        setUnlockNotice(json.message || "Upgrade below to unlock full 12-module report & continuous tracking.");
       }
     } catch {
       setUnlockNotice("Network error while unlocking report. Please try again.");
@@ -190,11 +313,35 @@ export function SampleReportClient({
   function handleExportCsv() {
     const rows = isLiveMode
       ? [
-          ["Handle", "Metric / Reel", "Details", "Engagement / Snippet"],
-          ["@" + profile.handle, "Followers", String(profile.followers), `Engagement ${profile.engagementRate}%`],
-          ["@" + profile.handle, "Following", String(profile.following), `Delta ${liveMeta?.followingDelta ?? 0}`],
+          ["Section", "Metric / Item", "Value / Details", "Reference"],
+          ["Profile", "Handle", `@${profile.handle}`, profile.displayName],
+          ["Profile", "Followers", String(profile.followers), `Engagement ${profile.engagementRate}%`],
+          ["Profile", "Following", String(profile.following), `Delta ${liveMeta?.followingDelta ?? 0}`],
+          [
+            "Authenticity",
+            "Organic Score",
+            `${liveMeta?.authenticityScore ?? "--"}/100`,
+            liveMeta?.authenticityLabel || "",
+          ],
+          ...(liveMeta?.benchmarks
+            ? [
+                ["Benchmark", "Creator Tier", liveMeta.benchmarks.tierLabel, liveMeta.benchmarks.engagementVsBenchmark],
+                [
+                  "Benchmark",
+                  "Est. Sponsored Reel Value",
+                  `$${liveMeta.benchmarks.estMediaValueMinUsd} - $${liveMeta.benchmarks.estMediaValueMaxUsd}`,
+                  `Est. reach ${liveMeta.benchmarks.estReachPerReel}`,
+                ],
+              ]
+            : []),
+          ...(liveMeta?.crossPlatform || []).map((cp) => [
+            "Cross-Platform",
+            cp.platform,
+            cp.statusLabel,
+            cp.profileUrl,
+          ]),
           ...profile.recentEngagements.map((e) => [
-            e.targetHandle,
+            "Reel",
             e.topic,
             e.detectedAt,
             e.snippet,
@@ -226,11 +373,39 @@ export function SampleReportClient({
     setTimeout(() => setExported(false), 3000);
   }
 
+  function handleExportJson() {
+    const payload = {
+      exportedAt: new Date().toISOString(),
+      source: "https://www.dolphinradar.art",
+      mode: isLiveMode ? (liveUnlocked ? "live_unlocked" : "live_preview") : "demo",
+      profile: {
+        handle: profile.handle,
+        displayName: profile.displayName,
+        bio: profile.bio,
+        followers: profile.followers,
+        following: profile.following,
+        engagementRate: profile.engagementRate,
+      },
+      meta: liveMeta || null,
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `dolphinradar-${profile.handle}-intel.json`;
+    a.click();
+    URL.revokeObjectURL(url);
+    setExportedJson(true);
+    setTimeout(() => setExportedJson(false), 3000);
+  }
+
   const signInHref = `${localizePath("/auth/signin", locale)}?callbackUrl=${encodeURIComponent(
     localizePath(`/sample-report?handle=${encodeURIComponent(profile.handle)}`, locale),
   )}`;
   const pricingHref = localizePath(`/pricing?handle=${encodeURIComponent(profile.handle)}`, locale);
   const workspaceHref = localizePath("/workspace", locale);
+
+  const authScore = isLiveMode ? (liveMeta?.authenticityScore ?? 88) : 88;
 
   return (
     <div className="dashboard-shell">
@@ -257,6 +432,11 @@ export function SampleReportClient({
               className={`tab-btn notranslate${!liveHandle && item.handle === profile.handle ? " active" : ""}`}
               onClick={() => {
                 setLiveHandle(null);
+                setLiveProfile(null);
+                setLiveMeta(null);
+                setLiveUnlocked(false);
+                setLiveError(null);
+                setUnlockNotice(null);
                 setSelectedHandle(item.handle);
               }}
             >
@@ -297,6 +477,9 @@ export function SampleReportClient({
           <button type="button" className="btn btn-secondary btn-sm" onClick={handleExportCsv}>
             <span>{exported ? t.exportCsvDone : t.exportCsvIdle}</span>
           </button>
+          <button type="button" className="btn btn-outline btn-sm" onClick={handleExportJson}>
+            <span>{exportedJson ? "JSON Saved ✓" : "Export JSON"}</span>
+          </button>
           {isLiveMode && liveUnlocked && (
             <Link href={workspaceHref} className="btn btn-primary btn-sm">
               <span>Workspace →</span>
@@ -308,7 +491,7 @@ export function SampleReportClient({
       {liveLoading ? (
         <div style={{ padding: 36, textAlign: "center" }}>
           <p style={{ margin: 0, fontWeight: 600, color: "var(--primary)" }}>
-            <span>Loading live public Instagram snapshot for @{liveHandle}...</span>
+            <span>Loading live 12-module Instagram intelligence for @{liveHandle}...</span>
           </p>
         </div>
       ) : liveError && liveHandle && !liveProfile ? (
@@ -355,8 +538,19 @@ export function SampleReportClient({
                     @{profile.handle}
                   </strong>
                   <span className="badge" style={{ marginBottom: 0 }}>
-                    <span>{isLiveMode ? (liveUnlocked ? "Unlocked Live Report" : "Live Preview") : profile.category}</span>
+                    <span>
+                      {isLiveMode
+                        ? liveUnlocked
+                          ? "Unlocked · 12 Modules"
+                          : "Live Preview · 12 Modules"
+                        : profile.category}
+                    </span>
                   </span>
+                  {isLiveMode && (
+                    <span className="badge badge-success notranslate" translate="no" style={{ marginBottom: 0 }}>
+                      <span>Authenticity {authScore}/100</span>
+                    </span>
+                  )}
                 </div>
                 <div style={{ fontSize: 14, color: "var(--text-secondary)", marginTop: 4 }}>
                   {profile.bio}
@@ -412,7 +606,7 @@ export function SampleReportClient({
             </div>
           </div>
 
-          {unlockNotice && (
+          {isLiveMode && unlockNotice && (
             <div
               role="status"
               style={{
@@ -430,7 +624,7 @@ export function SampleReportClient({
             </div>
           )}
 
-          {/* Direct Paywall / Unlock Panel for real searched IG handles */}
+          {/* Direct Paywall / Unlock Panel for real searched IG handles ($2.49 — $2 cheaper than $4.49 competitors) */}
           {isLiveMode && !liveUnlocked && (
             <div
               style={{
@@ -446,19 +640,20 @@ export function SampleReportClient({
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 16, flexWrap: "wrap" }}>
                 <div style={{ flex: "1 1 300px" }}>
                   <span className="badge" style={{ marginBottom: 8 }}>
-                    <span>Full Activity & Continuous Tracking Ready</span>
+                    <span>All 12 Intelligence Modules Ready · Save $2 vs Monthly Trackers</span>
                   </span>
                   <h3 style={{ margin: "0 0 6px", fontSize: 19 }}>
-                    Unlock Full Report & Daily Follow Tracking for <span dir="ltr">@{profile.handle}</span>
+                    Unlock Full 12-Module Report & Daily Tracking for <span dir="ltr">@{profile.handle}</span>
                   </h3>
                   <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)", lineHeight: 1.55 }}>
-                    Previewing 2 of <strong>{liveMeta?.totalReels || 0}</strong> detected public reels and 3 of{" "}
-                    <strong>{liveMeta?.totalTopics || 0}</strong> interest topics. Unlock all reels, Story Highlights,
-                    CSV exports, and continuous snapshot tracking to monitor follow/unfollow deltas over time.
+                    Previewing 3 of <strong>{liveMeta?.totalReels || 0}</strong> public reels, 3 of{" "}
+                    <strong>{liveMeta?.totalPersonaCards || 6}</strong> AI persona modules, and 4 of{" "}
+                    <strong>{liveMeta?.totalCrossPlatform || 7}</strong> cross-platform handles. Unlock all Reels,
+                    Story Highlights, 7-platform radar, full CSV/JSON exports & continuous snapshot tracking.
                   </p>
                 </div>
 
-                <div style={{ flex: "0 1 280px", display: "grid", gap: 10 }}>
+                <div style={{ flex: "0 1 280px", display: "grid", gap: 8 }}>
                   {session.authenticated && (session.user?.credits_balance || 0) >= 5 ? (
                     <button
                       type="button"
@@ -478,12 +673,20 @@ export function SampleReportClient({
                       <CheckoutButton
                         productId="quick_pass"
                         provider="stripe"
-                        label={`Unlock @${profile.handle} · $4.99`}
+                        label={`Unlock @${profile.handle} · $2.49`}
                         sublabel="One-Time Pass (100 Credits) · Apple Pay / Google Pay / Card"
                         locale={locale}
                         targetHandle={profile.handle}
                         className="btn btn-primary"
                         style={{ width: "100%" }}
+                      />
+                      <CheckoutButton
+                        productId="quick_pass"
+                        provider="whop"
+                        variant="link"
+                        label="Or pay $2.49 with Whop checkout →"
+                        locale={locale}
+                        targetHandle={profile.handle}
                       />
                       {!session.authenticated && (
                         <Link
@@ -504,7 +707,7 @@ export function SampleReportClient({
                           textDecoration: "underline",
                         }}
                       >
-                        <span>Compare Monthly & Annual Plans →</span>
+                        <span>Compare Monthly ($2.49) & Annual ($1.99/mo) Plans →</span>
                       </Link>
                     </>
                   )}
@@ -591,8 +794,10 @@ export function SampleReportClient({
             {[
               { id: "overview" as const, label: t.tabs.overview },
               { id: "follows" as const, label: t.tabs.follows },
-              { id: "engagements" as const, label: t.tabs.engagements },
+              { id: "engagements" as const, label: isLiveMode ? `Reels (${liveMeta?.totalReels || 0})` : t.tabs.engagements },
               { id: "interests" as const, label: t.tabs.interests },
+              { id: "cross_platform" as const, label: `7-Platform Radar` },
+              { id: "compare" as const, label: `Compare @handle` },
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -608,54 +813,227 @@ export function SampleReportClient({
           </div>
 
           {activeTab === "overview" && (
-            <div className="grid-2">
-              <div className="card" style={{ boxShadow: "none" }}>
-                <span className="badge">{t.overview.aiBadge}</span>
-                <h3>{t.overview.aiTitle}</h3>
-                <ul className="bullet-list">
-                  {profile.aiSummary.map((line) => (
-                    <li key={line}>
-                      <span className="bullet-dot">•</span>
-                      <span>{line}</span>
-                    </li>
-                  ))}
-                </ul>
+            <div style={{ display: "grid", gap: 18 }}>
+              <div className="grid-2">
+                <div className="card" style={{ boxShadow: "none" }}>
+                  <span className="badge">{t.overview.aiBadge}</span>
+                  <h3>{t.overview.aiTitle}</h3>
+                  <ul className="bullet-list">
+                    {profile.aiSummary.map((line) => (
+                      <li key={line}>
+                        <span className="bullet-dot">•</span>
+                        <span>{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                <div className="card" style={{ boxShadow: "none" }}>
+                  <span className="badge">{t.overview.cadenceBadge}</span>
+                  <h3>{t.overview.cadenceTitle}</h3>
+                  {profile.weeklyActivity.length > 0 ? (
+                    <div className="bar-chart" aria-label={t.overview.chartAria}>
+                      {profile.weeklyActivity.map((day) => {
+                        const pct = Math.max(14, Math.round((day.likes / maxLikes) * 100));
+                        return (
+                          <div key={day.day} className="bar-col">
+                            <span style={{ fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>
+                              {day.likes}
+                            </span>
+                            <div className="bar-track">
+                              <div className="bar-fill" style={{ height: `${pct}%` }} />
+                            </div>
+                            <span className="bar-label">{translateDay(day.day)}</span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <p style={{ margin: 0, color: "var(--text-secondary)", fontSize: 14 }}>
+                      Baseline snapshot saved. Refresh inside your Workspace to build a multi-day activity cadence chart for @{profile.handle}.
+                    </p>
+                  )}
+                </div>
               </div>
 
-              <div className="card" style={{ boxShadow: "none" }}>
-                <span className="badge">{t.overview.cadenceBadge}</span>
-                <h3>{t.overview.cadenceTitle}</h3>
-                {profile.weeklyActivity.length > 0 ? (
-                  <div className="bar-chart" aria-label={t.overview.chartAria}>
-                    {profile.weeklyActivity.map((day) => {
-                      const pct = Math.max(14, Math.round((day.likes / maxLikes) * 100));
-                      return (
-                        <div key={day.day} className="bar-col">
-                          <span style={{ fontSize: 12, fontWeight: 700, color: "var(--primary)" }}>
-                            {day.likes}
-                          </span>
-                          <div className="bar-track">
-                            <div className="bar-fill" style={{ height: `${pct}%` }} />
-                          </div>
-                          <span className="bar-label">{translateDay(day.day)}</span>
-                        </div>
-                      );
-                    })}
+              {/* NEW Module 4 & 5: Authenticity Audit + Engagement Benchmarks & Est. Media Value */}
+              {isLiveMode && liveMeta?.benchmarks && (
+                <div className="grid-2">
+                  <div className="card" style={{ boxShadow: "none", display: "grid", gap: 12 }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                      <span className="badge badge-success" style={{ marginBottom: 0 }}>
+                        <span>Authenticity & Fake-Follower Audit</span>
+                      </span>
+                      <strong
+                        className="notranslate"
+                        translate="no"
+                        style={{ fontSize: 22, color: authScore >= 75 ? "var(--success)" : "var(--primary)" }}
+                      >
+                        {authScore}/100
+                      </strong>
+                    </div>
+                    <div style={{ fontSize: 15, fontWeight: 700, color: "var(--text)" }}>
+                      {liveMeta.authenticityLabel || "Public Profile Evaluated"}
+                    </div>
+                    <div
+                      style={{
+                        height: 10,
+                        borderRadius: 999,
+                        background: "var(--surface-muted)",
+                        overflow: "hidden",
+                      }}
+                    >
+                      <div
+                        style={{
+                          height: "100%",
+                          width: `${Math.min(100, Math.max(10, authScore))}%`,
+                          background: authScore >= 75 ? "var(--success)" : "var(--primary)",
+                          borderRadius: 999,
+                        }}
+                      />
+                    </div>
+                    <ul className="bullet-list" style={{ margin: 0 }}>
+                      {(liveMeta.authenticitySignals || []).map((sig) => (
+                        <li key={sig}>
+                          <span className="bullet-dot">✓</span>
+                          <span>{sig}</span>
+                        </li>
+                      ))}
+                    </ul>
                   </div>
-                ) : (
-                  <p style={{ margin: 0, color: "var(--text-secondary)", fontSize: 14 }}>
-                    Baseline snapshot saved. Refresh inside your Workspace to build a multi-day activity cadence chart for @{profile.handle}.
-                  </p>
-                )}
-              </div>
+
+                  <div className="card" style={{ boxShadow: "none", display: "grid", gap: 12 }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                      <span className="badge" style={{ marginBottom: 0 }}>
+                        <span>Engagement Benchmark & Media Value</span>
+                      </span>
+                      <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--primary)" }}>
+                        {liveMeta.benchmarks.tierLabel}
+                      </span>
+                    </div>
+                    <div
+                      style={{
+                        display: "grid",
+                        gridTemplateColumns: "repeat(auto-fit, minmax(130px, 1fr))",
+                        gap: 10,
+                      }}
+                    >
+                      <div className="kpi-box" style={{ padding: "10px 12px" }}>
+                        <div className="kpi-label">VS TIER MEDIAN</div>
+                        <div style={{ fontSize: 14, fontWeight: 800, color: "var(--text)", marginTop: 4 }}>
+                          {liveMeta.benchmarks.engagementVsBenchmark}
+                        </div>
+                        <div style={{ fontSize: 11.5, color: "var(--text-muted)" }}>
+                          Median {liveMeta.benchmarks.tierMedianEngagement}%
+                        </div>
+                      </div>
+                      <div className="kpi-box" style={{ padding: "10px 12px" }}>
+                        <div className="kpi-label">AVG VIEWS / REEL</div>
+                        <div className="notranslate" translate="no" style={{ fontSize: 15, fontWeight: 800, color: "var(--primary)", marginTop: 4 }}>
+                          {formatCompactNumber(liveMeta.avgPlays || 0)}
+                        </div>
+                        <div style={{ fontSize: 11.5, color: "var(--text-muted)" }}>
+                          Virality {liveMeta.benchmarks.viralityMultiplier}×
+                        </div>
+                      </div>
+                      <div className="kpi-box" style={{ padding: "10px 12px" }}>
+                        <div className="kpi-label">DISCUSSION RATE</div>
+                        <div className="notranslate" translate="no" style={{ fontSize: 15, fontWeight: 800, color: "var(--text)", marginTop: 4 }}>
+                          {liveMeta.benchmarks.discussionRate}%
+                        </div>
+                        <div style={{ fontSize: 11.5, color: "var(--text-muted)" }}>
+                          Comments / Likes
+                        </div>
+                      </div>
+                      <div className="kpi-box" style={{ padding: "10px 12px" }}>
+                        <div className="kpi-label">EST. REEL VALUE</div>
+                        <div className="notranslate" translate="no" style={{ fontSize: 14, fontWeight: 800, color: "var(--success)", marginTop: 4 }}>
+                          {liveMeta.benchmarks.estMediaValueMaxUsd > 0
+                            ? `$${formatCompactNumber(liveMeta.benchmarks.estMediaValueMinUsd)}–$${formatCompactNumber(liveMeta.benchmarks.estMediaValueMaxUsd)}`
+                            : "N/A"}
+                        </div>
+                        <div style={{ fontSize: 11.5, color: "var(--text-muted)" }}>
+                          Est. {formatCompactNumber(liveMeta.benchmarks.estReachPerReel)} reach
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+
+              {/* NEW Module 6: 6-Card AI Persona & Behavioral Matrix */}
+              {isLiveMode && liveMeta?.personaCards && liveMeta.personaCards.length > 0 && (
+                <div className="card" style={{ boxShadow: "none", display: "grid", gap: 14 }}>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+                    <div>
+                      <span className="badge" style={{ marginBottom: 6 }}>
+                        <span>AI Persona & Behavioral Matrix ({liveMeta.totalPersonaCards || 6} Modules)</span>
+                      </span>
+                      <h3 style={{ margin: 0 }}>Deep Public Telemetry Profile for @{profile.handle}</h3>
+                    </div>
+                    <span style={{ fontSize: 12, color: "var(--text-muted)" }}>
+                      Derived from live public bio, reels & highlights
+                    </span>
+                  </div>
+                  <div className="grid-3">
+                    {liveMeta.personaCards.map((card) => (
+                      <div
+                        key={card.id}
+                        style={{
+                          padding: 14,
+                          borderRadius: 12,
+                          border: "1px solid var(--border-strong)",
+                          background: "var(--surface)",
+                          display: "grid",
+                          gap: 6,
+                        }}
+                      >
+                        <span style={{ fontSize: 11, fontWeight: 800, color: "var(--primary)", textTransform: "uppercase" }}>
+                          {card.category}
+                        </span>
+                        <strong style={{ fontSize: 14.5, color: "var(--text)" }}>{card.title}</strong>
+                        <div style={{ fontSize: 13.5, fontWeight: 700, color: "var(--success)" }}>
+                          {card.value}
+                        </div>
+                        <p style={{ margin: 0, fontSize: 12.5, color: "var(--text-secondary)", lineHeight: 1.45 }}>
+                          {card.detail}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                  {!liveUnlocked && (liveMeta.lockedPersonaCards || 0) > 0 && (
+                    <div
+                      style={{
+                        padding: "10px 14px",
+                        borderRadius: 12,
+                        border: "1px dashed var(--primary)",
+                        background: "var(--primary-soft)",
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        gap: 10,
+                        flexWrap: "wrap",
+                        fontSize: 13,
+                      }}
+                    >
+                      <span>
+                        <strong>+{liveMeta.lockedPersonaCards} additional AI Persona cards</strong> (Lifestyle & Interests, Growth Velocity & Authenticity Deep Dive) ready to unlock.
+                      </span>
+                      <Link href={pricingHref} style={{ color: "var(--primary)", fontWeight: 700, textDecoration: "underline" }}>
+                        <span>Unlock with $2.49 Pass →</span>
+                      </Link>
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           )}
 
           {activeTab === "follows" && (
-            <div>
+            <div style={{ display: "grid", gap: 18 }}>
               {filteredFollows.length > 0 ? (
                 <>
-                  <div style={{ display: "flex", gap: 8, marginBottom: 14, flexWrap: "wrap" }}>
+                  <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
                     {(["all", "followed", "unfollowed"] as const).map((f) => (
                       <button
                         key={f}
@@ -716,25 +1094,71 @@ export function SampleReportClient({
                   </div>
                 </>
               ) : (
-                <div className="card" style={{ boxShadow: "none", textAlign: "center", padding: 28 }}>
-                  <h3 style={{ marginTop: 0 }}>Continuous Follow & Unfollow Tracking for @{profile.handle}</h3>
-                  <p style={{ color: "var(--text-secondary)", maxWidth: 560, margin: "0 auto 16px" }}>
-                    Public follower/following snapshot count: <strong>{liveMeta?.snapshotsCount || 1}</strong>.
-                    Observed change so far:{" "}
-                    <strong>
-                      {(liveMeta?.followersDelta || 0) >= 0 ? "+" : ""}
-                      {formatCompactNumber(liveMeta?.followersDelta || 0)} followers
-                    </strong>{" "}
-                    /{" "}
-                    <strong>
-                      {(liveMeta?.followingDelta || 0) >= 0 ? "+" : ""}
-                      {formatCompactNumber(liveMeta?.followingDelta || 0)} following
-                    </strong>. Add @{profile.handle} to your Tracking Workspace to record ongoing follow shifts.
-                  </p>
-                  <Link href={liveUnlocked ? workspaceHref : pricingHref} className="btn btn-primary btn-sm">
-                    <span>{liveUnlocked ? "Open Tracking Workspace →" : "Start Tracking This Account →"}</span>
-                  </Link>
-                </div>
+                <>
+                  <div className="card" style={{ boxShadow: "none", textAlign: "center", padding: 24 }}>
+                    <h3 style={{ marginTop: 0 }}>Continuous Follow & Unfollow Tracking for @{profile.handle}</h3>
+                    <p style={{ color: "var(--text-secondary)", maxWidth: 560, margin: "0 auto 16px" }}>
+                      Public follower/following snapshot count: <strong>{isLiveMode ? liveMeta?.snapshotsCount || 1 : 1}</strong>.
+                      Observed change so far:{" "}
+                      <strong>
+                        {(isLiveMode ? liveMeta?.followersDelta || 0 : 0) >= 0 ? "+" : ""}
+                        {formatCompactNumber(isLiveMode ? liveMeta?.followersDelta || 0 : 0)} followers
+                      </strong>{" "}
+                      /{" "}
+                      <strong>
+                        {(isLiveMode ? liveMeta?.followingDelta || 0 : 0) >= 0 ? "+" : ""}
+                        {formatCompactNumber(isLiveMode ? liveMeta?.followingDelta || 0 : 0)} following
+                      </strong>
+                      . Add @{profile.handle} to your Tracking Workspace to record ongoing follow shifts.
+                    </p>
+                    <Link href={isLiveMode && liveUnlocked ? workspaceHref : pricingHref} className="btn btn-primary btn-sm">
+                      <span>{isLiveMode && liveUnlocked ? "Open Tracking Workspace →" : "Start Tracking ($2.49 Pass) →"}</span>
+                    </Link>
+                  </div>
+
+                  {/* NEW Module 10: Real Timestamped Snapshot Timeline */}
+                  {isLiveMode && liveMeta?.snapshots && liveMeta.snapshots.length > 0 && (
+                    <div className="card" style={{ boxShadow: "none" }}>
+                      <span className="badge">Historical Snapshot Log</span>
+                      <h3 style={{ marginTop: 6 }}>Recorded Public Snapshots for @{profile.handle}</h3>
+                      <div className="table-wrap">
+                        <table className="data-table">
+                          <thead>
+                            <tr>
+                              <th>Captured At (UTC)</th>
+                              <th>Followers</th>
+                              <th>Following</th>
+                              <th>Engagement Rate</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {liveMeta.snapshots.map((snap, i) => (
+                              <tr key={`${snap.capturedAt}-${i}`}>
+                                <td className="notranslate" translate="no">
+                                  {new Date(snap.capturedAt).toLocaleString("en-US", {
+                                    month: "short",
+                                    day: "numeric",
+                                    hour: "2-digit",
+                                    minute: "2-digit",
+                                  })}
+                                </td>
+                                <td className="notranslate" translate="no">
+                                  <strong>{snap.followers.toLocaleString("en-US")}</strong>
+                                </td>
+                                <td className="notranslate" translate="no">
+                                  {snap.following.toLocaleString("en-US")}
+                                </td>
+                                <td className="notranslate" translate="no">
+                                  {snap.engagementRate}%
+                                </td>
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  )}
+                </>
               )}
             </div>
           )}
@@ -771,13 +1195,26 @@ export function SampleReportClient({
                           }}
                         />
                       )}
-                      <div style={{ display: "flex", justifyContent: "space-between", gap: 8, flexWrap: "wrap" }}>
-                        <span className="badge" style={{ marginBottom: 0 }}>
-                          {translateType(item.type)}
-                        </span>
+                      <div style={{ display: "flex", justifyContent: "space-between", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+                        <div style={{ display: "flex", gap: 6, flexWrap: "wrap", alignItems: "center" }}>
+                          {isLiveMode && (
+                            <span className="badge badge-success notranslate" translate="no" style={{ marginBottom: 0 }}>
+                              #{idx + 1} Top Reel
+                            </span>
+                          )}
+                          <span className="badge" style={{ marginBottom: 0 }}>
+                            {translateType(item.type)}
+                          </span>
+                        </div>
                         <span style={{ fontSize: 12, color: "var(--text-muted)" }}>{item.detectedAt}</span>
                       </div>
                       <h3 style={{ fontSize: 17, margin: 0 }}>{item.topic}</h3>
+                      {isLiveMode && reelObj && (
+                        <div style={{ display: "flex", gap: 12, flexWrap: "wrap", fontSize: 12.5, fontWeight: 700, color: "var(--text-secondary)" }}>
+                          <span>Per-Reel ER: {reelObj.perReelEr ?? 0}%</span>
+                          {reelObj.viralityRatio ? <span>Virality: {reelObj.viralityRatio}× followers</span> : null}
+                        </div>
+                      )}
                       <p style={{ margin: 0 }}>{item.snippet}</p>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                         <span style={{ fontSize: 13, fontWeight: 600, color: "var(--primary)" }}>
@@ -812,7 +1249,7 @@ export function SampleReportClient({
                     +{liveMeta?.lockedReelsCount} more public reels & engagement breakdowns locked for @{profile.handle}
                   </p>
                   <Link href={pricingHref} className="btn btn-primary btn-sm">
-                    <span>Unlock All Reels & Exports →</span>
+                    <span>Unlock All Reels & Exports ($2.49) →</span>
                   </Link>
                 </div>
               )}
@@ -820,42 +1257,341 @@ export function SampleReportClient({
           )}
 
           {activeTab === "interests" && (
-            <div className="card" style={{ boxShadow: "none" }}>
-              <span className="badge">{t.interests.badge}</span>
-              <h3>{t.interests.title}</h3>
-              <p style={{ marginBottom: 18 }}>{t.interests.subtitle}</p>
-              <div className="tag-cloud">
-                {profile.interestCloud.map((tag) => (
-                  <span
-                    key={tag.label}
-                    className="cloud-pill"
-                    style={{ fontSize: Math.max(13, Math.round(12 + tag.weight / 18)) }}
-                  >
-                    <span>{tag.label}</span>
+            <div style={{ display: "grid", gap: 18 }}>
+              <div className="card" style={{ boxShadow: "none" }}>
+                <span className="badge">{t.interests.badge}</span>
+                <h3>{t.interests.title}</h3>
+                <p style={{ marginBottom: 18 }}>{t.interests.subtitle}</p>
+                <div className="tag-cloud">
+                  {profile.interestCloud.map((tag) => (
                     <span
+                      key={tag.label}
+                      className="cloud-pill"
+                      style={{ fontSize: Math.max(13, Math.round(12 + tag.weight / 18)) }}
+                    >
+                      <span>{tag.label}</span>
+                      <span
+                        style={{
+                          fontSize: 11,
+                          padding: "2px 7px",
+                          borderRadius: 999,
+                          background:
+                            tag.trend === "rising"
+                              ? "var(--success-soft)"
+                              : tag.trend === "new"
+                                ? "var(--primary-soft)"
+                                : "var(--surface-muted)",
+                          color:
+                            tag.trend === "rising"
+                              ? "var(--success)"
+                              : tag.trend === "new"
+                                ? "var(--primary)"
+                                : "var(--text-muted)",
+                        }}
+                      >
+                        {tag.weight}% · {translateTrend(tag.trend)}
+                      </span>
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              {/* NEW Module 8: Bio Entities, Hashtags, Mentions & Content DNA */}
+              {isLiveMode && liveMeta?.bioEntities && (
+                <div className="card" style={{ boxShadow: "none", display: "grid", gap: 14 }}>
+                  <span className="badge" style={{ marginBottom: 0 }}>
+                    <span>Bio Entities & Content DNA Extractor</span>
+                  </span>
+                  <div className="grid-2">
+                    <div>
+                      <div style={{ fontSize: 12.5, fontWeight: 700, color: "var(--text-muted)", marginBottom: 8 }}>
+                        EXTRACTED HASHTAGS & MENTIONS
+                      </div>
+                      <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                        {[...liveMeta.bioEntities.hashtags, ...liveMeta.bioEntities.mentions].length > 0 ? (
+                          [...liveMeta.bioEntities.hashtags, ...liveMeta.bioEntities.mentions].map((entity) => (
+                            <span key={entity} className="chip-btn notranslate" translate="no">
+                              {entity}
+                            </span>
+                          ))
+                        ) : (
+                          <span style={{ fontSize: 13, color: "var(--text-muted)" }}>
+                            No explicit #hashtags or @mentions found in current public bio/captions.
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                    <div>
+                      <div style={{ fontSize: 12.5, fontWeight: 700, color: "var(--text-muted)", marginBottom: 8 }}>
+                        TOP BIO & HIGHLIGHT KEYWORDS
+                      </div>
+                      <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+                        {liveMeta.bioEntities.keywords.length > 0 ? (
+                          liveMeta.bioEntities.keywords.map((kw) => (
+                            <span key={kw} className="chip-btn">
+                              {kw}
+                            </span>
+                          ))
+                        ) : (
+                          <span style={{ fontSize: 13, color: "var(--text-muted)" }}>
+                            Minimal bio text detected on this public profile.
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* NEW Module 7: 7-Platform Cross-Platform Handle Radar (beats competitor's 5 platforms!) */}
+          {activeTab === "cross_platform" && (
+            <div style={{ display: "grid", gap: 16 }}>
+              <div className="card" style={{ boxShadow: "none" }}>
+                <span className="badge">Cross-Platform Handle Radar · 7 Major Networks</span>
+                <h3 style={{ marginTop: 6 }}>
+                  Matching Public Handles for <span dir="ltr">@{profile.handle}</span>
+                </h3>
+                <p style={{ marginTop: 0, color: "var(--text-secondary)", fontSize: 14 }}>
+                  Checks exact handle presence across 7 platforms (Threads, YouTube, TikTok, X, Snapchat, Pinterest & GitHub — more coverage than standard 5-platform trackers).
+                </p>
+                <div
+                  style={{
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
+                    gap: 12,
+                  }}
+                >
+                  {(
+                    (isLiveMode ? liveMeta?.crossPlatform : null) || [
+                      {
+                        platform: "Threads",
+                        slug: "threads",
+                        handle: `@${profile.handle}`,
+                        profileUrl: `https://www.threads.net/@${encodeURIComponent(profile.handle)}`,
+                        status: "direct_check" as const,
+                        statusLabel: "Meta IG-Linked Handle",
+                        note: "Verify linked Meta Threads handle directly.",
+                      },
+                      {
+                        platform: "YouTube",
+                        slug: "youtube",
+                        handle: `@${profile.handle}`,
+                        profileUrl: `https://www.youtube.com/@${encodeURIComponent(profile.handle)}`,
+                        status: "direct_check" as const,
+                        statusLabel: "Direct Profile Lookup",
+                        note: "Search live handle to run real-time YouTube HTTP verification.",
+                      },
+                      {
+                        platform: "TikTok",
+                        slug: "tiktok",
+                        handle: `@${profile.handle}`,
+                        profileUrl: `https://www.tiktok.com/@${encodeURIComponent(profile.handle)}`,
+                        status: "direct_check" as const,
+                        statusLabel: "Direct Profile Lookup",
+                        note: "Inspect matching short-form creator handle on TikTok.",
+                      },
+                      {
+                        platform: "X (Twitter)",
+                        slug: "x",
+                        handle: `@${profile.handle}`,
+                        profileUrl: `https://x.com/${encodeURIComponent(profile.handle)}`,
+                        status: "direct_check" as const,
+                        statusLabel: "Direct Profile Lookup",
+                        note: "Inspect matching public handle on X.",
+                      },
+                    ]
+                  ).map((item) => (
+                    <div
+                      key={item.slug}
                       style={{
-                        fontSize: 11,
-                        padding: "2px 7px",
-                        borderRadius: 999,
-                        background:
-                          tag.trend === "rising"
-                            ? "var(--success-soft)"
-                            : tag.trend === "new"
-                              ? "var(--primary-soft)"
-                              : "var(--surface-muted)",
-                        color:
-                          tag.trend === "rising"
-                            ? "var(--success)"
-                            : tag.trend === "new"
-                              ? "var(--primary)"
-                              : "var(--text-muted)",
+                        padding: 14,
+                        borderRadius: 12,
+                        border: "1px solid var(--border-strong)",
+                        background: "var(--surface)",
+                        display: "grid",
+                        gap: 8,
                       }}
                     >
-                      {tag.weight}% · {translateTrend(tag.trend)}
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+                        <strong style={{ fontSize: 15 }}>{item.platform}</strong>
+                        <span
+                          className={`badge ${
+                            item.status === "verified_found"
+                              ? "badge-success"
+                              : item.status === "not_found"
+                                ? "badge-danger"
+                                : ""
+                          }`}
+                          style={{ marginBottom: 0, fontSize: 11 }}
+                        >
+                          {item.statusLabel}
+                        </span>
+                      </div>
+                      <div className="notranslate" translate="no" style={{ fontSize: 13, fontWeight: 700, color: "var(--primary)" }}>
+                        {item.handle}
+                      </div>
+                      <p style={{ margin: 0, fontSize: 12.5, color: "var(--text-secondary)", lineHeight: 1.45 }}>
+                        {item.note}
+                      </p>
+                      <a
+                        href={item.profileUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ fontSize: 12.5, fontWeight: 700, color: "var(--primary)", textDecoration: "underline" }}
+                      >
+                        Open {item.platform} Profile ↗
+                      </a>
+                    </div>
+                  ))}
+                </div>
+                {isLiveMode && !liveUnlocked && (liveMeta?.lockedCrossPlatform || 0) > 0 && (
+                  <div
+                    style={{
+                      marginTop: 14,
+                      padding: "12px 14px",
+                      borderRadius: 12,
+                      border: "1px dashed var(--primary)",
+                      background: "var(--primary-soft)",
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      gap: 10,
+                      flexWrap: "wrap",
+                      fontSize: 13,
+                    }}
+                  >
+                    <span>
+                      <strong>+{liveMeta?.lockedCrossPlatform} additional platforms</strong> (Snapchat, Pinterest & GitHub live check) ready in full report.
                     </span>
-                  </span>
+                    <Link href={pricingHref} style={{ color: "var(--primary)", fontWeight: 700, textDecoration: "underline" }}>
+                      <span>Unlock All 7 Platforms ($2.49) →</span>
+                    </Link>
+                  </div>
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* NEW Module 11: Side-by-Side @handle Competitor Comparison */}
+          {activeTab === "compare" && (
+            <div className="card" style={{ boxShadow: "none", display: "grid", gap: 16 }}>
+              <div>
+                <span className="badge">Head-to-Head Competitor Benchmark</span>
+                <h3 style={{ marginTop: 6, marginBottom: 6 }}>
+                  Compare <span dir="ltr">@{profile.handle}</span> vs Any Public Instagram Account
+                </h3>
+                <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)" }}>
+                  Enter any second public username to benchmark followers, engagement rate, average views, Story Highlights, and authenticity side-by-side.
+                </p>
+              </div>
+
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  void runCompareLookup(compareInput);
+                }}
+                style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}
+              >
+                <input
+                  type="text"
+                  value={compareInput}
+                  onChange={(e) => setCompareInput(e.target.value)}
+                  placeholder="Enter 2nd @username (e.g. spacex)"
+                  aria-label="Second Instagram username to compare"
+                  style={{
+                    border: "1px solid var(--border-strong)",
+                    borderRadius: 10,
+                    padding: "9px 12px",
+                    fontSize: 14,
+                    minWidth: 220,
+                    flex: "1 1 220px",
+                    background: "#fff",
+                  }}
+                />
+                <button type="submit" className="btn btn-primary btn-sm" disabled={compareLoading}>
+                  <span>{compareLoading ? "Comparing..." : "Compare Live"}</span>
+                </button>
+              </form>
+
+              <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center", fontSize: 12.5 }}>
+                <span style={{ color: "var(--text-muted)", fontWeight: 600 }}>Quick compare:</span>
+                {["spacex", "nike", "natgeo"].filter((h) => h !== profile.handle).map((h) => (
+                  <button
+                    key={h}
+                    type="button"
+                    className="chip-btn notranslate"
+                    translate="no"
+                    onClick={() => {
+                      setCompareInput(h);
+                      void runCompareLookup(h);
+                    }}
+                  >
+                    @{h}
+                  </button>
                 ))}
               </div>
+
+              {compareError && (
+                <div style={{ color: "#dc2626", fontSize: 13.5, fontWeight: 600 }}>{compareError}</div>
+              )}
+
+              {compareData && (
+                <div className="table-wrap">
+                  <table className="data-table">
+                    <thead>
+                      <tr>
+                        <th>Metric</th>
+                        <th className="notranslate" translate="no">@{profile.handle}</th>
+                        <th className="notranslate" translate="no">@{compareData.handle}</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><strong>Followers</strong></td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(profile.followers)}</td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(compareData.followers)}</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Following</strong></td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(profile.following)}</td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(compareData.following)}</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Engagement Rate</strong></td>
+                        <td className="notranslate" translate="no">{profile.engagementRate}%</td>
+                        <td className="notranslate" translate="no">{compareData.engagementRate}%</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Avg Likes / Reel</strong></td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(isLiveMode ? liveMeta?.avgLikes || 0 : 0)}</td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(compareData.avgLikes)}</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Avg Views / Reel</strong></td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(isLiveMode ? liveMeta?.avgPlays || 0 : 0)}</td>
+                        <td className="notranslate" translate="no">{formatCompactNumber(compareData.avgPlays)}</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Story Highlights</strong></td>
+                        <td className="notranslate" translate="no">{isLiveMode ? liveMeta?.highlightsCount || 0 : 0}</td>
+                        <td className="notranslate" translate="no">{compareData.highlightsCount}</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Authenticity Score</strong></td>
+                        <td className="notranslate" translate="no">{authScore}/100</td>
+                        <td className="notranslate" translate="no">{compareData.authenticityScore}/100</td>
+                      </tr>
+                      <tr>
+                        <td><strong>Creator Tier</strong></td>
+                        <td>{(isLiveMode && liveMeta?.benchmarks?.tierLabel) || profile.category}</td>
+                        <td>{compareData.tierLabel}</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              )}
             </div>
           )}
         </div>

@@ -7,11 +7,44 @@ import {
   type SiteSnapshot,
   type SiteTrackedAccount,
 } from "@/lib/supabase-rest";
+import {
+  checkCrossPlatformHandles,
+  type CrossPlatformMatch,
+} from "@/lib/cross-platform";
 
 export const UNLOCK_REPORT_CREDITS = 5;
 export const REFRESH_SNAPSHOT_CREDITS = 2;
-export const FREE_PREVIEW_REELS = 2;
-export const FREE_PREVIEW_HIGHLIGHTS = 2;
+export const FREE_PREVIEW_REELS = 3;
+export const FREE_PREVIEW_HIGHLIGHTS = 3;
+export const FREE_PREVIEW_PLATFORMS = 4;
+export const FREE_PREVIEW_PERSONA_CARDS = 3;
+
+export interface EngagementBenchmarks {
+  tierLabel: string;
+  tierMedianEngagement: number;
+  engagementVsBenchmark: "Above Benchmark" | "Near Benchmark" | "Below Benchmark" | "Private / Unsampled";
+  followerFollowingRatio: number;
+  viralityMultiplier: number;
+  discussionRate: number;
+  estReachPerReel: number;
+  estMediaValueMinUsd: number;
+  estMediaValueMaxUsd: number;
+}
+
+export interface BioEntities {
+  hashtags: string[];
+  mentions: string[];
+  externalDomains: string[];
+  keywords: string[];
+}
+
+export interface PersonaInsightCard {
+  id: string;
+  category: string;
+  title: string;
+  value: string;
+  detail: string;
+}
 
 export interface LiveReelItem {
   code: string;
@@ -73,6 +106,14 @@ export interface LiveInstagramProfile {
   totalHighlightsCount: number;
   lockedHighlightsCount: number;
   snapshotHistory: LiveSnapshotPoint[];
+  benchmarks: EngagementBenchmarks;
+  bioEntities: BioEntities;
+  personaCards: PersonaInsightCard[];
+  totalPersonaCardsCount: number;
+  lockedPersonaCardsCount: number;
+  crossPlatform: CrossPlatformMatch[];
+  totalCrossPlatformCount: number;
+  lockedCrossPlatformCount: number;
   unlocked: boolean;
   tracked: boolean;
   unlockCostCredits: number;
@@ -83,7 +124,9 @@ export function normalizeInstagramHandle(raw: string): string {
   s = s.replace(/^https?:\/\/(www\.)?instagram\.com\//i, "");
   s = s.replace(/^@+/, "");
   s = s.split(/[/?#]/)[0] || "";
-  return s.toLowerCase().replace(/[^a-z0-9._]/g, "").slice(0, 30);
+  const cleaned = s.toLowerCase().replace(/[^a-z0-9._]/g, "").slice(0, 30);
+  if (!cleaned || /^\.+$/.test(cleaned)) return "";
+  return cleaned;
 }
 
 export function isAllowedIgMediaHost(hostname: string): boolean {
@@ -220,6 +263,215 @@ function extractInterestTags(
   return Array.from(tags).slice(0, 10);
 }
 
+export function extractBioEntities(
+  bio: string,
+  reels: LiveReelItem[],
+  highlights: LiveHighlightItem[],
+): BioEntities {
+  const combinedText = [bio, ...reels.map((r) => r.caption)].join(" ");
+  const hashtags = Array.from(
+    new Set((combinedText.match(/#[a-zA-Z0-9_]{2,28}/g) || []).map((t) => t.toLowerCase())),
+  ).slice(0, 12);
+  const mentions = Array.from(
+    new Set((combinedText.match(/@[a-zA-Z0-9._]{2,30}/g) || []).map((m) => m.toLowerCase())),
+  ).slice(0, 10);
+
+  const rawUrls = combinedText.match(/(?:https?:\/\/)?(?:www\.)?[a-zA-Z0-9-]+\.[a-zA-Z]{2,}(?:\/[^\s,)]*)?/g) || [];
+  const externalDomains = Array.from(
+    new Set(
+      rawUrls
+        .map((u) => u.replace(/^https?:\/\//i, "").replace(/^www\./i, "").split("/")[0].toLowerCase())
+        .filter((d) => d.length >= 4 && !d.endsWith(".jpg") && !d.endsWith(".png")),
+    ),
+  ).slice(0, 6);
+
+  const stopWords = new Set([
+    "this", "that", "with", "from", "your", "official", "instagram", "more", "link",
+    "click", "here", "about", "public", "their", "they", "have", "will", "into", "over",
+    "just", "when", "what", "where", "which", "been", "were", "make", "making",
+  ]);
+  const kwPool = [bio, ...highlights.map((h) => h.title), ...reels.slice(0, 5).map((r) => r.caption)]
+    .join(" ")
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/[@#][a-zA-Z0-9._]+/g, " ")
+    .split(/[^a-zA-Z0-9]+/)
+    .map((w) => w.trim().toLowerCase())
+    .filter((w) => w.length >= 4 && !stopWords.has(w) && !/^\d+$/.test(w));
+
+  const freq = new Map<string, number>();
+  for (const w of kwPool) {
+    freq.set(w, (freq.get(w) || 0) + 1);
+  }
+  const keywords = Array.from(freq.entries())
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 10)
+    .map(([w]) => w);
+
+  return { hashtags, mentions, externalDomains, keywords };
+}
+
+export function computeEngagementBenchmarks(input: {
+  followers: number;
+  following: number;
+  engagementRate: number;
+  avgLikes: number;
+  avgComments: number;
+  avgViews: number;
+  reelsCount: number;
+  isPrivate: boolean;
+}): EngagementBenchmarks {
+  const f = Math.max(0, input.followers);
+  let tierLabel = "Nano (<5K)";
+  let tierMedianEngagement = 4.5;
+  if (f >= 1_000_000) {
+    tierLabel = "Mega Creator (1M+)";
+    tierMedianEngagement = 0.65;
+  } else if (f >= 100_000) {
+    tierLabel = "Macro Creator (100K–1M)";
+    tierMedianEngagement = 1.2;
+  } else if (f >= 20_000) {
+    tierLabel = "Mid-Tier Creator (20K–100K)";
+    tierMedianEngagement = 2.0;
+  } else if (f >= 5_000) {
+    tierLabel = "Micro Creator (5K–20K)";
+    tierMedianEngagement = 3.2;
+  }
+
+  let engagementVsBenchmark: EngagementBenchmarks["engagementVsBenchmark"] = "Private / Unsampled";
+  if (!input.isPrivate && input.reelsCount > 0) {
+    if (input.engagementRate >= tierMedianEngagement * 1.1) {
+      engagementVsBenchmark = "Above Benchmark";
+    } else if (input.engagementRate >= tierMedianEngagement * 0.6) {
+      engagementVsBenchmark = "Near Benchmark";
+    } else {
+      engagementVsBenchmark = "Below Benchmark";
+    }
+  }
+
+  const followerFollowingRatio = Number((f / Math.max(input.following, 1)).toFixed(2));
+  const viralityMultiplier =
+    f > 0 && input.avgViews > 0 ? Number((input.avgViews / f).toFixed(2)) : 0;
+  const discussionRate =
+    input.avgLikes > 0 ? Number(((input.avgComments / input.avgLikes) * 100).toFixed(2)) : 0;
+
+  const estReachPerReel =
+    input.avgViews > 0
+      ? Math.round(input.avgViews * 0.82)
+      : f > 0 && !input.isPrivate
+        ? Math.round(f * 0.08)
+        : 0;
+
+  // Transparent industry CPM estimate ($10 - $24 per 1,000 estimated Reel impressions)
+  const estMediaValueMinUsd = estReachPerReel > 0 ? Math.max(25, Math.round((estReachPerReel / 1000) * 10)) : 0;
+  const estMediaValueMaxUsd = estReachPerReel > 0 ? Math.max(60, Math.round((estReachPerReel / 1000) * 24)) : 0;
+
+  return {
+    tierLabel,
+    tierMedianEngagement,
+    engagementVsBenchmark,
+    followerFollowingRatio,
+    viralityMultiplier,
+    discussionRate,
+    estReachPerReel,
+    estMediaValueMinUsd,
+    estMediaValueMaxUsd,
+  };
+}
+
+export function buildPersonaInsightCards(input: {
+  handle: string;
+  isVerified: boolean;
+  isPrivate: boolean;
+  followers: number;
+  following: number;
+  reelsCount: number;
+  highlightsCount: number;
+  avgViews: number;
+  engagementRate: number;
+  benchmarks: EngagementBenchmarks;
+  authScore: { score: number; label: string; signals: string[] };
+  interestTags: string[];
+  snapshotsCount: number;
+  followerDelta: number | null;
+  followingDelta: number | null;
+}): PersonaInsightCard[] {
+  const ratioText =
+    input.benchmarks.followerFollowingRatio >= 1000
+      ? `${Math.round(input.benchmarks.followerFollowingRatio).toLocaleString("en-US")}:1`
+      : `${input.benchmarks.followerFollowingRatio}:1`;
+
+  const authorityArchetype = input.isVerified
+    ? "Official Verified Broadcast"
+    : input.benchmarks.followerFollowingRatio >= 20
+      ? "High-Authority Creator"
+      : input.benchmarks.followerFollowingRatio >= 2
+        ? "Growing Community Account"
+        : "Peer-Network / Personal Profile";
+
+  const contentStrategy =
+    input.isPrivate
+      ? "Private Visibility"
+      : input.reelsCount >= 8 && input.highlightsCount >= 4
+        ? "High-Cadence Reels + Curated Highlights"
+        : input.reelsCount > 0
+          ? "Active Short-Form Reels Publisher"
+          : "Static / Low-Reel Footprint";
+
+  const topTopics = input.interestTags.slice(0, 3).join(", ") || "General Public Content";
+
+  const growthStatus =
+    input.followerDelta !== null || input.followingDelta !== null
+      ? `${input.followerDelta !== null ? `${input.followerDelta >= 0 ? "+" : ""}${input.followerDelta.toLocaleString("en-US")} followers` : ""} ${input.followingDelta !== null ? `· ${input.followingDelta >= 0 ? "+" : ""}${input.followingDelta.toLocaleString("en-US")} following` : ""}`.trim()
+      : `${input.snapshotsCount} live baseline snapshot${input.snapshotsCount > 1 ? "s" : ""} stored`;
+
+  return [
+    {
+      id: "archetype",
+      category: "Persona Snapshot",
+      title: "Account Archetype & Scale",
+      value: `${authorityArchetype} · ${input.benchmarks.tierLabel}`,
+      detail: `Follower-to-following ratio is ${ratioText} (${input.followers.toLocaleString("en-US")} followers vs ${input.following.toLocaleString("en-US")} following).`,
+    },
+    {
+      id: "content_dna",
+      category: "Content Strategy",
+      title: "Format & Media Cadence",
+      value: contentStrategy,
+      detail: `Sampled ${input.reelsCount} recent public Reels${input.avgViews > 0 ? ` averaging ${input.avgViews.toLocaleString("en-US")} views/reel` : ""} and ${input.highlightsCount} Story Highlight collections.`,
+    },
+    {
+      id: "audience_style",
+      category: "Interaction Style",
+      title: "Audience Response Profile",
+      value: `${input.engagementRate}% ER · ${input.benchmarks.engagementVsBenchmark}`,
+      detail: `Tier median benchmark is ${input.benchmarks.tierMedianEngagement}%. Discussion ratio (comments/likes) sits at ${input.benchmarks.discussionRate}%.`,
+    },
+    {
+      id: "lifestyle_topics",
+      category: "Lifestyle & Interests",
+      title: "Observed Topical Footprint",
+      value: topTopics,
+      detail: `Derived directly from @${input.handle}'s public bio, Highlight titles, and sampled Reel metadata.`,
+    },
+    {
+      id: "growth_posture",
+      category: "Watchlist & Velocity",
+      title: "Follow & Snapshot Posture",
+      value: growthStatus,
+      detail: input.isPrivate
+        ? "Account is currently private; header counts are tracked continuously while media stays private."
+        : "Public profile tracked cleanly via timestamped snapshots without requiring Instagram login.",
+    },
+    {
+      id: "authenticity_posture",
+      category: "Authenticity Signals",
+      title: "Trust & Organic Health",
+      value: `${input.authScore.score}/100 · ${input.authScore.label}`,
+      detail: input.authScore.signals.slice(0, 2).join(" • ") || "Evaluated across public profile and engagement ratios.",
+    },
+  ];
+}
+
 async function postGoAnyApi<T>(
   base: string,
   key: string,
@@ -327,9 +579,10 @@ export async function fetchLiveInstagramIntel(
   const handle = normalizeInstagramHandle(rawHandle);
   if (!handle) return null;
 
-  const [trackedRow, existingSnapshots] = await Promise.all([
+  const [trackedRow, existingSnapshots, crossPlatformAll] = await Promise.all([
     checkUserUnlockState(options.userUuid, handle),
     loadSnapshotHistory(handle),
+    checkCrossPlatformHandles(handle),
   ]);
 
   const unlocked = Boolean(options.forceUnlocked || trackedRow?.unlocked_full);
@@ -598,12 +851,55 @@ export async function fetchLiveInstagramIntel(
     ? rawProfile.highlights
     : rawProfile.highlights.slice(0, FREE_PREVIEW_HIGHLIGHTS);
 
-  const snapshotHistory: LiveSnapshotPoint[] = existingSnapshots.slice(0, 7).map((s) => ({
+  const snapshotHistory: LiveSnapshotPoint[] = existingSnapshots.slice(0, 10).map((s) => ({
     capturedAt: s.captured_at || new Date().toISOString(),
     followers: Number(s.followers || 0),
     following: Number(s.following || 0),
     engagementRate: Number(s.engagement_rate || 0),
   }));
+
+  const benchmarks = computeEngagementBenchmarks({
+    followers: rawProfile.followers,
+    following: rawProfile.following,
+    engagementRate: rawProfile.engagementRate,
+    avgLikes: rawProfile.avgLikes,
+    avgComments: rawProfile.avgComments,
+    avgViews: rawProfile.avgViews,
+    reelsCount: rawProfile.reels.length,
+    isPrivate: rawProfile.isPrivate,
+  });
+
+  const bioEntities = extractBioEntities(
+    rawProfile.bio,
+    rawProfile.reels,
+    rawProfile.highlights,
+  );
+
+  const allPersonaCards = buildPersonaInsightCards({
+    handle: rawProfile.handle,
+    isVerified: rawProfile.isVerified,
+    isPrivate: rawProfile.isPrivate,
+    followers: rawProfile.followers,
+    following: rawProfile.following,
+    reelsCount: rawProfile.reels.length,
+    highlightsCount: rawProfile.highlights.length,
+    avgViews: rawProfile.avgViews,
+    engagementRate: rawProfile.engagementRate,
+    benchmarks,
+    authScore,
+    interestTags,
+    snapshotsCount: Math.max(1, snapshotHistory.length),
+    followerDelta,
+    followingDelta,
+  });
+
+  const visiblePersonaCards = unlocked
+    ? allPersonaCards
+    : allPersonaCards.slice(0, FREE_PREVIEW_PERSONA_CARDS);
+
+  const visibleCrossPlatform = unlocked
+    ? crossPlatformAll
+    : crossPlatformAll.slice(0, FREE_PREVIEW_PLATFORMS);
 
   return {
     handle: rawProfile.handle,
@@ -642,6 +938,14 @@ export async function fetchLiveInstagramIntel(
     totalHighlightsCount: rawProfile.highlights.length,
     lockedHighlightsCount: Math.max(0, rawProfile.highlights.length - visibleHighlights.length),
     snapshotHistory,
+    benchmarks,
+    bioEntities,
+    personaCards: visiblePersonaCards,
+    totalPersonaCardsCount: allPersonaCards.length,
+    lockedPersonaCardsCount: Math.max(0, allPersonaCards.length - visiblePersonaCards.length),
+    crossPlatform: visibleCrossPlatform,
+    totalCrossPlatformCount: crossPlatformAll.length,
+    lockedCrossPlatformCount: Math.max(0, crossPlatformAll.length - visibleCrossPlatform.length),
     unlocked,
     tracked: Boolean(trackedRow),
     unlockCostCredits: UNLOCK_REPORT_CREDITS,

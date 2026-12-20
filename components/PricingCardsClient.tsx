@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { CheckoutButton } from "@/components/CheckoutButton";
-import { resolvePlanSku } from "@/lib/payment-catalog";
+import { getPlanDisplayPricing, resolvePlanSku } from "@/lib/payment-catalog";
 import { DEFAULT_LOCALE, type Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n";
 
@@ -25,13 +25,14 @@ export function PricingCardsClient({
 
   return (
     <div style={{ display: "grid", gap: 20 }}>
-      {/* Low-friction one-time entry pass for single-account / mobile buyers */}
+      {/* Low-friction one-time entry pass: $2.00 cheaper than $4.49/mo competitors */}
       <div
         className="card"
         style={{
           padding: compact ? "18px 20px" : "20px 24px",
           borderColor: "var(--primary)",
-          background: "linear-gradient(135deg, rgba(99, 91, 255, 0.06) 0%, rgba(139, 92, 246, 0.03) 100%)",
+          background:
+            "linear-gradient(135deg, rgba(99, 91, 255, 0.06) 0%, rgba(139, 92, 246, 0.03) 100%)",
           display: "flex",
           flexWrap: "wrap",
           alignItems: "center",
@@ -49,27 +50,40 @@ export function PricingCardsClient({
               translate="no"
               style={{ fontSize: 13, fontWeight: 700, color: "var(--primary)" }}
             >
-              100 Credits · Up to 20 Full Reports
+              100 Credits · Up to 20 Full 12-Module Reports
             </span>
           </div>
           <div style={{ fontSize: 19, fontWeight: 800, color: "var(--text)" }}>
             Instant Report Pass —{" "}
             <span className="notranslate" translate="no" style={{ color: "var(--primary)" }}>
-              $4.99
+              $2.49
             </span>{" "}
+            <span
+              className="notranslate"
+              translate="no"
+              style={{
+                fontSize: 13.5,
+                fontWeight: 600,
+                color: "var(--text-muted)",
+                textDecoration: "line-through",
+                marginInlineEnd: 4,
+              }}
+            >
+              $4.49
+            </span>
             <span style={{ fontSize: 13.5, fontWeight: 500, color: "var(--text-secondary)" }}>
-              one-time
+              one-time (Save $2.00)
             </span>
           </div>
           <div style={{ fontSize: 13.5, color: "var(--text-secondary)", lineHeight: 1.5 }}>
-            Unlock full live Instagram profiles, all recent reels, Story Highlights, authenticity score, CSV exports & tracked watchlist slots right now.
+            Unlock all 12 intelligence modules: live Instagram profiles, Reels leaderboard, Story Highlights, 6-card AI persona, 7-platform handle radar, authenticity audit, side-by-side compare & CSV/JSON exports.
           </div>
         </div>
-        <div style={{ flex: "0 1 280px", width: "100%" }}>
+        <div style={{ flex: "0 1 280px", width: "100%", display: "grid", gap: 6 }}>
           <CheckoutButton
             productId="quick_pass"
             provider="stripe"
-            label="Unlock Instant Pass — $4.99"
+            label="Unlock Instant Pass — $2.49"
             sublabel="Apple Pay · Google Pay · Card · Instant Delivery"
             locale={locale}
             loadingLabel={controls.checkoutLoading}
@@ -77,6 +91,16 @@ export function PricingCardsClient({
             failedFallback={controls.checkoutFailed}
             className="btn btn-primary"
             style={{ width: "100%" }}
+          />
+          <CheckoutButton
+            productId="quick_pass"
+            provider="whop"
+            variant="link"
+            label="Or pay $2.49 with Whop checkout →"
+            locale={locale}
+            loadingLabel="Opening Whop checkout..."
+            errorFallback={controls.checkoutError}
+            failedFallback={controls.checkoutFailed}
           />
         </div>
       </div>
@@ -101,7 +125,10 @@ export function PricingCardsClient({
       <div className="grid-3">
         {pricingPlans.map((plan) => {
           const sku = resolvePlanSku(plan.id || plan.name, annual);
-          const displayPrice = annual ? plan.annualPrice : plan.monthlyPrice;
+          const livePricing = getPlanDisplayPricing(plan.id || plan.name);
+          const monthlyStr = livePricing ? livePricing.monthlyDisplay : plan.monthlyPrice;
+          const annualStr = livePricing ? livePricing.annualMonthlyDisplay : plan.annualPrice;
+          const displayPrice = annual ? annualStr : monthlyStr;
           const isStarter = plan.id === "starter";
           const isPro = plan.id === "pro";
           const ctaLabel = isStarter
@@ -158,8 +185,8 @@ export function PricingCardsClient({
                 </div>
                 <div style={{ fontSize: 13, color: "var(--text-muted)", marginBottom: 16 }}>
                   {annual
-                    ? `${t.monthlyPrefix} ${plan.monthlyPrice}${t.monthlySuffix}`
-                    : controls.saveAnnualTemplate.replace("{price}", plan.annualPrice)}
+                    ? `${livePricing ? `${livePricing.annualTotalDisplay}/yr · ` : ""}${t.monthlyPrefix} ${monthlyStr}${t.monthlySuffix}`
+                    : controls.saveAnnualTemplate.replace("{price}", annualStr)}
                 </div>
 
                 <ul className="bullet-list">

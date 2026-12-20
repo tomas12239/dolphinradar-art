@@ -3,6 +3,7 @@ import Link from "next/link";
 import { HomeSearchWidget } from "@/components/HomeSearchWidget";
 import { PageVisualBanner } from "@/components/PageVisualBanner";
 import { PricingCardsClient } from "@/components/PricingCardsClient";
+import { getPlanDisplayPricing } from "@/lib/payment-catalog";
 import { SampleReportClient } from "@/components/SampleReportClient";
 import { absoluteUrl } from "@/lib/site-config";
 import { localizePath, type Locale } from "@/i18n/config";
@@ -60,26 +61,42 @@ export function HomeView({
             url: homeUrl,
             description: "Free browser public Instagram profile checks and sample reports without Instagram login.",
           },
-          ...pricingPlans.flatMap((plan) => [
-            {
-              "@type": "Offer",
-              name: `${meta.brandName} ${plan.name} (Annual)`,
-              price: parseUsd(plan.annualPrice),
-              priceCurrency: "USD",
-              availability: "https://schema.org/InStock",
-              url: `${pricingUrl}#${plan.id}-annual`,
-              description: `${plan.annualPrice}${pricing.annualSuffix} — ${plan.tagline}`,
-            },
-            {
-              "@type": "Offer",
-              name: `${meta.brandName} ${plan.name} (Monthly)`,
-              price: parseUsd(plan.monthlyPrice),
-              priceCurrency: "USD",
-              availability: "https://schema.org/InStock",
-              url: `${pricingUrl}#${plan.id}-monthly`,
-              description: `${plan.monthlyPrice}${pricing.monthlySuffix} — ${plan.tagline}`,
-            },
-          ]),
+          {
+            "@type": "Offer",
+            name: `${meta.brandName} Instant Report Pass (100 Credits)`,
+            price: "2.49",
+            priceCurrency: "USD",
+            availability: "https://schema.org/InStock",
+            url: `${pricingUrl}#quick-pass`,
+            description: "$2.49 one-time pass for 100 credits (up to 20 full 12-module Instagram reports).",
+          },
+          ...pricingPlans.flatMap((plan) => {
+            const livePricing = getPlanDisplayPricing(plan.id || plan.name);
+            const annualNum = livePricing ? livePricing.annualMonthlyNumeric : parseUsd(plan.annualPrice);
+            const monthlyNum = livePricing ? livePricing.monthlyNumeric : parseUsd(plan.monthlyPrice);
+            const annualLabel = livePricing ? livePricing.annualMonthlyDisplay : plan.annualPrice;
+            const monthlyLabel = livePricing ? livePricing.monthlyDisplay : plan.monthlyPrice;
+            return [
+              {
+                "@type": "Offer",
+                name: `${meta.brandName} ${plan.name} (Annual)`,
+                price: annualNum,
+                priceCurrency: "USD",
+                availability: "https://schema.org/InStock",
+                url: `${pricingUrl}#${plan.id}-annual`,
+                description: `${annualLabel}${pricing.annualSuffix} — ${plan.tagline}`,
+              },
+              {
+                "@type": "Offer",
+                name: `${meta.brandName} ${plan.name} (Monthly)`,
+                price: monthlyNum,
+                priceCurrency: "USD",
+                availability: "https://schema.org/InStock",
+                url: `${pricingUrl}#${plan.id}-monthly`,
+                description: `${monthlyLabel}${pricing.monthlySuffix} — ${plan.tagline}`,
+              },
+            ];
+          }),
         ],
       },
       {

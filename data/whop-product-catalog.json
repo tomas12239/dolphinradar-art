@@ -1,5 +1,5 @@
 {
-  "catalogVersion": 1,
+  "catalogVersion": 2,
   "accountId": "biz_oap5bPzX6k6HsA",
   "companyName": "DolphinRadar",
   "site": "https://www.dolphinradar.art",
@@ -8,93 +8,93 @@
     {
       "businessProductId": "quick_pass",
       "name": "DolphinRadar | Instant Report Pass",
-      "amount": 499,
+      "amount": 249,
       "currency": "usd",
       "credits": 100,
       "validMonths": null,
       "type": "one_time",
       "billingPeriod": null,
       "whopProductId": "prod_MsXceZWgPs5nw",
-      "whopPlanId": "plan_OgEp3KP8GqDLG",
-      "purchaseUrl": "https://whop.com/checkout/plan_OgEp3KP8GqDLG"
+      "whopPlanId": "plan_ERRy0k16sDzX6",
+      "purchaseUrl": "https://whop.com/checkout/plan_ERRy0k16sDzX6"
     },
     {
       "businessProductId": "starter_monthly",
       "name": "DolphinRadar | Starter Monthly",
-      "amount": 1499,
+      "amount": 249,
       "currency": "usd",
       "credits": 300,
       "validMonths": 1,
       "type": "subscription",
       "billingPeriod": "monthly",
       "whopProductId": "prod_KS46sJhQsmazD",
-      "whopPlanId": "plan_bRNKFBq4aaMVi",
-      "purchaseUrl": "https://whop.com/checkout/plan_bRNKFBq4aaMVi"
+      "whopPlanId": "plan_xjkegdmiwowyw",
+      "purchaseUrl": "https://whop.com/checkout/plan_xjkegdmiwowyw"
     },
     {
       "businessProductId": "starter_yearly",
       "name": "DolphinRadar | Starter Annual",
-      "amount": 11988,
+      "amount": 2388,
       "currency": "usd",
       "credits": 3600,
       "validMonths": 12,
       "type": "subscription",
       "billingPeriod": "yearly",
       "whopProductId": "prod_bxrh5ot3WMlDF",
-      "whopPlanId": "plan_QyQ8hjr0bbx8e",
-      "purchaseUrl": "https://whop.com/checkout/plan_QyQ8hjr0bbx8e"
+      "whopPlanId": "plan_pOTNrf8R1u6L9",
+      "purchaseUrl": "https://whop.com/checkout/plan_pOTNrf8R1u6L9"
     },
     {
       "businessProductId": "pro_monthly",
       "name": "DolphinRadar | Pro Growth Monthly",
-      "amount": 2999,
+      "amount": 799,
       "currency": "usd",
       "credits": 1000,
       "validMonths": 1,
       "type": "subscription",
       "billingPeriod": "monthly",
       "whopProductId": "prod_9us13yRR7gpZ9",
-      "whopPlanId": "plan_IEQ82hs6OMcHu",
-      "purchaseUrl": "https://whop.com/checkout/plan_IEQ82hs6OMcHu"
+      "whopPlanId": "plan_pih4BfGEU5bor",
+      "purchaseUrl": "https://whop.com/checkout/plan_pih4BfGEU5bor"
     },
     {
       "businessProductId": "pro_yearly",
       "name": "DolphinRadar | Pro Growth Annual",
-      "amount": 23988,
+      "amount": 7188,
       "currency": "usd",
       "credits": 12000,
       "validMonths": 12,
       "type": "subscription",
       "billingPeriod": "yearly",
       "whopProductId": "prod_fTqJnzOEAEe5x",
-      "whopPlanId": "plan_jp7hnmRP4VEaL",
-      "purchaseUrl": "https://whop.com/checkout/plan_jp7hnmRP4VEaL"
+      "whopPlanId": "plan_jPjasOUmofArB",
+      "purchaseUrl": "https://whop.com/checkout/plan_jPjasOUmofArB"
     },
     {
       "businessProductId": "agency_monthly",
       "name": "DolphinRadar | Agency Monthly",
-      "amount": 7999,
+      "amount": 1999,
       "currency": "usd",
       "credits": 3500,
       "validMonths": 1,
       "type": "subscription",
       "billingPeriod": "monthly",
       "whopProductId": "prod_hBkxGh4Xvkj3d",
-      "whopPlanId": "plan_UKuwiqBMzcLkK",
-      "purchaseUrl": "https://whop.com/checkout/plan_UKuwiqBMzcLkK"
+      "whopPlanId": "plan_eAoIdPwJNy9Fd",
+      "purchaseUrl": "https://whop.com/checkout/plan_eAoIdPwJNy9Fd"
     },
     {
       "businessProductId": "agency_yearly",
       "name": "DolphinRadar | Agency Annual",
-      "amount": 65988,
+      "amount": 17988,
       "currency": "usd",
       "credits": 42000,
       "validMonths": 12,
       "type": "subscription",
       "billingPeriod": "yearly",
       "whopProductId": "prod_d6TvV1wDZFQlH",
-      "whopPlanId": "plan_lrS6zWbc9GEMD",
-      "purchaseUrl": "https://whop.com/checkout/plan_lrS6zWbc9GEMD"
+      "whopPlanId": "plan_JAgidzGGKQMTI",
+      "purchaseUrl": "https://whop.com/checkout/plan_JAgidzGGKQMTI"
     }
   ]
 }

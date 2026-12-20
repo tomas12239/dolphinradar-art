@@ -1,5 +1,6 @@
 import { SITE_CONFIG, absoluteUrl } from "@/lib/site-config";
 import { loadMessages } from "@/i18n";
+import { getPlanDisplayPricing } from "@/lib/payment-catalog";
 
 export async function GET() {
   const { home, useCases, advantages, toolkitItems, pricingPlans, faqs } = await loadMessages("en");
@@ -75,10 +76,14 @@ export async function GET() {
     "",
     `Core browser utilities and interactive sample reports on ${absoluteUrl("/")} are free to use with no Instagram login. Subscription plans listed on [Pricing & Plans](${absoluteUrl("/pricing")}) are:`,
     "",
-    ...pricingPlans.map(
-      (plan) =>
-        `- **${plan.name}** (${plan.annualPrice}/mo billed annually or ${plan.monthlyPrice}/mo monthly): ${plan.tagline}. Included: ${plan.features.join("; ")}.`
-    ),
+    `- **Instant Report Pass** ($2.49 one-time, 100 credits): Unlock up to 20 full 12-module Instagram profile reports, Reels leaderboards, 7-platform handle radar, CSV/JSON exports & tracked watchlists with no recurring subscription.`,
+    ...pricingPlans.map((plan) => {
+      const livePricing = getPlanDisplayPricing(plan.id || plan.name);
+      const annualLabel = livePricing ? livePricing.annualMonthlyDisplay : plan.annualPrice;
+      const annualTotal = livePricing ? `, ${livePricing.annualTotalDisplay}/yr` : "";
+      const monthlyLabel = livePricing ? livePricing.monthlyDisplay : plan.monthlyPrice;
+      return `- **${plan.name}** (${annualLabel}/mo billed annually${annualTotal} or ${monthlyLabel}/mo monthly): ${plan.tagline}. Included: ${plan.features.join("; ")}.`;
+    }),
     "",
     `First-time purchases carry a 14-day refund request window under the [Refund Policy](${absoluteUrl("/refund-policy")}), plus full protection for duplicate charges, billing errors, or technical delivery failures. Requests are handled via ${SITE_CONFIG.contactEmail} within 1–2 business days.`,
     "",

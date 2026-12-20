@@ -1,4 +1,11 @@
-import type { LiveInstagramProfile } from "@/lib/instagram-live";
+import type {
+  BioEntities,
+  EngagementBenchmarks,
+  LiveInstagramProfile,
+  LiveSnapshotPoint,
+  PersonaInsightCard,
+} from "@/lib/instagram-live";
+import type { CrossPlatformMatch } from "@/lib/cross-platform";
 import type { DemoProfileReport, EngagementItem, InterestTag } from "@/lib/sample-data";
 
 export interface AdaptedLivePayload {
@@ -18,6 +25,18 @@ export interface AdaptedLivePayload {
     totalReels: number;
     totalTopics: number;
     highlightsCount: number;
+    authenticityScore: number;
+    authenticityLabel: string;
+    authenticitySignals: string[];
+    benchmarks: EngagementBenchmarks;
+    bioEntities: BioEntities;
+    personaCards: PersonaInsightCard[];
+    totalPersonaCards: number;
+    lockedPersonaCards: number;
+    crossPlatform: CrossPlatformMatch[];
+    totalCrossPlatform: number;
+    lockedCrossPlatform: number;
+    snapshots: LiveSnapshotPoint[];
     reels: Array<{
       code: string;
       url: string;
@@ -25,6 +44,8 @@ export interface AdaptedLivePayload {
       likes: number;
       comments: number;
       plays: number;
+      perReelEr: number;
+      viralityRatio: number;
       caption: string;
       takenAt: string | null;
     }>;
@@ -35,19 +56,26 @@ export interface AdaptedLivePayload {
     }>;
     lockedReelsCount: number;
     lockedTopicsCount: number;
+    modulesDetectedCount: number;
   };
 }
 
 export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLivePayload {
   const days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
-  const reels = Array.isArray(live.reels) ? live.reels : [];
+  const rawReels = Array.isArray(live.reels) ? live.reels : [];
+  // Sort leaderboard descending by plays (fallback to likes) so top viral reels appear first
+  const reels = [...rawReels].sort(
+    (a, b) => (b.playCount || b.likeCount) - (a.playCount || a.likeCount),
+  );
   const highlights = Array.isArray(live.highlights) ? live.highlights : [];
   const tags = Array.isArray(live.interestTags) ? live.interestTags : [];
+
+  const followersDenom = Math.max(live.followers || 0, 1);
 
   const recentEngagements: EngagementItem[] = reels.map((reel, idx) => ({
     topic: reel.caption
       ? reel.caption.split(/\n/)[0].slice(0, 64)
-      : `Public Reel #${idx + 1} (@${live.handle})`,
+      : `Top Reel #${idx + 1} (@${live.handle})`,
     targetHandle: `@${live.handle}`,
     type: "Reel Interaction",
     detectedAt: `${reel.likeCount.toLocaleString("en-US")} likes · ${reel.commentCount.toLocaleString("en-US")} comments${reel.playCount > 0 ? ` · ${reel.playCount.toLocaleString("en-US")} plays` : ""}`,
@@ -81,11 +109,12 @@ export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLive
         })
       : [];
 
-  const visibleTopics = live.unlocked ? interestCloud : interestCloud.slice(0, 3);
-  const lockedTopicsCount = live.unlocked ? 0 : Math.max(0, interestCloud.length - 3);
+  const visibleTopics = live.unlocked ? interestCloud : interestCloud.slice(0, 4);
+  const lockedTopicsCount = live.unlocked ? 0 : Math.max(0, interestCloud.length - 4);
 
   const profile: LiveInstagramProfile & DemoProfileReport = {
     ...live,
+    reels,
     weeklyActivity,
     recentFollows: [],
     recentEngagements,
@@ -104,11 +133,25 @@ export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLive
       avgPlays: Number(live.avgViews || 0),
       followersDelta: Number(live.followerDelta || 0),
       followingDelta: Number(live.followingDelta || 0),
-      snapshotsCount: Array.isArray(live.snapshotHistory) ? Math.max(1, live.snapshotHistory.length) : 1,
+      snapshotsCount: Array.isArray(live.snapshotHistory)
+        ? Math.max(1, live.snapshotHistory.length)
+        : 1,
       firstTrackedAt: live.baselineCapturedAt || null,
       totalReels: Number(live.totalReelsCount || reels.length),
       totalTopics: interestCloud.length,
       highlightsCount: Number(live.totalHighlightsCount || highlights.length),
+      authenticityScore: Number(live.authenticityScore || 0),
+      authenticityLabel: live.authenticityLabel || "Public Profile",
+      authenticitySignals: Array.isArray(live.authenticitySignals) ? live.authenticitySignals : [],
+      benchmarks: live.benchmarks,
+      bioEntities: live.bioEntities,
+      personaCards: Array.isArray(live.personaCards) ? live.personaCards : [],
+      totalPersonaCards: Number(live.totalPersonaCardsCount || 6),
+      lockedPersonaCards: Number(live.lockedPersonaCardsCount || 0),
+      crossPlatform: Array.isArray(live.crossPlatform) ? live.crossPlatform : [],
+      totalCrossPlatform: Number(live.totalCrossPlatformCount || 7),
+      lockedCrossPlatform: Number(live.lockedCrossPlatformCount || 0),
+      snapshots: Array.isArray(live.snapshotHistory) ? live.snapshotHistory : [],
       reels: reels.map((r) => ({
         code: r.code,
         url: r.url,
@@ -116,6 +159,8 @@ export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLive
         likes: r.likeCount,
         comments: r.commentCount,
         plays: r.playCount,
+        perReelEr: Number((((r.likeCount + r.commentCount) / followersDenom) * 100).toFixed(2)),
+        viralityRatio: r.playCount > 0 ? Number((r.playCount / followersDenom).toFixed(2)) : 0,
         caption: r.caption,
         takenAt: null,
       })),
@@ -126,6 +171,7 @@ export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLive
       })),
       lockedReelsCount: Number(live.lockedReelsCount || 0),
       lockedTopicsCount,
+      modulesDetectedCount: 12,
     },
   };
 }

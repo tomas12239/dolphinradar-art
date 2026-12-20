@@ -471,8 +471,8 @@ export const PRICING_PLANS = [
     id: "starter",
     name: "Starter",
     tagline: "For individuals testing public profile insights",
-    monthlyPrice: "$14.99",
-    annualPrice: "$9.99",
+    monthlyPrice: "$2.49",
+    annualPrice: "$1.99",
     badge: "",
     features: [
       "Track up to 3 public Instagram accounts",
@@ -487,8 +487,8 @@ export const PRICING_PLANS = [
     id: "pro",
     name: "Pro Growth",
     tagline: "Most popular for marketers, creators & researchers",
-    monthlyPrice: "$29.99",
-    annualPrice: "$19.99",
+    monthlyPrice: "$7.99",
+    annualPrice: "$5.99",
     badge: "Most Popular",
     features: [
       "Track up to 15 public Instagram accounts",
@@ -503,8 +503,8 @@ export const PRICING_PLANS = [
     id: "agency",
     name: "Agency",
     tagline: "For brand teams vetting influencers at scale",
-    monthlyPrice: "$79.99",
-    annualPrice: "$54.99",
+    monthlyPrice: "$19.99",
+    annualPrice: "$14.99",
     badge: "Best Value",
     features: [
       "Track up to 50 public Instagram accounts",
