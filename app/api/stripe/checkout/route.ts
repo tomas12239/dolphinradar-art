@@ -67,6 +67,7 @@ export async function POST(req: Request) {
       checkout_attempt_id?: string;
       locale?: string;
       target_handle?: string;
+      handle?: string;
     };
     const locale = isLocale(body.locale) ? body.locale : DEFAULT_LOCALE;
     const productId = typeof body.product_id === "string" ? body.product_id.trim() : "";
@@ -75,7 +76,7 @@ export async function POST(req: Request) {
       return Response.json({ code: 400, message: "Invalid product_id" }, { status: 400 });
     }
 
-    const targetHandle = normalizeInstagramHandle(body.target_handle || "");
+    const targetHandle = normalizeInstagramHandle(body.target_handle || body.handle || "");
     const attemptId =
       typeof body.checkout_attempt_id === "string" &&
       /^[A-Za-z0-9_-]{8,80}$/.test(body.checkout_attempt_id.trim())
@@ -100,6 +101,8 @@ export async function POST(req: Request) {
         credits: product.credits,
         status: "created",
         provider: "stripe",
+        payment_provider: "stripe",
+        order_type: product.interval === "one-time" ? "one_time" : "subscription",
         target_handle: targetHandle || null,
         checkout_attempt_id: attemptId,
         anyway_status: "creating",

@@ -26,6 +26,8 @@
     "NEXT_PUBLIC_BASE_URL": "https://www.dolphinradar.art",
     "NEXT_PUBLIC_GA_MEASUREMENT_ID": "G-B2YVKC3TJB",
     "NEXT_PUBLIC_CLARITY_PROJECT_ID": "zvxmbmimt0",
+    "NEXT_PUBLIC_STRIPE_ENABLED": "true",
+    "STRIPE_CHECKOUT_ENABLED": "true",
     "NEXT_PUBLIC_WHOP_ENABLED": "true",
     "WHOP_CHECKOUT_ENABLED": "true",
     "WHOP_COMPANY_ID": "biz_oap5bPzX6k6HsA",

@@ -21,6 +21,7 @@ export interface AdaptedLivePayload {
     reels: Array<{
       code: string;
       url: string;
+      coverUrl: string | null;
       likes: number;
       comments: number;
       plays: number;
@@ -111,6 +112,7 @@ export function adaptLiveProfilePayload(live: LiveInstagramProfile): AdaptedLive
       reels: reels.map((r) => ({
         code: r.code,
         url: r.url,
+        coverUrl: r.cover || null,
         likes: r.likeCount,
         comments: r.commentCount,
         plays: r.playCount,

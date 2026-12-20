@@ -8,6 +8,8 @@ interface CheckoutButtonProps {
   productId: string;
   label: string;
   locale?: Locale;
+  provider?: "stripe" | "whop";
+  variant?: "button" | "link";
   targetHandle?: string;
   sublabel?: string;
   loadingLabel?: string;
@@ -21,8 +23,10 @@ export function CheckoutButton({
   productId,
   label,
   locale = DEFAULT_LOCALE,
+  provider = "stripe",
+  variant = "button",
   targetHandle,
-  sublabel = "Apple Pay · Google Pay · Card · Whop",
+  sublabel = "Apple Pay · Google Pay · Card · Secure Stripe",
   loadingLabel = "Opening secure checkout...",
   errorFallback = "Unable to start checkout session. Please try again.",
   failedFallback = "Checkout failed. Please try again.",
@@ -33,6 +37,28 @@ export function CheckoutButton({
   const [error, setError] = useState<string | null>(null);
   const submittingRef = useRef(false);
   const alertRef = useRef<HTMLDivElement | null>(null);
+
+  async function requestCheckout(
+    endpoint: string,
+    payloadBody: Record<string, string>,
+  ): Promise<{ ok: boolean; status: number; checkoutUrl?: string; message?: string }> {
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payloadBody),
+    });
+    const payload = (await res.json().catch(() => ({}))) as {
+      code?: number;
+      message?: string;
+      data?: { checkout_url?: string };
+    };
+    return {
+      ok: res.ok && Boolean(payload.data?.checkout_url),
+      status: res.status,
+      checkoutUrl: payload.data?.checkout_url,
+      message: payload.message,
+    };
+  }
 
   async function handleCheckout() {
     if (submittingRef.current || loading) return;
@@ -47,7 +73,7 @@ export function CheckoutButton({
         : "");
 
     trackEvent("begin_checkout", {
-      provider: "whop",
+      provider,
       product_id: productId,
       locale,
       handle: effectiveHandle,
@@ -59,18 +85,26 @@ export function CheckoutButton({
           ? crypto.randomUUID()
           : `att_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
 
-      const res = await fetch("/api/whop/checkout", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          product_id: productId,
-          checkout_attempt_id: attemptId,
-          locale,
-          ...(effectiveHandle ? { handle: effectiveHandle } : {}),
-        }),
-      });
+      const bodyPayload: Record<string, string> = {
+        product_id: productId,
+        checkout_attempt_id: attemptId,
+        locale,
+      };
+      if (effectiveHandle) {
+        bodyPayload.target_handle = effectiveHandle;
+        bodyPayload.handle = effectiveHandle;
+      }
 
-      if (res.status === 401) {
+      const primaryEndpoint =
+        provider === "whop" ? "/api/whop/checkout" : "/api/stripe/checkout";
+      let result = await requestCheckout(primaryEndpoint, bodyPayload);
+
+      // Automatic failover: if Stripe is 503, fall back seamlessly to Whop (all 7 SKUs supported)
+      if (!result.ok && provider === "stripe" && result.status === 503) {
+        result = await requestCheckout("/api/whop/checkout", bodyPayload);
+      }
+
+      if (result.status === 401) {
         const back =
           typeof window !== "undefined"
             ? `${window.location.pathname}${window.location.search}`
@@ -79,21 +113,15 @@ export function CheckoutButton({
         return;
       }
 
-      const payload = (await res.json().catch(() => ({}))) as {
-        code?: number;
-        message?: string;
-        data?: { checkout_url?: string };
-      };
-
-      if (!res.ok || !payload.data?.checkout_url) {
-        throw new Error(payload.message || errorFallback);
+      if (!result.ok || !result.checkoutUrl) {
+        throw new Error(result.message || errorFallback);
       }
 
-      window.location.href = payload.data.checkout_url;
+      window.location.href = result.checkoutUrl;
     } catch (err) {
       const msg = err instanceof Error ? err.message : failedFallback;
       trackEvent("checkout_error", {
-        provider: "whop",
+        provider,
         product_id: productId,
         locale,
         reason: msg.slice(0, 80),
@@ -105,6 +133,47 @@ export function CheckoutButton({
         alertRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
       }, 50);
     }
+  }
+
+  if (variant === "link") {
+    return (
+      <div style={{ display: "grid", gap: 4, width: "100%", textAlign: "center" }}>
+        {error && (
+          <div
+            ref={alertRef}
+            role="alert"
+            style={{
+              fontSize: 12,
+              color: "#b91c1c",
+              background: "#fef2f2",
+              border: "1px solid #fecaca",
+              borderRadius: 8,
+              padding: "6px 8px",
+            }}
+          >
+            <span>{error}</span>
+          </div>
+        )}
+        <button
+          type="button"
+          onClick={handleCheckout}
+          disabled={loading}
+          style={{
+            background: "transparent",
+            border: "none",
+            padding: "4px 6px",
+            fontSize: 12.5,
+            fontWeight: 600,
+            color: "var(--text-secondary)",
+            textDecoration: "underline",
+            cursor: loading ? "wait" : "pointer",
+            ...style,
+          }}
+        >
+          <span>{loading ? loadingLabel : label}</span>
+        </button>
+      </div>
+    );
   }
 
   return (

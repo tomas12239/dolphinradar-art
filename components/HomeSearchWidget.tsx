@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { DEMO_PROFILES, type DemoProfileReport } from "@/lib/sample-data";
 import { DEFAULT_LOCALE, localizePath, type Locale } from "@/i18n/config";
@@ -8,6 +8,7 @@ import { formatCompactNumber, trackEvent } from "@/lib/analytics";
 import type { Messages } from "@/i18n";
 
 interface LiveMeta {
+  avatarUrl?: string | null;
   avgLikes?: number;
   avgComments?: number;
   avgPlays?: number;
@@ -23,13 +24,19 @@ interface LiveMeta {
 }
 
 interface AnalyzeResponse {
-  status: "demo" | "live" | "provider_not_configured" | "error";
+  status: "demo" | "live" | "not_found" | "provider_not_configured" | "error";
   query?: string;
   message?: string;
   unlocked?: boolean;
-  profile?: DemoProfileReport;
+  profile?: DemoProfileReport & { avatarUrl?: string };
   meta?: LiveMeta;
 }
+
+const LOADING_STEPS = [
+  "Connecting to public Instagram profile...",
+  "Loading recent reels, highlights & engagement...",
+  "Computing live activity snapshot...",
+];
 
 export function HomeSearchWidget({
   locale = DEFAULT_LOCALE,
@@ -40,12 +47,29 @@ export function HomeSearchWidget({
 }) {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
+  const [loadingStep, setLoadingStep] = useState(0);
+  const [avatarFailed, setAvatarFailed] = useState(false);
   const [result, setResult] = useState<AnalyzeResponse | null>(null);
+  const resultRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (!loading) {
+      setLoadingStep(0);
+      return;
+    }
+    const t1 = setTimeout(() => setLoadingStep(1), 1200);
+    const t2 = setTimeout(() => setLoadingStep(2), 2800);
+    return () => {
+      clearTimeout(t1);
+      clearTimeout(t2);
+    };
+  }, [loading]);
 
   async function runAnalyze(rawValue: string) {
     const cleaned = rawValue.trim();
     if (!cleaned) return;
     setLoading(true);
+    setAvatarFailed(false);
     trackEvent("analyze_submit", { locale, is_demo: DEMO_PROFILES.some((p) => p.handle === cleaned.replace(/^@/, "")) });
     try {
       const res = await fetch(
@@ -59,6 +83,9 @@ export function HomeSearchWidget({
         followers: data.profile?.followers || 0,
         has_reels: (data.meta?.totalReels || 0) > 0,
       });
+      setTimeout(() => {
+        resultRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }, 80);
     } catch {
       setResult({
         status: "error",
@@ -121,15 +148,66 @@ export function HomeSearchWidget({
         {t.samplePrompt} <Link href={sampleHref}>{t.sampleLink}</Link>
       </p>
 
-      {result && (
-        <div className="result-card" role="region" aria-live="polite">
+      {loading && (
+        <div
+          className="result-card"
+          role="status"
+          aria-live="polite"
+          style={{ textAlign: "center", padding: "22px 18px" }}
+        >
+          <div style={{ fontSize: 14, fontWeight: 700, color: "var(--primary)", marginBottom: 8 }}>
+            <span>{LOADING_STEPS[loadingStep]}</span>
+          </div>
+          <div
+            style={{
+              height: 6,
+              maxWidth: 320,
+              margin: "0 auto",
+              borderRadius: 999,
+              background: "var(--surface-muted)",
+              overflow: "hidden",
+            }}
+          >
+            <div
+              style={{
+                height: "100%",
+                width: loadingStep === 0 ? "35%" : loadingStep === 1 ? "72%" : "92%",
+                background: "var(--primary)",
+                borderRadius: 999,
+                transition: "width 0.8s ease",
+              }}
+            />
+          </div>
+        </div>
+      )}
+
+      {!loading && result && (
+        <div ref={resultRef} className="result-card" role="region" aria-live="polite">
           {result.profile ? (
             <>
               <div className="result-head">
                 <div className="profile-ident">
-                  <span className="avatar-circle" style={{ background: result.profile.avatarBg }}>
-                    <span>{result.profile.avatarInitials}</span>
-                  </span>
+                  {(result.meta?.avatarUrl || result.profile.avatarUrl) && !avatarFailed ? (
+                    <img
+                      src={result.meta?.avatarUrl || result.profile.avatarUrl}
+                      alt={`@${result.profile.handle}`}
+                      width={48}
+                      height={48}
+                      onError={() => setAvatarFailed(true)}
+                      style={{
+                        width: 48,
+                        height: 48,
+                        borderRadius: "50%",
+                        objectFit: "cover",
+                        border: "2px solid var(--border-strong)",
+                        flexShrink: 0,
+                      }}
+                    />
+                  ) : (
+                    <span className="avatar-circle" style={{ background: result.profile.avatarBg }}>
+                      <span>{result.profile.avatarInitials}</span>
+                    </span>
+                  )}
                   <div>
                     <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
                       <strong style={{ fontSize: 18 }} dir="ltr" className="notranslate" translate="no">
@@ -277,6 +355,23 @@ export function HomeSearchWidget({
                   <p style={{ margin: 0, fontSize: 14, color: "var(--text-secondary)" }}>
                     {result.message}
                   </p>
+                  <div className="quick-chips" style={{ justifyContent: "flex-start", marginTop: 10 }}>
+                    <span>Try live public profiles:</span>
+                    {["nasa", "nike", "cristiano"].map((sample) => (
+                      <button
+                        key={sample}
+                        type="button"
+                        className="chip-btn notranslate"
+                        translate="no"
+                        onClick={() => {
+                          setInput(`@${sample}`);
+                          void runAnalyze(sample);
+                        }}
+                      >
+                        <span>@{sample}</span>
+                      </button>
+                    ))}
+                  </div>
                 </div>
                 <Link href={sampleHref} className="btn btn-primary btn-sm">
                   {t.exploreDemoBtn}

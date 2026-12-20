@@ -17,6 +17,8 @@ import {
   sessionCookieOptions,
 } from "@/lib/auth-session";
 import { getPaymentProduct } from "@/lib/payment-catalog";
+import { isStripeCheckoutReady } from "@/lib/stripe-protocol";
+import { POST as stripeCheckoutPost } from "@/app/api/stripe/checkout/route";
 import { DEFAULT_LOCALE, isLocale, localizePath } from "@/i18n/config";
 import { normalizeInstagramHandle } from "@/lib/instagram-live";
 import {
@@ -56,15 +58,26 @@ export async function POST(req: Request) {
       checkout_attempt_id?: string;
       locale?: string;
       handle?: string;
+      target_handle?: string;
     };
     const locale = isLocale(body.locale) ? body.locale : DEFAULT_LOCALE;
     const productId = typeof body.product_id === "string" ? body.product_id.trim() : "";
-    const targetHandle =
-      typeof body.handle === "string" ? normalizeInstagramHandle(body.handle) : "";
+    const targetHandle = normalizeInstagramHandle(body.target_handle || body.handle || "");
 
     const product = getPaymentProduct(productId);
     const whopProduct = getWhopCatalogProduct(productId);
-    if (!product || !whopProduct) {
+    if (!product) {
+      return Response.json({ code: 400, message: "Invalid product_id" }, { status: 400 });
+    }
+    if (!whopProduct) {
+      if (isStripeCheckoutReady()) {
+        const delegatedReq = new Request(req.url, {
+          method: "POST",
+          headers: req.headers,
+          body: JSON.stringify(body),
+        });
+        return stripeCheckoutPost(delegatedReq);
+      }
       return Response.json({ code: 400, message: "Invalid product_id" }, { status: 400 });
     }
 
@@ -98,7 +111,9 @@ export async function POST(req: Request) {
       interval: product.interval,
       credits: product.credits,
       status: "created",
+      provider: "whop",
       payment_provider: "whop",
+      target_handle: targetHandle || null,
       order_type: product.interval === "one-time" ? "one_time" : "subscription",
       checkout_attempt_id: effectiveAttemptId,
       anyway_status: "creating",
@@ -106,7 +121,11 @@ export async function POST(req: Request) {
       updated_at: now,
     });
 
-    const baseUrl = resolveAppOrigin(req);
+    const rawOrigin = resolveAppOrigin(req);
+    const baseUrl =
+      rawOrigin.includes("localhost") || rawOrigin.includes("127.0.0.1") || rawOrigin.includes("ngrok")
+        ? "https://www.dolphinradar.art"
+        : rawOrigin;
     const params = new URLSearchParams();
     if (isGuestUser) {
       params.set("rt", createGuestRecoveryToken(user.uuid, orderNo));

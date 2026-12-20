@@ -36,12 +36,12 @@ export async function GET(
   if (order.status !== "paid" && order.status !== "refunded") {
     try {
       let reconciled = false;
-      if (order.payment_provider === "whop" || (!order.stripe_session_id && !order.anyway_checkout_session_id)) {
-        const synced = await reconcilePendingWhopOrder(order);
+      if (order.stripe_session_id) {
+        const synced = await reconcilePendingStripeOrder(order);
         order = synced.order;
         reconciled = synced.reconciled;
-      } else if (order.stripe_session_id) {
-        const synced = await reconcilePendingStripeOrder(order);
+      } else if (order.payment_provider === "whop" || (!order.stripe_session_id && !order.anyway_checkout_session_id)) {
+        const synced = await reconcilePendingWhopOrder(order);
         order = synced.order;
         reconciled = synced.reconciled;
       } else if (order.anyway_checkout_session_id) {

@@ -12,7 +12,7 @@ export async function GET() {
       whop: whopReady,
       stripe: stripeReady,
       anyway: false,
-      primaryProvider: whopReady ? "whop" : stripeReady ? "stripe" : "none",
+      primaryProvider: stripeReady ? "stripe" : whopReady ? "whop" : "none",
       plans: PAYMENT_CATALOG.map((p) => ({
         product_id: p.product_id,
         name: p.name,

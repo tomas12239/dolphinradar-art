@@ -9,6 +9,7 @@ import {
   type SiteOrder,
   type SiteUser,
 } from "@/lib/supabase-rest";
+import { ensureTrackedAccountUnlocked } from "@/lib/stripe-fulfillment";
 
 const WHOP_API_BASE = "https://api.whop.com/api/v1";
 const WHOP_API_VERSION = "2026-12-09-1";
@@ -310,28 +311,44 @@ export async function fulfillWhopPaidOrder(
       );
       const user = users[0];
       const currentBalance = user?.credits_balance ?? 0;
-      const userPatch: Record<string, unknown> = {
-        credits_balance: currentBalance + order.credits,
-        plan_id: order.product_id,
-        updated_at: now,
-      };
-      // Persist real checkout email for guest users if not already colliding with a formal account
-      if (buyerEmail && user?.signin_provider === "guest" && user.email.endsWith("@guest.dolphinradar.art")) {
-        const collision = await sbSelect<SiteUser>(
-          tableName("users"),
-          `email=eq.${encodeURIComponent(buyerEmail)}&select=uuid&limit=1`,
-        ).catch(() => []);
-        if (collision.length === 0) {
-          userPatch.email = buyerEmail;
-        }
-      }
       await sbUpdate(
         tableName("users"),
         `uuid=eq.${encodeURIComponent(order.user_uuid)}`,
-        userPatch,
+        {
+          credits_balance: currentBalance + order.credits,
+          plan_id: order.product_id,
+          updated_at: now,
+        },
       );
+      // Best-effort persist real checkout email for guest users only if no collision exists
+      if (buyerEmail && user?.signin_provider === "guest" && user.email.endsWith("@guest.dolphinradar.art")) {
+        try {
+          const collision = await sbSelect<SiteUser>(
+            tableName("users"),
+            `email=eq.${encodeURIComponent(buyerEmail)}&select=uuid&limit=1`,
+          );
+          if (collision.length === 0) {
+            await sbUpdate(
+              tableName("users"),
+              `uuid=eq.${encodeURIComponent(order.user_uuid)}`,
+              { email: buyerEmail, updated_at: now },
+            );
+          }
+        } catch {
+          // Non-fatal: paid credits are already saved
+        }
+      }
     }
   }
+
+  let targetHandle = order.target_handle || null;
+  if (!targetHandle && typeof order.order_detail === "string" && order.order_detail.trim().startsWith("{")) {
+    try {
+      const parsed = JSON.parse(order.order_detail) as { target_handle?: string };
+      if (parsed.target_handle) targetHandle = parsed.target_handle;
+    } catch {}
+  }
+  await ensureTrackedAccountUnlocked(order.user_uuid, targetHandle, now);
 
   return { order: updatedOrder, newlyFulfilled: true };
 }

@@ -16,3 +16,9 @@
   - 跑通首单实付闭环并有 Clarity 录屏可供 72h 复盘。
 - **复盘日期**：`2026-12-23`（+72h）与 `2026-12-27`（+7d）
 - **之后（复盘结果）**：*(待 +72h / +7d 回填同口径 `audit_conversion_matrix.py` + Clarity 录屏数据)*
+
+## D02 · 2026-12-20 · 方案 A 融合收口（Stripe Live 主通道 + Whop 备选 + 真实视觉媒体 + UUID 崩溃修复）
+- **修复与融合项**（0 既有收录页 SEO 文案/TDK/H1/词密改动）：
+  - **Stripe Live 主支付 + Whop 备选**：同步 `STRIPE_SECRET_KEY`（`acct_1U6B9FBGydxAAeow`，独立品牌抬头 `DolphinRadar` + Adaptive Pricing + `billing_address_collection=auto` 一屏直出 Apple Pay / Google Pay），彻底修好原 `$4.99` `quick_pass` 在 Whop 报 400 的线上故障，并保留独立 Whop 店铺（`biz_oap5bPzX6k6HsA`）作为所有订阅档的备选结账入口及 503 自动回退；
+  - **修复 `/api/workspace/scan` 首次解锁 500 崩溃**：移除写入 PostgreSQL `uuid` 主键的非 UUID 字符串 `trk_*`，改由数据库 `gen_random_uuid()` 生成；
+  - **补齐真实视觉与转化闭环**：首页搜索卡片 & 报告页接入 `/api/ig-media` 真实头像、Story Highlights 封面轮播与 Reels 缩略图；手机端增加分步加载进度条与结果自动滚动；锁屏报告直接推出 `$4.99` 单次尝鲜解锁 + 顶部站内直查输入框。

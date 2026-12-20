@@ -68,7 +68,9 @@ export function PricingCardsClient({
         <div style={{ flex: "0 1 280px", width: "100%" }}>
           <CheckoutButton
             productId="quick_pass"
+            provider="stripe"
             label="Unlock Instant Pass — $4.99"
+            sublabel="Apple Pay · Google Pay · Card · Instant Delivery"
             locale={locale}
             loadingLabel={controls.checkoutLoading}
             errorFallback={controls.checkoutError}
@@ -171,16 +173,30 @@ export function PricingCardsClient({
               </div>
 
               {sku && (
-                <CheckoutButton
-                  productId={sku}
-                  label={ctaLabel}
-                  locale={locale}
-                  loadingLabel={controls.checkoutLoading}
-                  errorFallback={controls.checkoutError}
-                  failedFallback={controls.checkoutFailed}
-                  className={`btn ${isStarter ? "btn-primary" : "btn-secondary"}`}
-                  style={{ width: "100%" }}
-                />
+                <div style={{ display: "grid", gap: 6, width: "100%" }}>
+                  <CheckoutButton
+                    productId={sku}
+                    provider="stripe"
+                    label={ctaLabel}
+                    sublabel="Apple Pay · Google Pay · Card · Secure Stripe"
+                    locale={locale}
+                    loadingLabel={controls.checkoutLoading}
+                    errorFallback={controls.checkoutError}
+                    failedFallback={controls.checkoutFailed}
+                    className={`btn ${isStarter ? "btn-primary" : "btn-secondary"}`}
+                    style={{ width: "100%" }}
+                  />
+                  <CheckoutButton
+                    productId={sku}
+                    provider="whop"
+                    variant="link"
+                    label="Or pay with Whop checkout →"
+                    locale={locale}
+                    loadingLabel="Opening Whop checkout..."
+                    errorFallback={controls.checkoutError}
+                    failedFallback={controls.checkoutFailed}
+                  />
+                </div>
               )}
             </article>
           );

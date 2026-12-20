@@ -25,7 +25,7 @@ interface LiveMeta {
   highlightsCount?: number;
   lockedReelsCount?: number;
   lockedTopicsCount?: number;
-  reels?: Array<{ code: string; url: string; likes: number; comments: number; plays: number; caption: string }>;
+  reels?: Array<{ code: string; url: string; coverUrl?: string | null; likes: number; comments: number; plays: number; caption: string }>;
   highlights?: Array<{ id: string; title: string; coverUrl: string | null }>;
 }
 
@@ -60,6 +60,9 @@ export function SampleReportClient({
   const [liveError, setLiveError] = useState<string | null>(null);
   const [unlocking, setUnlocking] = useState(false);
   const [unlockNotice, setUnlockNotice] = useState<string | null>(null);
+  const [avatarFailed, setAvatarFailed] = useState(false);
+  const [failedCovers, setFailedCovers] = useState<Record<string, boolean>>({});
+  const [quickLookupInput, setQuickLookupInput] = useState("");
   const [session, setSession] = useState<SessionState>({ authenticated: false, user: null });
 
   const [activeTab, setActiveTab] = useState<TabId>("overview");
@@ -78,6 +81,8 @@ export function SampleReportClient({
     let alive = true;
     setLiveLoading(true);
     setLiveError(null);
+    setAvatarFailed(false);
+    setFailedCovers({});
     fetch(`/api/analyze?username=${encodeURIComponent(liveHandle)}&locale=${encodeURIComponent(locale)}`, {
       cache: "no-store",
     })
@@ -259,7 +264,36 @@ export function SampleReportClient({
             </button>
           ))}
         </div>
-        <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              const next = quickLookupInput.trim().replace(/^@+/, "").toLowerCase();
+              if (!next) return;
+              setLiveHandle(next);
+              setQuickLookupInput("");
+            }}
+            style={{ display: "inline-flex", gap: 6, alignItems: "center" }}
+          >
+            <input
+              type="text"
+              value={quickLookupInput}
+              onChange={(e) => setQuickLookupInput(e.target.value)}
+              placeholder="Check @username..."
+              aria-label="Check another Instagram username"
+              style={{
+                border: "1px solid var(--border-strong)",
+                borderRadius: 10,
+                padding: "6px 10px",
+                fontSize: 13,
+                width: 155,
+                background: "#fff",
+              }}
+            />
+            <button type="submit" className="btn btn-outline btn-sm">
+              <span>Analyze</span>
+            </button>
+          </form>
           <button type="button" className="btn btn-secondary btn-sm" onClick={handleExportCsv}>
             <span>{exported ? t.exportCsvDone : t.exportCsvIdle}</span>
           </button>
@@ -294,9 +328,27 @@ export function SampleReportClient({
         <div style={{ padding: "24px" }}>
           <div className="result-head" style={{ marginBottom: 20 }}>
             <div className="profile-ident">
-              <span className="avatar-circle" style={{ background: profile.avatarBg }}>
-                <span>{profile.avatarInitials}</span>
-              </span>
+              {isLiveMode && liveMeta?.avatarUrl && !avatarFailed ? (
+                <img
+                  src={liveMeta.avatarUrl}
+                  alt={`@${profile.handle}`}
+                  width={56}
+                  height={56}
+                  onError={() => setAvatarFailed(true)}
+                  style={{
+                    width: 56,
+                    height: 56,
+                    borderRadius: "50%",
+                    objectFit: "cover",
+                    border: "2px solid var(--border-strong)",
+                    flexShrink: 0,
+                  }}
+                />
+              ) : (
+                <span className="avatar-circle" style={{ background: profile.avatarBg }}>
+                  <span>{profile.avatarInitials}</span>
+                </span>
+              )}
               <div>
                 <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
                   <strong style={{ fontSize: 20 }} dir="ltr" className="notranslate" translate="no">
@@ -424,8 +476,10 @@ export function SampleReportClient({
                   ) : (
                     <>
                       <CheckoutButton
-                        productId="starter_monthly"
-                        label="Unlock Full Access · $14.99/mo"
+                        productId="quick_pass"
+                        provider="stripe"
+                        label={`Unlock @${profile.handle} · $4.99`}
+                        sublabel="One-Time Pass (100 Credits) · Apple Pay / Google Pay / Card"
                         locale={locale}
                         targetHandle={profile.handle}
                         className="btn btn-primary"
@@ -440,9 +494,95 @@ export function SampleReportClient({
                           <span>Or Sign in with Google (20 Free Credits)</span>
                         </Link>
                       )}
+                      <Link
+                        href={pricingHref}
+                        style={{
+                          fontSize: 12.5,
+                          fontWeight: 600,
+                          color: "var(--primary)",
+                          textAlign: "center",
+                          textDecoration: "underline",
+                        }}
+                      >
+                        <span>Compare Monthly & Annual Plans →</span>
+                      </Link>
                     </>
                   )}
                 </div>
+              </div>
+            </div>
+          )}
+
+          {isLiveMode && liveMeta?.highlights && liveMeta.highlights.length > 0 && (
+            <div
+              style={{
+                marginBottom: 22,
+                padding: "14px 16px",
+                borderRadius: 14,
+                border: "1px solid var(--border-strong)",
+                background: "var(--surface)",
+              }}
+            >
+              <div style={{ fontSize: 12.5, fontWeight: 700, color: "var(--text-muted)", marginBottom: 10 }}>
+                <span>
+                  STORY HIGHLIGHTS ({liveMeta.highlightsCount || liveMeta.highlights.length} DETECTED)
+                </span>
+              </div>
+              <div style={{ display: "flex", gap: 14, overflowX: "auto", paddingBottom: 4 }}>
+                {liveMeta.highlights.map((hl) => (
+                  <div
+                    key={hl.id}
+                    style={{
+                      display: "grid",
+                      justifyItems: "center",
+                      gap: 6,
+                      minWidth: 74,
+                      maxWidth: 84,
+                      textAlign: "center",
+                    }}
+                  >
+                    {hl.coverUrl && !failedCovers[`hl_${hl.id}`] ? (
+                      <img
+                        src={hl.coverUrl}
+                        alt={hl.title}
+                        width={54}
+                        height={54}
+                        onError={() =>
+                          setFailedCovers((prev) => ({ ...prev, [`hl_${hl.id}`]: true }))
+                        }
+                        style={{
+                          width: 54,
+                          height: 54,
+                          borderRadius: "50%",
+                          objectFit: "cover",
+                          border: "2px solid var(--primary)",
+                          padding: 2,
+                          background: "#fff",
+                        }}
+                      />
+                    ) : (
+                      <span
+                        className="avatar-circle"
+                        style={{ width: 54, height: 54, fontSize: 14, background: profile.avatarBg }}
+                      >
+                        <span>{hl.title.slice(0, 2).toUpperCase()}</span>
+                      </span>
+                    )}
+                    <span
+                      style={{
+                        fontSize: 11.5,
+                        color: "var(--text-secondary)",
+                        lineHeight: 1.25,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                        maxWidth: 82,
+                      }}
+                    >
+                      {hl.title}
+                    </span>
+                  </div>
+                ))}
               </div>
             </div>
           )}
@@ -603,21 +743,42 @@ export function SampleReportClient({
             <div style={{ display: "grid", gap: 16 }}>
               <div className="grid-2">
                 {profile.recentEngagements.map((item, idx) => {
-                  const reelUrl = isLiveMode ? liveMeta?.reels?.[idx]?.url : undefined;
+                  const reelObj = isLiveMode ? liveMeta?.reels?.[idx] : undefined;
+                  const reelUrl = reelObj?.url;
+                  const coverUrl = reelObj?.coverUrl;
                   return (
                     <div
                       key={`${item.targetHandle}-${item.detectedAt}-${idx}`}
                       className="card"
-                      style={{ boxShadow: "none" }}
+                      style={{ boxShadow: "none", display: "grid", gap: 10 }}
                     >
-                      <div style={{ display: "flex", justifyContent: "space-between", gap: 8, marginBottom: 8, flexWrap: "wrap" }}>
+                      {coverUrl && !failedCovers[`reel_${reelObj?.code || idx}`] && (
+                        <img
+                          src={coverUrl}
+                          alt={item.topic}
+                          onError={() =>
+                            setFailedCovers((prev) => ({
+                              ...prev,
+                              [`reel_${reelObj?.code || idx}`]: true,
+                            }))
+                          }
+                          style={{
+                            width: "100%",
+                            height: 170,
+                            objectFit: "cover",
+                            borderRadius: 10,
+                            border: "1px solid var(--border-strong)",
+                          }}
+                        />
+                      )}
+                      <div style={{ display: "flex", justifyContent: "space-between", gap: 8, flexWrap: "wrap" }}>
                         <span className="badge" style={{ marginBottom: 0 }}>
                           {translateType(item.type)}
                         </span>
                         <span style={{ fontSize: 12, color: "var(--text-muted)" }}>{item.detectedAt}</span>
                       </div>
-                      <h3 style={{ fontSize: 17 }}>{item.topic}</h3>
-                      <p style={{ marginBottom: 8 }}>{item.snippet}</p>
+                      <h3 style={{ fontSize: 17, margin: 0 }}>{item.topic}</h3>
+                      <p style={{ margin: 0 }}>{item.snippet}</p>
                       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
                         <span style={{ fontSize: 13, fontWeight: 600, color: "var(--primary)" }}>
                           {t.engagements.targetPrefix} <span dir="ltr">{item.targetHandle}</span>

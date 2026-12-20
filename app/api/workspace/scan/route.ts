@@ -60,9 +60,6 @@ export async function POST(req: Request) {
     );
   }
 
-  const now = new Date().toISOString();
-  const nextBalance = Math.max(0, (currentUser.credits_balance || 0) - UNLOCK_REPORT_CREDITS);
-
   const live = await fetchLiveInstagramIntel(handle, {
     userUuid: currentUser.uuid,
     forceRefresh: true,
@@ -75,9 +72,29 @@ export async function POST(req: Request) {
     );
   }
 
+  // Re-read fresh balance immediately before atomic CAS decrement so concurrent requests cannot double-spend or overwrite
+  const latestRows = await sbSelect<SiteUser>(
+    tableName("users"),
+    `uuid=eq.${encodeURIComponent(currentUser.uuid)}&select=uuid,credits_balance&limit=1`,
+  );
+  const freshBalance = Number(latestRows[0]?.credits_balance ?? currentUser.credits_balance ?? 0);
+  if (freshBalance < UNLOCK_REPORT_CREDITS) {
+    return Response.json(
+      {
+        code: "insufficient_credits",
+        required: UNLOCK_REPORT_CREDITS,
+        balance: freshBalance,
+        message: "Not enough credits. Upgrade your plan to continue.",
+      },
+      { status: 402 },
+    );
+  }
+
+  const now = new Date().toISOString();
+  const nextBalance = freshBalance - UNLOCK_REPORT_CREDITS;
   const updatedUsers = await sbUpdate<SiteUser>(
     tableName("users"),
-    `uuid=eq.${encodeURIComponent(currentUser.uuid)}&credits_balance=gte.${UNLOCK_REPORT_CREDITS}`,
+    `uuid=eq.${encodeURIComponent(currentUser.uuid)}&credits_balance=eq.${freshBalance}`,
     {
       credits_balance: nextBalance,
       updated_at: now,
@@ -86,12 +103,10 @@ export async function POST(req: Request) {
   if (!updatedUsers[0]) {
     return Response.json(
       {
-        code: "insufficient_credits",
-        required: UNLOCK_REPORT_CREDITS,
-        balance: currentUser.credits_balance || 0,
-        message: "Not enough credits. Upgrade your plan to continue.",
+        code: "balance_conflict",
+        message: "Your credit balance changed while scanning. Please retry.",
       },
-      { status: 402 },
+      { status: 409 },
     );
   }
 
@@ -130,7 +145,6 @@ export async function POST(req: Request) {
     await sbInsert(
       tableName("tracked_accounts"),
       {
-        id: `trk_${randomUUID().slice(0, 12)}`,
         user_uuid: currentUser.uuid,
         handle: live.handle,
         display_name: live.displayName.slice(0, 120),

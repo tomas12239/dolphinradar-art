@@ -15,6 +15,7 @@ import {
   type SiteTrackedAccount,
   type SiteUser,
 } from "@/lib/supabase-rest";
+import { ensureTrackedAccountUnlocked } from "@/lib/stripe-fulfillment";
 
 export async function POST(req: Request) {
   try {
@@ -136,24 +137,7 @@ export async function POST(req: Request) {
       "resolution=ignore-duplicates,return=minimal",
     ).catch(() => {});
 
-    await sbInsert(
-      tableName("tracked_accounts"),
-      {
-        user_uuid: user.uuid,
-        handle: liveProfile.handle,
-        display_name: liveProfile.displayName,
-        avatar_url: liveProfile.avatarUrl,
-        initial_followers: liveProfile.followers,
-        initial_following: liveProfile.following,
-        latest_followers: liveProfile.followers,
-        latest_following: liveProfile.following,
-        latest_engagement_rate: liveProfile.engagementRate,
-        unlocked_full: true,
-        last_refreshed_at: now,
-        created_at: now,
-      },
-      "resolution=merge-duplicates,return=minimal",
-    );
+    await ensureTrackedAccountUnlocked(user.uuid, liveProfile.handle, now);
 
     return Response.json(
       {

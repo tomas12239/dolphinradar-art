@@ -12,6 +12,7 @@ import {
   type SiteCredit,
   type SiteOrder,
   type SiteSnapshot,
+  type SiteTrackedAccount,
   type SiteUser,
 } from "@/lib/supabase-rest";
 import { normalizeInstagramHandle } from "@/lib/instagram-live";
@@ -20,6 +21,76 @@ export interface VerifiedStripeFulfillmentInput {
   sessionId: string;
   paymentIntentId: string;
   customerEmail: string | null;
+}
+
+/**
+ * Safely ensures `(userUuid, targetHandle)` exists and has `unlocked_full = true`
+ * using explicit select -> update/insert (never relying on implicit PostgREST on_conflict).
+ */
+export async function ensureTrackedAccountUnlocked(
+  userUuid: string,
+  rawTargetHandle: string | null | undefined,
+  nowIso = new Date().toISOString(),
+): Promise<void> {
+  const targetHandle = normalizeInstagramHandle(rawTargetHandle || "");
+  if (!targetHandle || !userUuid || !isSupabaseConfigured()) return;
+
+  try {
+    const [existing, snaps] = await Promise.all([
+      sbSelect<SiteTrackedAccount>(
+        tableName("tracked_accounts"),
+        `user_uuid=eq.${encodeURIComponent(userUuid)}&handle=eq.${encodeURIComponent(targetHandle)}&select=id,handle,unlocked_full&limit=1`,
+      ).catch(() => []),
+      sbSelect<SiteSnapshot>(
+        tableName("snapshots"),
+        `handle=eq.${encodeURIComponent(targetHandle)}&select=handle,display_name,avatar_url,followers,following,engagement_rate&order=captured_at.desc&limit=1`,
+      ).catch(() => []),
+    ]);
+
+    const s = snaps[0];
+    if (existing[0]) {
+      const patch: Record<string, unknown> = {
+        unlocked_full: true,
+        last_refreshed_at: nowIso,
+      };
+      if (s) {
+        patch.display_name = s.display_name || targetHandle;
+        patch.avatar_url = s.avatar_url || "";
+        patch.latest_followers = Number(s.followers || 0);
+        patch.latest_following = Number(s.following || 0);
+        patch.latest_engagement_rate = Number(s.engagement_rate || 0);
+      }
+      await sbUpdate(
+        tableName("tracked_accounts"),
+        `user_uuid=eq.${encodeURIComponent(userUuid)}&handle=eq.${encodeURIComponent(targetHandle)}`,
+        patch,
+      );
+    } else {
+      await sbInsert(
+        tableName("tracked_accounts"),
+        {
+          user_uuid: userUuid,
+          handle: targetHandle,
+          display_name: s?.display_name || targetHandle,
+          avatar_url: s?.avatar_url || "",
+          initial_followers: Number(s?.followers || 0),
+          initial_following: Number(s?.following || 0),
+          latest_followers: Number(s?.followers || 0),
+          latest_following: Number(s?.following || 0),
+          latest_engagement_rate: Number(s?.engagement_rate || 0),
+          unlocked_full: true,
+          last_refreshed_at: nowIso,
+          created_at: nowIso,
+        },
+        "return=minimal",
+      );
+    }
+  } catch (err) {
+    console.warn(
+      "[Fulfillment] tracked_accounts unlock warning:",
+      err instanceof Error ? err.message : err,
+    );
+  }
 }
 
 export async function fulfillVerifiedStripeOrder(
@@ -37,6 +108,7 @@ export async function fulfillVerifiedStripeOrder(
     {
       status: "paid",
       provider: "stripe",
+      payment_provider: "stripe",
       stripe_session_id: verified.sessionId || order.stripe_session_id,
       stripe_payment_intent_id: verified.paymentIntentId || order.stripe_payment_intent_id,
       anyway_status: "paid",
@@ -75,53 +147,44 @@ export async function fulfillVerifiedStripeOrder(
       );
       const u = users[0];
       const currentBalance = Number(u?.credits_balance ?? 0);
-      const userPatch: Record<string, unknown> = {
-        credits_balance: currentBalance + order.credits,
-        plan_id: order.product_id,
-        updated_at: now,
-      };
+
+      // Step 1: Always grant paid credits & plan upgrade first so email collision can never drop paid credits
+      await sbUpdate(
+        tableName("users"),
+        `uuid=eq.${encodeURIComponent(order.user_uuid)}`,
+        {
+          credits_balance: currentBalance + order.credits,
+          plan_id: order.product_id,
+          updated_at: now,
+        },
+      );
+
+      // Step 2: Best-effort promote guest email only if no existing account owns it
       if (
         verified.customerEmail &&
         u?.signin_provider === "guest" &&
         u.email.endsWith("@guest.dolphinradar.art")
       ) {
-        userPatch.email = verified.customerEmail;
+        try {
+          const collision = await sbSelect<SiteUser>(
+            tableName("users"),
+            `email=eq.${encodeURIComponent(verified.customerEmail)}&select=uuid&limit=1`,
+          );
+          if (collision.length === 0) {
+            await sbUpdate(
+              tableName("users"),
+              `uuid=eq.${encodeURIComponent(order.user_uuid)}`,
+              { email: verified.customerEmail, updated_at: now },
+            );
+          }
+        } catch {
+          // Non-fatal: credits are already granted
+        }
       }
-      await sbUpdate(
-        tableName("users"),
-        `uuid=eq.${encodeURIComponent(order.user_uuid)}`,
-        userPatch,
-      );
     }
   }
 
-  // If checkout was initiated for a specific Instagram handle, auto-unlock it immediately in their watchlist!
-  const targetHandle = normalizeInstagramHandle(order.target_handle || "");
-  if (targetHandle) {
-    const snaps = await sbSelect<SiteSnapshot>(
-      tableName("snapshots"),
-      `handle=eq.${encodeURIComponent(targetHandle)}&select=handle,display_name,avatar_url,followers,following,engagement_rate&order=captured_at.desc&limit=1`,
-    ).catch(() => []);
-    const s = snaps[0];
-    await sbInsert(
-      tableName("tracked_accounts"),
-      {
-        user_uuid: order.user_uuid,
-        handle: targetHandle,
-        display_name: s?.display_name || targetHandle,
-        avatar_url: s?.avatar_url || "",
-        initial_followers: Number(s?.followers || 0),
-        initial_following: Number(s?.following || 0),
-        latest_followers: Number(s?.followers || 0),
-        latest_following: Number(s?.following || 0),
-        latest_engagement_rate: Number(s?.engagement_rate || 0),
-        unlocked_full: true,
-        last_refreshed_at: now,
-        created_at: now,
-      },
-      "resolution=merge-duplicates,return=minimal",
-    ).catch(() => {});
-  }
+  await ensureTrackedAccountUnlocked(order.user_uuid, order.target_handle, now);
 
   return { order: updatedOrder, newlyFulfilled: true };
 }
