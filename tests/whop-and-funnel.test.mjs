@@ -64,10 +64,12 @@ test("Standard Webhooks HMAC-SHA256 uses raw UTF-8 bytes of ws_* secret without 
   assert.ok(sig.length > 20);
 });
 
-test("wrangler.jsonc has Clarity ID, Stripe + Whop enabled, and banned Anyway org removed", () => {
+test("wrangler.jsonc has Stripe disabled, workers_dev disabled, Clarity ID preserved, and banned Anyway org removed", () => {
   const raw = fs.readFileSync(path.join(root, "wrangler.jsonc"), "utf8");
   assert.ok(raw.includes("zvxmbmimt0"), "Clarity ID zvxmbmimt0 missing");
-  assert.ok(raw.includes('"STRIPE_CHECKOUT_ENABLED": "true"'), "Stripe checkout should be enabled");
+  assert.ok(raw.includes('"STRIPE_CHECKOUT_ENABLED": "false"'), "Stripe checkout should be disabled");
+  assert.ok(raw.includes('"NEXT_PUBLIC_STRIPE_ENABLED": "false"'), "Public Stripe flag should be disabled");
+  assert.ok(raw.includes('"workers_dev": false'), "workers_dev should be disabled");
   assert.ok(raw.includes("biz_oap5bPzX6k6HsA"), "Whop company ID missing");
   assert.ok(raw.includes('"ANYWAY_CHECKOUT_ENABLED": "false"'), "Anyway should be disabled");
   assert.ok(!raw.includes("ORG26AZ9E8BLVRTFZ"), "Banned Anyway org ID must be removed");
